@@ -7,6 +7,13 @@ const PER_FILE=50,OUT=path.join(__dirname,'..','data'),ABC='abcdefghijklmnopqrst
 fs.mkdirSync(OUT,{recursive:true});
 
 const full=s=>s[0].replace('___',s[1]).replace(/\s*\(.*?\)/g,'').replace(/（.*?）/g,'');
+/* 拼字題的錯誤選項：對調、少一字、多一字、換母音，都和正確拼法很像 */
+function typos(h,word){const w=String(word),out=[],add=s=>{if(s&&s.toLowerCase()!==w.toLowerCase()&&!out.some(x=>x.toLowerCase()===s.toLowerCase()))out.push(s);};
+  for(let i=0;i<w.length-1;i++)add(w.slice(0,i)+w[i+1]+w[i]+w.slice(i+2));
+  for(let i=1;i<w.length-1;i++)add(w.slice(0,i)+w.slice(i+1));
+  for(let i=0;i<w.length;i++)add(w.slice(0,i)+w[i]+w.slice(i));
+  for(let i=0;i<w.length;i++)if('aeiou'.includes(w[i].toLowerCase()))'aeiou'.split('').forEach(v=>{if(v!==w[i].toLowerCase())add(w.slice(0,i)+(w[i]===w[i].toUpperCase()?v.toUpperCase():v)+w.slice(i+1));});
+  return out.length>=3?h.sample(out,3):null;}
 const single=w=>/^[a-z]+$/i.test(w);
 
 /* 依主題內容決定可以出哪些題型，每次隨機選一種 */
@@ -27,7 +34,8 @@ function gen(u,h,grade){
     if(sw.length)T.push(()=>{const w=h.pick(sw),i=h.ri(0,w[0].length-1),c=w[0][i].toLowerCase(),vow='aeiou';
       const pool=(vow.includes(c)?vow:'bcdfghklmnprstw').split('').filter(x=>x!==c);
       return h.choiceQ('「'+w[1]+'」的英文缺了哪一個字母？\n'+w[0].slice(0,i)+'_'+w[0].slice(i+1),c,h.shuffle(pool),'完整的拼法是 '+w[0]+'。',2);});
-    if(grade>=3&&sw.length)T.push(()=>{const w=h.pick(sw);return h.inputQ('拼拼看：「'+w[1]+'」的英文怎麼拼？',w[0],'正確拼法：'+w[0]+'。',3,[],'text');});
+    if(grade>=3&&sw.length)T.push(()=>{const w=h.pick(sw),bad=typos(h,w[0]);if(!bad)return null;
+      return h.choiceQ('「'+w[1]+'」的英文怎麼拼？',w[0],bad,'正確拼法是 '+w[0]+'。',2);});
   }
   if(u.first){const F=u.first;
     T.push(()=>{const w=h.pick(F),c=w[0];return h.choiceQ('「'+w+'」的第一個字母是哪一個？',c,h.shuffle(ABC.split('').filter(x=>x!==c)),w+' 是 '+c+' 開頭。',1);});

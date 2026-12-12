@@ -44,9 +44,15 @@
    "semester": 2,
    "unit": "分數乘法",
    "curriculum": "N-5-7",
-   "type": "number",
+   "type": "single",
    "question": "一條繩子長 36 公尺，用掉了 4/9，用掉幾公尺？",
-   "answer": "16",
+   "choices": [
+    "4",
+    "17",
+    "20",
+    "16"
+   ],
+   "answer": 3,
    "explain": "36 × 4/9 = 16 公尺。",
    "difficulty": 3
   },
@@ -57,10 +63,16 @@
    "semester": 2,
    "unit": "分數乘法",
    "curriculum": "N-5-7",
-   "type": "number",
-   "question": "一條繩子長 4 公尺，用掉了 1/2，用掉幾公尺？",
-   "answer": "2",
-   "explain": "4 × 1/2 = 2 公尺。",
+   "type": "single",
+   "question": "一條繩子長 14 公尺，用掉了 1/2，用掉幾公尺？",
+   "choices": [
+    "8",
+    "6",
+    "9",
+    "7"
+   ],
+   "answer": 3,
+   "explain": "14 × 1/2 = 7 公尺。",
    "difficulty": 3
   },
   {
@@ -71,15 +83,15 @@
    "unit": "分數乘法",
    "curriculum": "N-5-7",
    "type": "single",
-   "question": "1/3 × 4/5 = ?",
+   "question": "一條繩子長 24 公尺，用掉了 1/8，用掉幾公尺？",
    "choices": [
-    "5/8",
-    "5/12",
-    "4/15",
-    "1/3"
+    "21",
+    "2",
+    "4",
+    "3"
    ],
-   "answer": 2,
-   "explain": "分子乘分子、分母乘分母：4/15 = 4/15。",
+   "answer": 3,
+   "explain": "24 × 1/8 = 3 公尺。",
    "difficulty": 3
   },
   {
@@ -90,15 +102,15 @@
    "unit": "分數乘法",
    "curriculum": "N-5-7",
    "type": "single",
-   "question": "4/9 × 9 = ?",
+   "question": "4/7 × 4 = ?",
    "choices": [
-    "1又4/9",
-    "4",
-    "4/81",
-    "4又1/9"
+    "2又3/7",
+    "1/7",
+    "2又2/7",
+    "1又1/7"
    ],
-   "answer": 1,
-   "explain": "分子乘 9：36/9 = 4。",
+   "answer": 2,
+   "explain": "分子乘 4：16/7 = 2又2/7。",
    "difficulty": 2
   },
   {
@@ -108,11 +120,17 @@
    "semester": 2,
    "unit": "分數乘法",
    "curriculum": "N-5-7",
-   "type": "number",
-   "question": "一條繩子長 49 公尺，用掉了 2/7，用掉幾公尺？",
-   "answer": "14",
-   "explain": "49 × 2/7 = 14 公尺。",
-   "difficulty": 3
+   "type": "single",
+   "question": "2/3 × 10 = ?",
+   "choices": [
+    "1/15",
+    "7",
+    "6又2/3",
+    "4"
+   ],
+   "answer": 2,
+   "explain": "分子乘 10：20/3 = 6又2/3。",
+   "difficulty": 2
   },
   {
    "id": "math-g5-s2-006",
@@ -122,15 +140,15 @@
    "unit": "分數乘法",
    "curriculum": "N-5-7",
    "type": "single",
-   "question": "1/4 × 2/7 = ?",
+   "question": "3/4 × 5/6 = ?",
    "choices": [
-    "1/14",
-    "7/8",
-    "3/11",
-    "3/28"
+    "4/5",
+    "5/8",
+    "9/10",
+    "2/3"
    ],
-   "answer": 0,
-   "explain": "分子乘分子、分母乘分母：2/28 = 1/14。",
+   "answer": 1,
+   "explain": "分子乘分子、分母乘分母：15/24 = 5/8。",
    "difficulty": 3
   },
   {
@@ -140,10 +158,16 @@
    "semester": 2,
    "unit": "分數乘法",
    "curriculum": "N-5-7",
-   "type": "number",
-   "question": "一條繩子長 63 公尺，用掉了 2/9，用掉幾公尺？",
-   "answer": "14",
-   "explain": "63 × 2/9 = 14 公尺。",
+   "type": "single",
+   "question": "1/2 × 3/4 = ?",
+   "choices": [
+    "3/8",
+    "1/3",
+    "1/2",
+    "2/3"
+   ],
+   "answer": 0,
+   "explain": "分子乘分子、分母乘分母：3/8 = 3/8。",
    "difficulty": 3
   },
   {
@@ -154,16 +178,16 @@
    "unit": "分數乘法",
    "curriculum": "N-5-7",
    "type": "single",
-   "question": "3/4 × 5 = ?",
+   "question": "一條繩子長 63 公尺，用掉了 3/7，用掉幾公尺？",
    "choices": [
-    "3又3/4",
-    "3/20",
-    "4",
-    "2"
+    "36",
+    "28",
+    "9",
+    "27"
    ],
-   "answer": 0,
-   "explain": "分子乘 5：15/4 = 3又3/4。",
-   "difficulty": 2
+   "answer": 3,
+   "explain": "63 × 3/7 = 27 公尺。",
+   "difficulty": 3
   },
   {
    "id": "math-g5-s2-009",
@@ -173,16 +197,16 @@
    "unit": "分數乘法",
    "curriculum": "N-5-7",
    "type": "single",
-   "question": "5/6 × 3/7 = ?",
+   "question": "1/2 × 2 = ?",
    "choices": [
-    "8/13",
-    "1又17/18",
-    "5/14",
-    "8/21"
+    "1/4",
+    "2/3",
+    "1",
+    "1又1/2"
    ],
    "answer": 2,
-   "explain": "分子乘分子、分母乘分母：15/42 = 5/14。",
-   "difficulty": 3
+   "explain": "分子乘 2：2/2 = 1。",
+   "difficulty": 2
   },
   {
    "id": "math-g5-s2-010",
@@ -192,15 +216,15 @@
    "unit": "分數乘法",
    "curriculum": "N-5-7",
    "type": "single",
-   "question": "1/4 × 1/7 = ?",
+   "question": "一條繩子長 30 公尺，用掉了 2/5，用掉幾公尺？",
    "choices": [
-    "2/11",
-    "1/14",
-    "1/28",
-    "1又3/4"
+    "13",
+    "6",
+    "18",
+    "12"
    ],
-   "answer": 2,
-   "explain": "分子乘分子、分母乘分母：1/28 = 1/28。",
+   "answer": 3,
+   "explain": "30 × 2/5 = 12 公尺。",
    "difficulty": 3
   },
   {
@@ -210,11 +234,17 @@
    "semester": 2,
    "unit": "分數乘法",
    "curriculum": "N-5-7",
-   "type": "number",
-   "question": "一條繩子長 30 公尺，用掉了 2/5，用掉幾公尺？",
-   "answer": "12",
-   "explain": "30 × 2/5 = 12 公尺。",
-   "difficulty": 3
+   "type": "single",
+   "question": "2/7 × 7 = ?",
+   "choices": [
+    "2又1/7",
+    "2/49",
+    "2",
+    "1又2/7"
+   ],
+   "answer": 2,
+   "explain": "分子乘 7：14/7 = 2。",
+   "difficulty": 2
   },
   {
    "id": "math-g5-s2-012",
@@ -224,19 +254,38 @@
    "unit": "分數乘法",
    "curriculum": "N-5-7",
    "type": "single",
-   "question": "一條繩子長 18 公尺，用掉了 4/9，用掉幾公尺？",
+   "question": "3/4 × 4/9 = ?",
    "choices": [
-    "8",
-    "2",
-    "9",
-    "10"
+    "13/36",
+    "7/13",
+    "1又11/16",
+    "1/3"
    ],
-   "answer": 0,
-   "explain": "18 × 4/9 = 8 公尺。",
+   "answer": 3,
+   "explain": "分子乘分子、分母乘分母：12/36 = 1/3。",
    "difficulty": 3
   },
   {
    "id": "math-g5-s2-013",
+   "subject": "math",
+   "grade": 5,
+   "semester": 2,
+   "unit": "分數乘法",
+   "curriculum": "N-5-7",
+   "type": "single",
+   "question": "一條繩子長 48 公尺，用掉了 3/8，用掉幾公尺？",
+   "choices": [
+    "18",
+    "6",
+    "30",
+    "19"
+   ],
+   "answer": 0,
+   "explain": "48 × 3/8 = 18 公尺。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g5-s2-014",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -255,7 +304,7 @@
    "difficulty": 2
   },
   {
-   "id": "math-g5-s2-014",
+   "id": "math-g5-s2-015",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -264,17 +313,17 @@
    "type": "single",
    "question": "一條繩子長 72 公尺，用掉了 4/9，用掉幾公尺？",
    "choices": [
-    "8",
     "33",
     "32",
+    "8",
     "40"
    ],
-   "answer": 2,
+   "answer": 1,
    "explain": "72 × 4/9 = 32 公尺。",
    "difficulty": 3
   },
   {
-   "id": "math-g5-s2-015",
+   "id": "math-g5-s2-016",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -293,25 +342,6 @@
    "difficulty": 2
   },
   {
-   "id": "math-g5-s2-016",
-   "subject": "math",
-   "grade": 5,
-   "semester": 2,
-   "unit": "分數乘法",
-   "curriculum": "N-5-7",
-   "type": "single",
-   "question": "1/2 × 2 = ?",
-   "choices": [
-    "1又1/2",
-    "1",
-    "2/3",
-    "1/4"
-   ],
-   "answer": 1,
-   "explain": "分子乘 2：2/2 = 1。",
-   "difficulty": 2
-  },
-  {
    "id": "math-g5-s2-017",
    "subject": "math",
    "grade": 5,
@@ -319,19 +349,38 @@
    "unit": "分數乘法",
    "curriculum": "N-5-7",
    "type": "single",
-   "question": "2/4 × 4 = ?",
+   "question": "1/4 × 3 = ?",
    "choices": [
-    "1又1/2",
-    "2",
-    "1/8",
-    "2又1/4"
+    "1",
+    "3/5",
+    "1/12",
+    "3/4"
    ],
-   "answer": 1,
-   "explain": "分子乘 4：8/4 = 2。",
+   "answer": 3,
+   "explain": "分子乘 3：3/4 = 3/4。",
    "difficulty": 2
   },
   {
    "id": "math-g5-s2-018",
+   "subject": "math",
+   "grade": 5,
+   "semester": 2,
+   "unit": "分數乘法",
+   "curriculum": "N-5-7",
+   "type": "single",
+   "question": "1/2 × 1/5 = ?",
+   "choices": [
+    "2又1/2",
+    "1/10",
+    "2/7",
+    "1/5"
+   ],
+   "answer": 1,
+   "explain": "分子乘分子、分母乘分母：1/10 = 1/10。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g5-s2-019",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -350,7 +399,7 @@
    "difficulty": 2
   },
   {
-   "id": "math-g5-s2-019",
+   "id": "math-g5-s2-020",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -359,32 +408,13 @@
    "type": "single",
    "question": "一條繩子長 28 公尺，用掉了 3/7，用掉幾公尺？",
    "choices": [
-    "12",
-    "13",
     "16",
-    "4"
-   ],
-   "answer": 0,
-   "explain": "28 × 3/7 = 12 公尺。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s2-020",
-   "subject": "math",
-   "grade": 5,
-   "semester": 2,
-   "unit": "分數乘法",
-   "curriculum": "N-5-7",
-   "type": "single",
-   "question": "一條繩子長 21 公尺，用掉了 1/7，用掉幾公尺？",
-   "choices": [
-    "2",
-    "3",
     "4",
-    "18"
+    "12",
+    "13"
    ],
-   "answer": 1,
-   "explain": "21 × 1/7 = 3 公尺。",
+   "answer": 2,
+   "explain": "28 × 3/7 = 12 公尺。",
    "difficulty": 3
   },
   {
@@ -395,15 +425,15 @@
    "unit": "分數乘法",
    "curriculum": "N-5-7",
    "type": "single",
-   "question": "1/4 × 2 = ?",
+   "question": "2/3 × 5 = ?",
    "choices": [
-    "1/2",
-    "2/5",
-    "1/8",
-    "3/4"
+    "2又1/3",
+    "3又1/3",
+    "2/15",
+    "3又2/3"
    ],
-   "answer": 0,
-   "explain": "分子乘 2：2/4 = 1/2。",
+   "answer": 1,
+   "explain": "分子乘 5：10/3 = 3又1/3。",
    "difficulty": 2
   },
   {
@@ -414,15 +444,15 @@
    "unit": "分數乘法",
    "curriculum": "N-5-7",
    "type": "single",
-   "question": "7/8 × 2/3 = ?",
+   "question": "一條繩子長 18 公尺，用掉了 2/3，用掉幾公尺？",
    "choices": [
-    "5/8",
-    "9/11",
-    "7/12",
-    "1又5/16"
+    "6",
+    "11",
+    "13",
+    "12"
    ],
-   "answer": 2,
-   "explain": "分子乘分子、分母乘分母：14/24 = 7/12。",
+   "answer": 3,
+   "explain": "18 × 2/3 = 12 公尺。",
    "difficulty": 3
   },
   {
@@ -433,15 +463,15 @@
    "unit": "分數乘法",
    "curriculum": "N-5-7",
    "type": "single",
-   "question": "1/8 × 1/3 = ?",
+   "question": "一條繩子長 10 公尺，用掉了 1/2，用掉幾公尺？",
    "choices": [
-    "3/8",
-    "2/11",
-    "1/24",
-    "1/12"
+    "4",
+    "6",
+    "5",
+    "7"
    ],
    "answer": 2,
-   "explain": "分子乘分子、分母乘分母：1/24 = 1/24。",
+   "explain": "10 × 1/2 = 5 公尺。",
    "difficulty": 3
   },
   {
@@ -451,9 +481,15 @@
    "semester": 2,
    "unit": "分數乘法",
    "curriculum": "N-5-7",
-   "type": "number",
+   "type": "single",
    "question": "一條繩子長 9 公尺，用掉了 2/3，用掉幾公尺？",
-   "answer": "6",
+   "choices": [
+    "7",
+    "3",
+    "5",
+    "6"
+   ],
+   "answer": 3,
    "explain": "9 × 2/3 = 6 公尺。",
    "difficulty": 3
   },
@@ -465,16 +501,16 @@
    "unit": "分數乘法",
    "curriculum": "N-5-7",
    "type": "single",
-   "question": "7/8 × 9 = ?",
+   "question": "一條繩子長 35 公尺，用掉了 1/7，用掉幾公尺？",
    "choices": [
-    "8",
-    "2",
-    "7/72",
-    "7又7/8"
+    "30",
+    "5",
+    "6",
+    "4"
    ],
-   "answer": 3,
-   "explain": "分子乘 9：63/8 = 7又7/8。",
-   "difficulty": 2
+   "answer": 1,
+   "explain": "35 × 1/7 = 5 公尺。",
+   "difficulty": 3
   },
   {
    "id": "math-g5-s2-026",
@@ -484,15 +520,15 @@
    "unit": "小數除以整數",
    "curriculum": "N-5-9",
    "type": "single",
-   "question": "小翔把 6.8 公升的果汁平分成 4 杯，每杯幾公升？",
+   "question": "28 ÷ 7 = ?",
    "choices": [
-    "2.7",
-    "1.7",
-    "17",
-    "0.17"
+    "40",
+    "5",
+    "4",
+    "3"
    ],
-   "answer": 1,
-   "explain": "6.8 ÷ 4 = 1.7 公升。",
+   "answer": 2,
+   "explain": "280 ÷ 7 = 40，被除數有一位小數，答案 4。",
    "difficulty": 2
   },
   {
@@ -502,10 +538,16 @@
    "semester": 2,
    "unit": "小數除以整數",
    "curriculum": "N-5-9",
-   "type": "number",
-   "question": "37.2 ÷ 4 = ?",
-   "answer": "9.3",
-   "explain": "372 ÷ 4 = 93，被除數有一位小數，答案 9.3。",
+   "type": "single",
+   "question": "32.4 ÷ 9 = ?",
+   "choices": [
+    "4.6",
+    "36",
+    "3.6",
+    "0.36"
+   ],
+   "answer": 2,
+   "explain": "324 ÷ 9 = 36，被除數有一位小數，答案 3.6。",
    "difficulty": 2
   },
   {
@@ -516,15 +558,15 @@
    "unit": "小數除以整數",
    "curriculum": "N-5-9",
    "type": "single",
-   "question": "志明把 12.4 公升的果汁平分成 2 杯，每杯幾公升？",
+   "question": "23.1 ÷ 3 = ?",
    "choices": [
-    "7.2",
-    "0.62",
-    "62",
-    "6.2"
+    "77",
+    "0.77",
+    "7.7",
+    "8.7"
    ],
-   "answer": 3,
-   "explain": "12.4 ÷ 2 = 6.2 公升。",
+   "answer": 2,
+   "explain": "231 ÷ 3 = 77，被除數有一位小數，答案 7.7。",
    "difficulty": 2
   },
   {
@@ -535,15 +577,15 @@
    "unit": "小數除以整數",
    "curriculum": "N-5-9",
    "type": "single",
-   "question": "8 ÷ 2 = ?",
+   "question": "24.5 ÷ 7 = ?",
    "choices": [
-    "3",
-    "5",
-    "4",
-    "40"
+    "4.5",
+    "0.35",
+    "3.5",
+    "35"
    ],
    "answer": 2,
-   "explain": "80 ÷ 2 = 40，被除數有一位小數，答案 4。",
+   "explain": "245 ÷ 7 = 35，被除數有一位小數，答案 3.5。",
    "difficulty": 2
   },
   {
@@ -554,15 +596,15 @@
    "unit": "小數除以整數",
    "curriculum": "N-5-9",
    "type": "single",
-   "question": "19.5 ÷ 3 = ?",
+   "question": "37.2 ÷ 6 = ?",
    "choices": [
-    "6.5",
-    "0.65",
-    "7.5",
-    "65"
+    "6.2",
+    "0.62",
+    "7.2",
+    "62"
    ],
    "answer": 0,
-   "explain": "195 ÷ 3 = 65，被除數有一位小數，答案 6.5。",
+   "explain": "372 ÷ 6 = 62，被除數有一位小數，答案 6.2。",
    "difficulty": 2
   },
   {
@@ -610,9 +652,15 @@
    "semester": 2,
    "unit": "小數除以整數",
    "curriculum": "N-5-9",
-   "type": "number",
+   "type": "single",
    "question": "25.2 ÷ 6 = ?",
-   "answer": "4.2",
+   "choices": [
+    "0.42",
+    "4.2",
+    "5.2",
+    "42"
+   ],
+   "answer": 1,
    "explain": "252 ÷ 6 = 42，被除數有一位小數，答案 4.2。",
    "difficulty": 2
   },
@@ -624,15 +672,15 @@
    "unit": "小數除以整數",
    "curriculum": "N-5-9",
    "type": "single",
-   "question": "33.6 ÷ 4 = ?",
+   "question": "志明把 18.9 公升的果汁平分成 9 杯，每杯幾公升？",
    "choices": [
-    "9.4",
-    "0.84",
-    "84",
-    "8.4"
+    "0.21",
+    "2.1",
+    "3.1",
+    "21"
    ],
-   "answer": 3,
-   "explain": "336 ÷ 4 = 84，被除數有一位小數，答案 8.4。",
+   "answer": 1,
+   "explain": "18.9 ÷ 9 = 2.1 公升。",
    "difficulty": 2
   },
   {
@@ -643,15 +691,15 @@
    "unit": "小數除以整數",
    "curriculum": "N-5-9",
    "type": "single",
-   "question": "小晴把 36.5 公升的果汁平分成 5 杯，每杯幾公升？",
+   "question": "小婷把 44.1 公升的果汁平分成 9 杯，每杯幾公升？",
    "choices": [
-    "7.3",
-    "73",
-    "8.3",
-    "0.73"
+    "0.49",
+    "4.9",
+    "49",
+    "5.9"
    ],
-   "answer": 0,
-   "explain": "36.5 ÷ 5 = 7.3 公升。",
+   "answer": 1,
+   "explain": "44.1 ÷ 9 = 4.9 公升。",
    "difficulty": 2
   },
   {
@@ -662,15 +710,15 @@
    "unit": "小數除以整數",
    "curriculum": "N-5-9",
    "type": "single",
-   "question": "小晴把 5.4 公升的果汁平分成 2 杯，每杯幾公升？",
+   "question": "12.6 ÷ 9 = ?",
    "choices": [
-    "0.27",
-    "3.7",
-    "27",
-    "2.7"
+    "1.4",
+    "0.14",
+    "14",
+    "2.4"
    ],
-   "answer": 3,
-   "explain": "5.4 ÷ 2 = 2.7 公升。",
+   "answer": 0,
+   "explain": "126 ÷ 9 = 14，被除數有一位小數，答案 1.4。",
    "difficulty": 2
   },
   {
@@ -681,15 +729,15 @@
    "unit": "小數除以整數",
    "curriculum": "N-5-9",
    "type": "single",
-   "question": "志明把 42 公升的果汁平分成 6 杯，每杯幾公升？",
+   "question": "佳佳把 30.1 公升的果汁平分成 7 杯，每杯幾公升？",
    "choices": [
-    "7",
-    "8",
-    "6",
-    "70"
+    "4.3",
+    "5.3",
+    "43",
+    "0.43"
    ],
    "answer": 0,
-   "explain": "42 ÷ 6 = 7 公升。",
+   "explain": "30.1 ÷ 7 = 4.3 公升。",
    "difficulty": 2
   },
   {
@@ -700,15 +748,15 @@
    "unit": "小數除以整數",
    "curriculum": "N-5-9",
    "type": "single",
-   "question": "小宇把 9 公升的果汁平分成 5 杯，每杯幾公升？",
+   "question": "10.6 ÷ 2 = ?",
    "choices": [
-    "1.8",
-    "18",
-    "2.8",
-    "0.18"
+    "5.3",
+    "0.53",
+    "6.3",
+    "53"
    ],
    "answer": 0,
-   "explain": "9 ÷ 5 = 1.8 公升。",
+   "explain": "106 ÷ 2 = 53，被除數有一位小數，答案 5.3。",
    "difficulty": 2
   },
   {
@@ -756,9 +804,15 @@
    "semester": 2,
    "unit": "小數除以整數",
    "curriculum": "N-5-9",
-   "type": "number",
+   "type": "single",
    "question": "15 ÷ 2 = ?",
-   "answer": "7.5",
+   "choices": [
+    "75",
+    "8.5",
+    "0.75",
+    "7.5"
+   ],
+   "answer": 3,
    "explain": "150 ÷ 2 = 75，被除數有一位小數，答案 7.5。",
    "difficulty": 2
   },
@@ -770,15 +824,15 @@
    "unit": "小數除以整數",
    "curriculum": "N-5-9",
    "type": "single",
-   "question": "小婷把 18.9 公升的果汁平分成 3 杯，每杯幾公升？",
+   "question": "美美把 56.4 公升的果汁平分成 6 杯，每杯幾公升？",
    "choices": [
-    "63",
-    "0.63",
-    "6.3",
-    "7.3"
+    "94",
+    "0.94",
+    "9.4",
+    "10.4"
    ],
    "answer": 2,
-   "explain": "18.9 ÷ 3 = 6.3 公升。",
+   "explain": "56.4 ÷ 6 = 9.4 公升。",
    "difficulty": 2
   },
   {
@@ -789,15 +843,15 @@
    "unit": "小數除以整數",
    "curriculum": "N-5-9",
    "type": "single",
-   "question": "32.4 ÷ 6 = ?",
+   "question": "48.6 ÷ 6 = ?",
    "choices": [
-    "0.54",
-    "54",
-    "5.4",
-    "6.4"
+    "9.1",
+    "81",
+    "0.81",
+    "8.1"
    ],
-   "answer": 2,
-   "explain": "324 ÷ 6 = 54，被除數有一位小數，答案 5.4。",
+   "answer": 3,
+   "explain": "486 ÷ 6 = 81，被除數有一位小數，答案 8.1。",
    "difficulty": 2
   },
   {
@@ -808,15 +862,15 @@
    "unit": "小數除以整數",
    "curriculum": "N-5-9",
    "type": "single",
-   "question": "佳佳把 66.6 公升的果汁平分成 9 杯，每杯幾公升？",
+   "question": "大雄把 31.5 公升的果汁平分成 7 杯，每杯幾公升？",
    "choices": [
-    "0.74",
-    "7.4",
-    "8.4",
-    "74"
+    "5.5",
+    "0.45",
+    "4.5",
+    "45"
    ],
-   "answer": 1,
-   "explain": "66.6 ÷ 9 = 7.4 公升。",
+   "answer": 2,
+   "explain": "31.5 ÷ 7 = 4.5 公升。",
    "difficulty": 2
   },
   {
@@ -827,15 +881,15 @@
    "unit": "小數除以整數",
    "curriculum": "N-5-9",
    "type": "single",
-   "question": "志明把 12.6 公升的果汁平分成 6 杯，每杯幾公升？",
+   "question": "小晴把 8.6 公升的果汁平分成 2 杯，每杯幾公升？",
    "choices": [
-    "2.1",
-    "0.21",
-    "21",
-    "3.1"
+    "0.43",
+    "4.3",
+    "43",
+    "5.3"
    ],
-   "answer": 0,
-   "explain": "12.6 ÷ 6 = 2.1 公升。",
+   "answer": 1,
+   "explain": "8.6 ÷ 2 = 4.3 公升。",
    "difficulty": 2
   },
   {
@@ -845,10 +899,16 @@
    "semester": 2,
    "unit": "小數除以整數",
    "curriculum": "N-5-9",
-   "type": "number",
-   "question": "13.5 ÷ 5 = ?",
-   "answer": "2.7",
-   "explain": "135 ÷ 5 = 27，被除數有一位小數，答案 2.7。",
+   "type": "single",
+   "question": "4.2 ÷ 3 = ?",
+   "choices": [
+    "1.4",
+    "2.4",
+    "0.14",
+    "14"
+   ],
+   "answer": 0,
+   "explain": "42 ÷ 3 = 14，被除數有一位小數，答案 1.4。",
    "difficulty": 2
   },
   {
@@ -858,9 +918,15 @@
    "semester": 2,
    "unit": "小數除以整數",
    "curriculum": "N-5-9",
-   "type": "number",
+   "type": "single",
    "question": "73.6 ÷ 8 = ?",
-   "answer": "9.2",
+   "choices": [
+    "9.2",
+    "92",
+    "10.2",
+    "0.92"
+   ],
+   "answer": 0,
    "explain": "736 ÷ 8 = 92，被除數有一位小數，答案 9.2。",
    "difficulty": 2
   },
@@ -872,15 +938,15 @@
    "unit": "小數除以整數",
    "curriculum": "N-5-9",
    "type": "single",
-   "question": "怡君把 53.1 公升的果汁平分成 9 杯，每杯幾公升？",
+   "question": "小宇把 16.2 公升的果汁平分成 2 杯，每杯幾公升？",
    "choices": [
-    "0.59",
-    "5.9",
-    "59",
-    "6.9"
+    "9.1",
+    "8.1",
+    "0.81",
+    "81"
    ],
    "answer": 1,
-   "explain": "53.1 ÷ 9 = 5.9 公升。",
+   "explain": "16.2 ÷ 2 = 8.1 公升。",
    "difficulty": 2
   },
   {
@@ -891,15 +957,15 @@
    "unit": "小數除以整數",
    "curriculum": "N-5-9",
    "type": "single",
-   "question": "小宇把 31.5 公升的果汁平分成 5 杯，每杯幾公升？",
+   "question": "15.3 ÷ 3 = ?",
    "choices": [
-    "63",
-    "6.3",
-    "7.3",
-    "0.63"
+    "51",
+    "0.51",
+    "5.1",
+    "6.1"
    ],
-   "answer": 1,
-   "explain": "31.5 ÷ 5 = 6.3 公升。",
+   "answer": 2,
+   "explain": "153 ÷ 3 = 51，被除數有一位小數，答案 5.1。",
    "difficulty": 2
   },
   {
@@ -909,33 +975,20 @@
    "semester": 2,
    "unit": "小數除以整數",
    "curriculum": "N-5-9",
-   "type": "number",
-   "question": "32.4 ÷ 9 = ?",
-   "answer": "3.6",
-   "explain": "324 ÷ 9 = 36，被除數有一位小數，答案 3.6。",
+   "type": "single",
+   "question": "樂樂把 82.8 公升的果汁平分成 9 杯，每杯幾公升？",
+   "choices": [
+    "10.2",
+    "0.92",
+    "92",
+    "9.2"
+   ],
+   "answer": 3,
+   "explain": "82.8 ÷ 9 = 9.2 公升。",
    "difficulty": 2
   },
   {
    "id": "math-g5-s2-051",
-   "subject": "math",
-   "grade": 5,
-   "semester": 2,
-   "unit": "長方體與正方體體積",
-   "curriculum": "S-5-5",
-   "type": "single",
-   "question": "長方體的體積是 1680 立方公分，底面長 14 公分、寬 12 公分，高是幾公分？",
-   "choices": [
-    "9",
-    "168",
-    "11",
-    "10"
-   ],
-   "answer": 3,
-   "explain": "高 = 體積 ÷ (長 × 寬) = 1680 ÷ 168 = 10。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s2-052",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -954,7 +1007,7 @@
    "difficulty": 2
   },
   {
-   "id": "math-g5-s2-053",
+   "id": "math-g5-s2-052",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -973,7 +1026,7 @@
    "difficulty": 3
   },
   {
-   "id": "math-g5-s2-054",
+   "id": "math-g5-s2-053",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -992,7 +1045,7 @@
    "difficulty": 2
   },
   {
-   "id": "math-g5-s2-055",
+   "id": "math-g5-s2-054",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -1011,7 +1064,7 @@
    "difficulty": 3
   },
   {
-   "id": "math-g5-s2-056",
+   "id": "math-g5-s2-055",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -1030,7 +1083,7 @@
    "difficulty": 2
   },
   {
-   "id": "math-g5-s2-057",
+   "id": "math-g5-s2-056",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -1049,7 +1102,7 @@
    "difficulty": 2
   },
   {
-   "id": "math-g5-s2-058",
+   "id": "math-g5-s2-057",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -1068,7 +1121,7 @@
    "difficulty": 2
   },
   {
-   "id": "math-g5-s2-059",
+   "id": "math-g5-s2-058",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -1087,7 +1140,7 @@
    "difficulty": 2
   },
   {
-   "id": "math-g5-s2-060",
+   "id": "math-g5-s2-059",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -1106,7 +1159,7 @@
    "difficulty": 3
   },
   {
-   "id": "math-g5-s2-061",
+   "id": "math-g5-s2-060",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -1125,7 +1178,7 @@
    "difficulty": 3
   },
   {
-   "id": "math-g5-s2-062",
+   "id": "math-g5-s2-061",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -1144,7 +1197,7 @@
    "difficulty": 2
   },
   {
-   "id": "math-g5-s2-063",
+   "id": "math-g5-s2-062",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -1163,7 +1216,7 @@
    "difficulty": 2
   },
   {
-   "id": "math-g5-s2-064",
+   "id": "math-g5-s2-063",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -1182,7 +1235,7 @@
    "difficulty": 3
   },
   {
-   "id": "math-g5-s2-065",
+   "id": "math-g5-s2-064",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -1201,7 +1254,7 @@
    "difficulty": 3
   },
   {
-   "id": "math-g5-s2-066",
+   "id": "math-g5-s2-065",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -1220,7 +1273,7 @@
    "difficulty": 3
   },
   {
-   "id": "math-g5-s2-067",
+   "id": "math-g5-s2-066",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -1239,7 +1292,7 @@
    "difficulty": 2
   },
   {
-   "id": "math-g5-s2-068",
+   "id": "math-g5-s2-067",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -1258,7 +1311,7 @@
    "difficulty": 2
   },
   {
-   "id": "math-g5-s2-069",
+   "id": "math-g5-s2-068",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -1277,7 +1330,7 @@
    "difficulty": 3
   },
   {
-   "id": "math-g5-s2-070",
+   "id": "math-g5-s2-069",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -1296,7 +1349,7 @@
    "difficulty": 2
   },
   {
-   "id": "math-g5-s2-071",
+   "id": "math-g5-s2-070",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -1315,7 +1368,7 @@
    "difficulty": 2
   },
   {
-   "id": "math-g5-s2-072",
+   "id": "math-g5-s2-071",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -1334,7 +1387,7 @@
    "difficulty": 3
   },
   {
-   "id": "math-g5-s2-073",
+   "id": "math-g5-s2-072",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -1353,7 +1406,7 @@
    "difficulty": 3
   },
   {
-   "id": "math-g5-s2-074",
+   "id": "math-g5-s2-073",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -1372,7 +1425,7 @@
    "difficulty": 2
   },
   {
-   "id": "math-g5-s2-075",
+   "id": "math-g5-s2-074",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -1391,6 +1444,25 @@
    "difficulty": 3
   },
   {
+   "id": "math-g5-s2-075",
+   "subject": "math",
+   "grade": 5,
+   "semester": 2,
+   "unit": "長方體與正方體體積",
+   "curriculum": "S-5-5",
+   "type": "single",
+   "question": "長方體長 8 公分、寬 4 公分、高 7 公分，體積是幾立方公分？",
+   "choices": [
+    "234",
+    "224",
+    "39",
+    "232"
+   ],
+   "answer": 1,
+   "explain": "長 × 寬 × 高 = 224 立方公分。",
+   "difficulty": 2
+  },
+  {
    "id": "math-g5-s2-076",
    "subject": "math",
    "grade": 5,
@@ -1398,16 +1470,16 @@
    "unit": "容積與容量",
    "curriculum": "N-5-13",
    "type": "single",
-   "question": "5 公升是幾立方公分？",
+   "question": "水箱裡面長 50 公分、寬 30 公分、高 40 公分，裝滿水是幾公升？",
    "choices": [
-    "5000",
-    "5100",
-    "4900",
-    "500"
+    "600",
+    "60000",
+    "61",
+    "60"
    ],
-   "answer": 0,
-   "explain": "1 公升 = 1000 立方公分。",
-   "difficulty": 1
+   "answer": 3,
+   "explain": "50 × 30 × 40 = 60000 立方公分 = 60 公升。",
+   "difficulty": 3
   },
   {
    "id": "math-g5-s2-077",
@@ -1416,10 +1488,16 @@
    "semester": 2,
    "unit": "容積與容量",
    "curriculum": "N-5-13",
-   "type": "number",
-   "question": "水箱裡面長 40 公分、寬 40 公分、高 40 公分，裝滿水是幾公升？",
-   "answer": "64",
-   "explain": "40 × 40 × 40 = 64000 立方公分 = 64 公升。",
+   "type": "single",
+   "question": "水箱裡面長 20 公分、寬 40 公分、高 10 公分，裝滿水是幾公升？",
+   "choices": [
+    "9",
+    "80",
+    "8000",
+    "8"
+   ],
+   "answer": 3,
+   "explain": "20 × 40 × 10 = 8000 立方公分 = 8 公升。",
    "difficulty": 3
   },
   {
@@ -1430,16 +1508,16 @@
    "unit": "容積與容量",
    "curriculum": "N-5-13",
    "type": "single",
-   "question": "長 20 公分、寬 20 公分的水族箱，放入石頭後水面上升 3 公分，石頭的體積是幾立方公分？",
+   "question": "1 公升是幾立方公分？",
    "choices": [
-    "43",
-    "1300",
-    "1200",
-    "400"
+    "1000",
+    "900",
+    "100",
+    "1100"
    ],
-   "answer": 2,
-   "explain": "上升的水的體積 = 石頭的體積 = 20 × 20 × 3 = 1200。",
-   "difficulty": 3
+   "answer": 0,
+   "explain": "1 公升 = 1000 立方公分。",
+   "difficulty": 1
   },
   {
    "id": "math-g5-s2-079",
@@ -1449,16 +1527,16 @@
    "unit": "容積與容量",
    "curriculum": "N-5-13",
    "type": "single",
-   "question": "2 公升是幾立方公分？",
+   "question": "長 20 公分、寬 30 公分的水族箱，放入石頭後水面上升 7 公分，石頭的體積是幾立方公分？",
    "choices": [
-    "200",
-    "2000",
-    "2100",
-    "1900"
+    "57",
+    "600",
+    "4200",
+    "4300"
    ],
-   "answer": 1,
-   "explain": "1 公升 = 1000 立方公分。",
-   "difficulty": 1
+   "answer": 2,
+   "explain": "上升的水的體積 = 石頭的體積 = 20 × 30 × 7 = 4200。",
+   "difficulty": 3
   },
   {
    "id": "math-g5-s2-080",
@@ -1470,12 +1548,12 @@
    "type": "single",
    "question": "6 公升是幾立方公分？",
    "choices": [
-    "6000",
-    "5900",
+    "6100",
     "600",
-    "6100"
+    "6000",
+    "5900"
    ],
-   "answer": 0,
+   "answer": 2,
    "explain": "1 公升 = 1000 立方公分。",
    "difficulty": 1
   },
@@ -1487,16 +1565,16 @@
    "unit": "容積與容量",
    "curriculum": "N-5-13",
    "type": "single",
-   "question": "長 20 公分、寬 40 公分的水族箱，放入石頭後水面上升 8 公分，石頭的體積是幾立方公分？",
+   "question": "4 公升是幾立方公分？",
    "choices": [
-    "800",
-    "6500",
-    "68",
-    "6400"
+    "400",
+    "4100",
+    "3900",
+    "4000"
    ],
    "answer": 3,
-   "explain": "上升的水的體積 = 石頭的體積 = 20 × 40 × 8 = 6400。",
-   "difficulty": 3
+   "explain": "1 公升 = 1000 立方公分。",
+   "difficulty": 1
   },
   {
    "id": "math-g5-s2-082",
@@ -1506,15 +1584,15 @@
    "unit": "容積與容量",
    "curriculum": "N-5-13",
    "type": "single",
-   "question": "水箱裡面長 30 公分、寬 20 公分、高 20 公分，裝滿水是幾公升？",
+   "question": "水箱裡面長 40 公分、寬 40 公分、高 40 公分，裝滿水是幾公升？",
    "choices": [
-    "12",
-    "12000",
-    "13",
-    "120"
+    "640",
+    "64",
+    "64000",
+    "65"
    ],
-   "answer": 0,
-   "explain": "30 × 20 × 20 = 12000 立方公分 = 12 公升。",
+   "answer": 1,
+   "explain": "40 × 40 × 40 = 64000 立方公分 = 64 公升。",
    "difficulty": 3
   },
   {
@@ -1525,15 +1603,15 @@
    "unit": "容積與容量",
    "curriculum": "N-5-13",
    "type": "single",
-   "question": "長 50 公分、寬 20 公分的水族箱，放入石頭後水面上升 7 公分，石頭的體積是幾立方公分？",
+   "question": "長 50 公分、寬 40 公分的水族箱，放入石頭後水面上升 8 公分，石頭的體積是幾立方公分？",
    "choices": [
-    "7000",
-    "77",
-    "1000",
-    "7100"
+    "98",
+    "2000",
+    "16100",
+    "16000"
    ],
-   "answer": 0,
-   "explain": "上升的水的體積 = 石頭的體積 = 50 × 20 × 7 = 7000。",
+   "answer": 3,
+   "explain": "上升的水的體積 = 石頭的體積 = 50 × 40 × 8 = 16000。",
    "difficulty": 3
   },
   {
@@ -1544,15 +1622,15 @@
    "unit": "容積與容量",
    "curriculum": "N-5-13",
    "type": "single",
-   "question": "長 40 公分、寬 20 公分的水族箱，放入石頭後水面上升 5 公分，石頭的體積是幾立方公分？",
+   "question": "水箱裡面長 60 公分、寬 50 公分、高 40 公分，裝滿水是幾公升？",
    "choices": [
-    "4100",
-    "4000",
-    "65",
-    "800"
+    "120000",
+    "130",
+    "1200",
+    "120"
    ],
-   "answer": 1,
-   "explain": "上升的水的體積 = 石頭的體積 = 40 × 20 × 5 = 4000。",
+   "answer": 3,
+   "explain": "60 × 50 × 40 = 120000 立方公分 = 120 公升。",
    "difficulty": 3
   },
   {
@@ -1563,15 +1641,15 @@
    "unit": "容積與容量",
    "curriculum": "N-5-13",
    "type": "single",
-   "question": "長 30 公分、寬 40 公分的水族箱，放入石頭後水面上升 8 公分，石頭的體積是幾立方公分？",
+   "question": "長 30 公分、寬 50 公分的水族箱，放入石頭後水面上升 5 公分，石頭的體積是幾立方公分？",
    "choices": [
-    "78",
-    "1200",
-    "9700",
-    "9600"
+    "1500",
+    "7500",
+    "7600",
+    "85"
    ],
-   "answer": 3,
-   "explain": "上升的水的體積 = 石頭的體積 = 30 × 40 × 8 = 9600。",
+   "answer": 1,
+   "explain": "上升的水的體積 = 石頭的體積 = 30 × 50 × 5 = 7500。",
    "difficulty": 3
   },
   {
@@ -1582,16 +1660,16 @@
    "unit": "容積與容量",
    "curriculum": "N-5-13",
    "type": "single",
-   "question": "7 公升是幾立方公分？",
+   "question": "長 30 公分、寬 30 公分的水族箱，放入石頭後水面上升 4 公分，石頭的體積是幾立方公分？",
    "choices": [
-    "700",
-    "6900",
-    "7100",
-    "7000"
+    "3700",
+    "900",
+    "3600",
+    "64"
    ],
-   "answer": 3,
-   "explain": "1 公升 = 1000 立方公分。",
-   "difficulty": 1
+   "answer": 2,
+   "explain": "上升的水的體積 = 石頭的體積 = 30 × 30 × 4 = 3600。",
+   "difficulty": 3
   },
   {
    "id": "math-g5-s2-087",
@@ -1601,15 +1679,15 @@
    "unit": "容積與容量",
    "curriculum": "N-5-13",
    "type": "single",
-   "question": "水箱裡面長 30 公分、寬 40 公分、高 10 公分，裝滿水是幾公升？",
+   "question": "長 50 公分、寬 20 公分的水族箱，放入石頭後水面上升 5 公分，石頭的體積是幾立方公分？",
    "choices": [
-    "120",
-    "12",
-    "13",
-    "12000"
+    "5000",
+    "5100",
+    "75",
+    "1000"
    ],
-   "answer": 1,
-   "explain": "30 × 40 × 10 = 12000 立方公分 = 12 公升。",
+   "answer": 0,
+   "explain": "上升的水的體積 = 石頭的體積 = 50 × 20 × 5 = 5000。",
    "difficulty": 3
   },
   {
@@ -1619,10 +1697,16 @@
    "semester": 2,
    "unit": "容積與容量",
    "curriculum": "N-5-13",
-   "type": "number",
-   "question": "水箱裡面長 30 公分、寬 50 公分、高 50 公分，裝滿水是幾公升？",
-   "answer": "75",
-   "explain": "30 × 50 × 50 = 75000 立方公分 = 75 公升。",
+   "type": "single",
+   "question": "水箱裡面長 50 公分、寬 50 公分、高 50 公分，裝滿水是幾公升？",
+   "choices": [
+    "125",
+    "1250",
+    "125000",
+    "135"
+   ],
+   "answer": 0,
+   "explain": "50 × 50 × 50 = 125000 立方公分 = 125 公升。",
    "difficulty": 3
   },
   {
@@ -1633,15 +1717,15 @@
    "unit": "容積與容量",
    "curriculum": "N-5-13",
    "type": "single",
-   "question": "水箱裡面長 50 公分、寬 20 公分、高 40 公分，裝滿水是幾公升？",
+   "question": "水箱裡面長 20 公分、寬 50 公分、高 20 公分，裝滿水是幾公升？",
    "choices": [
-    "40",
-    "400",
-    "41",
-    "40000"
+    "21",
+    "20000",
+    "200",
+    "20"
    ],
-   "answer": 0,
-   "explain": "50 × 20 × 40 = 40000 立方公分 = 40 公升。",
+   "answer": 3,
+   "explain": "20 × 50 × 20 = 20000 立方公分 = 20 公升。",
    "difficulty": 3
   },
   {
@@ -1652,15 +1736,15 @@
    "unit": "容積與容量",
    "curriculum": "N-5-13",
    "type": "single",
-   "question": "長 50 公分、寬 40 公分的水族箱，放入石頭後水面上升 6 公分，石頭的體積是幾立方公分？",
+   "question": "長 40 公分、寬 50 公分的水族箱，放入石頭後水面上升 3 公分，石頭的體積是幾立方公分？",
    "choices": [
     "2000",
-    "12100",
-    "96",
-    "12000"
+    "93",
+    "6100",
+    "6000"
    ],
    "answer": 3,
-   "explain": "上升的水的體積 = 石頭的體積 = 50 × 40 × 6 = 12000。",
+   "explain": "上升的水的體積 = 石頭的體積 = 40 × 50 × 3 = 6000。",
    "difficulty": 3
   },
   {
@@ -1671,16 +1755,16 @@
    "unit": "容積與容量",
    "curriculum": "N-5-13",
    "type": "single",
-   "question": "4 公升是幾立方公分？",
+   "question": "水箱裡面長 40 公分、寬 30 公分、高 50 公分，裝滿水是幾公升？",
    "choices": [
-    "4000",
-    "400",
-    "4100",
-    "3900"
+    "600",
+    "60",
+    "61",
+    "60000"
    ],
-   "answer": 0,
-   "explain": "1 公升 = 1000 立方公分。",
-   "difficulty": 1
+   "answer": 1,
+   "explain": "40 × 30 × 50 = 60000 立方公分 = 60 公升。",
+   "difficulty": 3
   },
   {
    "id": "math-g5-s2-092",
@@ -1690,16 +1774,16 @@
    "unit": "容積與容量",
    "curriculum": "N-5-13",
    "type": "single",
-   "question": "水箱裡面長 60 公分、寬 40 公分、高 50 公分，裝滿水是幾公升？",
+   "question": "3 公升是幾立方公分？",
    "choices": [
-    "130",
-    "120000",
-    "1200",
-    "120"
+    "2900",
+    "300",
+    "3000",
+    "3100"
    ],
-   "answer": 3,
-   "explain": "60 × 40 × 50 = 120000 立方公分 = 120 公升。",
-   "difficulty": 3
+   "answer": 2,
+   "explain": "1 公升 = 1000 立方公分。",
+   "difficulty": 1
   },
   {
    "id": "math-g5-s2-093",
@@ -1709,15 +1793,15 @@
    "unit": "容積與容量",
    "curriculum": "N-5-13",
    "type": "single",
-   "question": "長 30 公分、寬 30 公分的水族箱，放入石頭後水面上升 3 公分，石頭的體積是幾立方公分？",
+   "question": "水箱裡面長 60 公分、寬 50 公分、高 10 公分，裝滿水是幾公升？",
    "choices": [
-    "2800",
-    "900",
-    "2700",
-    "63"
+    "300",
+    "31",
+    "30",
+    "30000"
    ],
    "answer": 2,
-   "explain": "上升的水的體積 = 石頭的體積 = 30 × 30 × 3 = 2700。",
+   "explain": "60 × 50 × 10 = 30000 立方公分 = 30 公升。",
    "difficulty": 3
   },
   {
@@ -1728,15 +1812,15 @@
    "unit": "容積與容量",
    "curriculum": "N-5-13",
    "type": "single",
-   "question": "水箱裡面長 60 公分、寬 50 公分、高 10 公分，裝滿水是幾公升？",
+   "question": "水箱裡面長 30 公分、寬 50 公分、高 30 公分，裝滿水是幾公升？",
    "choices": [
-    "30000",
-    "300",
-    "31",
-    "30"
+    "45",
+    "45000",
+    "450",
+    "46"
    ],
-   "answer": 3,
-   "explain": "60 × 50 × 10 = 30000 立方公分 = 30 公升。",
+   "answer": 0,
+   "explain": "30 × 50 × 30 = 45000 立方公分 = 45 公升。",
    "difficulty": 3
   },
   {
@@ -1747,16 +1831,16 @@
    "unit": "容積與容量",
    "curriculum": "N-5-13",
    "type": "single",
-   "question": "8 公升是幾立方公分？",
+   "question": "長 30 公分、寬 50 公分的水族箱，放入石頭後水面上升 6 公分，石頭的體積是幾立方公分？",
    "choices": [
-    "800",
-    "8000",
-    "7900",
-    "8100"
+    "1500",
+    "86",
+    "9100",
+    "9000"
    ],
-   "answer": 1,
-   "explain": "1 公升 = 1000 立方公分。",
-   "difficulty": 1
+   "answer": 3,
+   "explain": "上升的水的體積 = 石頭的體積 = 30 × 50 × 6 = 9000。",
+   "difficulty": 3
   },
   {
    "id": "math-g5-s2-096",
@@ -1766,15 +1850,15 @@
    "unit": "容積與容量",
    "curriculum": "N-5-13",
    "type": "single",
-   "question": "長 20 公分、寬 30 公分的水族箱，放入石頭後水面上升 9 公分，石頭的體積是幾立方公分？",
+   "question": "長 20 公分、寬 50 公分的水族箱，放入石頭後水面上升 5 公分，石頭的體積是幾立方公分？",
    "choices": [
-    "5400",
-    "59",
-    "600",
-    "5500"
+    "5000",
+    "5100",
+    "1000",
+    "75"
    ],
    "answer": 0,
-   "explain": "上升的水的體積 = 石頭的體積 = 20 × 30 × 9 = 5400。",
+   "explain": "上升的水的體積 = 石頭的體積 = 20 × 50 × 5 = 5000。",
    "difficulty": 3
   },
   {
@@ -1784,11 +1868,17 @@
    "semester": 2,
    "unit": "容積與容量",
    "curriculum": "N-5-13",
-   "type": "number",
-   "question": "水箱裡面長 50 公分、寬 40 公分、高 10 公分，裝滿水是幾公升？",
-   "answer": "20",
-   "explain": "50 × 40 × 10 = 20000 立方公分 = 20 公升。",
-   "difficulty": 3
+   "type": "single",
+   "question": "8 公升是幾立方公分？",
+   "choices": [
+    "7900",
+    "8000",
+    "800",
+    "8100"
+   ],
+   "answer": 1,
+   "explain": "1 公升 = 1000 立方公分。",
+   "difficulty": 1
   },
   {
    "id": "math-g5-s2-098",
@@ -1797,10 +1887,16 @@
    "semester": 2,
    "unit": "容積與容量",
    "curriculum": "N-5-13",
-   "type": "number",
-   "question": "水箱裡面長 40 公分、寬 50 公分、高 20 公分，裝滿水是幾公升？",
-   "answer": "40",
-   "explain": "40 × 50 × 20 = 40000 立方公分 = 40 公升。",
+   "type": "single",
+   "question": "水箱裡面長 40 公分、寬 20 公分、高 40 公分，裝滿水是幾公升？",
+   "choices": [
+    "320",
+    "32000",
+    "33",
+    "32"
+   ],
+   "answer": 3,
+   "explain": "40 × 20 × 40 = 32000 立方公分 = 32 公升。",
    "difficulty": 3
   },
   {
@@ -1811,16 +1907,16 @@
    "unit": "容積與容量",
    "curriculum": "N-5-13",
    "type": "single",
-   "question": "長 20 公分、寬 50 公分的水族箱，放入石頭後水面上升 3 公分，石頭的體積是幾立方公分？",
+   "question": "7 公升是幾立方公分？",
    "choices": [
-    "1000",
-    "3100",
-    "3000",
-    "73"
+    "7100",
+    "6900",
+    "7000",
+    "700"
    ],
    "answer": 2,
-   "explain": "上升的水的體積 = 石頭的體積 = 20 × 50 × 3 = 3000。",
-   "difficulty": 3
+   "explain": "1 公升 = 1000 立方公分。",
+   "difficulty": 1
   },
   {
    "id": "math-g5-s2-100",
@@ -1830,15 +1926,15 @@
    "unit": "容積與容量",
    "curriculum": "N-5-13",
    "type": "single",
-   "question": "長 20 公分、寬 50 公分的水族箱，放入石頭後水面上升 7 公分，石頭的體積是幾立方公分？",
+   "question": "水箱裡面長 40 公分、寬 50 公分、高 30 公分，裝滿水是幾公升？",
    "choices": [
-    "77",
-    "7000",
-    "7100",
-    "1000"
+    "60",
+    "61",
+    "600",
+    "60000"
    ],
-   "answer": 1,
-   "explain": "上升的水的體積 = 石頭的體積 = 20 × 50 × 7 = 7000。",
+   "answer": 0,
+   "explain": "40 × 50 × 30 = 60000 立方公分 = 60 公升。",
    "difficulty": 3
   },
   {
@@ -1849,15 +1945,15 @@
    "unit": "時間的乘除",
    "curriculum": "N-5-14",
    "type": "single",
-   "question": "美美每天練琴 16 分鐘，6 天一共練了幾小時幾分？",
+   "question": "小芳每天練琴 41 分鐘，5 天一共練了幾小時幾分？",
    "choices": [
-    "0 小時 96 分",
-    "2 小時 36 分",
-    "1 小時 46 分",
-    "1 小時 36 分"
+    "3 小時 35 分",
+    "3 小時 25 分",
+    "2 小時 5 分",
+    "4 小時 25 分"
    ],
-   "answer": 3,
-   "explain": "16 × 6 = 96 分 = 1 小時 36 分。",
+   "answer": 1,
+   "explain": "41 × 5 = 205 分 = 3 小時 25 分。",
    "difficulty": 3
   },
   {
@@ -1868,15 +1964,15 @@
    "unit": "時間的乘除",
    "curriculum": "N-5-14",
    "type": "single",
-   "question": "3 小時 48 分平分成 3 段，每段是幾分鐘？",
+   "question": "1 小時 56 分平分成 4 段，每段是幾分鐘？",
    "choices": [
-    "116",
-    "86",
-    "76",
-    "77"
+    "30",
+    "39",
+    "29",
+    "28"
    ],
    "answer": 2,
-   "explain": "先化成 228 分，228 ÷ 3 = 76 分。",
+   "explain": "先化成 116 分，116 ÷ 4 = 29 分。",
    "difficulty": 3
   },
   {
@@ -1887,15 +1983,15 @@
    "unit": "時間的乘除",
    "curriculum": "N-5-14",
    "type": "single",
-   "question": "美美每天練琴 29 分鐘，4 天一共練了幾小時幾分？",
+   "question": "3 小時 0 分平分成 6 段，每段是幾分鐘？",
    "choices": [
-    "1 小時 6 分",
-    "1 小時 56 分",
-    "1 小時 16 分",
-    "2 小時 56 分"
+    "30",
+    "40",
+    "50",
+    "31"
    ],
-   "answer": 1,
-   "explain": "29 × 4 = 116 分 = 1 小時 56 分。",
+   "answer": 0,
+   "explain": "先化成 180 分，180 ÷ 6 = 30 分。",
    "difficulty": 3
   },
   {
@@ -1906,15 +2002,15 @@
    "unit": "時間的乘除",
    "curriculum": "N-5-14",
    "type": "single",
-   "question": "3 小時 12 分平分成 4 段，每段是幾分鐘？",
+   "question": "1 小時 20 分平分成 4 段，每段是幾分鐘？",
    "choices": [
-    "48",
-    "78",
-    "58",
-    "49"
+    "20",
+    "19",
+    "21",
+    "30"
    ],
    "answer": 0,
-   "explain": "先化成 192 分，192 ÷ 4 = 48 分。",
+   "explain": "先化成 80 分，80 ÷ 4 = 20 分。",
    "difficulty": 3
   },
   {
@@ -1925,15 +2021,15 @@
    "unit": "時間的乘除",
    "curriculum": "N-5-14",
    "type": "single",
-   "question": "2 小時 45 分平分成 5 段，每段是幾分鐘？",
+   "question": "宏宏每天練琴 24 分鐘，3 天一共練了幾小時幾分？",
    "choices": [
-    "34",
-    "33",
-    "43",
-    "49"
+    "1 小時 12 分",
+    "2 小時 12 分",
+    "1 小時 22 分",
+    "0 小時 72 分"
    ],
-   "answer": 1,
-   "explain": "先化成 165 分，165 ÷ 5 = 33 分。",
+   "answer": 0,
+   "explain": "24 × 3 = 72 分 = 1 小時 12 分。",
    "difficulty": 3
   },
   {
@@ -1944,15 +2040,15 @@
    "unit": "時間的乘除",
    "curriculum": "N-5-14",
    "type": "single",
-   "question": "1 小時 39 分平分成 3 段，每段是幾分鐘？",
+   "question": "大雄每天練琴 20 分鐘，4 天一共練了幾小時幾分？",
    "choices": [
-    "46",
-    "33",
-    "43",
-    "34"
+    "1 小時 20 分",
+    "1 小時 30 分",
+    "2 小時 20 分",
+    "0 小時 80 分"
    ],
-   "answer": 1,
-   "explain": "先化成 99 分，99 ÷ 3 = 33 分。",
+   "answer": 0,
+   "explain": "20 × 4 = 80 分 = 1 小時 20 分。",
    "difficulty": 3
   },
   {
@@ -1963,15 +2059,15 @@
    "unit": "時間的乘除",
    "curriculum": "N-5-14",
    "type": "single",
-   "question": "1 小時 44 分平分成 2 段，每段是幾分鐘？",
+   "question": "宏宏每天練琴 48 分鐘，6 天一共練了幾小時幾分？",
    "choices": [
-    "62",
-    "52",
-    "53",
-    "72"
+    "4 小時 58 分",
+    "2 小時 88 分",
+    "4 小時 48 分",
+    "5 小時 48 分"
    ],
-   "answer": 1,
-   "explain": "先化成 104 分，104 ÷ 2 = 52 分。",
+   "answer": 2,
+   "explain": "48 × 6 = 288 分 = 4 小時 48 分。",
    "difficulty": 3
   },
   {
@@ -1982,15 +2078,15 @@
    "unit": "時間的乘除",
    "curriculum": "N-5-14",
    "type": "single",
-   "question": "6 小時 36 分平分成 6 段，每段是幾分鐘？",
+   "question": "安安每天練琴 49 分鐘，3 天一共練了幾小時幾分？",
    "choices": [
-    "67",
-    "66",
-    "76",
-    "106"
+    "2 小時 27 分",
+    "1 小時 47 分",
+    "3 小時 27 分",
+    "2 小時 37 分"
    ],
-   "answer": 1,
-   "explain": "先化成 396 分，396 ÷ 6 = 66 分。",
+   "answer": 0,
+   "explain": "49 × 3 = 147 分 = 2 小時 27 分。",
    "difficulty": 3
   },
   {
@@ -2001,15 +2097,15 @@
    "unit": "時間的乘除",
    "curriculum": "N-5-14",
    "type": "single",
-   "question": "志明每天練琴 49 分鐘，6 天一共練了幾小時幾分？",
+   "question": "志明每天練琴 47 分鐘，4 天一共練了幾小時幾分？",
    "choices": [
-    "5 小時 54 分",
-    "2 小時 94 分",
-    "4 小時 4 分",
-    "4 小時 54 分"
+    "3 小時 8 分",
+    "4 小時 8 分",
+    "1 小時 88 分",
+    "3 小時 18 分"
    ],
-   "answer": 3,
-   "explain": "49 × 6 = 294 分 = 4 小時 54 分。",
+   "answer": 0,
+   "explain": "47 × 4 = 188 分 = 3 小時 8 分。",
    "difficulty": 3
   },
   {
@@ -2020,15 +2116,15 @@
    "unit": "時間的乘除",
    "curriculum": "N-5-14",
    "type": "single",
-   "question": "小明每天練琴 34 分鐘，6 天一共練了幾小時幾分？",
+   "question": "美美每天練琴 30 分鐘，5 天一共練了幾小時幾分？",
    "choices": [
-    "3 小時 34 分",
-    "4 小時 24 分",
-    "2 小時 4 分",
-    "3 小時 24 分"
+    "3 小時 30 分",
+    "2 小時 40 分",
+    "1 小時 50 分",
+    "2 小時 30 分"
    ],
    "answer": 3,
-   "explain": "34 × 6 = 204 分 = 3 小時 24 分。",
+   "explain": "30 × 5 = 150 分 = 2 小時 30 分。",
    "difficulty": 3
   },
   {
@@ -2039,15 +2135,15 @@
    "unit": "時間的乘除",
    "curriculum": "N-5-14",
    "type": "single",
-   "question": "美美每天練琴 48 分鐘，5 天一共練了幾小時幾分？",
+   "question": "1 小時 12 分平分成 2 段，每段是幾分鐘？",
    "choices": [
-    "4 小時 0 分",
-    "2 小時 40 分",
-    "5 小時 0 分",
-    "4 小時 10 分"
+    "37",
+    "46",
+    "36",
+    "56"
    ],
-   "answer": 0,
-   "explain": "48 × 5 = 240 分 = 4 小時 0 分。",
+   "answer": 2,
+   "explain": "先化成 72 分，72 ÷ 2 = 36 分。",
    "difficulty": 3
   },
   {
@@ -2058,15 +2154,15 @@
    "unit": "時間的乘除",
    "curriculum": "N-5-14",
    "type": "single",
-   "question": "2 小時 12 分平分成 2 段，每段是幾分鐘？",
+   "question": "2 小時 40 分平分成 5 段，每段是幾分鐘？",
    "choices": [
-    "76",
-    "67",
-    "106",
-    "66"
+    "42",
+    "33",
+    "32",
+    "48"
    ],
-   "answer": 3,
-   "explain": "先化成 132 分，132 ÷ 2 = 66 分。",
+   "answer": 2,
+   "explain": "先化成 160 分，160 ÷ 5 = 32 分。",
    "difficulty": 3
   },
   {
@@ -2077,15 +2173,15 @@
    "unit": "時間的乘除",
    "curriculum": "N-5-14",
    "type": "single",
-   "question": "7 小時 30 分平分成 6 段，每段是幾分鐘？",
+   "question": "5 小時 20 分平分成 4 段，每段是幾分鐘？",
    "choices": [
-    "75",
-    "122",
-    "85",
-    "76"
+    "81",
+    "130",
+    "90",
+    "80"
    ],
-   "answer": 0,
-   "explain": "先化成 450 分，450 ÷ 6 = 75 分。",
+   "answer": 3,
+   "explain": "先化成 320 分，320 ÷ 4 = 80 分。",
    "difficulty": 3
   },
   {
@@ -2096,15 +2192,15 @@
    "unit": "時間的乘除",
    "curriculum": "N-5-14",
    "type": "single",
-   "question": "志明每天練琴 29 分鐘，7 天一共練了幾小時幾分？",
+   "question": "7 小時 18 分平分成 6 段，每段是幾分鐘？",
    "choices": [
-    "2 小時 3 分",
-    "4 小時 23 分",
-    "3 小時 23 分",
-    "3 小時 33 分"
+    "74",
+    "83",
+    "120",
+    "73"
    ],
-   "answer": 2,
-   "explain": "29 × 7 = 203 分 = 3 小時 23 分。",
+   "answer": 3,
+   "explain": "先化成 438 分，438 ÷ 6 = 73 分。",
    "difficulty": 3
   },
   {
@@ -2115,15 +2211,15 @@
    "unit": "時間的乘除",
    "curriculum": "N-5-14",
    "type": "single",
-   "question": "大雄每天練琴 22 分鐘，3 天一共練了幾小時幾分？",
+   "question": "6 小時 10 分平分成 5 段，每段是幾分鐘？",
    "choices": [
-    "2 小時 6 分",
-    "1 小時 6 分",
-    "1 小時 16 分",
-    "0 小時 66 分"
+    "122",
+    "84",
+    "75",
+    "74"
    ],
-   "answer": 1,
-   "explain": "22 × 3 = 66 分 = 1 小時 6 分。",
+   "answer": 3,
+   "explain": "先化成 370 分，370 ÷ 5 = 74 分。",
    "difficulty": 3
   },
   {
@@ -2134,15 +2230,15 @@
    "unit": "時間的乘除",
    "curriculum": "N-5-14",
    "type": "single",
-   "question": "樂樂每天練琴 40 分鐘，3 天一共練了幾小時幾分？",
+   "question": "2 小時 0 分平分成 4 段，每段是幾分鐘？",
    "choices": [
-    "1 小時 20 分",
-    "2 小時 0 分",
-    "3 小時 0 分",
-    "2 小時 10 分"
+    "40",
+    "31",
+    "30",
+    "50"
    ],
-   "answer": 1,
-   "explain": "40 × 3 = 120 分 = 2 小時 0 分。",
+   "answer": 2,
+   "explain": "先化成 120 分，120 ÷ 4 = 30 分。",
    "difficulty": 3
   },
   {
@@ -2153,15 +2249,15 @@
    "unit": "時間的乘除",
    "curriculum": "N-5-14",
    "type": "single",
-   "question": "1 小時 51 分平分成 3 段，每段是幾分鐘？",
+   "question": "樂樂每天練琴 48 分鐘，4 天一共練了幾小時幾分？",
    "choices": [
-    "37",
-    "50",
-    "47",
-    "38"
+    "4 小時 12 分",
+    "3 小時 22 分",
+    "1 小時 92 分",
+    "3 小時 12 分"
    ],
-   "answer": 0,
-   "explain": "先化成 111 分，111 ÷ 3 = 37 分。",
+   "answer": 3,
+   "explain": "48 × 4 = 192 分 = 3 小時 12 分。",
    "difficulty": 3
   },
   {
@@ -2172,95 +2268,19 @@
    "unit": "時間的乘除",
    "curriculum": "N-5-14",
    "type": "single",
-   "question": "小翔每天練琴 29 分鐘，7 天一共練了幾小時幾分？",
+   "question": "1 小時 27 分平分成 3 段，每段是幾分鐘？",
    "choices": [
-    "2 小時 3 分",
-    "3 小時 23 分",
-    "4 小時 23 分",
-    "3 小時 33 分"
+    "39",
+    "29",
+    "42",
+    "30"
    ],
    "answer": 1,
-   "explain": "29 × 7 = 203 分 = 3 小時 23 分。",
+   "explain": "先化成 87 分，87 ÷ 3 = 29 分。",
    "difficulty": 3
   },
   {
    "id": "math-g5-s2-119",
-   "subject": "math",
-   "grade": 5,
-   "semester": 2,
-   "unit": "時間的乘除",
-   "curriculum": "N-5-14",
-   "type": "single",
-   "question": "5 小時 42 分平分成 6 段，每段是幾分鐘？",
-   "choices": [
-    "67",
-    "57",
-    "58",
-    "90"
-   ],
-   "answer": 1,
-   "explain": "先化成 342 分，342 ÷ 6 = 57 分。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s2-120",
-   "subject": "math",
-   "grade": 5,
-   "semester": 2,
-   "unit": "時間的乘除",
-   "curriculum": "N-5-14",
-   "type": "single",
-   "question": "小宇每天練琴 43 分鐘，7 天一共練了幾小時幾分？",
-   "choices": [
-    "6 小時 1 分",
-    "5 小時 11 分",
-    "3 小時 1 分",
-    "5 小時 1 分"
-   ],
-   "answer": 3,
-   "explain": "43 × 7 = 301 分 = 5 小時 1 分。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s2-121",
-   "subject": "math",
-   "grade": 5,
-   "semester": 2,
-   "unit": "時間的乘除",
-   "curriculum": "N-5-14",
-   "type": "single",
-   "question": "阿傑每天練琴 19 分鐘，7 天一共練了幾小時幾分？",
-   "choices": [
-    "1 小時 33 分",
-    "3 小時 13 分",
-    "2 小時 13 分",
-    "2 小時 23 分"
-   ],
-   "answer": 2,
-   "explain": "19 × 7 = 133 分 = 2 小時 13 分。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s2-122",
-   "subject": "math",
-   "grade": 5,
-   "semester": 2,
-   "unit": "時間的乘除",
-   "curriculum": "N-5-14",
-   "type": "single",
-   "question": "美美每天練琴 37 分鐘，4 天一共練了幾小時幾分？",
-   "choices": [
-    "1 小時 48 分",
-    "2 小時 28 分",
-    "3 小時 28 分",
-    "2 小時 38 分"
-   ],
-   "answer": 1,
-   "explain": "37 × 4 = 148 分 = 2 小時 28 分。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s2-123",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -2279,7 +2299,7 @@
    "difficulty": 3
   },
   {
-   "id": "math-g5-s2-124",
+   "id": "math-g5-s2-120",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -2298,7 +2318,7 @@
    "difficulty": 3
   },
   {
-   "id": "math-g5-s2-125",
+   "id": "math-g5-s2-121",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -2317,6 +2337,82 @@
    "difficulty": 3
   },
   {
+   "id": "math-g5-s2-122",
+   "subject": "math",
+   "grade": 5,
+   "semester": 2,
+   "unit": "時間的乘除",
+   "curriculum": "N-5-14",
+   "type": "single",
+   "question": "小宇每天練琴 36 分鐘，3 天一共練了幾小時幾分？",
+   "choices": [
+    "1 小時 8 分",
+    "1 小時 58 分",
+    "1 小時 48 分",
+    "2 小時 48 分"
+   ],
+   "answer": 2,
+   "explain": "36 × 3 = 108 分 = 1 小時 48 分。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g5-s2-123",
+   "subject": "math",
+   "grade": 5,
+   "semester": 2,
+   "unit": "時間的乘除",
+   "curriculum": "N-5-14",
+   "type": "single",
+   "question": "3 小時 0 分平分成 3 段，每段是幾分鐘？",
+   "choices": [
+    "61",
+    "60",
+    "70",
+    "100"
+   ],
+   "answer": 1,
+   "explain": "先化成 180 分，180 ÷ 3 = 60 分。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g5-s2-124",
+   "subject": "math",
+   "grade": 5,
+   "semester": 2,
+   "unit": "時間的乘除",
+   "curriculum": "N-5-14",
+   "type": "single",
+   "question": "宏宏每天練琴 55 分鐘，3 天一共練了幾小時幾分？",
+   "choices": [
+    "3 小時 45 分",
+    "2 小時 55 分",
+    "2 小時 45 分",
+    "1 小時 65 分"
+   ],
+   "answer": 2,
+   "explain": "55 × 3 = 165 分 = 2 小時 45 分。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g5-s2-125",
+   "subject": "math",
+   "grade": 5,
+   "semester": 2,
+   "unit": "時間的乘除",
+   "curriculum": "N-5-14",
+   "type": "single",
+   "question": "3 小時 4 分平分成 4 段，每段是幾分鐘？",
+   "choices": [
+    "47",
+    "56",
+    "46",
+    "76"
+   ],
+   "answer": 2,
+   "explain": "先化成 184 分，184 ÷ 4 = 46 分。",
+   "difficulty": 3
+  },
+  {
    "id": "math-g5-s2-126",
    "subject": "math",
    "grade": 5,
@@ -2324,15 +2420,15 @@
    "unit": "百分率",
    "curriculum": "N-5-10",
    "type": "single",
-   "question": "班上 40 人中有 2 人戴眼鏡，戴眼鏡的人佔全班的百分之幾？",
+   "question": "班上 20 人中有 14 人戴眼鏡，戴眼鏡的人佔全班的百分之幾？",
    "choices": [
-    "95%",
-    "5%",
-    "2%",
-    "10%"
+    "14%",
+    "75%",
+    "30%",
+    "70%"
    ],
-   "answer": 1,
-   "explain": "2 ÷ 40 = 0.05 = 5%。",
+   "answer": 3,
+   "explain": "14 ÷ 20 = 0.7 = 70%。",
    "difficulty": 2
   },
   {
@@ -2343,15 +2439,15 @@
    "unit": "百分率",
    "curriculum": "N-5-10",
    "type": "single",
-   "question": "班上 50 人中有 18 人戴眼鏡，戴眼鏡的人佔全班的百分之幾？",
+   "question": "班上 20 人中有 4 人戴眼鏡，戴眼鏡的人佔全班的百分之幾？",
    "choices": [
-    "64%",
-    "36%",
-    "41%",
-    "18%"
+    "4%",
+    "20%",
+    "80%",
+    "25%"
    ],
    "answer": 1,
-   "explain": "18 ÷ 50 = 0.36 = 36%。",
+   "explain": "4 ÷ 20 = 0.2 = 20%。",
    "difficulty": 2
   },
   {
@@ -2362,15 +2458,15 @@
    "unit": "百分率",
    "curriculum": "N-5-10",
    "type": "single",
-   "question": "班上 25 人中有 24 人戴眼鏡，戴眼鏡的人佔全班的百分之幾？",
+   "question": "0.01 化成百分率是多少？",
    "choices": [
-    "101%",
-    "4%",
-    "24%",
-    "96%"
+    "10%",
+    "0.1%",
+    "0.01%",
+    "1%"
    ],
    "answer": 3,
-   "explain": "24 ÷ 25 = 0.96 = 96%。",
+   "explain": "乘以 100：0.01 = 1%。",
    "difficulty": 2
   },
   {
@@ -2381,15 +2477,15 @@
    "unit": "百分率",
    "curriculum": "N-5-10",
    "type": "single",
-   "question": "班上 40 人中有 34 人戴眼鏡，戴眼鏡的人佔全班的百分之幾？",
+   "question": "0.05 化成百分率是多少？",
    "choices": [
-    "90%",
-    "15%",
-    "85%",
-    "34%"
+    "5%",
+    "0.5%",
+    "50%",
+    "0.05%"
    ],
-   "answer": 2,
-   "explain": "34 ÷ 40 = 0.85 = 85%。",
+   "answer": 0,
+   "explain": "乘以 100：0.05 = 5%。",
    "difficulty": 2
   },
   {
@@ -2400,16 +2496,16 @@
    "unit": "百分率",
    "curriculum": "N-5-10",
    "type": "single",
-   "question": "班上 25 人中有 17 人戴眼鏡，戴眼鏡的人佔全班的百分之幾？",
+   "question": "一件衣服原價 950 元，打七五折後是幾元？",
    "choices": [
-    "68%",
-    "17%",
-    "32%",
-    "73%"
+    "200",
+    "713.5",
+    "237.5",
+    "712.5"
    ],
-   "answer": 0,
-   "explain": "17 ÷ 25 = 0.68 = 68%。",
-   "difficulty": 2
+   "answer": 3,
+   "explain": "打七五折就是乘以 0.75：950 × 0.75 = 712.5 元。",
+   "difficulty": 3
   },
   {
    "id": "math-g5-s2-131",
@@ -2419,15 +2515,15 @@
    "unit": "百分率",
    "curriculum": "N-5-10",
    "type": "single",
-   "question": "班上 40 人中有 5 人戴眼鏡，戴眼鏡的人佔全班的百分之幾？",
+   "question": "0.35 化成百分率是多少？",
    "choices": [
-    "17.5%",
-    "87.5%",
-    "5%",
-    "12.5%"
+    "0.35%",
+    "3.5%",
+    "35%",
+    "350%"
    ],
-   "answer": 3,
-   "explain": "5 ÷ 40 = 0.125 = 12.5%。",
+   "answer": 2,
+   "explain": "乘以 100：0.35 = 35%。",
    "difficulty": 2
   },
   {
@@ -2438,15 +2534,15 @@
    "unit": "百分率",
    "curriculum": "N-5-10",
    "type": "single",
-   "question": "班上 50 人中有 13 人戴眼鏡，戴眼鏡的人佔全班的百分之幾？",
+   "question": "0.06 化成百分率是多少？",
    "choices": [
-    "31%",
-    "13%",
-    "74%",
-    "26%"
+    "60%",
+    "0.6%",
+    "0.06%",
+    "6%"
    ],
    "answer": 3,
-   "explain": "13 ÷ 50 = 0.26 = 26%。",
+   "explain": "乘以 100：0.06 = 6%。",
    "difficulty": 2
   },
   {
@@ -2457,15 +2553,15 @@
    "unit": "百分率",
    "curriculum": "N-5-10",
    "type": "single",
-   "question": "0.23 化成百分率是多少？",
+   "question": "班上 50 人中有 49 人戴眼鏡，戴眼鏡的人佔全班的百分之幾？",
    "choices": [
-    "0.23%",
-    "230%",
-    "23%",
-    "2.3%"
+    "103%",
+    "2%",
+    "98%",
+    "49%"
    ],
    "answer": 2,
-   "explain": "乘以 100：0.23 = 23%。",
+   "explain": "49 ÷ 50 = 0.98 = 98%。",
    "difficulty": 2
   },
   {
@@ -2476,133 +2572,19 @@
    "unit": "百分率",
    "curriculum": "N-5-10",
    "type": "single",
-   "question": "班上 40 人中有 23 人戴眼鏡，戴眼鏡的人佔全班的百分之幾？",
+   "question": "0.86 化成百分率是多少？",
    "choices": [
-    "42.5%",
-    "62.5%",
-    "23%",
-    "57.5%"
+    "8.6%",
+    "0.86%",
+    "860%",
+    "86%"
    ],
    "answer": 3,
-   "explain": "23 ÷ 40 = 0.575 = 57.5%。",
+   "explain": "乘以 100：0.86 = 86%。",
    "difficulty": 2
   },
   {
    "id": "math-g5-s2-135",
-   "subject": "math",
-   "grade": 5,
-   "semester": 2,
-   "unit": "百分率",
-   "curriculum": "N-5-10",
-   "type": "single",
-   "question": "0.69 化成百分率是多少？",
-   "choices": [
-    "0.69%",
-    "69%",
-    "6.9%",
-    "690%"
-   ],
-   "answer": 1,
-   "explain": "乘以 100：0.69 = 69%。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s2-136",
-   "subject": "math",
-   "grade": 5,
-   "semester": 2,
-   "unit": "百分率",
-   "curriculum": "N-5-10",
-   "type": "single",
-   "question": "0.34 化成百分率是多少？",
-   "choices": [
-    "3.4%",
-    "340%",
-    "0.34%",
-    "34%"
-   ],
-   "answer": 3,
-   "explain": "乘以 100：0.34 = 34%。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s2-137",
-   "subject": "math",
-   "grade": 5,
-   "semester": 2,
-   "unit": "百分率",
-   "curriculum": "N-5-10",
-   "type": "single",
-   "question": "一件衣服原價 1500 元，打七五折後是幾元？",
-   "choices": [
-    "1125",
-    "1225",
-    "375",
-    "750"
-   ],
-   "answer": 0,
-   "explain": "打七五折就是乘以 0.75：1500 × 0.75 = 1125 元。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s2-138",
-   "subject": "math",
-   "grade": 5,
-   "semester": 2,
-   "unit": "百分率",
-   "curriculum": "N-5-10",
-   "type": "single",
-   "question": "班上 50 人中有 24 人戴眼鏡，戴眼鏡的人佔全班的百分之幾？",
-   "choices": [
-    "53%",
-    "24%",
-    "52%",
-    "48%"
-   ],
-   "answer": 3,
-   "explain": "24 ÷ 50 = 0.48 = 48%。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s2-139",
-   "subject": "math",
-   "grade": 5,
-   "semester": 2,
-   "unit": "百分率",
-   "curriculum": "N-5-10",
-   "type": "single",
-   "question": "一件衣服原價 400 元，打六折後是幾元？",
-   "choices": [
-    "340",
-    "240",
-    "160",
-    "250"
-   ],
-   "answer": 1,
-   "explain": "打6折就是乘以 0.6：400 × 0.6 = 240 元。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s2-140",
-   "subject": "math",
-   "grade": 5,
-   "semester": 2,
-   "unit": "百分率",
-   "curriculum": "N-5-10",
-   "type": "single",
-   "question": "班上 25 人中有 21 人戴眼鏡，戴眼鏡的人佔全班的百分之幾？",
-   "choices": [
-    "89%",
-    "16%",
-    "21%",
-    "84%"
-   ],
-   "answer": 3,
-   "explain": "21 ÷ 25 = 0.84 = 84%。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s2-141",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -2621,7 +2603,7 @@
    "difficulty": 3
   },
   {
-   "id": "math-g5-s2-142",
+   "id": "math-g5-s2-136",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -2640,7 +2622,7 @@
    "difficulty": 3
   },
   {
-   "id": "math-g5-s2-143",
+   "id": "math-g5-s2-137",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -2659,7 +2641,7 @@
    "difficulty": 2
   },
   {
-   "id": "math-g5-s2-144",
+   "id": "math-g5-s2-138",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -2678,7 +2660,7 @@
    "difficulty": 3
   },
   {
-   "id": "math-g5-s2-145",
+   "id": "math-g5-s2-139",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -2697,7 +2679,7 @@
    "difficulty": 2
   },
   {
-   "id": "math-g5-s2-146",
+   "id": "math-g5-s2-140",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -2716,7 +2698,7 @@
    "difficulty": 2
   },
   {
-   "id": "math-g5-s2-147",
+   "id": "math-g5-s2-141",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -2735,7 +2717,7 @@
    "difficulty": 3
   },
   {
-   "id": "math-g5-s2-148",
+   "id": "math-g5-s2-142",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -2754,7 +2736,7 @@
    "difficulty": 2
   },
   {
-   "id": "math-g5-s2-149",
+   "id": "math-g5-s2-143",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -2773,7 +2755,7 @@
    "difficulty": 3
   },
   {
-   "id": "math-g5-s2-150",
+   "id": "math-g5-s2-144",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -2792,6 +2774,120 @@
    "difficulty": 2
   },
   {
+   "id": "math-g5-s2-145",
+   "subject": "math",
+   "grade": 5,
+   "semester": 2,
+   "unit": "百分率",
+   "curriculum": "N-5-10",
+   "type": "single",
+   "question": "班上 50 人中有 48 人戴眼鏡，戴眼鏡的人佔全班的百分之幾？",
+   "choices": [
+    "101%",
+    "96%",
+    "48%",
+    "4%"
+   ],
+   "answer": 1,
+   "explain": "48 ÷ 50 = 0.96 = 96%。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g5-s2-146",
+   "subject": "math",
+   "grade": 5,
+   "semester": 2,
+   "unit": "百分率",
+   "curriculum": "N-5-10",
+   "type": "single",
+   "question": "班上 40 人中有 27 人戴眼鏡，戴眼鏡的人佔全班的百分之幾？",
+   "choices": [
+    "67.5%",
+    "27%",
+    "72.5%",
+    "32.5%"
+   ],
+   "answer": 0,
+   "explain": "27 ÷ 40 = 0.675 = 67.5%。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g5-s2-147",
+   "subject": "math",
+   "grade": 5,
+   "semester": 2,
+   "unit": "百分率",
+   "curriculum": "N-5-10",
+   "type": "single",
+   "question": "一件衣服原價 500 元，打七折後是幾元？",
+   "choices": [
+    "340",
+    "360",
+    "430",
+    "350"
+   ],
+   "answer": 3,
+   "explain": "打7折就是乘以 0.7：500 × 0.7 = 350 元。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g5-s2-148",
+   "subject": "math",
+   "grade": 5,
+   "semester": 2,
+   "unit": "百分率",
+   "curriculum": "N-5-10",
+   "type": "single",
+   "question": "0.03 化成百分率是多少？",
+   "choices": [
+    "3%",
+    "0.03%",
+    "0.3%",
+    "30%"
+   ],
+   "answer": 0,
+   "explain": "乘以 100：0.03 = 3%。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g5-s2-149",
+   "subject": "math",
+   "grade": 5,
+   "semester": 2,
+   "unit": "百分率",
+   "curriculum": "N-5-10",
+   "type": "single",
+   "question": "一件衣服原價 500 元，打五折後是幾元？",
+   "choices": [
+    "250",
+    "240",
+    "260",
+    "450"
+   ],
+   "answer": 0,
+   "explain": "打5折就是乘以 0.5：500 × 0.5 = 250 元。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g5-s2-150",
+   "subject": "math",
+   "grade": 5,
+   "semester": 2,
+   "unit": "百分率",
+   "curriculum": "N-5-10",
+   "type": "single",
+   "question": "0.81 化成百分率是多少？",
+   "choices": [
+    "0.81%",
+    "810%",
+    "81%",
+    "8.1%"
+   ],
+   "answer": 2,
+   "explain": "乘以 100：0.81 = 81%。",
+   "difficulty": 2
+  },
+  {
    "id": "math-g5-s2-151",
    "subject": "math",
    "grade": 5,
@@ -2799,15 +2895,15 @@
    "unit": "未知數",
    "curriculum": "R-5-3",
    "type": "single",
-   "question": "□ + 97 = 173，□ 是多少？",
+   "question": "□ + 26 = 34，□ 是多少？",
    "choices": [
-    "77",
-    "76",
-    "270",
-    "75"
+    "8",
+    "60",
+    "7",
+    "9"
    ],
-   "answer": 1,
-   "explain": "□ = 173 - 97 = 76。",
+   "answer": 0,
+   "explain": "□ = 34 - 26 = 8。",
    "difficulty": 2
   },
   {
@@ -2818,15 +2914,15 @@
    "unit": "未知數",
    "curriculum": "R-5-3",
    "type": "single",
-   "question": "□ × 12 = 204，□ 是多少？",
+   "question": "□ - 58 = 52，□ 是多少？",
    "choices": [
-    "18",
-    "2448",
-    "17",
-    "16"
+    "120",
+    "100",
+    "6",
+    "110"
    ],
-   "answer": 2,
-   "explain": "□ = 204 ÷ 12 = 17。",
+   "answer": 3,
+   "explain": "□ = 52 + 58 = 110。",
    "difficulty": 2
   },
   {
@@ -2837,16 +2933,16 @@
    "unit": "未知數",
    "curriculum": "R-5-3",
    "type": "single",
-   "question": "□ + 97 = 147，□ 是多少？",
+   "question": "怡君帶了一些錢，買了 6 本 41 元的書，還剩 38 元。怡君原來帶了幾元？",
    "choices": [
-    "51",
-    "49",
-    "244",
-    "50"
+    "294",
+    "79",
+    "208",
+    "284"
    ],
    "answer": 3,
-   "explain": "□ = 147 - 97 = 50。",
-   "difficulty": 2
+   "explain": "□ - 41 × 6 = 38，□ = 246 + 38 = 284。",
+   "difficulty": 3
   },
   {
    "id": "math-g5-s2-154",
@@ -2855,11 +2951,17 @@
    "semester": 2,
    "unit": "未知數",
    "curriculum": "R-5-3",
-   "type": "number",
-   "question": "□ × 4 = 104，□ 是多少？",
-   "answer": "26",
-   "explain": "□ = 104 ÷ 4 = 26。",
-   "difficulty": 2
+   "type": "single",
+   "question": "小芳帶了一些錢，買了 6 本 50 元的書，還剩 28 元。小芳原來帶了幾元？",
+   "choices": [
+    "338",
+    "78",
+    "328",
+    "272"
+   ],
+   "answer": 2,
+   "explain": "□ - 50 × 6 = 28，□ = 300 + 28 = 328。",
+   "difficulty": 3
   },
   {
    "id": "math-g5-s2-155",
@@ -2869,16 +2971,16 @@
    "unit": "未知數",
    "curriculum": "R-5-3",
    "type": "single",
-   "question": "志明帶了一些錢，買了 3 本 51 元的書，還剩 18 元。志明原來帶了幾元？",
+   "question": "□ + 68 = 155，□ 是多少？",
    "choices": [
-    "135",
-    "69",
-    "181",
-    "171"
+    "86",
+    "87",
+    "223",
+    "88"
    ],
-   "answer": 3,
-   "explain": "□ - 51 × 3 = 18，□ = 153 + 18 = 171。",
-   "difficulty": 3
+   "answer": 1,
+   "explain": "□ = 155 - 68 = 87。",
+   "difficulty": 2
   },
   {
    "id": "math-g5-s2-156",
@@ -2888,15 +2990,15 @@
    "unit": "未知數",
    "curriculum": "R-5-3",
    "type": "single",
-   "question": "□ + 90 = 160，□ 是多少？",
+   "question": "□ + 50 = 68，□ 是多少？",
    "choices": [
-    "70",
-    "71",
-    "69",
-    "250"
+    "17",
+    "19",
+    "18",
+    "118"
    ],
-   "answer": 0,
-   "explain": "□ = 160 - 90 = 70。",
+   "answer": 2,
+   "explain": "□ = 68 - 50 = 18。",
    "difficulty": 2
   },
   {
@@ -2907,15 +3009,15 @@
    "unit": "未知數",
    "curriculum": "R-5-3",
    "type": "single",
-   "question": "□ + 44 = 90，□ 是多少？",
+   "question": "□ + 24 = 35，□ 是多少？",
    "choices": [
-    "45",
-    "134",
-    "47",
-    "46"
+    "12",
+    "10",
+    "59",
+    "11"
    ],
    "answer": 3,
-   "explain": "□ = 90 - 44 = 46。",
+   "explain": "□ = 35 - 24 = 11。",
    "difficulty": 2
   },
   {
@@ -2926,16 +3028,16 @@
    "unit": "未知數",
    "curriculum": "R-5-3",
    "type": "single",
-   "question": "美美帶了一些錢，買了 6 本 43 元的書，還剩 50 元。美美原來帶了幾元？",
+   "question": "□ × 3 = 78，□ 是多少？",
    "choices": [
-    "318",
-    "208",
-    "308",
-    "93"
+    "234",
+    "27",
+    "26",
+    "25"
    ],
    "answer": 2,
-   "explain": "□ - 43 × 6 = 50，□ = 258 + 50 = 308。",
-   "difficulty": 3
+   "explain": "□ = 78 ÷ 3 = 26。",
+   "difficulty": 2
   },
   {
    "id": "math-g5-s2-159",
@@ -2945,15 +3047,15 @@
    "unit": "未知數",
    "curriculum": "R-5-3",
    "type": "single",
-   "question": "志明帶了一些錢，買了 2 本 22 元的書，還剩 10 元。志明原來帶了幾元？",
+   "question": "宏宏帶了一些錢，買了 6 本 14 元的書，還剩 40 元。宏宏原來帶了幾元？",
    "choices": [
+    "44",
     "54",
-    "32",
-    "34",
-    "55"
+    "134",
+    "124"
    ],
-   "answer": 0,
-   "explain": "□ - 22 × 2 = 10，□ = 44 + 10 = 54。",
+   "answer": 3,
+   "explain": "□ - 14 × 6 = 40，□ = 84 + 40 = 124。",
    "difficulty": 3
   },
   {
@@ -2963,10 +3065,16 @@
    "semester": 2,
    "unit": "未知數",
    "curriculum": "R-5-3",
-   "type": "number",
-   "question": "□ - 11 = 51，□ 是多少？",
-   "answer": "62",
-   "explain": "□ = 51 + 11 = 62。",
+   "type": "single",
+   "question": "□ × 4 = 48，□ 是多少？",
+   "choices": [
+    "11",
+    "192",
+    "12",
+    "13"
+   ],
+   "answer": 2,
+   "explain": "□ = 48 ÷ 4 = 12。",
    "difficulty": 2
   },
   {
@@ -2977,15 +3085,15 @@
    "unit": "未知數",
    "curriculum": "R-5-3",
    "type": "single",
-   "question": "□ - 32 = 32，□ 是多少？",
+   "question": "□ + 38 = 87，□ 是多少？",
    "choices": [
-    "0",
-    "65",
-    "63",
-    "64"
+    "50",
+    "49",
+    "125",
+    "48"
    ],
-   "answer": 3,
-   "explain": "□ = 32 + 32 = 64。",
+   "answer": 1,
+   "explain": "□ = 87 - 38 = 49。",
    "difficulty": 2
   },
   {
@@ -2996,15 +3104,15 @@
    "unit": "未知數",
    "curriculum": "R-5-3",
    "type": "single",
-   "question": "□ + 34 = 99，□ 是多少？",
+   "question": "□ × 6 = 18，□ 是多少？",
    "choices": [
-    "66",
-    "133",
-    "65",
-    "64"
+    "4",
+    "2",
+    "108",
+    "3"
    ],
-   "answer": 2,
-   "explain": "□ = 99 - 34 = 65。",
+   "answer": 3,
+   "explain": "□ = 18 ÷ 6 = 3。",
    "difficulty": 2
   },
   {
@@ -3015,16 +3123,16 @@
    "unit": "未知數",
    "curriculum": "R-5-3",
    "type": "single",
-   "question": "小宇帶了一些錢，買了 2 本 49 元的書，還剩 43 元。小宇原來帶了幾元？",
+   "question": "□ - 96 = 95，□ 是多少？",
    "choices": [
-    "151",
-    "55",
-    "92",
-    "141"
+    "191",
+    "181",
+    "1",
+    "201"
    ],
-   "answer": 3,
-   "explain": "□ - 49 × 2 = 43，□ = 98 + 43 = 141。",
-   "difficulty": 3
+   "answer": 0,
+   "explain": "□ = 95 + 96 = 191。",
+   "difficulty": 2
   },
   {
    "id": "math-g5-s2-164",
@@ -3034,15 +3142,15 @@
    "unit": "未知數",
    "curriculum": "R-5-3",
    "type": "single",
-   "question": "□ + 47 = 74，□ 是多少？",
+   "question": "□ × 8 = 216，□ 是多少？",
    "choices": [
+    "1728",
     "26",
-    "28",
     "27",
-    "121"
+    "28"
    ],
    "answer": 2,
-   "explain": "□ = 74 - 47 = 27。",
+   "explain": "□ = 216 ÷ 8 = 27。",
    "difficulty": 2
   },
   {
@@ -3053,15 +3161,15 @@
    "unit": "未知數",
    "curriculum": "R-5-3",
    "type": "single",
-   "question": "□ × 12 = 72，□ 是多少？",
+   "question": "□ + 19 = 69，□ 是多少？",
    "choices": [
-    "5",
-    "6",
-    "7",
-    "864"
+    "49",
+    "50",
+    "51",
+    "88"
    ],
    "answer": 1,
-   "explain": "□ = 72 ÷ 12 = 6。",
+   "explain": "□ = 69 - 19 = 50。",
    "difficulty": 2
   },
   {
@@ -3071,11 +3179,17 @@
    "semester": 2,
    "unit": "未知數",
    "curriculum": "R-5-3",
-   "type": "number",
-   "question": "□ + 22 = 85，□ 是多少？",
-   "answer": "63",
-   "explain": "□ = 85 - 22 = 63。",
-   "difficulty": 2
+   "type": "single",
+   "question": "小婷帶了一些錢，買了 4 本 49 元的書，還剩 15 元。小婷原來帶了幾元？",
+   "choices": [
+    "64",
+    "221",
+    "211",
+    "181"
+   ],
+   "answer": 2,
+   "explain": "□ - 49 × 4 = 15，□ = 196 + 15 = 211。",
+   "difficulty": 3
   },
   {
    "id": "math-g5-s2-167",
@@ -3084,10 +3198,16 @@
    "semester": 2,
    "unit": "未知數",
    "curriculum": "R-5-3",
-   "type": "number",
-   "question": "□ + 56 = 65，□ 是多少？",
-   "answer": "9",
-   "explain": "□ = 65 - 56 = 9。",
+   "type": "single",
+   "question": "□ - 17 = 32，□ 是多少？",
+   "choices": [
+    "48",
+    "49",
+    "15",
+    "50"
+   ],
+   "answer": 1,
+   "explain": "□ = 32 + 17 = 49。",
    "difficulty": 2
   },
   {
@@ -3098,15 +3218,15 @@
    "unit": "未知數",
    "curriculum": "R-5-3",
    "type": "single",
-   "question": "□ - 96 = 95，□ 是多少？",
+   "question": "□ × 2 = 18，□ 是多少？",
    "choices": [
-    "191",
-    "1",
-    "181",
-    "201"
+    "36",
+    "8",
+    "10",
+    "9"
    ],
-   "answer": 0,
-   "explain": "□ = 95 + 96 = 191。",
+   "answer": 3,
+   "explain": "□ = 18 ÷ 2 = 9。",
    "difficulty": 2
   },
   {
@@ -3117,16 +3237,16 @@
    "unit": "未知數",
    "curriculum": "R-5-3",
    "type": "single",
-   "question": "宏宏帶了一些錢，買了 2 本 47 元的書，還剩 14 元。宏宏原來帶了幾元？",
+   "question": "□ - 19 = 24，□ 是多少？",
    "choices": [
-    "61",
-    "118",
-    "80",
-    "108"
+    "5",
+    "42",
+    "44",
+    "43"
    ],
    "answer": 3,
-   "explain": "□ - 47 × 2 = 14，□ = 94 + 14 = 108。",
-   "difficulty": 3
+   "explain": "□ = 24 + 19 = 43。",
+   "difficulty": 2
   },
   {
    "id": "math-g5-s2-170",
@@ -3136,15 +3256,15 @@
    "unit": "未知數",
    "curriculum": "R-5-3",
    "type": "single",
-   "question": "□ - 25 = 84，□ 是多少？",
+   "question": "□ × 4 = 92，□ 是多少？",
    "choices": [
-    "99",
-    "119",
-    "59",
-    "109"
+    "24",
+    "23",
+    "368",
+    "22"
    ],
-   "answer": 3,
-   "explain": "□ = 84 + 25 = 109。",
+   "answer": 1,
+   "explain": "□ = 92 ÷ 4 = 23。",
    "difficulty": 2
   },
   {
@@ -3155,15 +3275,15 @@
    "unit": "未知數",
    "curriculum": "R-5-3",
    "type": "single",
-   "question": "□ × 5 = 15，□ 是多少？",
+   "question": "□ - 87 = 55，□ 是多少？",
    "choices": [
-    "2",
-    "4",
-    "3",
-    "75"
+    "152",
+    "32",
+    "132",
+    "142"
    ],
-   "answer": 2,
-   "explain": "□ = 15 ÷ 5 = 3。",
+   "answer": 3,
+   "explain": "□ = 55 + 87 = 142。",
    "difficulty": 2
   },
   {
@@ -3174,16 +3294,16 @@
    "unit": "未知數",
    "curriculum": "R-5-3",
    "type": "single",
-   "question": "□ × 4 = 80，□ 是多少？",
+   "question": "小芳帶了一些錢，買了 3 本 21 元的書，還剩 31 元。小芳原來帶了幾元？",
    "choices": [
-    "320",
-    "21",
-    "19",
-    "20"
+    "52",
+    "95",
+    "32",
+    "94"
    ],
    "answer": 3,
-   "explain": "□ = 80 ÷ 4 = 20。",
-   "difficulty": 2
+   "explain": "□ - 21 × 3 = 31，□ = 63 + 31 = 94。",
+   "difficulty": 3
   },
   {
    "id": "math-g5-s2-173",
@@ -3193,15 +3313,15 @@
    "unit": "未知數",
    "curriculum": "R-5-3",
    "type": "single",
-   "question": "小芳帶了一些錢，買了 2 本 20 元的書，還剩 13 元。小芳原來帶了幾元？",
+   "question": "宏宏帶了一些錢，買了 6 本 44 元的書，還剩 45 元。宏宏原來帶了幾元？",
    "choices": [
-    "33",
-    "27",
-    "53",
-    "54"
+    "319",
+    "309",
+    "219",
+    "89"
    ],
-   "answer": 2,
-   "explain": "□ - 20 × 2 = 13，□ = 40 + 13 = 53。",
+   "answer": 1,
+   "explain": "□ - 44 × 6 = 45，□ = 264 + 45 = 309。",
    "difficulty": 3
   },
   {
@@ -3212,16 +3332,16 @@
    "unit": "未知數",
    "curriculum": "R-5-3",
    "type": "single",
-   "question": "□ + 76 = 98，□ 是多少？",
+   "question": "樂樂帶了一些錢，買了 4 本 36 元的書，還剩 34 元。樂樂原來帶了幾元？",
    "choices": [
-    "21",
-    "23",
-    "22",
-    "174"
+    "70",
+    "188",
+    "178",
+    "110"
    ],
    "answer": 2,
-   "explain": "□ = 98 - 76 = 22。",
-   "difficulty": 2
+   "explain": "□ - 36 × 4 = 34，□ = 144 + 34 = 178。",
+   "difficulty": 3
   },
   {
    "id": "math-g5-s2-175",
@@ -3231,15 +3351,15 @@
    "unit": "未知數",
    "curriculum": "R-5-3",
    "type": "single",
-   "question": "□ × 4 = 28，□ 是多少？",
+   "question": "□ × 11 = 110，□ 是多少？",
    "choices": [
-    "112",
-    "7",
-    "8",
-    "6"
+    "11",
+    "1210",
+    "9",
+    "10"
    ],
-   "answer": 1,
-   "explain": "□ = 28 ÷ 4 = 7。",
+   "answer": 3,
+   "explain": "□ = 110 ÷ 11 = 10。",
    "difficulty": 2
   },
   {
@@ -3250,15 +3370,15 @@
    "unit": "柱體與錐體",
    "curriculum": "S-5-7",
    "type": "single",
-   "question": "四角柱有幾個頂點？",
+   "question": "五角柱有幾個邊？",
    "choices": [
-    "6",
     "5",
-    "4",
-    "8"
+    "6",
+    "15",
+    "7"
    ],
-   "answer": 3,
-   "explain": "角柱有 2 個底面和 4 個側面，共 6 個面；頂點 8 個；邊 12 條。",
+   "answer": 2,
+   "explain": "角柱有 2 個底面和 5 個側面，共 7 個面；頂點 10 個；邊 15 條。",
    "difficulty": 2
   },
   {
@@ -3269,15 +3389,15 @@
    "unit": "柱體與錐體",
    "curriculum": "S-5-7",
    "type": "single",
-   "question": "八角錐有幾個邊？",
+   "question": "四角柱有幾個面？",
    "choices": [
-    "16",
     "8",
-    "9",
-    "10"
+    "6",
+    "5",
+    "4"
    ],
-   "answer": 0,
-   "explain": "角錐有 1 個底面和 8 個側面，共 9 個面；頂點 9 個；邊 16 條。",
+   "answer": 1,
+   "explain": "角柱有 2 個底面和 4 個側面，共 6 個面；頂點 8 個；邊 12 條。",
    "difficulty": 2
   },
   {
@@ -3288,15 +3408,15 @@
    "unit": "柱體與錐體",
    "curriculum": "S-5-7",
    "type": "single",
-   "question": "六角錐有幾個面？",
+   "question": "八角柱有幾個面？",
    "choices": [
+    "10",
+    "16",
     "8",
-    "6",
-    "7",
-    "12"
+    "9"
    ],
-   "answer": 2,
-   "explain": "角錐有 1 個底面和 6 個側面，共 7 個面；頂點 7 個；邊 12 條。",
+   "answer": 0,
+   "explain": "角柱有 2 個底面和 8 個側面，共 10 個面；頂點 16 個；邊 24 條。",
    "difficulty": 2
   },
   {
@@ -3307,15 +3427,15 @@
    "unit": "柱體與錐體",
    "curriculum": "S-5-7",
    "type": "single",
-   "question": "六角錐有幾個頂點？",
+   "question": "六角柱有幾個面？",
    "choices": [
-    "8",
     "12",
     "7",
+    "8",
     "6"
    ],
    "answer": 2,
-   "explain": "角錐有 1 個底面和 6 個側面，共 7 個面；頂點 7 個；邊 12 條。",
+   "explain": "角柱有 2 個底面和 6 個側面，共 8 個面；頂點 12 個；邊 18 條。",
    "difficulty": 2
   },
   {
@@ -3326,15 +3446,15 @@
    "unit": "柱體與錐體",
    "curriculum": "S-5-7",
    "type": "single",
-   "question": "六角錐有幾個邊？",
+   "question": "四角柱有幾個邊？",
    "choices": [
-    "7",
-    "8",
+    "5",
+    "6",
     "12",
-    "6"
+    "4"
    ],
    "answer": 2,
-   "explain": "角錐有 1 個底面和 6 個側面，共 7 個面；頂點 7 個；邊 12 條。",
+   "explain": "角柱有 2 個底面和 4 個側面，共 6 個面；頂點 8 個；邊 12 條。",
    "difficulty": 2
   },
   {
@@ -3345,15 +3465,15 @@
    "unit": "柱體與錐體",
    "curriculum": "S-5-7",
    "type": "single",
-   "question": "八角柱有幾個面？",
+   "question": "七角錐有幾個邊？",
    "choices": [
+    "9",
     "8",
-    "10",
-    "16",
-    "9"
+    "14",
+    "7"
    ],
-   "answer": 1,
-   "explain": "角柱有 2 個底面和 8 個側面，共 10 個面；頂點 16 個；邊 24 條。",
+   "answer": 2,
+   "explain": "角錐有 1 個底面和 7 個側面，共 8 個面；頂點 8 個；邊 14 條。",
    "difficulty": 2
   },
   {
@@ -3364,15 +3484,15 @@
    "unit": "柱體與錐體",
    "curriculum": "S-5-7",
    "type": "single",
-   "question": "三角柱有幾個面？",
+   "question": "七角錐有幾個頂點？",
    "choices": [
-    "4",
-    "6",
-    "5",
-    "3"
+    "8",
+    "9",
+    "14",
+    "7"
    ],
-   "answer": 2,
-   "explain": "角柱有 2 個底面和 3 個側面，共 5 個面；頂點 6 個；邊 9 條。",
+   "answer": 0,
+   "explain": "角錐有 1 個底面和 7 個側面，共 8 個面；頂點 8 個；邊 14 條。",
    "difficulty": 2
   },
   {
@@ -3383,15 +3503,15 @@
    "unit": "柱體與錐體",
    "curriculum": "S-5-7",
    "type": "single",
-   "question": "五角錐有幾個頂點？",
+   "question": "七角柱有幾個邊？",
    "choices": [
-    "5",
-    "10",
+    "21",
     "7",
-    "6"
+    "9",
+    "8"
    ],
-   "answer": 3,
-   "explain": "角錐有 1 個底面和 5 個側面，共 6 個面；頂點 6 個；邊 10 條。",
+   "answer": 0,
+   "explain": "角柱有 2 個底面和 7 個側面，共 9 個面；頂點 14 個；邊 21 條。",
    "difficulty": 2
   },
   {
@@ -3402,15 +3522,15 @@
    "unit": "柱體與錐體",
    "curriculum": "S-5-7",
    "type": "single",
-   "question": "三角錐有幾個頂點？",
+   "question": "八角柱有幾個邊？",
    "choices": [
-    "6",
-    "4",
-    "3",
-    "5"
+    "24",
+    "10",
+    "8",
+    "9"
    ],
-   "answer": 1,
-   "explain": "角錐有 1 個底面和 3 個側面，共 4 個面；頂點 4 個；邊 6 條。",
+   "answer": 0,
+   "explain": "角柱有 2 個底面和 8 個側面，共 10 個面；頂點 16 個；邊 24 條。",
    "difficulty": 2
   },
   {
@@ -3421,15 +3541,15 @@
    "unit": "柱體與錐體",
    "curriculum": "S-5-7",
    "type": "single",
-   "question": "七角錐有幾個頂點？",
+   "question": "八角錐有幾個邊？",
    "choices": [
+    "10",
+    "16",
     "9",
-    "7",
-    "14",
     "8"
    ],
-   "answer": 3,
-   "explain": "角錐有 1 個底面和 7 個側面，共 8 個面；頂點 8 個；邊 14 條。",
+   "answer": 1,
+   "explain": "角錐有 1 個底面和 8 個側面，共 9 個面；頂點 9 個；邊 16 條。",
    "difficulty": 2
   },
   {
@@ -3440,15 +3560,15 @@
    "unit": "柱體與錐體",
    "curriculum": "S-5-7",
    "type": "single",
-   "question": "三角錐有幾個邊？",
+   "question": "六角錐有幾個面？",
    "choices": [
+    "8",
+    "7",
     "6",
-    "5",
-    "3",
-    "4"
+    "12"
    ],
-   "answer": 0,
-   "explain": "角錐有 1 個底面和 3 個側面，共 4 個面；頂點 4 個；邊 6 條。",
+   "answer": 1,
+   "explain": "角錐有 1 個底面和 6 個側面，共 7 個面；頂點 7 個；邊 12 條。",
    "difficulty": 2
   },
   {
@@ -3459,38 +3579,19 @@
    "unit": "柱體與錐體",
    "curriculum": "S-5-7",
    "type": "single",
-   "question": "三角錐有幾個面？",
+   "question": "六角柱有幾個頂點？",
    "choices": [
-    "4",
-    "6",
-    "3",
-    "5"
+    "7",
+    "12",
+    "8",
+    "6"
    ],
-   "answer": 0,
-   "explain": "角錐有 1 個底面和 3 個側面，共 4 個面；頂點 4 個；邊 6 條。",
+   "answer": 1,
+   "explain": "角柱有 2 個底面和 6 個側面，共 8 個面；頂點 12 個；邊 18 條。",
    "difficulty": 2
   },
   {
    "id": "math-g5-s2-188",
-   "subject": "math",
-   "grade": 5,
-   "semester": 2,
-   "unit": "柱體與錐體",
-   "curriculum": "S-5-7",
-   "type": "single",
-   "question": "五角柱有幾個頂點？",
-   "choices": [
-    "10",
-    "7",
-    "5",
-    "6"
-   ],
-   "answer": 0,
-   "explain": "角柱有 2 個底面和 5 個側面，共 7 個面；頂點 10 個；邊 15 條。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s2-189",
    "subject": "math",
    "grade": 5,
    "semester": 2,
@@ -3509,6 +3610,25 @@
    "difficulty": 2
   },
   {
+   "id": "math-g5-s2-189",
+   "subject": "math",
+   "grade": 5,
+   "semester": 2,
+   "unit": "柱體與錐體",
+   "curriculum": "S-5-7",
+   "type": "single",
+   "question": "五角錐有幾個邊？",
+   "choices": [
+    "6",
+    "10",
+    "7",
+    "5"
+   ],
+   "answer": 1,
+   "explain": "角錐有 1 個底面和 5 個側面，共 6 個面；頂點 6 個；邊 10 條。",
+   "difficulty": 2
+  },
+  {
    "id": "math-g5-s2-190",
    "subject": "math",
    "grade": 5,
@@ -3516,15 +3636,15 @@
    "unit": "柱體與錐體",
    "curriculum": "S-5-7",
    "type": "single",
-   "question": "八角柱有幾個邊？",
+   "question": "三角錐有幾個面？",
    "choices": [
-    "24",
-    "8",
-    "10",
-    "9"
+    "3",
+    "4",
+    "5",
+    "6"
    ],
-   "answer": 0,
-   "explain": "角柱有 2 個底面和 8 個側面，共 10 個面；頂點 16 個；邊 24 條。",
+   "answer": 1,
+   "explain": "角錐有 1 個底面和 3 個側面，共 4 個面；頂點 4 個；邊 6 條。",
    "difficulty": 2
   },
   {
@@ -3535,15 +3655,15 @@
    "unit": "柱體與錐體",
    "curriculum": "S-5-7",
    "type": "single",
-   "question": "八角柱有幾個頂點？",
+   "question": "三角柱有幾個邊？",
    "choices": [
-    "10",
-    "8",
+    "5",
     "9",
-    "16"
+    "4",
+    "3"
    ],
-   "answer": 3,
-   "explain": "角柱有 2 個底面和 8 個側面，共 10 個面；頂點 16 個；邊 24 條。",
+   "answer": 1,
+   "explain": "角柱有 2 個底面和 3 個側面，共 5 個面；頂點 6 個；邊 9 條。",
    "difficulty": 2
   },
   {
@@ -3554,15 +3674,15 @@
    "unit": "柱體與錐體",
    "curriculum": "S-5-7",
    "type": "single",
-   "question": "六角柱有幾個頂點？",
+   "question": "三角柱有幾個面？",
    "choices": [
-    "8",
+    "4",
+    "3",
     "6",
-    "12",
-    "7"
+    "5"
    ],
-   "answer": 2,
-   "explain": "角柱有 2 個底面和 6 個側面，共 8 個面；頂點 12 個；邊 18 條。",
+   "answer": 3,
+   "explain": "角柱有 2 個底面和 3 個側面，共 5 個面；頂點 6 個；邊 9 條。",
    "difficulty": 2
   },
   {
@@ -3573,15 +3693,15 @@
    "unit": "柱體與錐體",
    "curriculum": "S-5-7",
    "type": "single",
-   "question": "四角柱有幾個邊？",
+   "question": "五角錐有幾個頂點？",
    "choices": [
     "5",
-    "4",
     "6",
-    "12"
+    "7",
+    "10"
    ],
-   "answer": 3,
-   "explain": "角柱有 2 個底面和 4 個側面，共 6 個面；頂點 8 個；邊 12 條。",
+   "answer": 1,
+   "explain": "角錐有 1 個底面和 5 個側面，共 6 個面；頂點 6 個；邊 10 條。",
    "difficulty": 2
   },
   {
@@ -3592,15 +3712,15 @@
    "unit": "柱體與錐體",
    "curriculum": "S-5-7",
    "type": "single",
-   "question": "五角錐有幾個面？",
+   "question": "七角柱有幾個頂點？",
    "choices": [
-    "6",
-    "5",
-    "10",
-    "7"
+    "7",
+    "9",
+    "8",
+    "14"
    ],
-   "answer": 0,
-   "explain": "角錐有 1 個底面和 5 個側面，共 6 個面；頂點 6 個；邊 10 條。",
+   "answer": 3,
+   "explain": "角柱有 2 個底面和 7 個側面，共 9 個面；頂點 14 個；邊 21 條。",
    "difficulty": 2
   },
   {
@@ -3611,15 +3731,15 @@
    "unit": "柱體與錐體",
    "curriculum": "S-5-7",
    "type": "single",
-   "question": "六角柱有幾個面？",
+   "question": "六角錐有幾個邊？",
    "choices": [
+    "12",
     "7",
     "8",
-    "6",
-    "12"
+    "6"
    ],
-   "answer": 1,
-   "explain": "角柱有 2 個底面和 6 個側面，共 8 個面；頂點 12 個；邊 18 條。",
+   "answer": 0,
+   "explain": "角錐有 1 個底面和 6 個側面，共 7 個面；頂點 7 個；邊 12 條。",
    "difficulty": 2
   },
   {
@@ -3630,15 +3750,15 @@
    "unit": "柱體與錐體",
    "curriculum": "S-5-7",
    "type": "single",
-   "question": "三角柱有幾個頂點？",
+   "question": "八角錐有幾個面？",
    "choices": [
-    "3",
-    "5",
-    "4",
-    "6"
+    "9",
+    "10",
+    "16",
+    "8"
    ],
-   "answer": 3,
-   "explain": "角柱有 2 個底面和 3 個側面，共 5 個面；頂點 6 個；邊 9 條。",
+   "answer": 0,
+   "explain": "角錐有 1 個底面和 8 個側面，共 9 個面；頂點 9 個；邊 16 條。",
    "difficulty": 2
   },
   {
@@ -3649,15 +3769,15 @@
    "unit": "柱體與錐體",
    "curriculum": "S-5-7",
    "type": "single",
-   "question": "六角柱有幾個邊？",
+   "question": "四角柱有幾個頂點？",
    "choices": [
-    "18",
+    "8",
     "6",
-    "7",
-    "8"
+    "4",
+    "5"
    ],
    "answer": 0,
-   "explain": "角柱有 2 個底面和 6 個側面，共 8 個面；頂點 12 個；邊 18 條。",
+   "explain": "角柱有 2 個底面和 4 個側面，共 6 個面；頂點 8 個；邊 12 條。",
    "difficulty": 2
   },
   {
@@ -3668,15 +3788,15 @@
    "unit": "柱體與錐體",
    "curriculum": "S-5-7",
    "type": "single",
-   "question": "八角錐有幾個頂點？",
+   "question": "三角錐有幾個頂點？",
    "choices": [
-    "8",
-    "9",
-    "10",
-    "16"
+    "5",
+    "4",
+    "3",
+    "6"
    ],
    "answer": 1,
-   "explain": "角錐有 1 個底面和 8 個側面，共 9 個面；頂點 9 個；邊 16 條。",
+   "explain": "角錐有 1 個底面和 3 個側面，共 4 個面；頂點 4 個；邊 6 條。",
    "difficulty": 2
   },
   {
@@ -3687,15 +3807,15 @@
    "unit": "柱體與錐體",
    "curriculum": "S-5-7",
    "type": "single",
-   "question": "五角柱有幾個邊？",
+   "question": "五角錐有幾個面？",
    "choices": [
+    "10",
     "7",
     "6",
-    "5",
-    "15"
+    "5"
    ],
-   "answer": 3,
-   "explain": "角柱有 2 個底面和 5 個側面，共 7 個面；頂點 10 個；邊 15 條。",
+   "answer": 2,
+   "explain": "角錐有 1 個底面和 5 個側面，共 6 個面；頂點 6 個；邊 10 條。",
    "difficulty": 2
   },
   {
@@ -3708,12 +3828,12 @@
    "type": "single",
    "question": "五角柱有幾個面？",
    "choices": [
-    "10",
     "7",
+    "10",
     "6",
     "5"
    ],
-   "answer": 1,
+   "answer": 0,
    "explain": "角柱有 2 個底面和 5 個側面，共 7 個面；頂點 10 個；邊 15 條。",
    "difficulty": 2
   }

@@ -28,12 +28,17 @@
    "semester": 1,
    "unit": "地點",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「博物館」的英文怎麼拼？",
-   "answer": "museum",
-   "explain": "正確拼法：museum。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "「博物館」的英文怎麼拼？",
+   "choices": [
+    "museum",
+    "umseum",
+    "mueum",
+    "muuseum"
+   ],
+   "answer": 0,
+   "explain": "正確拼法是 museum。",
+   "difficulty": 2
   },
   {
    "id": "en-g5-s1-002",
@@ -42,12 +47,17 @@
    "semester": 1,
    "unit": "地點",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「學校」的英文怎麼拼？",
-   "answer": "school",
-   "explain": "正確拼法：school。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "「圖書館」的英文怎麼拼？",
+   "choices": [
+    "library",
+    "lubrary",
+    "liibrary",
+    "libray"
+   ],
+   "answer": 0,
+   "explain": "正確拼法是 library。",
+   "difficulty": 2
   },
   {
    "id": "en-g5-s1-003",
@@ -57,16 +67,16 @@
    "unit": "地點",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「school」是什麼意思？",
+   "question": "「醫院」的英文怎麼拼？",
    "choices": [
-    "圖書館",
-    "學校",
-    "醫院",
-    "動物園"
+    "huspital",
+    "hospital",
+    "hhospital",
+    "hosiptal"
    ],
    "answer": 1,
-   "explain": "school 的意思是「學校」。",
-   "difficulty": 1
+   "explain": "正確拼法是 hospital。",
+   "difficulty": 2
   },
   {
    "id": "en-g5-s1-004",
@@ -75,12 +85,17 @@
    "semester": 1,
    "unit": "地點",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「醫院」的英文怎麼拼？",
-   "answer": "hospital",
-   "explain": "正確拼法：hospital。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "看圖選英文：🏫",
+   "choices": [
+    "restaurant",
+    "supermarket",
+    "school",
+    "bookstore"
+   ],
+   "answer": 2,
+   "explain": "🏫 是 school（學校）。",
+   "difficulty": 1
   },
   {
    "id": "en-g5-s1-005",
@@ -90,15 +105,15 @@
    "unit": "地點",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「restaurant」是什麼意思？",
+   "question": "「station」是什麼意思？",
    "choices": [
-    "超市",
     "餐廳",
-    "郵局",
-    "動物園"
+    "車站",
+    "麵包店",
+    "學校"
    ],
    "answer": 1,
-   "explain": "restaurant 的意思是「餐廳」。",
+   "explain": "station 的意思是「車站」。",
    "difficulty": 1
   },
   {
@@ -109,15 +124,15 @@
    "unit": "地點",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「圖書館」的英文是哪一個？",
+   "question": "「zoo」是什麼意思？",
    "choices": [
-    "bakery",
-    "supermarket",
-    "library",
-    "museum"
+    "醫院",
+    "動物園",
+    "超市",
+    "餐廳"
    ],
-   "answer": 2,
-   "explain": "「圖書館」的英文是 library。",
+   "answer": 1,
+   "explain": "zoo 的意思是「動物園」。",
    "difficulty": 1
   },
   {
@@ -128,14 +143,14 @@
    "unit": "地點",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「動物園」的英文缺了哪一個字母？\nz_o",
+   "question": "「動物園」的英文缺了哪一個字母？\n_oo",
    "choices": [
-    "o",
-    "a",
-    "i",
-    "u"
+    "p",
+    "w",
+    "k",
+    "z"
    ],
-   "answer": 0,
+   "answer": 3,
    "explain": "完整的拼法是 zoo。",
    "difficulty": 2
   },
@@ -146,12 +161,17 @@
    "semester": 1,
    "unit": "地點",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「麵包店」的英文怎麼拼？",
-   "answer": "bakery",
-   "explain": "正確拼法：bakery。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "「麵包店」的英文怎麼拼？",
+   "choices": [
+    "bakry",
+    "bakery",
+    "baekry",
+    "bakiry"
+   ],
+   "answer": 1,
+   "explain": "正確拼法是 bakery。",
+   "difficulty": 2
   },
   {
    "id": "en-g5-s1-009",
@@ -161,15 +181,15 @@
    "unit": "地點",
    "curriculum": "字彙",
    "type": "single",
-   "question": "看圖選英文：🏫",
+   "question": "「圖書館」的英文是哪一個？",
    "choices": [
     "bookstore",
-    "school",
-    "hospital",
-    "supermarket"
+    "supermarket",
+    "museum",
+    "library"
    ],
-   "answer": 1,
-   "explain": "🏫 是 school（學校）。",
+   "answer": 3,
+   "explain": "「圖書館」的英文是 library。",
    "difficulty": 1
   },
   {
@@ -180,16 +200,16 @@
    "unit": "地點",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「書店」的英文缺了哪一個字母？\nb_okstore",
+   "question": "「supermarket」是什麼意思？",
    "choices": [
-    "i",
-    "o",
-    "a",
-    "u"
+    "書店",
+    "學校",
+    "圖書館",
+    "超市"
    ],
-   "answer": 1,
-   "explain": "完整的拼法是 bookstore。",
-   "difficulty": 2
+   "answer": 3,
+   "explain": "supermarket 的意思是「超市」。",
+   "difficulty": 1
   },
   {
    "id": "en-g5-s1-011",
@@ -199,15 +219,15 @@
    "unit": "地點",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「博物館」的英文是哪一個？",
+   "question": "看圖選英文：🚉",
    "choices": [
-    "zoo",
-    "library",
-    "museum",
-    "restaurant"
+    "school",
+    "bakery",
+    "station",
+    "post office"
    ],
    "answer": 2,
-   "explain": "「博物館」的英文是 museum。",
+   "explain": "🚉 是 station（車站）。",
    "difficulty": 1
   },
   {
@@ -218,15 +238,15 @@
    "unit": "地點",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「park」是什麼意思？",
+   "question": "「博物館」的英文是哪一個？",
    "choices": [
-    "博物館",
-    "超市",
-    "圖書館",
-    "公園"
+    "museum",
+    "library",
+    "bookstore",
+    "hospital"
    ],
-   "answer": 3,
-   "explain": "park 的意思是「公園」。",
+   "answer": 0,
+   "explain": "「博物館」的英文是 museum。",
    "difficulty": 1
   },
   {
@@ -237,16 +257,16 @@
    "unit": "地點",
    "curriculum": "字彙",
    "type": "single",
-   "question": "看圖選英文：🚉",
+   "question": "「車站」的英文缺了哪一個字母？\ns_ation",
    "choices": [
-    "school",
-    "supermarket",
-    "station",
-    "park"
+    "s",
+    "n",
+    "k",
+    "t"
    ],
-   "answer": 2,
-   "explain": "🚉 是 station（車站）。",
-   "difficulty": 1
+   "answer": 3,
+   "explain": "完整的拼法是 station。",
+   "difficulty": 2
   },
   {
    "id": "en-g5-s1-014",
@@ -256,16 +276,16 @@
    "unit": "職業",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「老師」的英文是哪一個？",
+   "question": "「農夫」的英文缺了哪一個字母？\n_armer",
    "choices": [
-    "pilot",
-    "police officer",
-    "teacher",
-    "cook"
+    "f",
+    "w",
+    "t",
+    "r"
    ],
-   "answer": 2,
-   "explain": "「老師」的英文是 teacher。",
-   "difficulty": 1
+   "answer": 0,
+   "explain": "完整的拼法是 farmer。",
+   "difficulty": 2
   },
   {
    "id": "en-g5-s1-015",
@@ -275,16 +295,16 @@
    "unit": "職業",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「農夫」的英文缺了哪一個字母？\nfar_er",
+   "question": "看圖選英文：🧑‍🚒",
    "choices": [
-    "w",
-    "g",
-    "m",
-    "f"
+    "farmer",
+    "police officer",
+    "student",
+    "firefighter"
    ],
-   "answer": 2,
-   "explain": "完整的拼法是 farmer。",
-   "difficulty": 2
+   "answer": 3,
+   "explain": "🧑‍🚒 是 firefighter（消防員）。",
+   "difficulty": 1
   },
   {
    "id": "en-g5-s1-016",
@@ -294,15 +314,15 @@
    "unit": "職業",
    "curriculum": "字彙",
    "type": "single",
-   "question": "看圖選英文：🧑‍🚒",
+   "question": "「police officer」是什麼意思？",
    "choices": [
-    "firefighter",
-    "student",
-    "doctor",
-    "singer"
+    "警察",
+    "牙醫",
+    "飛行員",
+    "護理師"
    ],
    "answer": 0,
-   "explain": "🧑‍🚒 是 firefighter（消防員）。",
+   "explain": "police officer 的意思是「警察」。",
    "difficulty": 1
   },
   {
@@ -313,15 +333,15 @@
    "unit": "職業",
    "curriculum": "字彙",
    "type": "single",
-   "question": "看圖選英文：🦷",
+   "question": "看圖選英文：🧑‍🌾",
    "choices": [
-    "singer",
-    "cook",
-    "dentist",
-    "doctor"
+    "nurse",
+    "farmer",
+    "police officer",
+    "dentist"
    ],
-   "answer": 2,
-   "explain": "🦷 是 dentist（牙醫）。",
+   "answer": 1,
+   "explain": "🧑‍🌾 是 farmer（農夫）。",
    "difficulty": 1
   },
   {
@@ -332,16 +352,16 @@
    "unit": "職業",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「學生」的英文是哪一個？",
+   "question": "「牙醫」的英文缺了哪一個字母？\ndentis_",
    "choices": [
-    "student",
-    "nurse",
-    "cook",
-    "singer"
+    "p",
+    "d",
+    "m",
+    "t"
    ],
-   "answer": 0,
-   "explain": "「學生」的英文是 student。",
-   "difficulty": 1
+   "answer": 3,
+   "explain": "完整的拼法是 dentist。",
+   "difficulty": 2
   },
   {
    "id": "en-g5-s1-019",
@@ -351,16 +371,16 @@
    "unit": "職業",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「歌手」的英文是哪一個？",
+   "question": "「醫生」的英文怎麼拼？",
    "choices": [
-    "singer",
-    "pilot",
-    "farmer",
-    "police officer"
+    "doctor",
+    "docor",
+    "ddoctor",
+    "doctoor"
    ],
    "answer": 0,
-   "explain": "「歌手」的英文是 singer。",
-   "difficulty": 1
+   "explain": "正確拼法是 doctor。",
+   "difficulty": 2
   },
   {
    "id": "en-g5-s1-020",
@@ -370,16 +390,16 @@
    "unit": "職業",
    "curriculum": "字彙",
    "type": "single",
-   "question": "看圖選英文：🧑‍🌾",
+   "question": "「飛行員」的英文缺了哪一個字母？\npil_t",
    "choices": [
-    "student",
-    "doctor",
-    "cook",
-    "farmer"
+    "u",
+    "i",
+    "o",
+    "e"
    ],
-   "answer": 3,
-   "explain": "🧑‍🌾 是 farmer（農夫）。",
-   "difficulty": 1
+   "answer": 2,
+   "explain": "完整的拼法是 pilot。",
+   "difficulty": 2
   },
   {
    "id": "en-g5-s1-021",
@@ -389,15 +409,15 @@
    "unit": "職業",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「農夫」的英文是哪一個？",
+   "question": "看圖選英文：🧑‍🍳",
    "choices": [
-    "dentist",
-    "firefighter",
-    "pilot",
-    "farmer"
+    "driver",
+    "police officer",
+    "cook",
+    "firefighter"
    ],
-   "answer": 3,
-   "explain": "「農夫」的英文是 farmer。",
+   "answer": 2,
+   "explain": "🧑‍🍳 是 cook（廚師）。",
    "difficulty": 1
   },
   {
@@ -407,12 +427,17 @@
    "semester": 1,
    "unit": "職業",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「農夫」的英文怎麼拼？",
-   "answer": "farmer",
-   "explain": "正確拼法：farmer。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "看圖選英文：🧑‍✈️",
+   "choices": [
+    "driver",
+    "pilot",
+    "farmer",
+    "student"
+   ],
+   "answer": 1,
+   "explain": "🧑‍✈️ 是 pilot（飛行員）。",
+   "difficulty": 1
   },
   {
    "id": "en-g5-s1-023",
@@ -422,15 +447,15 @@
    "unit": "職業",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「nurse」是什麼意思？",
+   "question": "「老師」的英文是哪一個？",
    "choices": [
-    "老師",
-    "歌手",
-    "廚師",
-    "護理師"
+    "nurse",
+    "doctor",
+    "teacher",
+    "cook"
    ],
-   "answer": 3,
-   "explain": "nurse 的意思是「護理師」。",
+   "answer": 2,
+   "explain": "「老師」的英文是 teacher。",
    "difficulty": 1
   },
   {
@@ -441,15 +466,15 @@
    "unit": "職業",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「farmer」是什麼意思？",
+   "question": "看圖選英文：🎤",
    "choices": [
-    "廚師",
-    "農夫",
-    "飛行員",
-    "司機"
+    "police officer",
+    "singer",
+    "teacher",
+    "cook"
    ],
    "answer": 1,
-   "explain": "farmer 的意思是「農夫」。",
+   "explain": "🎤 是 singer（歌手）。",
    "difficulty": 1
   },
   {
@@ -460,15 +485,15 @@
    "unit": "職業",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「司機」的英文是哪一個？",
+   "question": "看圖選英文：🦷",
    "choices": [
-    "pilot",
     "driver",
-    "firefighter",
+    "pilot",
+    "singer",
     "dentist"
    ],
-   "answer": 1,
-   "explain": "「司機」的英文是 driver。",
+   "answer": 3,
+   "explain": "🦷 是 dentist（牙醫）。",
    "difficulty": 1
   },
   {
@@ -479,16 +504,16 @@
    "unit": "職業",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「老師」的英文缺了哪一個字母？\nteache_",
+   "question": "「廚師」的英文是哪一個？",
    "choices": [
-    "b",
-    "w",
-    "r",
-    "s"
+    "pilot",
+    "singer",
+    "teacher",
+    "cook"
    ],
-   "answer": 2,
-   "explain": "完整的拼法是 teacher。",
-   "difficulty": 2
+   "answer": 3,
+   "explain": "「廚師」的英文是 cook。",
+   "difficulty": 1
   },
   {
    "id": "en-g5-s1-027",
@@ -500,12 +525,12 @@
    "type": "single",
    "question": "「Where are my shoes? They are behind the door.」是什麼意思？",
    "choices": [
+    "麵包店在書店旁邊。",
     "我的鞋子在哪裡？在門後面。",
     "書在書桌上。",
-    "麵包店在書店旁邊。",
-    "球在椅子下面。"
+    "圖書館在哪裡？在公園旁邊。"
    ],
-   "answer": 0,
+   "answer": 1,
    "explain": "這句話的意思是「我的鞋子在哪裡？在門後面。」。",
    "difficulty": 2
   },
@@ -517,16 +542,16 @@
    "unit": "位置",
    "curriculum": "句型",
    "type": "single",
-   "question": "「on」是什麼意思？",
+   "question": "「The ball is under the chair.」是什麼意思？",
    "choices": [
-    "在…前面",
-    "在…上面",
-    "在…後面",
-    "在…旁邊"
+    "我的鞋子在哪裡？在門後面。",
+    "書在書桌上。",
+    "球在椅子下面。",
+    "麵包店在書店旁邊。"
    ],
-   "answer": 1,
-   "explain": "on 的意思是「在…上面」。",
-   "difficulty": 1
+   "answer": 2,
+   "explain": "這句話的意思是「球在椅子下面。」。",
+   "difficulty": 2
   },
   {
    "id": "en-g5-s1-029",
@@ -536,15 +561,15 @@
    "unit": "位置",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nThe cat is ___ the box. (在盒子裡)",
+   "question": "選出正確的答案填入空格：\nThe ball is ___ the chair. (在椅子下)",
    "choices": [
     "on",
     "in",
-    "at",
-    "under"
+    "under",
+    "next"
    ],
-   "answer": 1,
-   "explain": "完整句子：The cat is in the box.（貓在盒子裡。）",
+   "answer": 2,
+   "explain": "完整句子：The ball is under the chair.（球在椅子下面。）",
    "difficulty": 2
   },
   {
@@ -555,16 +580,16 @@
    "unit": "位置",
    "curriculum": "句型",
    "type": "single",
-   "question": "「behind」是什麼意思？",
+   "question": "「在…後面」的英文怎麼拼？",
    "choices": [
-    "在…後面",
-    "在…上面",
-    "在…裡面",
-    "在…旁邊"
+    "behid",
+    "beehind",
+    "behind",
+    "behund"
    ],
-   "answer": 0,
-   "explain": "behind 的意思是「在…後面」。",
-   "difficulty": 1
+   "answer": 2,
+   "explain": "正確拼法是 behind。",
+   "difficulty": 2
   },
   {
    "id": "en-g5-s1-031",
@@ -574,16 +599,16 @@
    "unit": "位置",
    "curriculum": "句型",
    "type": "single",
-   "question": "「Where is the library? It's next to the park.」是什麼意思？",
+   "question": "「behind」是什麼意思？",
    "choices": [
-    "圖書館在哪裡？在公園旁邊。",
-    "我的鞋子在哪裡？在門後面。",
-    "貓在盒子裡。",
-    "球在椅子下面。"
+    "在…旁邊",
+    "在…後面",
+    "在…裡面",
+    "在…前面"
    ],
-   "answer": 0,
-   "explain": "這句話的意思是「圖書館在哪裡？在公園旁邊。」。",
-   "difficulty": 2
+   "answer": 1,
+   "explain": "behind 的意思是「在…後面」。",
+   "difficulty": 1
   },
   {
    "id": "en-g5-s1-032",
@@ -595,12 +620,12 @@
    "type": "single",
    "question": "選出正確的答案填入空格：\nWhere ___ the library? It's next to the park.",
    "choices": [
-    "do",
     "are",
-    "is",
-    "am"
+    "do",
+    "am",
+    "is"
    ],
-   "answer": 2,
+   "answer": 3,
    "explain": "完整句子：Where is the library? It's next to the park.（圖書館在哪裡？在公園旁邊。）",
    "difficulty": 2
   },
@@ -612,15 +637,15 @@
    "unit": "位置",
    "curriculum": "句型",
    "type": "single",
-   "question": "「The bakery is next to the bookstore.」是什麼意思？",
+   "question": "「在…後面」的英文缺了哪一個字母？\nbe_ind",
    "choices": [
-    "書在書桌上。",
-    "麵包店在書店旁邊。",
-    "球在椅子下面。",
-    "貓在盒子裡。"
+    "h",
+    "f",
+    "b",
+    "k"
    ],
-   "answer": 1,
-   "explain": "這句話的意思是「麵包店在書店旁邊。」。",
+   "answer": 0,
+   "explain": "完整的拼法是 behind。",
    "difficulty": 2
   },
   {
@@ -631,16 +656,16 @@
    "unit": "位置",
    "curriculum": "句型",
    "type": "single",
-   "question": "「在…旁邊」的英文是哪一個？",
+   "question": "「在…後面」的英文缺了哪一個字母？\nbehi_d",
    "choices": [
-    "under",
-    "on",
-    "next to",
-    "in front of"
+    "l",
+    "p",
+    "n",
+    "d"
    ],
    "answer": 2,
-   "explain": "「在…旁邊」的英文是 next to。",
-   "difficulty": 1
+   "explain": "完整的拼法是 behind。",
+   "difficulty": 2
   },
   {
    "id": "en-g5-s1-035",
@@ -649,12 +674,17 @@
    "semester": 1,
    "unit": "位置",
    "curriculum": "句型",
-   "type": "number",
-   "question": "拼拼看：「在…後面」的英文怎麼拼？",
-   "answer": "behind",
-   "explain": "正確拼法：behind。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "「next to」是什麼意思？",
+   "choices": [
+    "在…上面",
+    "在…後面",
+    "在…旁邊",
+    "在…前面"
+   ],
+   "answer": 2,
+   "explain": "next to 的意思是「在…旁邊」。",
+   "difficulty": 1
   },
   {
    "id": "en-g5-s1-036",
@@ -664,15 +694,15 @@
    "unit": "位置",
    "curriculum": "句型",
    "type": "single",
-   "question": "「在…後面」的英文缺了哪一個字母？\nbehi_d",
+   "question": "選出正確的答案填入空格：\nThe book is ___ the desk. (在書桌上)",
    "choices": [
-    "k",
-    "n",
-    "l",
-    "w"
+    "behind",
+    "in",
+    "on",
+    "under"
    ],
-   "answer": 1,
-   "explain": "完整的拼法是 behind。",
+   "answer": 2,
+   "explain": "完整句子：The book is on the desk.（書在書桌上。）",
    "difficulty": 2
   },
   {
@@ -683,15 +713,15 @@
    "unit": "位置",
    "curriculum": "句型",
    "type": "single",
-   "question": "「The book is on the desk.」是什麼意思？",
+   "question": "「Where is the library? It's next to the park.」是什麼意思？",
    "choices": [
-    "麵包店在書店旁邊。",
-    "球在椅子下面。",
+    "我的鞋子在哪裡？在門後面。",
     "貓在盒子裡。",
-    "書在書桌上。"
+    "圖書館在哪裡？在公園旁邊。",
+    "麵包店在書店旁邊。"
    ],
-   "answer": 3,
-   "explain": "這句話的意思是「書在書桌上。」。",
+   "answer": 2,
+   "explain": "這句話的意思是「圖書館在哪裡？在公園旁邊。」。",
    "difficulty": 2
   },
   {
@@ -702,16 +732,16 @@
    "unit": "位置",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nThe book is ___ the desk. (在書桌上)",
+   "question": "「在…上面」的英文是哪一個？",
    "choices": [
+    "next to",
     "behind",
-    "under",
     "on",
-    "in"
+    "in front of"
    ],
    "answer": 2,
-   "explain": "完整句子：The book is on the desk.（書在書桌上。）",
-   "difficulty": 2
+   "explain": "「在…上面」的英文是 on。",
+   "difficulty": 1
   },
   {
    "id": "en-g5-s1-039",
@@ -724,9 +754,9 @@
    "question": "選出正確的答案填入空格：\nA ___ teaches students.",
    "choices": [
     "teacher",
-    "driver",
+    "singer",
     "farmer",
-    "singer"
+    "driver"
    ],
    "answer": 0,
    "explain": "完整句子：A teacher teaches students.（老師教學生。）",
@@ -740,15 +770,15 @@
    "unit": "他做什麼工作？",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nMy mother is a cook. She ___ in a restaurant.",
+   "question": "「A teacher teaches students.」是什麼意思？",
    "choices": [
-    "working",
-    "works",
-    "work",
-    "is work"
+    "我想當飛行員。",
+    "她是護理師。",
+    "老師教學生。",
+    "我媽媽是廚師，她在餐廳工作。"
    ],
-   "answer": 1,
-   "explain": "完整句子：My mother is a cook. She works in a restaurant.（我媽媽是廚師，她在餐廳工作。）",
+   "answer": 2,
+   "explain": "這句話的意思是「老師教學生。」。",
    "difficulty": 2
   },
   {
@@ -759,15 +789,15 @@
    "unit": "他做什麼工作？",
    "curriculum": "句型",
    "type": "single",
-   "question": "「He works in a hospital. He is a doctor.」是什麼意思？",
+   "question": "「What does your father do? He is a doctor.」是什麼意思？",
    "choices": [
-    "她是護理師。",
+    "我媽媽是廚師，她在餐廳工作。",
     "你爸爸做什麼工作？他是醫生。",
-    "他在醫院工作，他是醫生。",
-    "我媽媽是廚師，她在餐廳工作。"
+    "老師教學生。",
+    "她是護理師。"
    ],
-   "answer": 2,
-   "explain": "這句話的意思是「他在醫院工作，他是醫生。」。",
+   "answer": 1,
+   "explain": "這句話的意思是「你爸爸做什麼工作？他是醫生。」。",
    "difficulty": 2
   },
   {
@@ -778,15 +808,15 @@
    "unit": "他做什麼工作？",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nI want to ___ a pilot.",
+   "question": "「She is a nurse.」是什麼意思？",
    "choices": [
-    "am",
-    "are",
-    "is",
-    "be"
+    "我媽媽是廚師，她在餐廳工作。",
+    "他在醫院工作，他是醫生。",
+    "她是護理師。",
+    "老師教學生。"
    ],
-   "answer": 3,
-   "explain": "完整句子：I want to be a pilot.（我想當飛行員。）",
+   "answer": 2,
+   "explain": "這句話的意思是「她是護理師。」。",
    "difficulty": 2
   },
   {
@@ -797,15 +827,15 @@
    "unit": "他做什麼工作？",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nShe ___ a nurse.",
+   "question": "「He works in a hospital. He is a doctor.」是什麼意思？",
    "choices": [
-    "are",
-    "is",
-    "be",
-    "am"
+    "你爸爸做什麼工作？他是醫生。",
+    "他在醫院工作，他是醫生。",
+    "我媽媽是廚師，她在餐廳工作。",
+    "她是護理師。"
    ],
    "answer": 1,
-   "explain": "完整句子：She is a nurse.（她是護理師。）",
+   "explain": "這句話的意思是「他在醫院工作，他是醫生。」。",
    "difficulty": 2
   },
   {
@@ -816,15 +846,15 @@
    "unit": "他做什麼工作？",
    "curriculum": "句型",
    "type": "single",
-   "question": "「She is a nurse.」是什麼意思？",
+   "question": "「My mother is a cook. She works in a restaurant.」是什麼意思？",
    "choices": [
+    "他在醫院工作，他是醫生。",
     "她是護理師。",
-    "我想當飛行員。",
-    "我媽媽是廚師，她在餐廳工作。",
-    "你爸爸做什麼工作？他是醫生。"
+    "你爸爸做什麼工作？他是醫生。",
+    "我媽媽是廚師，她在餐廳工作。"
    ],
-   "answer": 0,
-   "explain": "這句話的意思是「她是護理師。」。",
+   "answer": 3,
+   "explain": "這句話的意思是「我媽媽是廚師，她在餐廳工作。」。",
    "difficulty": 2
   },
   {
@@ -835,15 +865,15 @@
    "unit": "他做什麼工作？",
    "curriculum": "句型",
    "type": "single",
-   "question": "「I want to be a pilot.」是什麼意思？",
+   "question": "選出正確的答案填入空格：\nHe works in a ___. He is a doctor.",
    "choices": [
-    "她是護理師。",
-    "我想當飛行員。",
-    "我媽媽是廚師，她在餐廳工作。",
-    "你爸爸做什麼工作？他是醫生。"
+    "bakery",
+    "zoo",
+    "school",
+    "hospital"
    ],
-   "answer": 1,
-   "explain": "這句話的意思是「我想當飛行員。」。",
+   "answer": 3,
+   "explain": "完整句子：He works in a hospital. He is a doctor.（他在醫院工作，他是醫生。）",
    "difficulty": 2
   },
   {
@@ -854,15 +884,15 @@
    "unit": "他做什麼工作？",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nHe works in a ___. He is a doctor.",
+   "question": "選出正確的答案填入空格：\nI want to ___ a pilot.",
    "choices": [
-    "hospital",
-    "school",
-    "zoo",
-    "bakery"
+    "are",
+    "am",
+    "be",
+    "is"
    ],
-   "answer": 0,
-   "explain": "完整句子：He works in a hospital. He is a doctor.（他在醫院工作，他是醫生。）",
+   "answer": 2,
+   "explain": "完整句子：I want to be a pilot.（我想當飛行員。）",
    "difficulty": 2
   },
   {
@@ -873,15 +903,15 @@
    "unit": "他做什麼工作？",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nWhat ___ your father do? He is a doctor.",
+   "question": "選出正確的答案填入空格：\nShe ___ a nurse.",
    "choices": [
-    "are",
     "is",
-    "does",
-    "do"
+    "are",
+    "am",
+    "be"
    ],
-   "answer": 2,
-   "explain": "完整句子：What does your father do? He is a doctor.（你爸爸做什麼工作？他是醫生。）",
+   "answer": 0,
+   "explain": "完整句子：She is a nurse.（她是護理師。）",
    "difficulty": 2
   },
   {
@@ -892,15 +922,15 @@
    "unit": "他做什麼工作？",
    "curriculum": "句型",
    "type": "single",
-   "question": "「My mother is a cook. She works in a restaurant.」是什麼意思？",
+   "question": "「I want to be a pilot.」是什麼意思？",
    "choices": [
+    "老師教學生。",
+    "他在醫院工作，他是醫生。",
     "我想當飛行員。",
-    "她是護理師。",
-    "你爸爸做什麼工作？他是醫生。",
-    "我媽媽是廚師，她在餐廳工作。"
+    "她是護理師。"
    ],
-   "answer": 3,
-   "explain": "這句話的意思是「我媽媽是廚師，她在餐廳工作。」。",
+   "answer": 2,
+   "explain": "這句話的意思是「我想當飛行員。」。",
    "difficulty": 2
   },
   {
@@ -911,15 +941,15 @@
    "unit": "他做什麼工作？",
    "curriculum": "句型",
    "type": "single",
-   "question": "「A teacher teaches students.」是什麼意思？",
+   "question": "選出正確的答案填入空格：\nMy mother is a cook. She ___ in a restaurant.",
    "choices": [
-    "我想當飛行員。",
-    "我媽媽是廚師，她在餐廳工作。",
-    "老師教學生。",
-    "她是護理師。"
+    "work",
+    "works",
+    "is work",
+    "working"
    ],
-   "answer": 2,
-   "explain": "這句話的意思是「老師教學生。」。",
+   "answer": 1,
+   "explain": "完整句子：My mother is a cook. She works in a restaurant.（我媽媽是廚師，她在餐廳工作。）",
    "difficulty": 2
   },
   {
@@ -930,15 +960,15 @@
    "unit": "他做什麼工作？",
    "curriculum": "句型",
    "type": "single",
-   "question": "「What does your father do? He is a doctor.」是什麼意思？",
+   "question": "選出正確的答案填入空格：\nWhat ___ your father do? He is a doctor.",
    "choices": [
-    "老師教學生。",
-    "她是護理師。",
-    "你爸爸做什麼工作？他是醫生。",
-    "我媽媽是廚師，她在餐廳工作。"
+    "does",
+    "do",
+    "is",
+    "are"
    ],
-   "answer": 2,
-   "explain": "這句話的意思是「你爸爸做什麼工作？他是醫生。」。",
+   "answer": 0,
+   "explain": "完整句子：What does your father do? He is a doctor.（你爸爸做什麼工作？他是醫生。）",
    "difficulty": 2
   }
  ]

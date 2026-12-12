@@ -47,8 +47,7 @@ for(const file of fs.readdirSync(DIR).filter(x=>x.endsWith('.json')).sort()){
         const vs=q.choices.map(val);if(vs.every(v=>!Number.isNaN(v))&&vs.some((v,i)=>vs.some((w,j)=>i<j&&close(v,w))))err(file,q,'有兩個選項數值相同：'+q.choices.join(' | '));
         if(q.choices.some(c=>/NaN|undefined|Infinity|null/.test(String(c))))err(file,q,'選項內容錯誤：'+q.choices.join(' | '));
       }
-    }else if(q.type==='number'){if(/NaN|undefined|Infinity/.test(q.answer))err(file,q,'答案內容錯誤');}
-    else err(file,q,'未知題型 '+q.type);
+    }else err(file,q,'題目必須是選擇題，目前是 '+(q.type||'空'));
     if(/NaN|undefined|Infinity|null/.test(q.question+(q.explain||'')))err(file,q,'題目或解析有錯誤字樣');
     if(subj==='math'){recompute(file,q);remainder(file,q);}
   }

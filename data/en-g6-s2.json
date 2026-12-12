@@ -275,12 +275,17 @@
    "semester": 2,
    "unit": "交通工具",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「卡車」的英文怎麼拼？",
-   "answer": "truck",
-   "explain": "正確拼法：truck。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "「卡車」的英文怎麼拼？",
+   "choices": [
+    "trck",
+    "turck",
+    "truck",
+    "track"
+   ],
+   "answer": 2,
+   "explain": "正確拼法是 truck。",
+   "difficulty": 2
   },
   {
    "id": "en-g6-s2-015",
@@ -290,15 +295,15 @@
    "unit": "交通工具",
    "curriculum": "字彙",
    "type": "single",
-   "question": "看圖選英文：🚗",
+   "question": "「ship」是什麼意思？",
    "choices": [
-    "airplane",
-    "car",
-    "bus",
-    "bike"
+    "輪船",
+    "公車",
+    "小船",
+    "計程車"
    ],
-   "answer": 1,
-   "explain": "🚗 是 car（汽車）。",
+   "answer": 0,
+   "explain": "ship 的意思是「輪船」。",
    "difficulty": 1
   },
   {
@@ -308,12 +313,17 @@
    "semester": 2,
    "unit": "交通工具",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「捷運」的英文怎麼拼？",
-   "answer": "MRT",
-   "explain": "正確拼法：MRT。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "「taxi」是什麼意思？",
+   "choices": [
+    "直升機",
+    "計程車",
+    "卡車",
+    "汽車"
+   ],
+   "answer": 1,
+   "explain": "taxi 的意思是「計程車」。",
+   "difficulty": 1
   },
   {
    "id": "en-g6-s2-017",
@@ -322,12 +332,17 @@
    "semester": 2,
    "unit": "交通工具",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「公車」的英文怎麼拼？",
-   "answer": "bus",
-   "explain": "正確拼法：bus。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "「火車」的英文怎麼拼？",
+   "choices": [
+    "train",
+    "trein",
+    "truin",
+    "tran"
+   ],
+   "answer": 0,
+   "explain": "正確拼法是 train。",
+   "difficulty": 2
   },
   {
    "id": "en-g6-s2-018",
@@ -337,15 +352,15 @@
    "unit": "交通工具",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「汽車」的英文是哪一個？",
+   "question": "看圖選英文：🚢",
    "choices": [
+    "bike",
     "ship",
-    "helicopter",
-    "bus",
-    "car"
+    "truck",
+    "taxi"
    ],
-   "answer": 3,
-   "explain": "「汽車」的英文是 car。",
+   "answer": 1,
+   "explain": "🚢 是 ship（輪船）。",
    "difficulty": 1
   },
   {
@@ -356,16 +371,16 @@
    "unit": "交通工具",
    "curriculum": "字彙",
    "type": "single",
-   "question": "看圖選英文：🚇",
+   "question": "「腳踏車」的英文缺了哪一個字母？\n_ike",
    "choices": [
-    "scooter",
-    "car",
-    "MRT",
-    "truck"
+    "m",
+    "b",
+    "s",
+    "k"
    ],
-   "answer": 2,
-   "explain": "🚇 是 MRT（捷運）。",
-   "difficulty": 1
+   "answer": 1,
+   "explain": "完整的拼法是 bike。",
+   "difficulty": 2
   },
   {
    "id": "en-g6-s2-020",
@@ -375,15 +390,15 @@
    "unit": "交通工具",
    "curriculum": "字彙",
    "type": "single",
-   "question": "看圖選英文：🚁",
+   "question": "「飛機」的英文是哪一個？",
    "choices": [
     "ship",
-    "helicopter",
-    "bus",
-    "boat"
+    "taxi",
+    "train",
+    "airplane"
    ],
-   "answer": 1,
-   "explain": "🚁 是 helicopter（直升機）。",
+   "answer": 3,
+   "explain": "「飛機」的英文是 airplane。",
    "difficulty": 1
   },
   {
@@ -394,15 +409,15 @@
    "unit": "交通工具",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「汽車」的英文缺了哪一個字母？\nc_r",
+   "question": "「捷運」的英文缺了哪一個字母？\nMR_",
    "choices": [
-    "e",
-    "a",
-    "o",
-    "u"
+    "t",
+    "h",
+    "r",
+    "s"
    ],
-   "answer": 1,
-   "explain": "完整的拼法是 car。",
+   "answer": 0,
+   "explain": "完整的拼法是 MRT。",
    "difficulty": 2
   },
   {
@@ -413,16 +428,16 @@
    "unit": "交通工具",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「公車」的英文缺了哪一個字母？\nb_s",
+   "question": "「helicopter」是什麼意思？",
    "choices": [
-    "u",
-    "e",
-    "a",
-    "i"
+    "機車",
+    "直升機",
+    "計程車",
+    "輪船"
    ],
-   "answer": 0,
-   "explain": "完整的拼法是 bus。",
-   "difficulty": 2
+   "answer": 1,
+   "explain": "helicopter 的意思是「直升機」。",
+   "difficulty": 1
   },
   {
    "id": "en-g6-s2-023",
@@ -432,15 +447,15 @@
    "unit": "交通工具",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「計程車」的英文缺了哪一個字母？\nt_xi",
+   "question": "「汽車」的英文怎麼拼？",
    "choices": [
-    "a",
-    "i",
-    "u",
-    "e"
+    "caar",
+    "car",
+    "cir",
+    "cur"
    ],
-   "answer": 0,
-   "explain": "完整的拼法是 taxi。",
+   "answer": 1,
+   "explain": "正確拼法是 car。",
    "difficulty": 2
   },
   {
@@ -451,15 +466,15 @@
    "unit": "交通工具",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「MRT」是什麼意思？",
+   "question": "看圖選英文：🚚",
    "choices": [
-    "腳踏車",
-    "機車",
-    "輪船",
-    "捷運"
+    "scooter",
+    "helicopter",
+    "truck",
+    "taxi"
    ],
-   "answer": 3,
-   "explain": "MRT 的意思是「捷運」。",
+   "answer": 2,
+   "explain": "🚚 是 truck（卡車）。",
    "difficulty": 1
   },
   {
@@ -470,16 +485,16 @@
    "unit": "交通工具",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「公車」的英文缺了哪一個字母？\nbu_",
+   "question": "「卡車」的英文是哪一個？",
    "choices": [
-    "s",
-    "m",
-    "n",
-    "k"
+    "car",
+    "bike",
+    "truck",
+    "boat"
    ],
-   "answer": 0,
-   "explain": "完整的拼法是 bus。",
-   "difficulty": 2
+   "answer": 2,
+   "explain": "「卡車」的英文是 truck。",
+   "difficulty": 1
   },
   {
    "id": "en-g6-s2-026",
@@ -489,16 +504,16 @@
    "unit": "交通工具",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「捷運」的英文缺了哪一個字母？\nMR_",
+   "question": "看圖選英文：🚗",
    "choices": [
-    "w",
-    "t",
-    "g",
-    "n"
+    "car",
+    "helicopter",
+    "bike",
+    "truck"
    ],
-   "answer": 1,
-   "explain": "完整的拼法是 MRT。",
-   "difficulty": 2
+   "answer": 0,
+   "explain": "🚗 是 car（汽車）。",
+   "difficulty": 1
   },
   {
    "id": "en-g6-s2-027",
@@ -508,15 +523,15 @@
    "unit": "未來式",
    "curriculum": "句型",
    "type": "single",
-   "question": "「I am going to visit my grandma tomorrow.」是什麼意思？",
+   "question": "選出正確的答案填入空格：\nWe will ___ in Taipei next week.",
    "choices": [
-    "我明天要去拜訪奶奶。",
-    "明天我會去動物園。",
-    "你會來我的派對嗎？是的，我會。",
-    "她打算去打網球。"
+    "been",
+    "are",
+    "be",
+    "is"
    ],
-   "answer": 0,
-   "explain": "這句話的意思是「我明天要去拜訪奶奶。」。",
+   "answer": 2,
+   "explain": "完整句子：We will be in Taipei next week.（我們下星期會在台北。）",
    "difficulty": 2
   },
   {
@@ -527,15 +542,15 @@
    "unit": "未來式",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nWe will ___ in Taipei next week.",
+   "question": "「Will you come to my party? Yes, I will.」是什麼意思？",
    "choices": [
-    "be",
-    "been",
-    "are",
-    "is"
+    "你會來我的派對嗎？是的，我會。",
+    "我們下星期會在台北。",
+    "我明天要去拜訪奶奶。",
+    "明天會下雨嗎？不，不會。"
    ],
    "answer": 0,
-   "explain": "完整句子：We will be in Taipei next week.（我們下星期會在台北。）",
+   "explain": "這句話的意思是「你會來我的派對嗎？是的，我會。」。",
    "difficulty": 2
   },
   {
@@ -546,15 +561,15 @@
    "unit": "未來式",
    "curriculum": "句型",
    "type": "single",
-   "question": "「We will be in Taipei next week.」是什麼意思？",
+   "question": "選出正確的答案填入空格：\nWill you come to my party? Yes, I ___.",
    "choices": [
-    "我明天要去拜訪奶奶。",
-    "明天我會去動物園。",
-    "你會來我的派對嗎？是的，我會。",
-    "我們下星期會在台北。"
+    "did",
+    "will",
+    "do",
+    "am"
    ],
-   "answer": 3,
-   "explain": "這句話的意思是「我們下星期會在台北。」。",
+   "answer": 1,
+   "explain": "完整句子：Will you come to my party? Yes, I will.（你會來我的派對嗎？是的，我會。）",
    "difficulty": 2
   },
   {
@@ -565,15 +580,15 @@
    "unit": "未來式",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nShe ___ going to play tennis.",
+   "question": "「What are you going to do? I'm going to swim.」是什麼意思？",
    "choices": [
-    "are",
-    "am",
-    "will",
-    "is"
+    "明天我會去動物園。",
+    "我明天要去拜訪奶奶。",
+    "明天會下雨嗎？不，不會。",
+    "你打算做什麼？我要去游泳。"
    ],
    "answer": 3,
-   "explain": "完整句子：She is going to play tennis.（她打算去打網球。）",
+   "explain": "這句話的意思是「你打算做什麼？我要去游泳。」。",
    "difficulty": 2
   },
   {
@@ -584,15 +599,15 @@
    "unit": "未來式",
    "curriculum": "句型",
    "type": "single",
-   "question": "「What are you going to do? I'm going to swim.」是什麼意思？",
+   "question": "「We will be in Taipei next week.」是什麼意思？",
    "choices": [
-    "你打算做什麼？我要去游泳。",
     "我們下星期會在台北。",
-    "明天我會去動物園。",
+    "你打算做什麼？我要去游泳。",
+    "明天會下雨嗎？不，不會。",
     "我明天要去拜訪奶奶。"
    ],
    "answer": 0,
-   "explain": "這句話的意思是「你打算做什麼？我要去游泳。」。",
+   "explain": "這句話的意思是「我們下星期會在台北。」。",
    "difficulty": 2
   },
   {
@@ -603,15 +618,15 @@
    "unit": "未來式",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nI am going to ___ my grandma tomorrow.",
+   "question": "「Tomorrow I will go to the zoo.」是什麼意思？",
    "choices": [
-    "visit",
-    "visiting",
-    "visited",
-    "visits"
+    "我明天要去拜訪奶奶。",
+    "明天會下雨嗎？不，不會。",
+    "我們下星期會在台北。",
+    "明天我會去動物園。"
    ],
-   "answer": 0,
-   "explain": "完整句子：I am going to visit my grandma tomorrow.（我明天要去拜訪奶奶。）",
+   "answer": 3,
+   "explain": "這句話的意思是「明天我會去動物園。」。",
    "difficulty": 2
   },
   {
@@ -622,15 +637,15 @@
    "unit": "未來式",
    "curriculum": "句型",
    "type": "single",
-   "question": "「She is going to play tennis.」是什麼意思？",
+   "question": "選出正確的答案填入空格：\nTomorrow I ___ go to the zoo.",
    "choices": [
-    "明天會下雨嗎？不，不會。",
-    "她打算去打網球。",
-    "你打算做什麼？我要去游泳。",
-    "你會來我的派對嗎？是的，我會。"
+    "will",
+    "was",
+    "am",
+    "did"
    ],
-   "answer": 1,
-   "explain": "這句話的意思是「她打算去打網球。」。",
+   "answer": 0,
+   "explain": "完整句子：Tomorrow I will go to the zoo.（明天我會去動物園。）",
    "difficulty": 2
   },
   {
@@ -641,15 +656,15 @@
    "unit": "未來式",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nWill you come to my party? Yes, I ___.",
+   "question": "選出正確的答案填入空格：\nShe ___ going to play tennis.",
    "choices": [
-    "do",
-    "did",
+    "am",
     "will",
-    "am"
+    "is",
+    "are"
    ],
    "answer": 2,
-   "explain": "完整句子：Will you come to my party? Yes, I will.（你會來我的派對嗎？是的，我會。）",
+   "explain": "完整句子：She is going to play tennis.（她打算去打網球。）",
    "difficulty": 2
   },
   {
@@ -660,15 +675,15 @@
    "unit": "未來式",
    "curriculum": "句型",
    "type": "single",
-   "question": "「Will you come to my party? Yes, I will.」是什麼意思？",
+   "question": "選出正確的答案填入空格：\nWill it rain tomorrow? No, it ___.",
    "choices": [
-    "你會來我的派對嗎？是的，我會。",
-    "我明天要去拜訪奶奶。",
-    "你打算做什麼？我要去游泳。",
-    "明天會下雨嗎？不，不會。"
+    "isn't",
+    "won't",
+    "don't",
+    "wasn't"
    ],
-   "answer": 0,
-   "explain": "這句話的意思是「你會來我的派對嗎？是的，我會。」。",
+   "answer": 1,
+   "explain": "完整句子：Will it rain tomorrow? No, it won't.（明天會下雨嗎？不，不會。）",
    "difficulty": 2
   },
   {
@@ -679,15 +694,15 @@
    "unit": "未來式",
    "curriculum": "句型",
    "type": "single",
-   "question": "「Tomorrow I will go to the zoo.」是什麼意思？",
+   "question": "選出正確的答案填入空格：\nI am going to ___ my grandma tomorrow.",
    "choices": [
-    "我們下星期會在台北。",
-    "她打算去打網球。",
-    "明天我會去動物園。",
-    "你會來我的派對嗎？是的，我會。"
+    "visits",
+    "visiting",
+    "visited",
+    "visit"
    ],
-   "answer": 2,
-   "explain": "這句話的意思是「明天我會去動物園。」。",
+   "answer": 3,
+   "explain": "完整句子：I am going to visit my grandma tomorrow.（我明天要去拜訪奶奶。）",
    "difficulty": 2
   },
   {
@@ -698,15 +713,15 @@
    "unit": "未來式",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nWhat are you going to do? I'm going ___ swim.",
+   "question": "「I am going to visit my grandma tomorrow.」是什麼意思？",
    "choices": [
-    "in",
-    "to",
-    "for",
-    "at"
+    "明天我會去動物園。",
+    "她打算去打網球。",
+    "你打算做什麼？我要去游泳。",
+    "我明天要去拜訪奶奶。"
    ],
-   "answer": 1,
-   "explain": "完整句子：What are you going to do? I'm going to swim.（你打算做什麼？我要去游泳。）",
+   "answer": 3,
+   "explain": "這句話的意思是「我明天要去拜訪奶奶。」。",
    "difficulty": 2
   },
   {
@@ -717,15 +732,15 @@
    "unit": "未來式",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nTomorrow I ___ go to the zoo.",
+   "question": "「She is going to play tennis.」是什麼意思？",
    "choices": [
-    "am",
-    "will",
-    "was",
-    "did"
+    "你打算做什麼？我要去游泳。",
+    "你會來我的派對嗎？是的，我會。",
+    "明天會下雨嗎？不，不會。",
+    "她打算去打網球。"
    ],
-   "answer": 1,
-   "explain": "完整句子：Tomorrow I will go to the zoo.（明天我會去動物園。）",
+   "answer": 3,
+   "explain": "這句話的意思是「她打算去打網球。」。",
    "difficulty": 2
   },
   {
@@ -736,15 +751,15 @@
    "unit": "怎麼去上學？",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nHow ___ you go to school? I go to school by bike.",
+   "question": "選出正確的答案填入空格：\nI go to school on ___.",
    "choices": [
-    "are",
-    "does",
-    "is",
-    "do"
+    "walk",
+    "bike",
+    "feet",
+    "foot"
    ],
    "answer": 3,
-   "explain": "完整句子：How do you go to school? I go to school by bike.（你怎麼去上學？我騎腳踏車上學。）",
+   "explain": "完整句子：I go to school on foot.（我走路上學。）",
    "difficulty": 2
   },
   {
@@ -755,15 +770,15 @@
    "unit": "怎麼去上學？",
    "curriculum": "句型",
    "type": "single",
-   "question": "「How does she go to school? She goes to school by MRT.」是什麼意思？",
+   "question": "選出正確的答案填入空格：\nI go to school ___ bus.",
    "choices": [
-    "我走路上學。",
-    "他開車去上班。",
-    "她怎麼去上學？她搭捷運上學。",
-    "你怎麼去上學？我騎腳踏車上學。"
+    "by",
+    "on",
+    "in",
+    "at"
    ],
-   "answer": 2,
-   "explain": "這句話的意思是「她怎麼去上學？她搭捷運上學。」。",
+   "answer": 0,
+   "explain": "完整句子：I go to school by bus.（我搭公車上學。）",
    "difficulty": 2
   },
   {
@@ -774,19 +789,38 @@
    "unit": "怎麼去上學？",
    "curriculum": "句型",
    "type": "single",
-   "question": "「I go to school on foot.」是什麼意思？",
+   "question": "「It takes ten minutes to get to school.」是什麼意思？",
    "choices": [
+    "我走路上學。",
     "她怎麼去上學？她搭捷運上學。",
-    "你怎麼去上學？我騎腳踏車上學。",
-    "我搭公車上學。",
-    "我走路上學。"
+    "到學校要花十分鐘。",
+    "你怎麼去上學？我騎腳踏車上學。"
    ],
-   "answer": 3,
-   "explain": "這句話的意思是「我走路上學。」。",
+   "answer": 2,
+   "explain": "這句話的意思是「到學校要花十分鐘。」。",
    "difficulty": 2
   },
   {
    "id": "en-g6-s2-042",
+   "subject": "en",
+   "grade": 6,
+   "semester": 2,
+   "unit": "怎麼去上學？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nHow does she go to school? She ___ to school by MRT.",
+   "choices": [
+    "goes",
+    "going",
+    "is go",
+    "go"
+   ],
+   "answer": 0,
+   "explain": "完整句子：How does she go to school? She goes to school by MRT.（她怎麼去上學？她搭捷運上學。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s2-043",
    "subject": "en",
    "grade": 6,
    "semester": 2,
@@ -805,7 +839,7 @@
    "difficulty": 2
   },
   {
-   "id": "en-g6-s2-043",
+   "id": "en-g6-s2-044",
    "subject": "en",
    "grade": 6,
    "semester": 2,
@@ -824,25 +858,6 @@
    "difficulty": 2
   },
   {
-   "id": "en-g6-s2-044",
-   "subject": "en",
-   "grade": 6,
-   "semester": 2,
-   "unit": "怎麼去上學？",
-   "curriculum": "句型",
-   "type": "single",
-   "question": "選出正確的答案填入空格：\nI go to school ___ bus.",
-   "choices": [
-    "by",
-    "in",
-    "on",
-    "at"
-   ],
-   "answer": 0,
-   "explain": "完整句子：I go to school by bus.（我搭公車上學。）",
-   "difficulty": 2
-  },
-  {
    "id": "en-g6-s2-045",
    "subject": "en",
    "grade": 6,
@@ -850,38 +865,19 @@
    "unit": "怎麼去上學？",
    "curriculum": "句型",
    "type": "single",
-   "question": "「It takes ten minutes to get to school.」是什麼意思？",
+   "question": "「How does she go to school? She goes to school by MRT.」是什麼意思？",
    "choices": [
+    "她怎麼去上學？她搭捷運上學。",
     "我搭公車上學。",
-    "我走路上學。",
-    "你怎麼去上學？我騎腳踏車上學。",
+    "他開車去上班。",
     "到學校要花十分鐘。"
    ],
-   "answer": 3,
-   "explain": "這句話的意思是「到學校要花十分鐘。」。",
+   "answer": 0,
+   "explain": "這句話的意思是「她怎麼去上學？她搭捷運上學。」。",
    "difficulty": 2
   },
   {
    "id": "en-g6-s2-046",
-   "subject": "en",
-   "grade": 6,
-   "semester": 2,
-   "unit": "怎麼去上學？",
-   "curriculum": "句型",
-   "type": "single",
-   "question": "選出正確的答案填入空格：\nHow does she go to school? She ___ to school by MRT.",
-   "choices": [
-    "goes",
-    "going",
-    "go",
-    "is go"
-   ],
-   "answer": 0,
-   "explain": "完整句子：How does she go to school? She goes to school by MRT.（她怎麼去上學？她搭捷運上學。）",
-   "difficulty": 2
-  },
-  {
-   "id": "en-g6-s2-047",
    "subject": "en",
    "grade": 6,
    "semester": 2,
@@ -900,7 +896,7 @@
    "difficulty": 2
   },
   {
-   "id": "en-g6-s2-048",
+   "id": "en-g6-s2-047",
    "subject": "en",
    "grade": 6,
    "semester": 2,
@@ -919,7 +915,7 @@
    "difficulty": 2
   },
   {
-   "id": "en-g6-s2-049",
+   "id": "en-g6-s2-048",
    "subject": "en",
    "grade": 6,
    "semester": 2,
@@ -938,6 +934,25 @@
    "difficulty": 2
   },
   {
+   "id": "en-g6-s2-049",
+   "subject": "en",
+   "grade": 6,
+   "semester": 2,
+   "unit": "怎麼去上學？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nHow ___ you go to school? I go to school by bike.",
+   "choices": [
+    "is",
+    "are",
+    "does",
+    "do"
+   ],
+   "answer": 3,
+   "explain": "完整句子：How do you go to school? I go to school by bike.（你怎麼去上學？我騎腳踏車上學。）",
+   "difficulty": 2
+  },
+  {
    "id": "en-g6-s2-050",
    "subject": "en",
    "grade": 6,
@@ -945,15 +960,15 @@
    "unit": "怎麼去上學？",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nI go to school on ___.",
+   "question": "「I go to school on foot.」是什麼意思？",
    "choices": [
-    "feet",
-    "bike",
-    "walk",
-    "foot"
+    "你怎麼去上學？我騎腳踏車上學。",
+    "到學校要花十分鐘。",
+    "我走路上學。",
+    "我搭公車上學。"
    ],
-   "answer": 3,
-   "explain": "完整句子：I go to school on foot.（我走路上學。）",
+   "answer": 2,
+   "explain": "這句話的意思是「我走路上學。」。",
    "difficulty": 2
   }
  ]

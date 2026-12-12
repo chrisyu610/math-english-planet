@@ -33,8 +33,8 @@ function tools(rng){
   function inputQ(question,answer,explain,difficulty,accept=[],input){
     const o={type:'number',question,answer:String(answer),explain,difficulty:difficulty||1};
     if(accept.length)o.accept=accept.map(String);if(input)o.input=input;return o;}
-  /* 計算題：大約 4 成用填答，其他用選擇題 */
-  const calc=(q,ans,explain,diff,extra=[])=>rng()<.4?inputQ(q,dec(ans),explain,diff):nmc(q,ans,explain,diff,extra);
+  /* 計算題一律出成選擇題，錯誤選項是接近正確答案的數字 */
+  const calc=(q,ans,explain,diff,extra=[])=>nmc(q,ans,explain,diff,extra);
 
   return {ri,pick,shuffle,sample,gcd,lcm,dec,frac,improper,choiceQ,near,nmc,inputQ,calc,rng};
 }

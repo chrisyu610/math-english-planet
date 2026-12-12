@@ -28,12 +28,17 @@
    "semester": 2,
    "unit": "動物園",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「大象」的英文怎麼拼？",
-   "answer": "elephant",
-   "explain": "正確拼法：elephant。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "「大象」的英文怎麼拼？",
+   "choices": [
+    "elephint",
+    "elpehant",
+    "elephant",
+    "elephnt"
+   ],
+   "answer": 2,
+   "explain": "正確拼法是 elephant。",
+   "difficulty": 2
   },
   {
    "id": "en-g3-s2-002",
@@ -43,16 +48,16 @@
    "unit": "動物園",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「koala」是什麼意思？",
+   "question": "「馬」的英文怎麼拼？",
    "choices": [
-    "貓頭鷹",
-    "無尾熊",
-    "袋鼠",
-    "馬"
+    "hrose",
+    "hrse",
+    "ohrse",
+    "horse"
    ],
-   "answer": 1,
-   "explain": "koala 的意思是「無尾熊」。",
-   "difficulty": 1
+   "answer": 3,
+   "explain": "正確拼法是 horse。",
+   "difficulty": 2
   },
   {
    "id": "en-g3-s2-003",
@@ -62,16 +67,16 @@
    "unit": "動物園",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「雞」的英文是哪一個？",
+   "question": "「蛇」的英文怎麼拼？",
    "choices": [
-    "snake",
-    "chicken",
-    "horse",
-    "owl"
+    "sneke",
+    "ssnake",
+    "snuke",
+    "snake"
    ],
-   "answer": 1,
-   "explain": "「雞」的英文是 chicken。",
-   "difficulty": 1
+   "answer": 3,
+   "explain": "正確拼法是 snake。",
+   "difficulty": 2
   },
   {
    "id": "en-g3-s2-004",
@@ -81,15 +86,15 @@
    "unit": "動物園",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「綿羊」的英文是哪一個？",
+   "question": "看圖選英文：🦓",
    "choices": [
-    "panda",
-    "sheep",
+    "frog",
+    "zebra",
     "giraffe",
-    "elephant"
+    "panda"
    ],
    "answer": 1,
-   "explain": "「綿羊」的英文是 sheep。",
+   "explain": "🦓 是 zebra（斑馬）。",
    "difficulty": 1
   },
   {
@@ -100,16 +105,16 @@
    "unit": "動物園",
    "curriculum": "字彙",
    "type": "single",
-   "question": "看圖選英文：🐔",
+   "question": "「長頸鹿」的英文怎麼拼？",
    "choices": [
-    "zebra",
+    "goraffe",
+    "giraffee",
     "giraffe",
-    "frog",
-    "chicken"
+    "garaffe"
    ],
-   "answer": 3,
-   "explain": "🐔 是 chicken（雞）。",
-   "difficulty": 1
+   "answer": 2,
+   "explain": "正確拼法是 giraffe。",
+   "difficulty": 2
   },
   {
    "id": "en-g3-s2-006",
@@ -119,16 +124,16 @@
    "unit": "動物園",
    "curriculum": "字彙",
    "type": "single",
-   "question": "看圖選英文：🐸",
+   "question": "「青蛙」的英文怎麼拼？",
    "choices": [
-    "chicken",
     "frog",
-    "zebra",
-    "snake"
+    "frug",
+    "rfog",
+    "ffrog"
    ],
-   "answer": 1,
-   "explain": "🐸 是 frog（青蛙）。",
-   "difficulty": 1
+   "answer": 0,
+   "explain": "正確拼法是 frog。",
+   "difficulty": 2
   },
   {
    "id": "en-g3-s2-007",
@@ -138,16 +143,16 @@
    "unit": "動物園",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「貓頭鷹」的英文缺了哪一個字母？\n_wl",
+   "question": "「雞」的英文是哪一個？",
    "choices": [
-    "a",
-    "i",
-    "u",
-    "o"
+    "elephant",
+    "chicken",
+    "panda",
+    "giraffe"
    ],
-   "answer": 3,
-   "explain": "完整的拼法是 owl。",
-   "difficulty": 2
+   "answer": 1,
+   "explain": "「雞」的英文是 chicken。",
+   "difficulty": 1
   },
   {
    "id": "en-g3-s2-008",
@@ -157,16 +162,16 @@
    "unit": "動物園",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「sheep」是什麼意思？",
+   "question": "「無尾熊」的英文怎麼拼？",
    "choices": [
-    "綿羊",
-    "長頸鹿",
-    "袋鼠",
-    "斑馬"
+    "koalu",
+    "koala",
+    "koila",
+    "koale"
    ],
-   "answer": 0,
-   "explain": "sheep 的意思是「綿羊」。",
-   "difficulty": 1
+   "answer": 1,
+   "explain": "正確拼法是 koala。",
+   "difficulty": 2
   },
   {
    "id": "en-g3-s2-009",
@@ -176,16 +181,16 @@
    "unit": "動物園",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「owl」是什麼意思？",
+   "question": "「斑馬」的英文缺了哪一個字母？\n_ebra",
    "choices": [
-    "青蛙",
-    "貓頭鷹",
-    "馬",
-    "雞"
+    "d",
+    "h",
+    "z",
+    "p"
    ],
-   "answer": 1,
-   "explain": "owl 的意思是「貓頭鷹」。",
-   "difficulty": 1
+   "answer": 2,
+   "explain": "完整的拼法是 zebra。",
+   "difficulty": 2
   },
   {
    "id": "en-g3-s2-010",
@@ -195,15 +200,15 @@
    "unit": "動物園",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「大象」的英文是哪一個？",
+   "question": "看圖選英文：🐘",
    "choices": [
-    "kangaroo",
-    "chicken",
+    "sheep",
+    "zebra",
     "elephant",
-    "frog"
+    "panda"
    ],
    "answer": 2,
-   "explain": "「大象」的英文是 elephant。",
+   "explain": "🐘 是 elephant（大象）。",
    "difficulty": 1
   },
   {
@@ -213,12 +218,17 @@
    "semester": 2,
    "unit": "動物園",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「青蛙」的英文怎麼拼？",
-   "answer": "frog",
-   "explain": "正確拼法：frog。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "「綿羊」的英文缺了哪一個字母？\n_heep",
+   "choices": [
+    "s",
+    "d",
+    "f",
+    "w"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 sheep。",
+   "difficulty": 2
   },
   {
    "id": "en-g3-s2-012",
@@ -228,15 +238,15 @@
    "unit": "動物園",
    "curriculum": "字彙",
    "type": "single",
-   "question": "看圖選英文：🦉",
+   "question": "「frog」是什麼意思？",
    "choices": [
-    "owl",
-    "frog",
-    "elephant",
-    "koala"
+    "無尾熊",
+    "大象",
+    "青蛙",
+    "貓頭鷹"
    ],
-   "answer": 0,
-   "explain": "🦉 是 owl（貓頭鷹）。",
+   "answer": 2,
+   "explain": "frog 的意思是「青蛙」。",
    "difficulty": 1
   },
   {
@@ -246,12 +256,17 @@
    "semester": 2,
    "unit": "動物園",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「無尾熊」的英文怎麼拼？",
-   "answer": "koala",
-   "explain": "正確拼法：koala。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "「貓頭鷹」的英文怎麼拼？",
+   "choices": [
+    "oowl",
+    "olw",
+    "ol",
+    "owl"
+   ],
+   "answer": 3,
+   "explain": "正確拼法是 owl。",
+   "difficulty": 2
   },
   {
    "id": "en-g3-s2-014",
@@ -261,16 +276,16 @@
    "unit": "形容詞",
    "curriculum": "字彙",
    "type": "single",
-   "question": "看圖選英文：🥵",
+   "question": "「短的；矮的」的英文缺了哪一個字母？\n_hort",
    "choices": [
-    "short",
-    "hot",
-    "sad",
-    "tall"
+    "f",
+    "p",
+    "c",
+    "s"
    ],
-   "answer": 1,
-   "explain": "🥵 是 hot（熱的）。",
-   "difficulty": 1
+   "answer": 3,
+   "explain": "完整的拼法是 short。",
+   "difficulty": 2
   },
   {
    "id": "en-g3-s2-015",
@@ -280,15 +295,15 @@
    "unit": "形容詞",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「短的；矮的」的英文是哪一個？",
+   "question": "看圖選英文：😢",
    "choices": [
-    "fat",
-    "hot",
-    "big",
-    "short"
+    "happy",
+    "thin",
+    "sad",
+    "big"
    ],
-   "answer": 3,
-   "explain": "「短的；矮的」的英文是 short。",
+   "answer": 2,
+   "explain": "😢 是 sad（傷心的）。",
    "difficulty": 1
   },
   {
@@ -298,12 +313,17 @@
    "semester": 2,
    "unit": "形容詞",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「熱的」的英文怎麼拼？",
-   "answer": "hot",
-   "explain": "正確拼法：hot。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "看圖選英文：🥶",
+   "choices": [
+    "sad",
+    "long",
+    "big",
+    "cold"
+   ],
+   "answer": 3,
+   "explain": "🥶 是 cold（冷的）。",
+   "difficulty": 1
   },
   {
    "id": "en-g3-s2-017",
@@ -312,12 +332,17 @@
    "semester": 2,
    "unit": "形容詞",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「快樂的」的英文怎麼拼？",
-   "answer": "happy",
-   "explain": "正確拼法：happy。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "「快樂的」的英文是哪一個？",
+   "choices": [
+    "happy",
+    "small",
+    "hot",
+    "fat"
+   ],
+   "answer": 0,
+   "explain": "「快樂的」的英文是 happy。",
+   "difficulty": 1
   },
   {
    "id": "en-g3-s2-018",
@@ -327,16 +352,16 @@
    "unit": "形容詞",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「大的」的英文缺了哪一個字母？\nb_g",
+   "question": "「happy」是什麼意思？",
    "choices": [
-    "a",
-    "i",
-    "e",
-    "u"
+    "快樂的",
+    "傷心的",
+    "高的",
+    "小的"
    ],
-   "answer": 1,
-   "explain": "完整的拼法是 big。",
-   "difficulty": 2
+   "answer": 0,
+   "explain": "happy 的意思是「快樂的」。",
+   "difficulty": 1
   },
   {
    "id": "en-g3-s2-019",
@@ -345,12 +370,17 @@
    "semester": 2,
    "unit": "形容詞",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「大的」的英文怎麼拼？",
-   "answer": "big",
-   "explain": "正確拼法：big。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "「短的；矮的」的英文是哪一個？",
+   "choices": [
+    "cute",
+    "sad",
+    "short",
+    "happy"
+   ],
+   "answer": 2,
+   "explain": "「短的；矮的」的英文是 short。",
+   "difficulty": 1
   },
   {
    "id": "en-g3-s2-020",
@@ -359,12 +389,17 @@
    "semester": 2,
    "unit": "形容詞",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「可愛的」的英文怎麼拼？",
-   "answer": "cute",
-   "explain": "正確拼法：cute。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "「大的」的英文怎麼拼？",
+   "choices": [
+    "bog",
+    "ibg",
+    "biig",
+    "big"
+   ],
+   "answer": 3,
+   "explain": "正確拼法是 big。",
+   "difficulty": 2
   },
   {
    "id": "en-g3-s2-021",
@@ -374,15 +409,15 @@
    "unit": "形容詞",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「cute」是什麼意思？",
+   "question": "「傷心的」的英文是哪一個？",
    "choices": [
-    "長的",
-    "小的",
-    "高的",
-    "可愛的"
+    "thin",
+    "hot",
+    "sad",
+    "big"
    ],
-   "answer": 3,
-   "explain": "cute 的意思是「可愛的」。",
+   "answer": 2,
+   "explain": "「傷心的」的英文是 sad。",
    "difficulty": 1
   },
   {
@@ -392,12 +427,17 @@
    "semester": 2,
    "unit": "形容詞",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「小的」的英文怎麼拼？",
-   "answer": "small",
-   "explain": "正確拼法：small。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "「傷心的」的英文怎麼拼？",
+   "choices": [
+    "ssad",
+    "sed",
+    "sod",
+    "sad"
+   ],
+   "answer": 3,
+   "explain": "正確拼法是 sad。",
+   "difficulty": 2
   },
   {
    "id": "en-g3-s2-023",
@@ -407,16 +447,16 @@
    "unit": "形容詞",
    "curriculum": "字彙",
    "type": "single",
-   "question": "看圖選英文：😢",
+   "question": "「熱的」的英文怎麼拼？",
    "choices": [
-    "fat",
-    "long",
-    "cold",
-    "sad"
+    "ht",
+    "hto",
+    "hit",
+    "hot"
    ],
    "answer": 3,
-   "explain": "😢 是 sad（傷心的）。",
-   "difficulty": 1
+   "explain": "正確拼法是 hot。",
+   "difficulty": 2
   },
   {
    "id": "en-g3-s2-024",
@@ -426,15 +466,15 @@
    "unit": "形容詞",
    "curriculum": "字彙",
    "type": "single",
-   "question": "看圖選英文：😀",
+   "question": "「sad」是什麼意思？",
    "choices": [
-    "tall",
-    "happy",
-    "fat",
-    "cute"
+    "高的",
+    "冷的",
+    "短的；矮的",
+    "傷心的"
    ],
-   "answer": 1,
-   "explain": "😀 是 happy（快樂的）。",
+   "answer": 3,
+   "explain": "sad 的意思是「傷心的」。",
    "difficulty": 1
   },
   {
@@ -444,12 +484,17 @@
    "semester": 2,
    "unit": "形容詞",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「傷心的」的英文怎麼拼？",
-   "answer": "sad",
-   "explain": "正確拼法：sad。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "「short」是什麼意思？",
+   "choices": [
+    "冷的",
+    "小的",
+    "短的；矮的",
+    "大的"
+   ],
+   "answer": 2,
+   "explain": "short 的意思是「短的；矮的」。",
+   "difficulty": 1
   },
   {
    "id": "en-g3-s2-026",
@@ -458,12 +503,17 @@
    "semester": 2,
    "unit": "形容詞",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「胖的」的英文怎麼拼？",
-   "answer": "fat",
-   "explain": "正確拼法：fat。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "看圖選英文：🥵",
+   "choices": [
+    "tall",
+    "cold",
+    "hot",
+    "short"
+   ],
+   "answer": 2,
+   "explain": "🥵 是 hot（熱的）。",
+   "difficulty": 1
   },
   {
    "id": "en-g3-s2-027",
@@ -473,15 +523,15 @@
    "unit": "有幾個？",
    "curriculum": "句型",
    "type": "single",
-   "question": "「There is one dog.」是什麼意思？",
+   "question": "選出正確的答案填入空格：\nOne box, two ___.",
    "choices": [
-    "我看到兩隻鳥。",
-    "一個盒子，兩個盒子。",
-    "有一隻狗。",
-    "你有幾枝鉛筆？我有五枝鉛筆。"
+    "boxies",
+    "boxs",
+    "box",
+    "boxes"
    ],
-   "answer": 2,
-   "explain": "這句話的意思是「有一隻狗。」。",
+   "answer": 3,
+   "explain": "完整句子：One box, two boxes.（一個盒子，兩個盒子。）",
    "difficulty": 2
   },
   {
@@ -494,7 +544,7 @@
    "type": "single",
    "question": "「There are four apples.」是什麼意思？",
    "choices": [
-    "你有幾枝鉛筆？我有五枝鉛筆。",
+    "一個盒子，兩個盒子。",
     "有四顆蘋果。",
     "有一隻狗。",
     "一輛公車，兩輛公車。"
@@ -511,15 +561,15 @@
    "unit": "有幾個？",
    "curriculum": "句型",
    "type": "single",
-   "question": "「One box, two boxes.」是什麼意思？",
+   "question": "選出正確的答案填入空格：\nThere ___ one dog.",
    "choices": [
-    "你有幾枝鉛筆？我有五枝鉛筆。",
-    "一輛公車，兩輛公車。",
-    "我看到兩隻鳥。",
-    "一個盒子，兩個盒子。"
+    "is",
+    "are",
+    "be",
+    "am"
    ],
-   "answer": 3,
-   "explain": "這句話的意思是「一個盒子，兩個盒子。」。",
+   "answer": 0,
+   "explain": "完整句子：There is one dog.（有一隻狗。）",
    "difficulty": 2
   },
   {
@@ -530,15 +580,15 @@
    "unit": "有幾個？",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nOne box, two ___.",
+   "question": "「There is one dog.」是什麼意思？",
    "choices": [
-    "box",
-    "boxies",
-    "boxes",
-    "boxs"
+    "一個盒子，兩個盒子。",
+    "一輛公車，兩輛公車。",
+    "有幾隻貓？三隻貓。",
+    "有一隻狗。"
    ],
-   "answer": 2,
-   "explain": "完整句子：One box, two boxes.（一個盒子，兩個盒子。）",
+   "answer": 3,
+   "explain": "這句話的意思是「有一隻狗。」。",
    "difficulty": 2
   },
   {
@@ -570,12 +620,12 @@
    "type": "single",
    "question": "「One bus, two buses.」是什麼意思？",
    "choices": [
-    "我看到兩隻鳥。",
-    "一個盒子，兩個盒子。",
+    "有幾隻貓？三隻貓。",
     "一輛公車，兩輛公車。",
+    "你有幾枝鉛筆？我有五枝鉛筆。",
     "有四顆蘋果。"
    ],
-   "answer": 2,
+   "answer": 1,
    "explain": "這句話的意思是「一輛公車，兩輛公車。」。",
    "difficulty": 2
   },
@@ -587,15 +637,15 @@
    "unit": "有幾個？",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nHow many ___ do you have? I have five pencils.",
+   "question": "選出正確的答案填入空格：\nOne bus, two ___.",
    "choices": [
-    "pencils",
-    "a pencil",
-    "pencilies",
-    "pencil"
+    "busies",
+    "bus",
+    "buses",
+    "buss"
    ],
-   "answer": 0,
-   "explain": "完整句子：How many pencils do you have? I have five pencils.（你有幾枝鉛筆？我有五枝鉛筆。）",
+   "answer": 2,
+   "explain": "完整句子：One bus, two buses.（一輛公車，兩輛公車。）",
    "difficulty": 2
   },
   {
@@ -606,15 +656,15 @@
    "unit": "有幾個？",
    "curriculum": "句型",
    "type": "single",
-   "question": "「How many cats? Three cats.」是什麼意思？",
+   "question": "選出正確的答案填入空格：\nHow many ___ do you have? I have five pencils.",
    "choices": [
-    "有幾隻貓？三隻貓。",
-    "一個盒子，兩個盒子。",
-    "你有幾枝鉛筆？我有五枝鉛筆。",
-    "有一隻狗。"
+    "a pencil",
+    "pencils",
+    "pencil",
+    "pencilies"
    ],
-   "answer": 0,
-   "explain": "這句話的意思是「有幾隻貓？三隻貓。」。",
+   "answer": 1,
+   "explain": "完整句子：How many pencils do you have? I have five pencils.（你有幾枝鉛筆？我有五枝鉛筆。）",
    "difficulty": 2
   },
   {
@@ -625,15 +675,15 @@
    "unit": "有幾個？",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nHow ___ cats? Three cats.",
+   "question": "「How many cats? Three cats.」是什麼意思？",
    "choices": [
-    "old",
-    "many",
-    "much",
-    "are"
+    "有四顆蘋果。",
+    "有幾隻貓？三隻貓。",
+    "有一隻狗。",
+    "一個盒子，兩個盒子。"
    ],
    "answer": 1,
-   "explain": "完整句子：How many cats? Three cats.（有幾隻貓？三隻貓。）",
+   "explain": "這句話的意思是「有幾隻貓？三隻貓。」。",
    "difficulty": 2
   },
   {
@@ -644,15 +694,15 @@
    "unit": "有幾個？",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nOne bus, two ___.",
+   "question": "「I see two birds.」是什麼意思？",
    "choices": [
-    "buses",
-    "bus",
-    "busies",
-    "buss"
+    "我看到兩隻鳥。",
+    "一輛公車，兩輛公車。",
+    "有四顆蘋果。",
+    "你有幾枝鉛筆？我有五枝鉛筆。"
    ],
    "answer": 0,
-   "explain": "完整句子：One bus, two buses.（一輛公車，兩輛公車。）",
+   "explain": "這句話的意思是「我看到兩隻鳥。」。",
    "difficulty": 2
   },
   {
@@ -663,15 +713,15 @@
    "unit": "有幾個？",
    "curriculum": "句型",
    "type": "single",
-   "question": "「I see two birds.」是什麼意思？",
+   "question": "「One box, two boxes.」是什麼意思？",
    "choices": [
+    "一個盒子，兩個盒子。",
+    "你有幾枝鉛筆？我有五枝鉛筆。",
     "一輛公車，兩輛公車。",
-    "有一隻狗。",
-    "我看到兩隻鳥。",
-    "你有幾枝鉛筆？我有五枝鉛筆。"
+    "有四顆蘋果。"
    ],
-   "answer": 2,
-   "explain": "這句話的意思是「我看到兩隻鳥。」。",
+   "answer": 0,
+   "explain": "這句話的意思是「一個盒子，兩個盒子。」。",
    "difficulty": 2
   },
   {
@@ -682,15 +732,15 @@
    "unit": "有幾個？",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nThere ___ one dog.",
+   "question": "選出正確的答案填入空格：\nThere ___ four apples.",
    "choices": [
-    "are",
-    "am",
     "be",
+    "am",
+    "are",
     "is"
    ],
-   "answer": 3,
-   "explain": "完整句子：There is one dog.（有一隻狗。）",
+   "answer": 2,
+   "explain": "完整句子：There are four apples.（有四顆蘋果。）",
    "difficulty": 2
   },
   {
@@ -701,15 +751,15 @@
    "unit": "我有／我會",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nThe elephant has a long ___.",
+   "question": "「I have a dog.」是什麼意思？",
    "choices": [
-    "eye",
-    "ear",
-    "tail",
-    "nose"
+    "你會跳嗎？是的，我會。",
+    "她有一隻貓。",
+    "大象有一個長鼻子。",
+    "我有一隻狗。"
    ],
    "answer": 3,
-   "explain": "完整句子：The elephant has a long nose.（大象有一個長鼻子。）",
+   "explain": "這句話的意思是「我有一隻狗。」。",
    "difficulty": 2
   },
   {
@@ -720,15 +770,15 @@
    "unit": "我有／我會",
    "curriculum": "句型",
    "type": "single",
-   "question": "「Can he sing? No, he can't.」是什麼意思？",
+   "question": "「She has a cat.」是什麼意思？",
    "choices": [
-    "你會跳嗎？是的，我會。",
-    "他會唱歌嗎？不，他不會。",
+    "我會游泳。",
     "她有一隻貓。",
-    "我會游泳。"
+    "你會跳嗎？是的，我會。",
+    "他會唱歌嗎？不，他不會。"
    ],
    "answer": 1,
-   "explain": "這句話的意思是「他會唱歌嗎？不，他不會。」。",
+   "explain": "這句話的意思是「她有一隻貓。」。",
    "difficulty": 2
   },
   {
@@ -739,15 +789,15 @@
    "unit": "我有／我會",
    "curriculum": "句型",
    "type": "single",
-   "question": "「I have a dog.」是什麼意思？",
+   "question": "選出正確的答案填入空格：\nCan he sing? No, he ___.",
    "choices": [
-    "他會唱歌嗎？不，他不會。",
-    "我有一隻狗。",
-    "你會跳嗎？是的，我會。",
-    "她有一隻貓。"
+    "not",
+    "don't",
+    "isn't",
+    "can't"
    ],
-   "answer": 1,
-   "explain": "這句話的意思是「我有一隻狗。」。",
+   "answer": 3,
+   "explain": "完整句子：Can he sing? No, he can't.（他會唱歌嗎？不，他不會。）",
    "difficulty": 2
   },
   {
@@ -758,19 +808,114 @@
    "unit": "我有／我會",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nCan you jump? Yes, I ___.",
+   "question": "選出正確的答案填入空格：\nI ___ a dog.",
    "choices": [
-    "is",
-    "do",
     "am",
-    "can"
+    "is",
+    "have",
+    "has"
    ],
-   "answer": 3,
-   "explain": "完整句子：Can you jump? Yes, I can.（你會跳嗎？是的，我會。）",
+   "answer": 2,
+   "explain": "完整句子：I have a dog.（我有一隻狗。）",
    "difficulty": 2
   },
   {
    "id": "en-g3-s2-043",
+   "subject": "en",
+   "grade": 3,
+   "semester": 2,
+   "unit": "我有／我會",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nThe elephant has a long ___.",
+   "choices": [
+    "ear",
+    "nose",
+    "eye",
+    "tail"
+   ],
+   "answer": 1,
+   "explain": "完整句子：The elephant has a long nose.（大象有一個長鼻子。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s2-044",
+   "subject": "en",
+   "grade": 3,
+   "semester": 2,
+   "unit": "我有／我會",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nShe ___ a cat.",
+   "choices": [
+    "have",
+    "is",
+    "has",
+    "are"
+   ],
+   "answer": 2,
+   "explain": "完整句子：She has a cat.（她有一隻貓。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s2-045",
+   "subject": "en",
+   "grade": 3,
+   "semester": 2,
+   "unit": "我有／我會",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「Can you jump? Yes, I can.」是什麼意思？",
+   "choices": [
+    "我有一隻狗。",
+    "你會跳嗎？是的，我會。",
+    "長頸鹿很高。",
+    "她有一隻貓。"
+   ],
+   "answer": 1,
+   "explain": "這句話的意思是「你會跳嗎？是的，我會。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s2-046",
+   "subject": "en",
+   "grade": 3,
+   "semester": 2,
+   "unit": "我有／我會",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nCan you jump? Yes, I ___.",
+   "choices": [
+    "can",
+    "am",
+    "is",
+    "do"
+   ],
+   "answer": 0,
+   "explain": "完整句子：Can you jump? Yes, I can.（你會跳嗎？是的，我會。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s2-047",
+   "subject": "en",
+   "grade": 3,
+   "semester": 2,
+   "unit": "我有／我會",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nThe giraffe is very ___. (高)",
+   "choices": [
+    "short",
+    "small",
+    "tall",
+    "fat"
+   ],
+   "answer": 2,
+   "explain": "完整句子：The giraffe is very tall.（長頸鹿很高。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s2-048",
    "subject": "en",
    "grade": 3,
    "semester": 2,
@@ -789,45 +934,7 @@
    "difficulty": 2
   },
   {
-   "id": "en-g3-s2-044",
-   "subject": "en",
-   "grade": 3,
-   "semester": 2,
-   "unit": "我有／我會",
-   "curriculum": "句型",
-   "type": "single",
-   "question": "「She has a cat.」是什麼意思？",
-   "choices": [
-    "你會跳嗎？是的，我會。",
-    "我有一隻狗。",
-    "大象有一個長鼻子。",
-    "她有一隻貓。"
-   ],
-   "answer": 3,
-   "explain": "這句話的意思是「她有一隻貓。」。",
-   "difficulty": 2
-  },
-  {
-   "id": "en-g3-s2-045",
-   "subject": "en",
-   "grade": 3,
-   "semester": 2,
-   "unit": "我有／我會",
-   "curriculum": "句型",
-   "type": "single",
-   "question": "選出正確的答案填入空格：\nThe giraffe is very ___. (高)",
-   "choices": [
-    "small",
-    "tall",
-    "fat",
-    "short"
-   ],
-   "answer": 1,
-   "explain": "完整句子：The giraffe is very tall.（長頸鹿很高。）",
-   "difficulty": 2
-  },
-  {
-   "id": "en-g3-s2-046",
+   "id": "en-g3-s2-049",
    "subject": "en",
    "grade": 3,
    "semester": 2,
@@ -837,69 +944,12 @@
    "question": "「The elephant has a long nose.」是什麼意思？",
    "choices": [
     "大象有一個長鼻子。",
-    "我會游泳。",
-    "他會唱歌嗎？不，他不會。",
-    "長頸鹿很高。"
+    "你會跳嗎？是的，我會。",
+    "我有一隻狗。",
+    "她有一隻貓。"
    ],
    "answer": 0,
    "explain": "這句話的意思是「大象有一個長鼻子。」。",
-   "difficulty": 2
-  },
-  {
-   "id": "en-g3-s2-047",
-   "subject": "en",
-   "grade": 3,
-   "semester": 2,
-   "unit": "我有／我會",
-   "curriculum": "句型",
-   "type": "single",
-   "question": "選出正確的答案填入空格：\nShe ___ a cat.",
-   "choices": [
-    "is",
-    "have",
-    "has",
-    "are"
-   ],
-   "answer": 2,
-   "explain": "完整句子：She has a cat.（她有一隻貓。）",
-   "difficulty": 2
-  },
-  {
-   "id": "en-g3-s2-048",
-   "subject": "en",
-   "grade": 3,
-   "semester": 2,
-   "unit": "我有／我會",
-   "curriculum": "句型",
-   "type": "single",
-   "question": "「I can swim.」是什麼意思？",
-   "choices": [
-    "你會跳嗎？是的，我會。",
-    "長頸鹿很高。",
-    "他會唱歌嗎？不，他不會。",
-    "我會游泳。"
-   ],
-   "answer": 3,
-   "explain": "這句話的意思是「我會游泳。」。",
-   "difficulty": 2
-  },
-  {
-   "id": "en-g3-s2-049",
-   "subject": "en",
-   "grade": 3,
-   "semester": 2,
-   "unit": "我有／我會",
-   "curriculum": "句型",
-   "type": "single",
-   "question": "選出正確的答案填入空格：\nCan he sing? No, he ___.",
-   "choices": [
-    "can't",
-    "isn't",
-    "not",
-    "don't"
-   ],
-   "answer": 0,
-   "explain": "完整句子：Can he sing? No, he can't.（他會唱歌嗎？不，他不會。）",
    "difficulty": 2
   },
   {
@@ -910,15 +960,15 @@
    "unit": "我有／我會",
    "curriculum": "句型",
    "type": "single",
-   "question": "「Can you jump? Yes, I can.」是什麼意思？",
+   "question": "「The giraffe is very tall.」是什麼意思？",
    "choices": [
-    "你會跳嗎？是的，我會。",
     "長頸鹿很高。",
-    "大象有一個長鼻子。",
-    "我會游泳。"
+    "我會游泳。",
+    "你會跳嗎？是的，我會。",
+    "他會唱歌嗎？不，他不會。"
    ],
    "answer": 0,
-   "explain": "這句話的意思是「你會跳嗎？是的，我會。」。",
+   "explain": "這句話的意思是「長頸鹿很高。」。",
    "difficulty": 2
   }
  ]

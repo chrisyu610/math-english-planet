@@ -1,7 +1,7 @@
-/* 答題練習：一回合 10 題，答對得分，越快、連對越多分數越高。 */
+/* 答題練習：一回合 10 題，答對得分，連對越多分數越高。沒有時間限制。 */
 (function(){
 'use strict';
-const ROUND=10,LIMIT=20;
+const ROUND=10;
 const P=SXBank.params(),box=document.getElementById('box'),esc=SXAsk.esc;
 document.documentElement.style.setProperty('--accent',SXBank.SUBJECTS[P.s].color);
 document.getElementById('title').textContent=P.label;
@@ -16,9 +16,9 @@ function start(){n=0;score=0;combo=0;maxCombo=0;right=0;wrong=[];one();}
 function one(){
   if(n>=ROUND)return end();
   const q=next();n++;
-  SXAsk.ask(box,q,{limit:LIMIT,meta:'第 '+n+' / '+ROUND+' 題'+(combo>=2?'　🔥 連對 '+combo:'')+'　'+score+' 分',done(r){
+  SXAsk.ask(box,q,{meta:'第 '+n+' / '+ROUND+' 題'+(combo>=2?'　🔥 連對 '+combo:'')+'　'+score+' 分',done(r){
     if(r.ok){right++;combo++;maxCombo=Math.max(maxCombo,combo);
-      score+=10+Math.max(0,Math.round((LIMIT*1000-r.ms)/1000/4))+Math.min(combo-1,5)*2;SXProgress.beep('ok');}
+      score+=10+Math.min(combo-1,5)*2;SXProgress.beep('ok');}
     else{combo=0;wrong.push(r.q);SXProgress.beep('bad');}
     SXAsk.reveal(box,r,n>=ROUND?'看結果':'下一題',one);}});
 }

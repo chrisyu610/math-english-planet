@@ -1,7 +1,7 @@
-/* 單人怪物對戰：答對出招扣怪物血，答錯或超時被怪物攻擊。打倒 3 隻（最後一隻是頭目）就過關。 */
+/* 單人怪物對戰：答對出招扣怪物血，答錯被怪物攻擊。沒有時間限制。打倒 3 隻（最後一隻是頭目）就過關。 */
 (function(){
 'use strict';
-const LIMIT=20,BASE=20,FAST_MS=10000,FAST_BONUS=5,COMBO_FROM=3,COMBO_X=1.5,PLAYER_HP=100;
+const BASE=20,COMBO_FROM=3,COMBO_X=1.5,PLAYER_HP=100;
 const P=SXBank.params(),$=id=>document.getElementById(id),box=$('box'),esc=SXAsk.esc;
 document.documentElement.style.setProperty('--accent',SXBank.SUBJECTS[P.s].color);
 $('title').textContent=P.label;document.title=P.label+'｜怪物對戰';
@@ -16,20 +16,20 @@ function anim(el,cls,ms){el.classList.remove(cls);void el.offsetWidth;el.classLi
 function pop(cls,text){const d=document.createElement('div');d.className='dmg '+cls;d.textContent=text;$('arena').appendChild(d);setTimeout(()=>d.remove(),1000);}
 
 function intro(){
-  box.innerHTML='<h2 style="margin:0 0 8px">⚔️ 怪物對戰</h2><p style="margin:0 0 6px">答對題目就能出招攻擊怪物；答錯或超過 '+LIMIT+' 秒沒作答，怪物會攻擊你。</p>'+
-    '<ul style="margin:0 0 14px;padding-left:1.2em;color:var(--mute);font-size:.92rem"><li>一關有 3 隻怪物，最後一隻是頭目</li><li>連續答對 '+COMBO_FROM+' 題以上，傷害變成 '+COMBO_X+' 倍</li><li>10 秒內答對，傷害再加 '+FAST_BONUS+'</li></ul>'+
+  box.innerHTML='<h2 style="margin:0 0 8px">⚔️ 怪物對戰</h2><p style="margin:0 0 6px">答對題目就能出招攻擊怪物；答錯的話，怪物會攻擊你。沒有時間限制。</p>'+
+    '<ul style="margin:0 0 14px;padding-left:1.2em;color:var(--mute);font-size:.92rem"><li>一關有 3 隻怪物，最後一隻是頭目</li><li>連續答對 '+COMBO_FROM+' 題以上，傷害變成 '+COMBO_X+' 倍</li></ul>'+
     '<button class="btn primary" style="width:100%" id="go" type="button">開始戰鬥</button>';
   $('go').onclick=start;}
 function start(){mons=SXMonsters.stage(P.g);mi=-1;php=PLAYER_HP;combo=0;asked=0;right=0;wrong=[];$('arena').hidden=false;spawn();}
 function spawn(){mi++;m=mons[mi];mhp=m.hp;const el=$('mon');el.className='monster'+(m.boss?' boss':'');el.innerHTML=SXMonsters.svg(m);anim(el,'enter',600);
   $('mName').textContent=(m.boss?'👑 ':'')+m.name;$('wave').textContent=(mi+1)+' / '+mons.length;paint();turn();}
 function turn(){const q=next();asked++;
-  SXAsk.ask(box,q,{limit:LIMIT,meta:(combo>=2?'🔥 連對 '+combo+'　':'')+'第 '+asked+' 題',done:r=>resolve(r)});}
+  SXAsk.ask(box,q,{meta:(combo>=2?'🔥 連對 '+combo+'　':'')+'第 '+asked+' 題',done:r=>resolve(r)});}
 
 async function resolve(r){
   const el=$('mon');
   if(r.ok){right++;combo++;
-    let dmg=BASE*(combo>=COMBO_FROM?COMBO_X:1)+(r.ms<=FAST_MS?FAST_BONUS:0);dmg=Math.round(dmg);
+    let dmg=Math.round(BASE*(combo>=COMBO_FROM?COMBO_X:1));
     const [icon,name]=SXMonsters.SKILLS[Math.random()*SXMonsters.SKILLS.length|0];
     $('fx').innerHTML='<span class="skill">'+icon+'</span><span class="skname">'+name+(combo>=COMBO_FROM?'　連擊！':'')+'</span>';
     SXProgress.beep('hit');await wait(450);

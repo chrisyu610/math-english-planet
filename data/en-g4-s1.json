@@ -199,12 +199,17 @@
    "semester": 1,
    "unit": "時間",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「九十」的英文怎麼拼？",
-   "answer": "ninety",
-   "explain": "正確拼法：ninety。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "「九十」的英文怎麼拼？",
+   "choices": [
+    "ninety",
+    "niney",
+    "nanety",
+    "nineety"
+   ],
+   "answer": 0,
+   "explain": "正確拼法是 ninety。",
+   "difficulty": 2
   },
   {
    "id": "en-g4-s1-011",
@@ -214,15 +219,15 @@
    "unit": "時間",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「ninety」是什麼意思？",
+   "question": "「八十」的英文是哪一個？",
    "choices": [
-    "八十",
-    "九十",
-    "一百",
-    "…點整"
+    "one hundred",
+    "seventy",
+    "eighty",
+    "fifty"
    ],
-   "answer": 1,
-   "explain": "ninety 的意思是「九十」。",
+   "answer": 2,
+   "explain": "「八十」的英文是 eighty。",
    "difficulty": 1
   },
   {
@@ -233,15 +238,15 @@
    "unit": "時間",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「九十」的英文缺了哪一個字母？\nnin_ty",
+   "question": "「It's nine thirty.」是什麼意思？",
    "choices": [
-    "a",
-    "u",
-    "i",
-    "e"
+    "該上床睡覺了。",
+    "現在八點整。",
+    "現在幾點？七點整。",
+    "現在九點三十分。"
    ],
    "answer": 3,
-   "explain": "完整的拼法是 ninety。",
+   "explain": "這句話的意思是「現在九點三十分。」。",
    "difficulty": 2
   },
   {
@@ -252,16 +257,16 @@
    "unit": "時間",
    "curriculum": "字彙",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nIt's eight ___. (8:00)",
+   "question": "「三十」的英文是哪一個？",
    "choices": [
-    "thirty",
-    "clock",
-    "time",
-    "o'clock"
+    "ninety",
+    "one hundred",
+    "forty",
+    "thirty"
    ],
    "answer": 3,
-   "explain": "完整句子：It's eight o'clock.（現在八點整。）",
-   "difficulty": 2
+   "explain": "「三十」的英文是 thirty。",
+   "difficulty": 1
   },
   {
    "id": "en-g4-s1-014",
@@ -271,16 +276,16 @@
    "unit": "星期",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「Sunday」是什麼意思？",
+   "question": "選出正確的答案填入空格：\nToday is Tuesday. Yesterday was ___.",
    "choices": [
-    "星期一",
-    "星期五",
-    "星期三",
-    "星期日"
+    "Wednesday",
+    "Sunday",
+    "Monday",
+    "Thursday"
    ],
-   "answer": 3,
-   "explain": "Sunday 的意思是「星期日」。",
-   "difficulty": 1
+   "answer": 2,
+   "explain": "完整句子：Today is Tuesday. Yesterday was Monday.（今天星期二，昨天是星期一。）",
+   "difficulty": 2
   },
   {
    "id": "en-g4-s1-015",
@@ -292,12 +297,12 @@
    "type": "single",
    "question": "「星期六」的英文是哪一個？",
    "choices": [
-    "Tuesday",
-    "Friday",
     "Saturday",
-    "Monday"
+    "Monday",
+    "Friday",
+    "Wednesday"
    ],
-   "answer": 2,
+   "answer": 0,
    "explain": "「星期六」的英文是 Saturday。",
    "difficulty": 1
   },
@@ -308,12 +313,17 @@
    "semester": 1,
    "unit": "星期",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「星期三」的英文怎麼拼？",
-   "answer": "Wednesday",
-   "explain": "正確拼法：Wednesday。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "「Monday」是什麼意思？",
+   "choices": [
+    "星期五",
+    "星期四",
+    "星期一",
+    "星期日"
+   ],
+   "answer": 2,
+   "explain": "Monday 的意思是「星期一」。",
+   "difficulty": 1
   },
   {
    "id": "en-g4-s1-017",
@@ -323,16 +333,16 @@
    "unit": "星期",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「Saturday」是什麼意思？",
+   "question": "「星期日」的英文缺了哪一個字母？\nSu_day",
    "choices": [
-    "星期六",
-    "星期一",
-    "星期五",
-    "星期三"
+    "n",
+    "b",
+    "t",
+    "m"
    ],
    "answer": 0,
-   "explain": "Saturday 的意思是「星期六」。",
-   "difficulty": 1
+   "explain": "完整的拼法是 Sunday。",
+   "difficulty": 2
   },
   {
    "id": "en-g4-s1-018",
@@ -341,12 +351,17 @@
    "semester": 1,
    "unit": "星期",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「星期六」的英文怎麼拼？",
-   "answer": "Saturday",
-   "explain": "正確拼法：Saturday。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "「星期四」的英文是哪一個？",
+   "choices": [
+    "Saturday",
+    "Wednesday",
+    "Thursday",
+    "Sunday"
+   ],
+   "answer": 2,
+   "explain": "「星期四」的英文是 Thursday。",
+   "difficulty": 1
   },
   {
    "id": "en-g4-s1-019",
@@ -356,16 +371,16 @@
    "unit": "星期",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「星期一」的英文是哪一個？",
+   "question": "「星期一」的英文怎麼拼？",
    "choices": [
-    "Wednesday",
-    "Saturday",
+    "Mondayy",
+    "Monnday",
     "Monday",
-    "Thursday"
+    "Mondy"
    ],
    "answer": 2,
-   "explain": "「星期一」的英文是 Monday。",
-   "difficulty": 1
+   "explain": "正確拼法是 Monday。",
+   "difficulty": 2
   },
   {
    "id": "en-g4-s1-020",
@@ -375,15 +390,15 @@
    "unit": "星期",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「I go to school on Monday.」是什麼意思？",
+   "question": "「星期五」的英文怎麼拼？",
    "choices": [
-    "今天星期二，昨天是星期一。",
-    "我星期一上學。",
-    "今天星期幾？今天星期一。",
-    "今天星期五，明天星期六。"
+    "Freday",
+    "Friday",
+    "Friady",
+    "Fiday"
    ],
    "answer": 1,
-   "explain": "這句話的意思是「我星期一上學。」。",
+   "explain": "正確拼法是 Friday。",
    "difficulty": 2
   },
   {
@@ -394,15 +409,15 @@
    "unit": "星期",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「星期五」的英文缺了哪一個字母？\nF_iday",
+   "question": "「星期日」的英文怎麼拼？",
    "choices": [
-    "r",
-    "k",
-    "l",
-    "t"
+    "Suday",
+    "Sundoy",
+    "Sunday",
+    "Sunay"
    ],
-   "answer": 0,
-   "explain": "完整的拼法是 Friday。",
+   "answer": 2,
+   "explain": "正確拼法是 Sunday。",
    "difficulty": 2
   },
   {
@@ -412,12 +427,17 @@
    "semester": 1,
    "unit": "星期",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「星期日」的英文怎麼拼？",
-   "answer": "Sunday",
-   "explain": "正確拼法：Sunday。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nToday is Friday. Tomorrow is ___.",
+   "choices": [
+    "Thursday",
+    "Monday",
+    "Sunday",
+    "Saturday"
+   ],
+   "answer": 3,
+   "explain": "完整句子：Today is Friday. Tomorrow is Saturday.（今天星期五，明天星期六。）",
+   "difficulty": 2
   },
   {
    "id": "en-g4-s1-023",
@@ -427,15 +447,15 @@
    "unit": "星期",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「Today is Tuesday. Yesterday was Monday.」是什麼意思？",
+   "question": "「Today is Friday. Tomorrow is Saturday.」是什麼意思？",
    "choices": [
+    "今天星期幾？今天星期一。",
     "今天星期二，昨天是星期一。",
-    "我星期一上學。",
     "今天星期五，明天星期六。",
-    "今天星期幾？今天星期一。"
+    "我星期一上學。"
    ],
-   "answer": 0,
-   "explain": "這句話的意思是「今天星期二，昨天是星期一。」。",
+   "answer": 2,
+   "explain": "這句話的意思是「今天星期五，明天星期六。」。",
    "difficulty": 2
   },
   {
@@ -446,15 +466,15 @@
    "unit": "星期",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「星期一」的英文缺了哪一個字母？\nMo_day",
+   "question": "「What day is today? It's Monday.」是什麼意思？",
    "choices": [
-    "n",
-    "s",
-    "c",
-    "p"
+    "今天星期五，明天星期六。",
+    "我星期一上學。",
+    "今天星期幾？今天星期一。",
+    "今天星期二，昨天是星期一。"
    ],
-   "answer": 0,
-   "explain": "完整的拼法是 Monday。",
+   "answer": 2,
+   "explain": "這句話的意思是「今天星期幾？今天星期一。」。",
    "difficulty": 2
   },
   {
@@ -465,16 +485,16 @@
    "unit": "星期",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「Wednesday」是什麼意思？",
+   "question": "「星期四」的英文缺了哪一個字母？\nTh_rsday",
    "choices": [
-    "星期三",
-    "星期日",
-    "星期一",
-    "星期五"
+    "a",
+    "i",
+    "e",
+    "u"
    ],
-   "answer": 0,
-   "explain": "Wednesday 的意思是「星期三」。",
-   "difficulty": 1
+   "answer": 3,
+   "explain": "完整的拼法是 Thursday。",
+   "difficulty": 2
   },
   {
    "id": "en-g4-s1-026",
@@ -484,15 +504,15 @@
    "unit": "星期",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「星期二」的英文缺了哪一個字母？\nT_esday",
+   "question": "選出正確的答案填入空格：\nWhat ___ is today? It's Monday.",
    "choices": [
-    "a",
-    "i",
-    "u",
-    "o"
+    "date",
+    "color",
+    "day",
+    "time"
    ],
    "answer": 2,
-   "explain": "完整的拼法是 Tuesday。",
+   "explain": "完整句子：What day is today? It's Monday.（今天星期幾？今天星期一。）",
    "difficulty": 2
   },
   {
@@ -503,15 +523,15 @@
    "unit": "食物與飲料",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「漢堡」的英文缺了哪一個字母？\nhambur_er",
+   "question": "「咖啡」的英文怎麼拼？",
    "choices": [
-    "c",
-    "f",
-    "s",
-    "g"
+    "coffoe",
+    "ccoffee",
+    "coffee",
+    "cffee"
    ],
-   "answer": 3,
-   "explain": "完整的拼法是 hamburger。",
+   "answer": 2,
+   "explain": "正確拼法是 coffee。",
    "difficulty": 2
   },
   {
@@ -522,16 +542,16 @@
    "unit": "食物與飲料",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「咖啡」的英文缺了哪一個字母？\n_offee",
+   "question": "看圖選英文：🍗",
    "choices": [
-    "h",
-    "c",
-    "f",
-    "r"
+    "French fries",
+    "chicken",
+    "hot dog",
+    "hamburger"
    ],
    "answer": 1,
-   "explain": "完整的拼法是 coffee。",
-   "difficulty": 2
+   "explain": "🍗 是 chicken（雞肉）。",
+   "difficulty": 1
   },
   {
    "id": "en-g4-s1-029",
@@ -540,12 +560,17 @@
    "semester": 1,
    "unit": "食物與飲料",
    "curriculum": "字彙",
-   "type": "number",
-   "question": "拼拼看：「披薩」的英文怎麼拼？",
-   "answer": "pizza",
-   "explain": "正確拼法：pizza。",
-   "difficulty": 3,
-   "input": "text"
+   "type": "single",
+   "question": "「茶」的英文缺了哪一個字母？\n_ea",
+   "choices": [
+    "k",
+    "c",
+    "n",
+    "t"
+   ],
+   "answer": 3,
+   "explain": "完整的拼法是 tea。",
+   "difficulty": 2
   },
   {
    "id": "en-g4-s1-030",
@@ -555,16 +580,16 @@
    "unit": "食物與飲料",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「ice cream」是什麼意思？",
+   "question": "「水餃」的英文缺了哪一個字母？\ndumpli_gs",
    "choices": [
-    "水餃",
-    "三明治",
-    "冰淇淋",
-    "沙拉"
+    "l",
+    "n",
+    "b",
+    "p"
    ],
-   "answer": 2,
-   "explain": "ice cream 的意思是「冰淇淋」。",
-   "difficulty": 1
+   "answer": 1,
+   "explain": "完整的拼法是 dumplings。",
+   "difficulty": 2
   },
   {
    "id": "en-g4-s1-031",
@@ -574,15 +599,15 @@
    "unit": "食物與飲料",
    "curriculum": "字彙",
    "type": "single",
-   "question": "看圖選英文：🍕",
+   "question": "「pizza」是什麼意思？",
    "choices": [
-    "pizza",
-    "coffee",
-    "ice cream",
-    "soup"
+    "薯條",
+    "漢堡",
+    "披薩",
+    "三明治"
    ],
-   "answer": 0,
-   "explain": "🍕 是 pizza（披薩）。",
+   "answer": 2,
+   "explain": "pizza 的意思是「披薩」。",
    "difficulty": 1
   },
   {
@@ -593,15 +618,15 @@
    "unit": "食物與飲料",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「雞肉」的英文是哪一個？",
+   "question": "「tea」是什麼意思？",
    "choices": [
-    "dumplings",
-    "hamburger",
-    "chicken",
-    "soup"
+    "雞肉",
+    "水餃",
+    "三明治",
+    "茶"
    ],
-   "answer": 2,
-   "explain": "「雞肉」的英文是 chicken。",
+   "answer": 3,
+   "explain": "tea 的意思是「茶」。",
    "difficulty": 1
   },
   {
@@ -612,16 +637,16 @@
    "unit": "食物與飲料",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「熱狗」的英文是哪一個？",
+   "question": "「茶」的英文怎麼拼？",
    "choices": [
-    "hot dog",
-    "French fries",
-    "hamburger",
-    "sandwich"
+    "ta",
+    "teo",
+    "tea",
+    "tia"
    ],
-   "answer": 0,
-   "explain": "「熱狗」的英文是 hot dog。",
-   "difficulty": 1
+   "answer": 2,
+   "explain": "正確拼法是 tea。",
+   "difficulty": 2
   },
   {
    "id": "en-g4-s1-034",
@@ -631,15 +656,15 @@
    "unit": "食物與飲料",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「茶」的英文是哪一個？",
+   "question": "「chicken」是什麼意思？",
    "choices": [
-    "tea",
-    "hamburger",
-    "French fries",
-    "chicken"
+    "湯",
+    "雞肉",
+    "咖啡",
+    "茶"
    ],
-   "answer": 0,
-   "explain": "「茶」的英文是 tea。",
+   "answer": 1,
+   "explain": "chicken 的意思是「雞肉」。",
    "difficulty": 1
   },
   {
@@ -650,16 +675,16 @@
    "unit": "食物與飲料",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「茶」的英文缺了哪一個字母？\nt_a",
+   "question": "「冰淇淋」的英文是哪一個？",
    "choices": [
-    "u",
-    "e",
-    "a",
-    "i"
+    "ice cream",
+    "pizza",
+    "soup",
+    "coffee"
    ],
-   "answer": 1,
-   "explain": "完整的拼法是 tea。",
-   "difficulty": 2
+   "answer": 0,
+   "explain": "「冰淇淋」的英文是 ice cream。",
+   "difficulty": 1
   },
   {
    "id": "en-g4-s1-036",
@@ -669,16 +694,16 @@
    "unit": "食物與飲料",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「咖啡」的英文是哪一個？",
+   "question": "「水餃」的英文缺了哪一個字母？\ndumpl_ngs",
    "choices": [
-    "hamburger",
-    "tea",
-    "ice cream",
-    "coffee"
+    "i",
+    "a",
+    "e",
+    "o"
    ],
-   "answer": 3,
-   "explain": "「咖啡」的英文是 coffee。",
-   "difficulty": 1
+   "answer": 0,
+   "explain": "完整的拼法是 dumplings。",
+   "difficulty": 2
   },
   {
    "id": "en-g4-s1-037",
@@ -688,16 +713,16 @@
    "unit": "食物與飲料",
    "curriculum": "字彙",
    "type": "single",
-   "question": "「水餃」的英文缺了哪一個字母？\n_umplings",
+   "question": "看圖選英文：🌭",
    "choices": [
-    "d",
-    "h",
-    "r",
-    "b"
+    "dumplings",
+    "sandwich",
+    "salad",
+    "hot dog"
    ],
-   "answer": 0,
-   "explain": "完整的拼法是 dumplings。",
-   "difficulty": 2
+   "answer": 3,
+   "explain": "🌭 是 hot dog（熱狗）。",
+   "difficulty": 1
   },
   {
    "id": "en-g4-s1-038",
@@ -707,16 +732,16 @@
    "unit": "食物與飲料",
    "curriculum": "字彙",
    "type": "single",
-   "question": "看圖選英文：🌭",
+   "question": "「咖啡」的英文缺了哪一個字母？\ncoffe_",
    "choices": [
-    "hot dog",
-    "coffee",
-    "French fries",
-    "pizza"
+    "i",
+    "o",
+    "e",
+    "u"
    ],
-   "answer": 0,
-   "explain": "🌭 是 hot dog（熱狗）。",
-   "difficulty": 1
+   "answer": 2,
+   "explain": "完整的拼法是 coffee。",
+   "difficulty": 2
   },
   {
    "id": "en-g4-s1-039",
@@ -726,15 +751,15 @@
    "unit": "點餐",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nWould you like some tea? Yes, ___.",
+   "question": "「Would you like some tea? Yes, please.」是什麼意思？",
    "choices": [
-    "please",
-    "sorry",
-    "no",
-    "thanks you"
+    "我想要一個冰淇淋，謝謝。",
+    "你要來點茶嗎？好的，麻煩你。",
+    "給你。",
+    "多少錢？五十元。"
    ],
-   "answer": 0,
-   "explain": "完整句子：Would you like some tea? Yes, please.（你要來點茶嗎？好的，麻煩你。）",
+   "answer": 1,
+   "explain": "這句話的意思是「你要來點茶嗎？好的，麻煩你。」。",
    "difficulty": 2
   },
   {
@@ -745,15 +770,15 @@
    "unit": "點餐",
    "curriculum": "句型",
    "type": "single",
-   "question": "「What do you want? I want a hamburger.」是什麼意思？",
+   "question": "「How much is it? It's fifty dollars.」是什麼意思？",
    "choices": [
-    "你想要什麼？我想要一個漢堡。",
     "多少錢？五十元。",
     "你口渴嗎？是的，我口渴。",
-    "你要來點茶嗎？好的，麻煩你。"
+    "你要來點茶嗎？好的，麻煩你。",
+    "給你。"
    ],
    "answer": 0,
-   "explain": "這句話的意思是「你想要什麼？我想要一個漢堡。」。",
+   "explain": "這句話的意思是「多少錢？五十元。」。",
    "difficulty": 2
   },
   {
@@ -764,15 +789,15 @@
    "unit": "點餐",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nWhat do you ___? I want a hamburger.",
+   "question": "「I'd like an ice cream, please.」是什麼意思？",
    "choices": [
-    "want",
-    "are",
-    "wants",
-    "wanting"
+    "你口渴嗎？是的，我口渴。",
+    "你想要什麼？我想要一個漢堡。",
+    "給你。",
+    "我想要一個冰淇淋，謝謝。"
    ],
-   "answer": 0,
-   "explain": "完整句子：What do you want? I want a hamburger.（你想要什麼？我想要一個漢堡。）",
+   "answer": 3,
+   "explain": "這句話的意思是「我想要一個冰淇淋，謝謝。」。",
    "difficulty": 2
   },
   {
@@ -783,15 +808,15 @@
    "unit": "點餐",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nI'd like ___ ice cream, please.",
+   "question": "選出正確的答案填入空格：\nAre you thirsty? Yes, I ___.",
    "choices": [
-    "many",
-    "a",
-    "two",
-    "an"
+    "is",
+    "do",
+    "are",
+    "am"
    ],
    "answer": 3,
-   "explain": "完整句子：I'd like an ice cream, please.（我想要一個冰淇淋，謝謝。）",
+   "explain": "完整句子：Are you thirsty? Yes, I am.（你口渴嗎？是的，我口渴。）",
    "difficulty": 2
   },
   {
@@ -802,15 +827,15 @@
    "unit": "點餐",
    "curriculum": "句型",
    "type": "single",
-   "question": "「How much is it? It's fifty dollars.」是什麼意思？",
+   "question": "選出正確的答案填入空格：\nI'm hungry. I want ___ pizza.",
    "choices": [
-    "我想要一個冰淇淋，謝謝。",
-    "多少錢？五十元。",
-    "你口渴嗎？是的，我口渴。",
-    "我餓了，我想要一些披薩。"
+    "many",
+    "some",
+    "a",
+    "an"
    ],
    "answer": 1,
-   "explain": "這句話的意思是「多少錢？五十元。」。",
+   "explain": "完整句子：I'm hungry. I want some pizza.（我餓了，我想要一些披薩。）",
    "difficulty": 2
   },
   {
@@ -821,15 +846,15 @@
    "unit": "點餐",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nHow much is it? It's fifty ___.",
+   "question": "「What do you want? I want a hamburger.」是什麼意思？",
    "choices": [
-    "money",
-    "coins",
-    "dollar",
-    "dollars"
+    "我餓了，我想要一些披薩。",
+    "多少錢？五十元。",
+    "你想要什麼？我想要一個漢堡。",
+    "給你。"
    ],
-   "answer": 3,
-   "explain": "完整句子：How much is it? It's fifty dollars.（多少錢？五十元。）",
+   "answer": 2,
+   "explain": "這句話的意思是「你想要什麼？我想要一個漢堡。」。",
    "difficulty": 2
   },
   {
@@ -840,15 +865,15 @@
    "unit": "點餐",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nHere you ___.",
+   "question": "「Are you thirsty? Yes, I am.」是什麼意思？",
    "choices": [
-    "go",
-    "am",
-    "is",
-    "are"
+    "你口渴嗎？是的，我口渴。",
+    "你想要什麼？我想要一個漢堡。",
+    "多少錢？五十元。",
+    "我餓了，我想要一些披薩。"
    ],
-   "answer": 3,
-   "explain": "完整句子：Here you are.（給你。）",
+   "answer": 0,
+   "explain": "這句話的意思是「你口渴嗎？是的，我口渴。」。",
    "difficulty": 2
   },
   {
@@ -859,15 +884,15 @@
    "unit": "點餐",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nI'm hungry. I want ___ pizza.",
+   "question": "選出正確的答案填入空格：\nI'd like ___ ice cream, please.",
    "choices": [
-    "a",
-    "some",
     "an",
-    "many"
+    "many",
+    "two",
+    "a"
    ],
-   "answer": 1,
-   "explain": "完整句子：I'm hungry. I want some pizza.（我餓了，我想要一些披薩。）",
+   "answer": 0,
+   "explain": "完整句子：I'd like an ice cream, please.（我想要一個冰淇淋，謝謝。）",
    "difficulty": 2
   },
   {
@@ -878,15 +903,15 @@
    "unit": "點餐",
    "curriculum": "句型",
    "type": "single",
-   "question": "「I'm hungry. I want some pizza.」是什麼意思？",
+   "question": "「Here you are.」是什麼意思？",
    "choices": [
-    "你口渴嗎？是的，我口渴。",
-    "多少錢？五十元。",
+    "給你。",
     "我餓了，我想要一些披薩。",
-    "我想要一個冰淇淋，謝謝。"
+    "你想要什麼？我想要一個漢堡。",
+    "多少錢？五十元。"
    ],
-   "answer": 2,
-   "explain": "這句話的意思是「我餓了，我想要一些披薩。」。",
+   "answer": 0,
+   "explain": "這句話的意思是「給你。」。",
    "difficulty": 2
   },
   {
@@ -897,15 +922,15 @@
    "unit": "點餐",
    "curriculum": "句型",
    "type": "single",
-   "question": "「Are you thirsty? Yes, I am.」是什麼意思？",
+   "question": "選出正確的答案填入空格：\nWhat do you ___? I want a hamburger.",
    "choices": [
-    "多少錢？五十元。",
-    "給你。",
-    "你想要什麼？我想要一個漢堡。",
-    "你口渴嗎？是的，我口渴。"
+    "wanting",
+    "are",
+    "wants",
+    "want"
    ],
    "answer": 3,
-   "explain": "這句話的意思是「你口渴嗎？是的，我口渴。」。",
+   "explain": "完整句子：What do you want? I want a hamburger.（你想要什麼？我想要一個漢堡。）",
    "difficulty": 2
   },
   {
@@ -916,15 +941,15 @@
    "unit": "點餐",
    "curriculum": "句型",
    "type": "single",
-   "question": "「I'd like an ice cream, please.」是什麼意思？",
+   "question": "選出正確的答案填入空格：\nHere you ___.",
    "choices": [
-    "你想要什麼？我想要一個漢堡。",
-    "我餓了，我想要一些披薩。",
-    "你口渴嗎？是的，我口渴。",
-    "我想要一個冰淇淋，謝謝。"
+    "are",
+    "am",
+    "is",
+    "go"
    ],
-   "answer": 3,
-   "explain": "這句話的意思是「我想要一個冰淇淋，謝謝。」。",
+   "answer": 0,
+   "explain": "完整句子：Here you are.（給你。）",
    "difficulty": 2
   },
   {
@@ -935,15 +960,15 @@
    "unit": "點餐",
    "curriculum": "句型",
    "type": "single",
-   "question": "選出正確的答案填入空格：\nAre you thirsty? Yes, I ___.",
+   "question": "「I'm hungry. I want some pizza.」是什麼意思？",
    "choices": [
-    "do",
-    "are",
-    "is",
-    "am"
+    "你要來點茶嗎？好的，麻煩你。",
+    "我想要一個冰淇淋，謝謝。",
+    "我餓了，我想要一些披薩。",
+    "多少錢？五十元。"
    ],
-   "answer": 3,
-   "explain": "完整句子：Are you thirsty? Yes, I am.（你口渴嗎？是的，我口渴。）",
+   "answer": 2,
+   "explain": "這句話的意思是「我餓了，我想要一些披薩。」。",
    "difficulty": 2
   }
  ]
