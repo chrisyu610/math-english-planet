@@ -1,0 +1,3709 @@
+{
+ "subject": "math",
+ "grade": 3,
+ "semester": 1,
+ "units": [
+  {
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1"
+  },
+  {
+   "unit": "四位數加減",
+   "curriculum": "N-3-2"
+  },
+  {
+   "unit": "乘法",
+   "curriculum": "N-3-3"
+  },
+  {
+   "unit": "除法",
+   "curriculum": "N-3-4"
+  },
+  {
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11"
+  },
+  {
+   "unit": "時間",
+   "curriculum": "N-3-17"
+  },
+  {
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2"
+  },
+  {
+   "unit": "分數",
+   "curriculum": "N-3-9"
+  }
+ ],
+ "questions": [
+  {
+   "id": "math-g3-s1-001",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "4 個千、0 個百、9 個十和 6 個一是多少？",
+   "choices": [
+    "4096",
+    "4196",
+    "3996",
+    "4906"
+   ],
+   "answer": 0,
+   "explain": "千位 4、百位 0、十位 9、個位 6，是 4096。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-002",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "number",
+   "question": "7 個千、2 個百、3 個十和 4 個一是多少？",
+   "answer": "7234",
+   "explain": "千位 7、百位 2、十位 3、個位 4，是 7234。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-003",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "8663 的千位數字是多少？",
+   "choices": [
+    "6",
+    "9",
+    "8",
+    "3"
+   ],
+   "answer": 2,
+   "explain": "8663 的千位 8、百位 6、十位 6、個位 3。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-004",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "下面哪一個數最小？",
+   "choices": [
+    "1309",
+    "6658",
+    "4144",
+    "9519"
+   ],
+   "answer": 0,
+   "explain": "從千位開始比，一位一位比下去。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-005",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "比 3470 少 1000 的數是多少？",
+   "choices": [
+    "4470",
+    "2470",
+    "1470",
+    "3470"
+   ],
+   "answer": 1,
+   "explain": "3470 - 1000 = 2470。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-006",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "比 7772 多 10 的數是多少？",
+   "choices": [
+    "7792",
+    "7782",
+    "7772",
+    "7802"
+   ],
+   "answer": 1,
+   "explain": "7772 + 10 = 7782。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-007",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "5365 的千位數字是多少？",
+   "choices": [
+    "4",
+    "6",
+    "3",
+    "5"
+   ],
+   "answer": 3,
+   "explain": "5365 的千位 5、百位 3、十位 6、個位 5。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-008",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "下面哪一個數最大？",
+   "choices": [
+    "6772",
+    "8415",
+    "2229",
+    "8882"
+   ],
+   "answer": 3,
+   "explain": "從千位開始比，一位一位比下去。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-009",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "5 個千、0 個百、7 個十和 6 個一是多少？",
+   "choices": [
+    "5706",
+    "5076",
+    "5176",
+    "4976"
+   ],
+   "answer": 1,
+   "explain": "千位 5、百位 0、十位 7、個位 6，是 5076。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-010",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "比 7059 少 100 的數是多少？",
+   "choices": [
+    "6959",
+    "7159",
+    "6859",
+    "7059"
+   ],
+   "answer": 0,
+   "explain": "7059 - 100 = 6959。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-011",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "比 6974 少 10 的數是多少？",
+   "choices": [
+    "6984",
+    "6964",
+    "6974",
+    "6954"
+   ],
+   "answer": 1,
+   "explain": "6974 - 10 = 6964。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-012",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "比 6506 多 100 的數是多少？",
+   "choices": [
+    "6506",
+    "6706",
+    "6806",
+    "6606"
+   ],
+   "answer": 3,
+   "explain": "6506 + 100 = 6606。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-013",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "比 1723 少 100 的數是多少？",
+   "choices": [
+    "1523",
+    "1623",
+    "1823",
+    "1723"
+   ],
+   "answer": 1,
+   "explain": "1723 - 100 = 1623。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-014",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "比 6020 少 10 的數是多少？",
+   "choices": [
+    "6020",
+    "6000",
+    "6030",
+    "6010"
+   ],
+   "answer": 3,
+   "explain": "6020 - 10 = 6010。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-015",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "比 4330 多 10 的數是多少？",
+   "choices": [
+    "4360",
+    "4340",
+    "4330",
+    "4350"
+   ],
+   "answer": 1,
+   "explain": "4330 + 10 = 4340。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-016",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "6864 的千位數字是多少？",
+   "choices": [
+    "7",
+    "4",
+    "8",
+    "6"
+   ],
+   "answer": 3,
+   "explain": "6864 的千位 6、百位 8、十位 6、個位 4。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-017",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "比 7774 多 100 的數是多少？",
+   "choices": [
+    "8074",
+    "7974",
+    "7874",
+    "7774"
+   ],
+   "answer": 2,
+   "explain": "7774 + 100 = 7874。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-018",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "比 3730 少 100 的數是多少？",
+   "choices": [
+    "3830",
+    "3630",
+    "3730",
+    "3530"
+   ],
+   "answer": 1,
+   "explain": "3730 - 100 = 3630。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-019",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "1089 的十位數字是多少？",
+   "choices": [
+    "8",
+    "9",
+    "0",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "1089 的千位 1、百位 0、十位 8、個位 9。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-020",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "7 個千、0 個百、4 個十和 9 個一是多少？",
+   "choices": [
+    "7409",
+    "7049",
+    "6949",
+    "7149"
+   ],
+   "answer": 1,
+   "explain": "千位 7、百位 0、十位 4、個位 9，是 7049。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-021",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "9386 的十位數字是多少？",
+   "choices": [
+    "8",
+    "9",
+    "6",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "9386 的千位 9、百位 3、十位 8、個位 6。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-022",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "7 個千、8 個百、2 個十和 3 個一是多少？",
+   "choices": [
+    "7823",
+    "7923",
+    "7723",
+    "7283"
+   ],
+   "answer": 0,
+   "explain": "千位 7、百位 8、十位 2、個位 3，是 7823。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-023",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "比 5220 多 10 的數是多少？",
+   "choices": [
+    "5220",
+    "5230",
+    "5240",
+    "5250"
+   ],
+   "answer": 1,
+   "explain": "5220 + 10 = 5230。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-024",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "4 個千、7 個百、1 個十和 4 個一是多少？",
+   "choices": [
+    "4614",
+    "4714",
+    "4814",
+    "4174"
+   ],
+   "answer": 1,
+   "explain": "千位 4、百位 7、十位 1、個位 4，是 4714。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-025",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "10000 以內的數",
+   "curriculum": "N-3-1",
+   "type": "single",
+   "question": "4556 的百位數字是多少？",
+   "choices": [
+    "5",
+    "4",
+    "7",
+    "6"
+   ],
+   "answer": 0,
+   "explain": "4556 的千位 4、百位 5、十位 5、個位 6。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-026",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "single",
+   "question": "6811 + 965 = ?",
+   "choices": [
+    "6776",
+    "7876",
+    "7776",
+    "7766"
+   ],
+   "answer": 2,
+   "explain": "對齊位數，從個位加起，答案 7776。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-027",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "number",
+   "question": "5782 + 1334 = ?",
+   "answer": "7116",
+   "explain": "對齊位數，從個位加起，答案 7116。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-028",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "single",
+   "question": "5279 + 4009 = ?",
+   "choices": [
+    "9288",
+    "8288",
+    "9388",
+    "9278"
+   ],
+   "answer": 0,
+   "explain": "對齊位數，從個位加起，答案 9288。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-029",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "single",
+   "question": "4518 + 4340 = ?",
+   "choices": [
+    "8958",
+    "8848",
+    "7858",
+    "8858"
+   ],
+   "answer": 3,
+   "explain": "對齊位數，從個位加起，答案 8858。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-030",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "single",
+   "question": "志明有 4579 元，買了一個 1827 元的電子辭典，還剩幾元？",
+   "choices": [
+    "6406",
+    "2852",
+    "2652",
+    "2752"
+   ],
+   "answer": 3,
+   "explain": "4579 - 1827 = 2752 元。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-031",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "single",
+   "question": "2627 + 4536 = ?",
+   "choices": [
+    "7163",
+    "6163",
+    "7263",
+    "7153"
+   ],
+   "answer": 0,
+   "explain": "對齊位數，從個位加起，答案 7163。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-032",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "single",
+   "question": "小翔有 2733 元，買了一個 440 元的望遠鏡，還剩幾元？",
+   "choices": [
+    "2393",
+    "2193",
+    "2293",
+    "3173"
+   ],
+   "answer": 2,
+   "explain": "2733 - 440 = 2293 元。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-033",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "number",
+   "question": "7593 - 4981 = ?",
+   "answer": "2612",
+   "explain": "對齊位數，從個位減起，不夠減就借位，答案 2612。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-034",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "single",
+   "question": "3209 - 703 = ?",
+   "choices": [
+    "2406",
+    "2606",
+    "2506",
+    "2516"
+   ],
+   "answer": 2,
+   "explain": "對齊位數，從個位減起，不夠減就借位，答案 2506。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-035",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "single",
+   "question": "小宇有 2979 元，買了一個 1875 元的電子辭典，還剩幾元？",
+   "choices": [
+    "1004",
+    "1104",
+    "1204",
+    "4854"
+   ],
+   "answer": 1,
+   "explain": "2979 - 1875 = 1104 元。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-036",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "single",
+   "question": "小婷有 2790 元，買了一個 1380 元的電子辭典，還剩幾元？",
+   "choices": [
+    "4170",
+    "1310",
+    "1510",
+    "1410"
+   ],
+   "answer": 3,
+   "explain": "2790 - 1380 = 1410 元。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-037",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "number",
+   "question": "7112 - 5322 = ?",
+   "answer": "1790",
+   "explain": "對齊位數，從個位減起，不夠減就借位，答案 1790。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-038",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "single",
+   "question": "阿傑有 2955 元，買了一個 1318 元的球鞋，還剩幾元？",
+   "choices": [
+    "4273",
+    "1637",
+    "1737",
+    "1537"
+   ],
+   "answer": 1,
+   "explain": "2955 - 1318 = 1637 元。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-039",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "single",
+   "question": "5987 + 3321 = ?",
+   "choices": [
+    "9298",
+    "9408",
+    "8308",
+    "9308"
+   ],
+   "answer": 3,
+   "explain": "對齊位數，從個位加起，答案 9308。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-040",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "single",
+   "question": "小宇有 2376 元，買了一個 1738 元的望遠鏡，還剩幾元？",
+   "choices": [
+    "648",
+    "638",
+    "4114",
+    "628"
+   ],
+   "answer": 1,
+   "explain": "2376 - 1738 = 638 元。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-041",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "single",
+   "question": "7791 - 1465 = ?",
+   "choices": [
+    "6326",
+    "6336",
+    "6226",
+    "6426"
+   ],
+   "answer": 0,
+   "explain": "對齊位數，從個位減起，不夠減就借位，答案 6326。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-042",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "single",
+   "question": "4107 - 3478 = ?",
+   "choices": [
+    "729",
+    "639",
+    "619",
+    "629"
+   ],
+   "answer": 3,
+   "explain": "對齊位數，從個位減起，不夠減就借位，答案 629。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-043",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "single",
+   "question": "阿傑有 3571 元，買了一個 2829 元的書包，還剩幾元？",
+   "choices": [
+    "6400",
+    "732",
+    "742",
+    "752"
+   ],
+   "answer": 2,
+   "explain": "3571 - 2829 = 742 元。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-044",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "single",
+   "question": "小晴有 2052 元，買了一個 948 元的腳踏車，還剩幾元？",
+   "choices": [
+    "1104",
+    "3000",
+    "1004",
+    "1204"
+   ],
+   "answer": 0,
+   "explain": "2052 - 948 = 1104 元。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-045",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "single",
+   "question": "2178 + 6926 = ?",
+   "choices": [
+    "8104",
+    "9204",
+    "9094",
+    "9104"
+   ],
+   "answer": 3,
+   "explain": "對齊位數，從個位加起，答案 9104。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-046",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "single",
+   "question": "安安有 2458 元，買了一個 1918 元的球鞋，還剩幾元？",
+   "choices": [
+    "550",
+    "4376",
+    "530",
+    "540"
+   ],
+   "answer": 3,
+   "explain": "2458 - 1918 = 540 元。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-047",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "single",
+   "question": "3875 + 5119 = ?",
+   "choices": [
+    "9094",
+    "8994",
+    "8984",
+    "7994"
+   ],
+   "answer": 1,
+   "explain": "對齊位數，從個位加起，答案 8994。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-048",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "number",
+   "question": "4973 + 2275 = ?",
+   "answer": "7248",
+   "explain": "對齊位數，從個位加起，答案 7248。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-049",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "single",
+   "question": "小宇有 2302 元，買了一個 1290 元的球鞋，還剩幾元？",
+   "choices": [
+    "1012",
+    "3592",
+    "1112",
+    "912"
+   ],
+   "answer": 0,
+   "explain": "2302 - 1290 = 1012 元。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-050",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "四位數加減",
+   "curriculum": "N-3-2",
+   "type": "single",
+   "question": "宏宏有 1973 元，買了一個 669 元的腳踏車，還剩幾元？",
+   "choices": [
+    "2642",
+    "1204",
+    "1404",
+    "1304"
+   ],
+   "answer": 3,
+   "explain": "1973 - 669 = 1304 元。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-051",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "single",
+   "question": "一箱有 66 個包子，4 箱一共有幾個？",
+   "choices": [
+    "264",
+    "254",
+    "274",
+    "70"
+   ],
+   "answer": 0,
+   "explain": "66 × 4 = 264。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-052",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "single",
+   "question": "一箱有 26 顆雞蛋，6 箱一共有幾顆？",
+   "choices": [
+    "156",
+    "166",
+    "146",
+    "32"
+   ],
+   "answer": 0,
+   "explain": "26 × 6 = 156。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-053",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "single",
+   "question": "一箱有 19 張貼紙，9 箱一共有幾張？",
+   "choices": [
+    "181",
+    "161",
+    "28",
+    "171"
+   ],
+   "answer": 3,
+   "explain": "19 × 9 = 171。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-054",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "single",
+   "question": "一箱有 27 個氣球，6 箱一共有幾個？",
+   "choices": [
+    "172",
+    "33",
+    "162",
+    "152"
+   ],
+   "answer": 2,
+   "explain": "27 × 6 = 162。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-055",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "single",
+   "question": "28 × 5 = ?",
+   "choices": [
+    "33",
+    "150",
+    "130",
+    "140"
+   ],
+   "answer": 3,
+   "explain": "先算 8 × 5，再算 20 × 5，合起來 140。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-056",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "number",
+   "question": "442 × 5 = ?",
+   "answer": "2210",
+   "explain": "個位、十位、百位分別乘 5，記得進位，答案 2210。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-057",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "single",
+   "question": "69 × 8 = ?",
+   "choices": [
+    "77",
+    "562",
+    "552",
+    "542"
+   ],
+   "answer": 2,
+   "explain": "先算 9 × 8，再算 60 × 8，合起來 552。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-058",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "single",
+   "question": "27 × 3 = ?",
+   "choices": [
+    "81",
+    "30",
+    "91",
+    "71"
+   ],
+   "answer": 0,
+   "explain": "先算 7 × 3，再算 20 × 3，合起來 81。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-059",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "single",
+   "question": "242 × 6 = ?",
+   "choices": [
+    "1442",
+    "1552",
+    "1352",
+    "1452"
+   ],
+   "answer": 3,
+   "explain": "個位、十位、百位分別乘 6，記得進位，答案 1452。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-060",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "single",
+   "question": "一箱有 72 台小汽車，5 箱一共有幾台？",
+   "choices": [
+    "360",
+    "77",
+    "370",
+    "350"
+   ],
+   "answer": 0,
+   "explain": "72 × 5 = 360。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-061",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "single",
+   "question": "36 × 3 = ?",
+   "choices": [
+    "98",
+    "108",
+    "118",
+    "39"
+   ],
+   "answer": 1,
+   "explain": "先算 6 × 3，再算 30 × 3，合起來 108。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-062",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "single",
+   "question": "365 × 9 = ?",
+   "choices": [
+    "3285",
+    "3385",
+    "3185",
+    "3275"
+   ],
+   "answer": 0,
+   "explain": "個位、十位、百位分別乘 9，記得進位，答案 3285。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-063",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "single",
+   "question": "一箱有 71 顆彈珠，5 箱一共有幾顆？",
+   "choices": [
+    "355",
+    "76",
+    "365",
+    "345"
+   ],
+   "answer": 0,
+   "explain": "71 × 5 = 355。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-064",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "single",
+   "question": "31 × 7 = ?",
+   "choices": [
+    "217",
+    "38",
+    "227",
+    "207"
+   ],
+   "answer": 0,
+   "explain": "先算 1 × 7，再算 30 × 7，合起來 217。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-065",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "single",
+   "question": "405 × 6 = ?",
+   "choices": [
+    "2430",
+    "2420",
+    "2530",
+    "2330"
+   ],
+   "answer": 0,
+   "explain": "個位、十位、百位分別乘 6，記得進位，答案 2430。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-066",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "single",
+   "question": "429 × 3 = ?",
+   "choices": [
+    "1187",
+    "1387",
+    "1277",
+    "1287"
+   ],
+   "answer": 3,
+   "explain": "個位、十位、百位分別乘 3，記得進位，答案 1287。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-067",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "number",
+   "question": "247 × 9 = ?",
+   "answer": "2223",
+   "explain": "個位、十位、百位分別乘 9，記得進位，答案 2223。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-068",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "number",
+   "question": "79 × 9 = ?",
+   "answer": "711",
+   "explain": "先算 9 × 9，再算 70 × 9，合起來 711。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-069",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "single",
+   "question": "一箱有 45 顆糖果，8 箱一共有幾顆？",
+   "choices": [
+    "350",
+    "53",
+    "360",
+    "370"
+   ],
+   "answer": 2,
+   "explain": "45 × 8 = 360。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-070",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "single",
+   "question": "70 × 8 = ?",
+   "choices": [
+    "560",
+    "550",
+    "78",
+    "570"
+   ],
+   "answer": 0,
+   "explain": "先算 0 × 8，再算 70 × 8，合起來 560。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-071",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "number",
+   "question": "258 × 9 = ?",
+   "answer": "2322",
+   "explain": "個位、十位、百位分別乘 9，記得進位，答案 2322。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-072",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "single",
+   "question": "一箱有 44 張卡片，4 箱一共有幾張？",
+   "choices": [
+    "166",
+    "48",
+    "186",
+    "176"
+   ],
+   "answer": 3,
+   "explain": "44 × 4 = 176。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-073",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "number",
+   "question": "31 × 4 = ?",
+   "answer": "124",
+   "explain": "先算 1 × 4，再算 30 × 4，合起來 124。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-074",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "single",
+   "question": "一箱有 82 個髮夾，8 箱一共有幾個？",
+   "choices": [
+    "656",
+    "666",
+    "90",
+    "646"
+   ],
+   "answer": 0,
+   "explain": "82 × 8 = 656。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-075",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "乘法",
+   "curriculum": "N-3-3",
+   "type": "single",
+   "question": "一箱有 23 本故事書，2 箱一共有幾本？",
+   "choices": [
+    "47",
+    "25",
+    "56",
+    "46"
+   ],
+   "answer": 3,
+   "explain": "23 × 2 = 46。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-076",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "31 ÷ 4 = ?",
+   "choices": [
+    "7 餘 7",
+    "7 餘 3",
+    "8 餘 3",
+    "6 餘 4"
+   ],
+   "answer": 1,
+   "explain": "4 × 7 = 28，31 - 28 = 3，所以是 7 餘 3。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-077",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "有 78 顆橘子，每人分 8 顆，最多可以分給幾個人？",
+   "choices": [
+    "6",
+    "8",
+    "10",
+    "9"
+   ],
+   "answer": 3,
+   "explain": "78 ÷ 8 = 9 餘 6，最多分給 9 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-078",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "有 27 枝蠟筆，每人分 8 枝，最多可以分給幾個人？",
+   "choices": [
+    "2",
+    "5",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "explain": "27 ÷ 8 = 3 餘 3，最多分給 3 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-079",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "15 ÷ 2 = ?",
+   "choices": [
+    "7 餘 1",
+    "8 餘 1",
+    "6 餘 2",
+    "7 餘 3"
+   ],
+   "answer": 0,
+   "explain": "2 × 7 = 14，15 - 14 = 1，所以是 7 餘 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-080",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "18 ÷ 4 = ?",
+   "choices": [
+    "5 餘 2",
+    "4 餘 6",
+    "3 餘 3",
+    "4 餘 2"
+   ],
+   "answer": 3,
+   "explain": "4 × 4 = 16，18 - 16 = 2，所以是 4 餘 2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-081",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "有 37 顆彈珠，每人分 5 顆，最多可以分給幾個人？",
+   "choices": [
+    "7",
+    "6",
+    "2",
+    "8"
+   ],
+   "answer": 0,
+   "explain": "37 ÷ 5 = 7 餘 2，最多分給 7 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-082",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "有 36 顆彈珠，每人分 8 顆，最多可以分給幾個人？",
+   "choices": [
+    "4",
+    "6",
+    "5",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "36 ÷ 8 = 4 餘 4，最多分給 4 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-083",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "5 ÷ 2 = ?",
+   "choices": [
+    "1 餘 2",
+    "3 餘 1",
+    "2 餘 1",
+    "2 餘 3"
+   ],
+   "answer": 2,
+   "explain": "2 × 2 = 4，5 - 4 = 1，所以是 2 餘 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-084",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "58 ÷ 6 = ?",
+   "choices": [
+    "8 餘 5",
+    "9 餘 10",
+    "10 餘 4",
+    "9 餘 4"
+   ],
+   "answer": 3,
+   "explain": "6 × 9 = 54，58 - 54 = 4，所以是 9 餘 4。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-085",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "有 57 顆橘子，每人分 7 顆，最多可以分給幾個人？",
+   "choices": [
+    "1",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 2,
+   "explain": "57 ÷ 7 = 8 餘 1，最多分給 8 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-086",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "有 23 個氣球，每人分 3 個，最多可以分給幾個人？",
+   "choices": [
+    "2",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "explain": "23 ÷ 3 = 7 餘 2，最多分給 7 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-087",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "37 ÷ 4 = ?",
+   "choices": [
+    "9 餘 5",
+    "10 餘 1",
+    "9 餘 1",
+    "8 餘 2"
+   ],
+   "answer": 2,
+   "explain": "4 × 9 = 36，37 - 36 = 1，所以是 9 餘 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-088",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "有 37 顆蘋果，每人分 5 顆，最多可以分給幾個人？",
+   "choices": [
+    "6",
+    "7",
+    "2",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "37 ÷ 5 = 7 餘 2，最多分給 7 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-089",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "8 ÷ 2 = ?",
+   "choices": [
+    "2",
+    "4",
+    "5",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "想 2 × ? = 8，答案 4。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-090",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "有 44 本故事書，每人分 6 本，最多可以分給幾個人？",
+   "choices": [
+    "7",
+    "6",
+    "2",
+    "8"
+   ],
+   "answer": 0,
+   "explain": "44 ÷ 6 = 7 餘 2，最多分給 7 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-091",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "有 11 顆雞蛋，每人分 2 顆，最多可以分給幾個人？",
+   "choices": [
+    "1",
+    "5",
+    "6",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "11 ÷ 2 = 5 餘 1，最多分給 5 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-092",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "56 ÷ 7 = ?",
+   "choices": [
+    "8",
+    "9",
+    "7",
+    "10"
+   ],
+   "answer": 0,
+   "explain": "想 7 × ? = 56，答案 8。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-093",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "有 26 個氣球，每人分 5 個，最多可以分給幾個人？",
+   "choices": [
+    "6",
+    "1",
+    "5",
+    "4"
+   ],
+   "answer": 2,
+   "explain": "26 ÷ 5 = 5 餘 1，最多分給 5 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-094",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "23 ÷ 5 = ?",
+   "choices": [
+    "4 餘 8",
+    "3 餘 4",
+    "4 餘 3",
+    "5 餘 3"
+   ],
+   "answer": 2,
+   "explain": "5 × 4 = 20，23 - 20 = 3，所以是 4 餘 3。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-095",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "22 ÷ 8 = ?",
+   "choices": [
+    "1 餘 7",
+    "2 餘 6",
+    "2 餘 14",
+    "3 餘 6"
+   ],
+   "answer": 1,
+   "explain": "8 × 2 = 16，22 - 16 = 6，所以是 2 餘 6。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-096",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "有 23 枝鉛筆，每人分 3 枝，最多可以分給幾個人？",
+   "choices": [
+    "8",
+    "2",
+    "6",
+    "7"
+   ],
+   "answer": 3,
+   "explain": "23 ÷ 3 = 7 餘 2，最多分給 7 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-097",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "有 45 張貼紙，每人分 7 張，最多可以分給幾個人？",
+   "choices": [
+    "7",
+    "5",
+    "3",
+    "6"
+   ],
+   "answer": 3,
+   "explain": "45 ÷ 7 = 6 餘 3，最多分給 6 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-098",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "22 ÷ 7 = ?",
+   "choices": [
+    "3 餘 1",
+    "4 餘 1",
+    "2 餘 2",
+    "3 餘 8"
+   ],
+   "answer": 0,
+   "explain": "7 × 3 = 21，22 - 21 = 1，所以是 3 餘 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-099",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "single",
+   "question": "67 ÷ 9 = ?",
+   "choices": [
+    "6 餘 5",
+    "8 餘 4",
+    "7 餘 4",
+    "7 餘 13"
+   ],
+   "answer": 2,
+   "explain": "9 × 7 = 63，67 - 63 = 4，所以是 7 餘 4。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-100",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "除法",
+   "curriculum": "N-3-4",
+   "type": "number",
+   "question": "21 ÷ 7 = ?",
+   "answer": "3",
+   "explain": "想 7 × ? = 21，答案 3。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-101",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "number",
+   "question": "3 公分 8 毫米是幾毫米？",
+   "answer": "38",
+   "explain": "3 公分 = 30 毫米，加 8 毫米 = 38 毫米。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-102",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "single",
+   "question": "86 毫米是幾公分幾毫米？",
+   "choices": [
+    "8 公分 6 毫米",
+    "9 公分 6 毫米",
+    "8 公分 7 毫米",
+    "6 公分 8 毫米"
+   ],
+   "answer": 0,
+   "explain": "10 毫米 = 1 公分，86 毫米 = 8 公分 6 毫米。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-103",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "single",
+   "question": "144 毫米是幾公分幾毫米？",
+   "choices": [
+    "14 公分 4 毫米",
+    "15 公分 4 毫米",
+    "4 公分 14 毫米",
+    "14 公分 5 毫米"
+   ],
+   "answer": 0,
+   "explain": "10 毫米 = 1 公分，144 毫米 = 14 公分 4 毫米。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-104",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "single",
+   "question": "6 公分 4 毫米再加 4 毫米是多長？",
+   "choices": [
+    "7 公分 8 毫米",
+    "10 公分 4 毫米",
+    "6 公分 8 毫米",
+    "6 公分 9 毫米"
+   ],
+   "answer": 2,
+   "explain": "64 + 4 = 68 毫米 = 6 公分 8 毫米。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-105",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "single",
+   "question": "116 毫米是幾公分幾毫米？",
+   "choices": [
+    "12 公分 6 毫米",
+    "11 公分 6 毫米",
+    "11 公分 7 毫米",
+    "6 公分 11 毫米"
+   ],
+   "answer": 1,
+   "explain": "10 毫米 = 1 公分，116 毫米 = 11 公分 6 毫米。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-106",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "single",
+   "question": "51 毫米是幾公分幾毫米？",
+   "choices": [
+    "6 公分 1 毫米",
+    "5 公分 1 毫米",
+    "5 公分 2 毫米",
+    "1 公分 5 毫米"
+   ],
+   "answer": 1,
+   "explain": "10 毫米 = 1 公分，51 毫米 = 5 公分 1 毫米。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-107",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "single",
+   "question": "2 公分是幾毫米？",
+   "choices": [
+    "20",
+    "19",
+    "21",
+    "200"
+   ],
+   "answer": 0,
+   "explain": "1 公分 = 10 毫米，2 公分 = 20 毫米。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-108",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "single",
+   "question": "3 公分 9 毫米是幾毫米？",
+   "choices": [
+    "40",
+    "309",
+    "39",
+    "12"
+   ],
+   "answer": 2,
+   "explain": "3 公分 = 30 毫米，加 9 毫米 = 39 毫米。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-109",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "number",
+   "question": "20 公分 1 毫米是幾毫米？",
+   "answer": "201",
+   "explain": "20 公分 = 200 毫米，加 1 毫米 = 201 毫米。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-110",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "single",
+   "question": "15 公分是幾毫米？",
+   "choices": [
+    "160",
+    "150",
+    "1500",
+    "140"
+   ],
+   "answer": 1,
+   "explain": "1 公分 = 10 毫米，15 公分 = 150 毫米。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-111",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "single",
+   "question": "5 公分 8 毫米再加 3 毫米是多長？",
+   "choices": [
+    "5 公分 11 毫米",
+    "6 公分 1 毫米",
+    "6 公分 2 毫米",
+    "8 公分 8 毫米"
+   ],
+   "answer": 1,
+   "explain": "58 + 3 = 61 毫米 = 6 公分 1 毫米。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-112",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "number",
+   "question": "13 公分 8 毫米是幾毫米？",
+   "answer": "138",
+   "explain": "13 公分 = 130 毫米，加 8 毫米 = 138 毫米。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-113",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "single",
+   "question": "26 公分是幾毫米？",
+   "choices": [
+    "260",
+    "250",
+    "270",
+    "2600"
+   ],
+   "answer": 0,
+   "explain": "1 公分 = 10 毫米，26 公分 = 260 毫米。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-114",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "single",
+   "question": "20 公分是幾毫米？",
+   "choices": [
+    "200",
+    "2000",
+    "190",
+    "210"
+   ],
+   "answer": 0,
+   "explain": "1 公分 = 10 毫米，20 公分 = 200 毫米。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-115",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "single",
+   "question": "6 公分 1 毫米是幾毫米？",
+   "choices": [
+    "601",
+    "61",
+    "7",
+    "62"
+   ],
+   "answer": 1,
+   "explain": "6 公分 = 60 毫米，加 1 毫米 = 61 毫米。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-116",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "single",
+   "question": "41 毫米是幾公分幾毫米？",
+   "choices": [
+    "4 公分 2 毫米",
+    "1 公分 4 毫米",
+    "4 公分 1 毫米",
+    "5 公分 1 毫米"
+   ],
+   "answer": 2,
+   "explain": "10 毫米 = 1 公分，41 毫米 = 4 公分 1 毫米。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-117",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "single",
+   "question": "11 公分 6 毫米是幾毫米？",
+   "choices": [
+    "126",
+    "116",
+    "1106",
+    "17"
+   ],
+   "answer": 1,
+   "explain": "11 公分 = 110 毫米，加 6 毫米 = 116 毫米。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-118",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "single",
+   "question": "14 公分 9 毫米是幾毫米？",
+   "choices": [
+    "23",
+    "1409",
+    "149",
+    "159"
+   ],
+   "answer": 2,
+   "explain": "14 公分 = 140 毫米，加 9 毫米 = 149 毫米。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-119",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "single",
+   "question": "19 公分 8 毫米是幾毫米？",
+   "choices": [
+    "208",
+    "1908",
+    "198",
+    "27"
+   ],
+   "answer": 2,
+   "explain": "19 公分 = 190 毫米，加 8 毫米 = 198 毫米。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-120",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "number",
+   "question": "19 公分 1 毫米是幾毫米？",
+   "answer": "191",
+   "explain": "19 公分 = 190 毫米，加 1 毫米 = 191 毫米。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-121",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "number",
+   "question": "6 公分 7 毫米是幾毫米？",
+   "answer": "67",
+   "explain": "6 公分 = 60 毫米，加 7 毫米 = 67 毫米。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-122",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "single",
+   "question": "22 公分是幾毫米？",
+   "choices": [
+    "230",
+    "210",
+    "220",
+    "2200"
+   ],
+   "answer": 2,
+   "explain": "1 公分 = 10 毫米，22 公分 = 220 毫米。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-123",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "single",
+   "question": "9 公分 4 毫米再加 1 毫米是多長？",
+   "choices": [
+    "10 公分 5 毫米",
+    "9 公分 6 毫米",
+    "10 公分 4 毫米",
+    "9 公分 5 毫米"
+   ],
+   "answer": 3,
+   "explain": "94 + 1 = 95 毫米 = 9 公分 5 毫米。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-124",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "single",
+   "question": "18 公分是幾毫米？",
+   "choices": [
+    "170",
+    "190",
+    "1800",
+    "180"
+   ],
+   "answer": 3,
+   "explain": "1 公分 = 10 毫米，18 公分 = 180 毫米。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-125",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "公分與毫米",
+   "curriculum": "N-3-11",
+   "type": "number",
+   "question": "9 公分 1 毫米是幾毫米？",
+   "answer": "91",
+   "explain": "9 公分 = 90 毫米，加 1 毫米 = 91 毫米。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-126",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "single",
+   "question": "上午 9 點 20 分到上午 9 點 50 分，經過幾分鐘？",
+   "choices": [
+    "90",
+    "70",
+    "31",
+    "30"
+   ],
+   "answer": 3,
+   "explain": "從 9:20 到 9:50，經過 30 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-127",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "single",
+   "question": "9 分鐘是幾秒？",
+   "choices": [
+    "900",
+    "550",
+    "540",
+    "530"
+   ],
+   "answer": 2,
+   "explain": "1 分 = 60 秒，9 分 = 540 秒。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-128",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "single",
+   "question": "上午 7 點 55 分到上午 9 點 00 分，經過幾分鐘？",
+   "choices": [
+    "105",
+    "65",
+    "25",
+    "66"
+   ],
+   "answer": 1,
+   "explain": "從 7:55 到 9:00，經過 65 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-129",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "number",
+   "question": "1 分 30 秒是幾秒？",
+   "answer": "90",
+   "explain": "1 分 = 60 秒，加 30 秒 = 90 秒。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-130",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "single",
+   "question": "2 分 38 秒是幾秒？",
+   "choices": [
+    "158",
+    "40",
+    "168",
+    "238"
+   ],
+   "answer": 0,
+   "explain": "2 分 = 120 秒，加 38 秒 = 158 秒。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-131",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "single",
+   "question": "上午 9 點 20 分到上午 10 點 15 分，經過幾分鐘？",
+   "choices": [
+    "15",
+    "56",
+    "55",
+    "95"
+   ],
+   "answer": 2,
+   "explain": "從 9:20 到 10:15，經過 55 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-132",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "single",
+   "question": "7 分鐘是幾秒？",
+   "choices": [
+    "410",
+    "700",
+    "420",
+    "430"
+   ],
+   "answer": 2,
+   "explain": "1 分 = 60 秒，7 分 = 420 秒。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-133",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "single",
+   "question": "6 分鐘是幾秒？",
+   "choices": [
+    "370",
+    "600",
+    "350",
+    "360"
+   ],
+   "answer": 3,
+   "explain": "1 分 = 60 秒，6 分 = 360 秒。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-134",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "number",
+   "question": "4 分 51 秒是幾秒？",
+   "answer": "291",
+   "explain": "4 分 = 240 秒，加 51 秒 = 291 秒。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-135",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "single",
+   "question": "4 分 16 秒是幾秒？",
+   "choices": [
+    "256",
+    "266",
+    "20",
+    "416"
+   ],
+   "answer": 0,
+   "explain": "4 分 = 240 秒，加 16 秒 = 256 秒。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-136",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "single",
+   "question": "上午 9 點 15 分到上午 10 點 10 分，經過幾分鐘？",
+   "choices": [
+    "55",
+    "95",
+    "15",
+    "56"
+   ],
+   "answer": 0,
+   "explain": "從 9:15 到 10:10，經過 55 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-137",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "single",
+   "question": "3 分鐘是幾秒？",
+   "choices": [
+    "300",
+    "190",
+    "170",
+    "180"
+   ],
+   "answer": 3,
+   "explain": "1 分 = 60 秒，3 分 = 180 秒。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-138",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "single",
+   "question": "4 分 41 秒是幾秒？",
+   "choices": [
+    "291",
+    "45",
+    "281",
+    "441"
+   ],
+   "answer": 2,
+   "explain": "4 分 = 240 秒，加 41 秒 = 281 秒。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-139",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "number",
+   "question": "3 分 8 秒是幾秒？",
+   "answer": "188",
+   "explain": "3 分 = 180 秒，加 8 秒 = 188 秒。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-140",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "single",
+   "question": "上午 9 點 20 分到上午 10 點 35 分，經過幾分鐘？",
+   "choices": [
+    "76",
+    "35",
+    "115",
+    "75"
+   ],
+   "answer": 3,
+   "explain": "從 9:20 到 10:35，經過 75 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-141",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "single",
+   "question": "上午 10 點 30 分到上午 11 點 35 分，經過幾分鐘？",
+   "choices": [
+    "66",
+    "65",
+    "25",
+    "105"
+   ],
+   "answer": 1,
+   "explain": "從 10:30 到 11:35，經過 65 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-142",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "single",
+   "question": "2 分 16 秒是幾秒？",
+   "choices": [
+    "136",
+    "146",
+    "18",
+    "216"
+   ],
+   "answer": 0,
+   "explain": "2 分 = 120 秒，加 16 秒 = 136 秒。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-143",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "single",
+   "question": "上午 9 點 30 分到上午 10 點 20 分，經過幾分鐘？",
+   "choices": [
+    "10",
+    "51",
+    "50",
+    "90"
+   ],
+   "answer": 2,
+   "explain": "從 9:30 到 10:20，經過 50 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-144",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "single",
+   "question": "4 分鐘是幾秒？",
+   "choices": [
+    "250",
+    "400",
+    "230",
+    "240"
+   ],
+   "answer": 3,
+   "explain": "1 分 = 60 秒，4 分 = 240 秒。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-145",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "number",
+   "question": "4 分 19 秒是幾秒？",
+   "answer": "259",
+   "explain": "4 分 = 240 秒，加 19 秒 = 259 秒。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-146",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "number",
+   "question": "4 分 18 秒是幾秒？",
+   "answer": "258",
+   "explain": "4 分 = 240 秒，加 18 秒 = 258 秒。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-147",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "single",
+   "question": "上午 8 點 05 分到上午 9 點 20 分，經過幾分鐘？",
+   "choices": [
+    "115",
+    "35",
+    "75",
+    "76"
+   ],
+   "answer": 2,
+   "explain": "從 8:05 到 9:20，經過 75 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-148",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "single",
+   "question": "10 分鐘是幾秒？",
+   "choices": [
+    "610",
+    "1000",
+    "600",
+    "590"
+   ],
+   "answer": 2,
+   "explain": "1 分 = 60 秒，10 分 = 600 秒。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-149",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "single",
+   "question": "3 分 19 秒是幾秒？",
+   "choices": [
+    "199",
+    "319",
+    "209",
+    "22"
+   ],
+   "answer": 0,
+   "explain": "3 分 = 180 秒，加 19 秒 = 199 秒。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-150",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "時間",
+   "curriculum": "N-3-17",
+   "type": "single",
+   "question": "上午 10 點 40 分到上午 10 點 55 分，經過幾分鐘？",
+   "choices": [
+    "15",
+    "55",
+    "16",
+    "75"
+   ],
+   "answer": 0,
+   "explain": "從 10:40 到 10:55，經過 15 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g3-s1-151",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "長方形有幾組對邊一樣長？",
+   "choices": [
+    "2",
+    "0",
+    "3",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "長方形兩組對邊分別一樣長。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-152",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "正方形有幾條邊一樣長？",
+   "choices": [
+    "2",
+    "1",
+    "4",
+    "0"
+   ],
+   "answer": 2,
+   "explain": "正方形四條邊都一樣長。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-153",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "長方形長 27 公分、寬 13 公分，四條邊加起來是幾公分？",
+   "choices": [
+    "351",
+    "40",
+    "81",
+    "80"
+   ],
+   "answer": 3,
+   "explain": "(長 + 寬) × 2 = (27 + 13) × 2 = 80 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-154",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "長方形長 7 公分、寬 6 公分，四條邊加起來是幾公分？",
+   "choices": [
+    "13",
+    "42",
+    "27",
+    "26"
+   ],
+   "answer": 3,
+   "explain": "(長 + 寬) × 2 = (7 + 6) × 2 = 26 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-155",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "長方形長 16 公分、寬 8 公分，四條邊加起來是幾公分？",
+   "choices": [
+    "24",
+    "48",
+    "49",
+    "128"
+   ],
+   "answer": 1,
+   "explain": "(長 + 寬) × 2 = (16 + 8) × 2 = 48 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-156",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "正方形有幾個直角？",
+   "choices": [
+    "2",
+    "0",
+    "4",
+    "1"
+   ],
+   "answer": 2,
+   "explain": "正方形四個角都是直角。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-157",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "正方形的邊長是 7 公分，四條邊加起來是幾公分？",
+   "choices": [
+    "28",
+    "11",
+    "29",
+    "14"
+   ],
+   "answer": 0,
+   "explain": "正方形四邊一樣長，7 × 4 = 28 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-158",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "長方形長 26 公分、寬 22 公分，四條邊加起來是幾公分？",
+   "choices": [
+    "96",
+    "48",
+    "97",
+    "572"
+   ],
+   "answer": 0,
+   "explain": "(長 + 寬) × 2 = (26 + 22) × 2 = 96 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-159",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "長方形長 21 公分、寬 14 公分，四條邊加起來是幾公分？",
+   "choices": [
+    "71",
+    "35",
+    "294",
+    "70"
+   ],
+   "answer": 3,
+   "explain": "(長 + 寬) × 2 = (21 + 14) × 2 = 70 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-160",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "正方形的邊長是 13 公分，四條邊加起來是幾公分？",
+   "choices": [
+    "53",
+    "26",
+    "52",
+    "17"
+   ],
+   "answer": 2,
+   "explain": "正方形四邊一樣長，13 × 4 = 52 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-161",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "長方形長 11 公分、寬 4 公分，四條邊加起來是幾公分？",
+   "choices": [
+    "31",
+    "15",
+    "30",
+    "44"
+   ],
+   "answer": 2,
+   "explain": "(長 + 寬) × 2 = (11 + 4) × 2 = 30 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-162",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "長方形長 6 公分、寬 4 公分，四條邊加起來是幾公分？",
+   "choices": [
+    "24",
+    "10",
+    "20",
+    "21"
+   ],
+   "answer": 2,
+   "explain": "(長 + 寬) × 2 = (6 + 4) × 2 = 20 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-163",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "正方形的邊長是 14 公分，四條邊加起來是幾公分？",
+   "choices": [
+    "18",
+    "56",
+    "28",
+    "57"
+   ],
+   "answer": 1,
+   "explain": "正方形四邊一樣長，14 × 4 = 56 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-164",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "正方形的邊長是 24 公分，四條邊加起來是幾公分？",
+   "choices": [
+    "48",
+    "96",
+    "28",
+    "97"
+   ],
+   "answer": 1,
+   "explain": "正方形四邊一樣長，24 × 4 = 96 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-165",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "長方形長 21 公分、寬 10 公分，四條邊加起來是幾公分？",
+   "choices": [
+    "63",
+    "210",
+    "31",
+    "62"
+   ],
+   "answer": 3,
+   "explain": "(長 + 寬) × 2 = (21 + 10) × 2 = 62 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-166",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "長方形長 15 公分、寬 8 公分，四條邊加起來是幾公分？",
+   "choices": [
+    "47",
+    "46",
+    "23",
+    "120"
+   ],
+   "answer": 1,
+   "explain": "(長 + 寬) × 2 = (15 + 8) × 2 = 46 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-167",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "長方形長 19 公分、寬 8 公分，四條邊加起來是幾公分？",
+   "choices": [
+    "55",
+    "54",
+    "27",
+    "152"
+   ],
+   "answer": 1,
+   "explain": "(長 + 寬) × 2 = (19 + 8) × 2 = 54 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-168",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "長方形長 16 公分、寬 13 公分，四條邊加起來是幾公分？",
+   "choices": [
+    "59",
+    "208",
+    "58",
+    "29"
+   ],
+   "answer": 2,
+   "explain": "(長 + 寬) × 2 = (16 + 13) × 2 = 58 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-169",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "正方形的邊長是 21 公分，四條邊加起來是幾公分？",
+   "choices": [
+    "25",
+    "42",
+    "84",
+    "85"
+   ],
+   "answer": 2,
+   "explain": "正方形四邊一樣長，21 × 4 = 84 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-170",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "長方形有幾個直角？",
+   "choices": [
+    "1",
+    "4",
+    "2",
+    "0"
+   ],
+   "answer": 1,
+   "explain": "長方形四個角都是直角。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g3-s1-171",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "正方形的邊長是 8 公分，四條邊加起來是幾公分？",
+   "choices": [
+    "12",
+    "16",
+    "32",
+    "33"
+   ],
+   "answer": 2,
+   "explain": "正方形四邊一樣長，8 × 4 = 32 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-172",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "長方形長 18 公分、寬 14 公分，四條邊加起來是幾公分？",
+   "choices": [
+    "32",
+    "252",
+    "64",
+    "65"
+   ],
+   "answer": 2,
+   "explain": "(長 + 寬) × 2 = (18 + 14) × 2 = 64 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-173",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "長方形長 19 公分、寬 3 公分，四條邊加起來是幾公分？",
+   "choices": [
+    "44",
+    "57",
+    "45",
+    "22"
+   ],
+   "answer": 0,
+   "explain": "(長 + 寬) × 2 = (19 + 3) × 2 = 44 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-174",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "正方形的邊長是 19 公分，四條邊加起來是幾公分？",
+   "choices": [
+    "38",
+    "76",
+    "77",
+    "23"
+   ],
+   "answer": 1,
+   "explain": "正方形四邊一樣長，19 × 4 = 76 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-175",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "正方形與長方形",
+   "curriculum": "S-3-2",
+   "type": "single",
+   "question": "正方形的邊長是 3 公分，四條邊加起來是幾公分？",
+   "choices": [
+    "13",
+    "6",
+    "12",
+    "7"
+   ],
+   "answer": 2,
+   "explain": "正方形四邊一樣長，3 × 4 = 12 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-176",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "5/7 是幾個 1/7？",
+   "choices": [
+    "7",
+    "2",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "explain": "5/7 是 5 個 1/7。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-177",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "把一個巧克力平分成 8 份，吃了 3 份，吃了幾分之幾個？",
+   "choices": [
+    "5/8",
+    "8/3",
+    "3/8",
+    "1/8"
+   ],
+   "answer": 2,
+   "explain": "平分成 8 份，吃 3 份，是 8 分之 3。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-178",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "3/12 是幾個 1/12？",
+   "choices": [
+    "12",
+    "9",
+    "4",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "3/12 是 3 個 1/12。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-179",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "5/6 是幾個 1/6？",
+   "choices": [
+    "6",
+    "4",
+    "1",
+    "5"
+   ],
+   "answer": 3,
+   "explain": "5/6 是 5 個 1/6。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-180",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "下面哪一個分數最小？",
+   "choices": [
+    "9/10",
+    "1/10",
+    "2/10",
+    "8/10"
+   ],
+   "answer": 1,
+   "explain": "分母一樣時，分子越小，分數越小。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-181",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "把一個派平分成 9 份，吃了 5 份，吃了幾分之幾個？",
+   "choices": [
+    "5/9",
+    "1/9",
+    "4/9",
+    "9/5"
+   ],
+   "answer": 0,
+   "explain": "平分成 9 份，吃 5 份，是 9 分之 5。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-182",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "把一個巧克力平分成 5 份，吃了 3 份，吃了幾分之幾個？",
+   "choices": [
+    "3/5",
+    "5/3",
+    "1/5",
+    "2/5"
+   ],
+   "answer": 0,
+   "explain": "平分成 5 份，吃 3 份，是 5 分之 3。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-183",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "把一個派平分成 9 份，吃了 4 份，吃了幾分之幾個？",
+   "choices": [
+    "9/4",
+    "1/9",
+    "5/9",
+    "4/9"
+   ],
+   "answer": 3,
+   "explain": "平分成 9 份，吃 4 份，是 9 分之 4。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-184",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "把一個披薩平分成 10 份，吃了 5 份，吃了幾分之幾個？",
+   "choices": [
+    "5/10",
+    "5/11",
+    "1/10",
+    "10/5"
+   ],
+   "answer": 0,
+   "explain": "平分成 10 份，吃 5 份，是 10 分之 5。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-185",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "把一個西瓜平分成 5 份，吃了 2 份，吃了幾分之幾個？",
+   "choices": [
+    "2/5",
+    "5/2",
+    "1/5",
+    "3/5"
+   ],
+   "answer": 0,
+   "explain": "平分成 5 份，吃 2 份，是 5 分之 2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-186",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "把一個披薩平分成 12 份，吃了 2 份，吃了幾分之幾個？",
+   "choices": [
+    "1/12",
+    "2/12",
+    "10/12",
+    "12/2"
+   ],
+   "answer": 1,
+   "explain": "平分成 12 份，吃 2 份，是 12 分之 2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-187",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "把一個披薩平分成 7 份，吃了 3 份，吃了幾分之幾個？",
+   "choices": [
+    "1/7",
+    "3/7",
+    "7/3",
+    "4/7"
+   ],
+   "answer": 1,
+   "explain": "平分成 7 份，吃 3 份，是 7 分之 3。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-188",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "3/7 是幾個 1/7？",
+   "choices": [
+    "7",
+    "4",
+    "2",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "3/7 是 3 個 1/7。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-189",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "把一個巧克力平分成 5 份，吃了 4 份，吃了幾分之幾個？",
+   "choices": [
+    "5/4",
+    "4/5",
+    "4/6",
+    "1/5"
+   ],
+   "answer": 1,
+   "explain": "平分成 5 份，吃 4 份，是 5 分之 4。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-190",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "下面哪一個分數最大？",
+   "choices": [
+    "3/12",
+    "5/12",
+    "6/12",
+    "4/12"
+   ],
+   "answer": 2,
+   "explain": "分母一樣時，分子越大，分數越大。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-191",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "把一個披薩平分成 6 份，吃了 1 份，吃了幾分之幾個？",
+   "choices": [
+    "1/6",
+    "5/6",
+    "6/1",
+    "1/7"
+   ],
+   "answer": 0,
+   "explain": "平分成 6 份，吃 1 份，是 6 分之 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-192",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "4/6 是幾個 1/6？",
+   "choices": [
+    "4",
+    "6",
+    "5",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "4/6 是 4 個 1/6。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-193",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "3/4 是幾個 1/4？",
+   "choices": [
+    "2",
+    "4",
+    "3",
+    "1"
+   ],
+   "answer": 2,
+   "explain": "3/4 是 3 個 1/4。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-194",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "4/7 是幾個 1/7？",
+   "choices": [
+    "3",
+    "7",
+    "5",
+    "4"
+   ],
+   "answer": 3,
+   "explain": "4/7 是 4 個 1/7。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-195",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "把一個蛋糕平分成 5 份，吃了 1 份，吃了幾分之幾個？",
+   "choices": [
+    "1/5",
+    "5/1",
+    "1/6",
+    "4/5"
+   ],
+   "answer": 0,
+   "explain": "平分成 5 份，吃 1 份，是 5 分之 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-196",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "把一個披薩平分成 7 份，吃了 1 份，吃了幾分之幾個？",
+   "choices": [
+    "6/7",
+    "7/1",
+    "1/7",
+    "1/8"
+   ],
+   "answer": 2,
+   "explain": "平分成 7 份，吃 1 份，是 7 分之 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-197",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "把一個巧克力平分成 12 份，吃了 2 份，吃了幾分之幾個？",
+   "choices": [
+    "2/12",
+    "12/2",
+    "1/12",
+    "10/12"
+   ],
+   "answer": 0,
+   "explain": "平分成 12 份，吃 2 份，是 12 分之 2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-198",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "把一個派平分成 4 份，吃了 2 份，吃了幾分之幾個？",
+   "choices": [
+    "4/2",
+    "2/5",
+    "1/4",
+    "2/4"
+   ],
+   "answer": 3,
+   "explain": "平分成 4 份，吃 2 份，是 4 分之 2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-199",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "5/9 是幾個 1/9？",
+   "choices": [
+    "4",
+    "5",
+    "9",
+    "6"
+   ],
+   "answer": 1,
+   "explain": "5/9 是 5 個 1/9。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g3-s1-200",
+   "subject": "math",
+   "grade": 3,
+   "semester": 1,
+   "unit": "分數",
+   "curriculum": "N-3-9",
+   "type": "single",
+   "question": "2/11 是幾個 1/11？",
+   "choices": [
+    "3",
+    "2",
+    "9",
+    "11"
+   ],
+   "answer": 1,
+   "explain": "2/11 是 2 個 1/11。",
+   "difficulty": 2
+  }
+ ]
+}

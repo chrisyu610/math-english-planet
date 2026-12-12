@@ -1,0 +1,975 @@
+{
+ "subject": "en",
+ "grade": 2,
+ "semester": 2,
+ "units": [
+  {
+   "unit": "玩具",
+   "curriculum": "字彙"
+  },
+  {
+   "unit": "食物",
+   "curriculum": "字彙"
+  },
+  {
+   "unit": "短母音",
+   "curriculum": "字母"
+  },
+  {
+   "unit": "我喜歡…",
+   "curriculum": "句型"
+  }
+ ],
+ "questions": [
+  {
+   "id": "en-g2-s2-001",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "玩具",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「puzzle」是什麼意思？",
+   "choices": [
+    "球",
+    "拼圖",
+    "洋娃娃",
+    "汽車"
+   ],
+   "answer": 1,
+   "explain": "puzzle 的意思是「拼圖」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-002",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "玩具",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「洋娃娃」的英文缺了哪一個字母？\nd_ll",
+   "choices": [
+    "e",
+    "o",
+    "i",
+    "u"
+   ],
+   "answer": 1,
+   "explain": "完整的拼法是 doll。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-003",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "玩具",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🤖",
+   "choices": [
+    "bike",
+    "kite",
+    "doll",
+    "robot"
+   ],
+   "answer": 3,
+   "explain": "🤖 是 robot（機器人）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-004",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "玩具",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「拼圖」的英文是哪一個？",
+   "choices": [
+    "teddy bear",
+    "puzzle",
+    "train",
+    "kite"
+   ],
+   "answer": 1,
+   "explain": "「拼圖」的英文是 puzzle。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-005",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "玩具",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「yo-yo」是什麼意思？",
+   "choices": [
+    "洋娃娃",
+    "球",
+    "汽車",
+    "溜溜球"
+   ],
+   "answer": 3,
+   "explain": "yo-yo 的意思是「溜溜球」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-006",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "玩具",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「風箏」的英文是哪一個？",
+   "choices": [
+    "kite",
+    "train",
+    "robot",
+    "puzzle"
+   ],
+   "answer": 0,
+   "explain": "「風箏」的英文是 kite。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-007",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "玩具",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「腳踏車」的英文是哪一個？",
+   "choices": [
+    "puzzle",
+    "bike",
+    "car",
+    "ball"
+   ],
+   "answer": 1,
+   "explain": "「腳踏車」的英文是 bike。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-008",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "玩具",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🧩",
+   "choices": [
+    "kite",
+    "bike",
+    "car",
+    "puzzle"
+   ],
+   "answer": 3,
+   "explain": "🧩 是 puzzle（拼圖）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-009",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "玩具",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「ball」是什麼意思？",
+   "choices": [
+    "汽車",
+    "拼圖",
+    "球",
+    "溜溜球"
+   ],
+   "answer": 2,
+   "explain": "ball 的意思是「球」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-010",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "玩具",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「robot」是什麼意思？",
+   "choices": [
+    "機器人",
+    "溜溜球",
+    "風箏",
+    "球"
+   ],
+   "answer": 0,
+   "explain": "robot 的意思是「機器人」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-011",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "玩具",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「溜溜球」的英文是哪一個？",
+   "choices": [
+    "ball",
+    "yo-yo",
+    "teddy bear",
+    "train"
+   ],
+   "answer": 1,
+   "explain": "「溜溜球」的英文是 yo-yo。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-012",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "玩具",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「teddy bear」是什麼意思？",
+   "choices": [
+    "泰迪熊",
+    "風箏",
+    "洋娃娃",
+    "球"
+   ],
+   "answer": 0,
+   "explain": "teddy bear 的意思是「泰迪熊」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-013",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "玩具",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「doll」是什麼意思？",
+   "choices": [
+    "拼圖",
+    "球",
+    "洋娃娃",
+    "腳踏車"
+   ],
+   "answer": 2,
+   "explain": "doll 的意思是「洋娃娃」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-014",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "食物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🍜",
+   "choices": [
+    "cake",
+    "bread",
+    "noodles",
+    "candy"
+   ],
+   "answer": 2,
+   "explain": "🍜 是 noodles（麵）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-015",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "食物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🥚",
+   "choices": [
+    "bread",
+    "milk",
+    "juice",
+    "egg"
+   ],
+   "answer": 3,
+   "explain": "🥚 是 egg（蛋）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-016",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "食物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🍪",
+   "choices": [
+    "cookie",
+    "candy",
+    "milk",
+    "bread"
+   ],
+   "answer": 0,
+   "explain": "🍪 是 cookie（餅乾）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-017",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "食物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「cookie」是什麼意思？",
+   "choices": [
+    "蛋糕",
+    "果汁",
+    "牛奶",
+    "餅乾"
+   ],
+   "answer": 3,
+   "explain": "cookie 的意思是「餅乾」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-018",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "食物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「麵」的英文是哪一個？",
+   "choices": [
+    "milk",
+    "egg",
+    "rice",
+    "noodles"
+   ],
+   "answer": 3,
+   "explain": "「麵」的英文是 noodles。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-019",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "食物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「egg」是什麼意思？",
+   "choices": [
+    "飯",
+    "餅乾",
+    "牛奶",
+    "蛋"
+   ],
+   "answer": 3,
+   "explain": "egg 的意思是「蛋」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-020",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "食物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🍬",
+   "choices": [
+    "bread",
+    "candy",
+    "water",
+    "cake"
+   ],
+   "answer": 1,
+   "explain": "🍬 是 candy（糖果）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-021",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "食物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「水」的英文缺了哪一個字母？\nw_ter",
+   "choices": [
+    "u",
+    "e",
+    "a",
+    "i"
+   ],
+   "answer": 2,
+   "explain": "完整的拼法是 water。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-022",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "食物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🍰",
+   "choices": [
+    "juice",
+    "cake",
+    "rice",
+    "water"
+   ],
+   "answer": 1,
+   "explain": "🍰 是 cake（蛋糕）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-023",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "食物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「candy」是什麼意思？",
+   "choices": [
+    "水",
+    "糖果",
+    "蛋糕",
+    "果汁"
+   ],
+   "answer": 1,
+   "explain": "candy 的意思是「糖果」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-024",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "食物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「麵包」的英文是哪一個？",
+   "choices": [
+    "candy",
+    "bread",
+    "cookie",
+    "noodles"
+   ],
+   "answer": 1,
+   "explain": "「麵包」的英文是 bread。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-025",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "食物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「糖果」的英文是哪一個？",
+   "choices": [
+    "cookie",
+    "candy",
+    "juice",
+    "water"
+   ],
+   "answer": 1,
+   "explain": "「糖果」的英文是 candy。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-026",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "食物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「蛋」的英文是哪一個？",
+   "choices": [
+    "milk",
+    "cookie",
+    "candy",
+    "egg"
+   ],
+   "answer": 3,
+   "explain": "「蛋」的英文是 egg。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s2-027",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "短母音",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "「公車」的英文缺了哪一個母音？\nb_s",
+   "choices": [
+    "a",
+    "u",
+    "i",
+    "e"
+   ],
+   "answer": 1,
+   "explain": "完整的拼法是 bus。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-028",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "短母音",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "「十」的英文缺了哪一個母音？\nt_n",
+   "choices": [
+    "e",
+    "u",
+    "i",
+    "a"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 ten。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-029",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "短母音",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "「地圖」的英文缺了哪一個母音？\nm_p",
+   "choices": [
+    "a",
+    "u",
+    "e",
+    "i"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 map。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-030",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "短母音",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "「跑」的英文缺了哪一個母音？\nr_n",
+   "choices": [
+    "a",
+    "i",
+    "u",
+    "e"
+   ],
+   "answer": 2,
+   "explain": "完整的拼法是 run。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-031",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "短母音",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "「袋子」的英文缺了哪一個母音？\nb_g",
+   "choices": [
+    "a",
+    "i",
+    "u",
+    "o"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 bag。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-032",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "短母音",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "「豬」的英文缺了哪一個母音？\np_g",
+   "choices": [
+    "o",
+    "a",
+    "e",
+    "i"
+   ],
+   "answer": 3,
+   "explain": "完整的拼法是 pig。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-033",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "短母音",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "「熱的」的英文缺了哪一個母音？\nh_t",
+   "choices": [
+    "o",
+    "a",
+    "i",
+    "e"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 hot。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-034",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "短母音",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "「坐」的英文缺了哪一個母音？\ns_t",
+   "choices": [
+    "e",
+    "u",
+    "i",
+    "a"
+   ],
+   "answer": 2,
+   "explain": "完整的拼法是 sit。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-035",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "短母音",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "「杯子」的英文缺了哪一個母音？\nc_p",
+   "choices": [
+    "u",
+    "e",
+    "i",
+    "o"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 cup。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-036",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "短母音",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "「大的」的英文缺了哪一個母音？\nb_g",
+   "choices": [
+    "i",
+    "o",
+    "e",
+    "u"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 big。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-037",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "短母音",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "「筆」的英文缺了哪一個母音？\np_n",
+   "choices": [
+    "o",
+    "a",
+    "u",
+    "e"
+   ],
+   "answer": 3,
+   "explain": "完整的拼法是 pen。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-038",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "短母音",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "「帽子」的英文缺了哪一個母音？\nh_t",
+   "choices": [
+    "i",
+    "a",
+    "u",
+    "o"
+   ],
+   "answer": 1,
+   "explain": "完整的拼法是 hat。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-039",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "我喜歡…",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「I like bananas.」是什麼意思？",
+   "choices": [
+    "你喜歡牛奶嗎？不，我不喜歡。",
+    "我喜歡香蕉。",
+    "你喜歡什麼？我喜歡蛋糕。",
+    "你喜歡狗嗎？是的，我喜歡。"
+   ],
+   "answer": 1,
+   "explain": "這句話的意思是「我喜歡香蕉。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-040",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "我喜歡…",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「Do you like dogs? Yes, I do.」是什麼意思？",
+   "choices": [
+    "我喜歡香蕉。",
+    "你喜歡狗嗎？是的，我喜歡。",
+    "我喜歡蘋果。",
+    "我不喜歡糖果。"
+   ],
+   "answer": 1,
+   "explain": "這句話的意思是「你喜歡狗嗎？是的，我喜歡。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-041",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "我喜歡…",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nI ___ apples.",
+   "choices": [
+    "am",
+    "like",
+    "is",
+    "likes"
+   ],
+   "answer": 1,
+   "explain": "完整句子：I like apples.（我喜歡蘋果。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-042",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "我喜歡…",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「I like apples.」是什麼意思？",
+   "choices": [
+    "你喜歡狗嗎？是的，我喜歡。",
+    "我喜歡香蕉。",
+    "我喜歡蘋果。",
+    "我不喜歡糖果。"
+   ],
+   "answer": 2,
+   "explain": "這句話的意思是「我喜歡蘋果。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-043",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "我喜歡…",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「What do you like? I like cake.」是什麼意思？",
+   "choices": [
+    "你喜歡什麼？我喜歡蛋糕。",
+    "我喜歡蘋果。",
+    "我喜歡香蕉。",
+    "你喜歡牛奶嗎？不，我不喜歡。"
+   ],
+   "answer": 0,
+   "explain": "這句話的意思是「你喜歡什麼？我喜歡蛋糕。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-044",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "我喜歡…",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「I don't like candy.」是什麼意思？",
+   "choices": [
+    "你喜歡什麼？我喜歡蛋糕。",
+    "你喜歡狗嗎？是的，我喜歡。",
+    "我不喜歡糖果。",
+    "我喜歡香蕉。"
+   ],
+   "answer": 2,
+   "explain": "這句話的意思是「我不喜歡糖果。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-045",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "我喜歡…",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nDo you like milk? No, I ___.",
+   "choices": [
+    "not",
+    "am not",
+    "don't",
+    "isn't"
+   ],
+   "answer": 2,
+   "explain": "完整句子：Do you like milk? No, I don't.（你喜歡牛奶嗎？不，我不喜歡。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-046",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "我喜歡…",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nI don't ___ candy.",
+   "choices": [
+    "do",
+    "like",
+    "likes",
+    "am"
+   ],
+   "answer": 1,
+   "explain": "完整句子：I don't like candy.（我不喜歡糖果。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-047",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "我喜歡…",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nDo you like dogs? Yes, I ___.",
+   "choices": [
+    "can",
+    "am",
+    "is",
+    "do"
+   ],
+   "answer": 3,
+   "explain": "完整句子：Do you like dogs? Yes, I do.（你喜歡狗嗎？是的，我喜歡。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-048",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "我喜歡…",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「Do you like milk? No, I don't.」是什麼意思？",
+   "choices": [
+    "你喜歡什麼？我喜歡蛋糕。",
+    "我不喜歡糖果。",
+    "你喜歡牛奶嗎？不，我不喜歡。",
+    "我喜歡蘋果。"
+   ],
+   "answer": 2,
+   "explain": "這句話的意思是「你喜歡牛奶嗎？不，我不喜歡。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-049",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "我喜歡…",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nWhat do you ___? I like cake.",
+   "choices": [
+    "do",
+    "likes",
+    "are",
+    "like"
+   ],
+   "answer": 3,
+   "explain": "完整句子：What do you like? I like cake.（你喜歡什麼？我喜歡蛋糕。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s2-050",
+   "subject": "en",
+   "grade": 2,
+   "semester": 2,
+   "unit": "我喜歡…",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nI like ___. (很多個香蕉)",
+   "choices": [
+    "banana",
+    "a banana",
+    "bananas",
+    "bananaes"
+   ],
+   "answer": 2,
+   "explain": "完整句子：I like bananas.（我喜歡香蕉。）",
+   "difficulty": 2
+  }
+ ]
+}

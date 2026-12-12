@@ -1,0 +1,3739 @@
+{
+ "subject": "math",
+ "grade": 1,
+ "semester": 1,
+ "units": [
+  {
+   "unit": "數到 10",
+   "curriculum": "N-1-1"
+  },
+  {
+   "unit": "分與合",
+   "curriculum": "N-1-2"
+  },
+  {
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3"
+  },
+  {
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3"
+  },
+  {
+   "unit": "第幾個",
+   "curriculum": "N-1-1"
+  },
+  {
+   "unit": "認識形狀",
+   "curriculum": "S-1-1"
+  },
+  {
+   "unit": "比長短",
+   "curriculum": "N-1-5"
+  },
+  {
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1"
+  }
+ ],
+ "questions": [
+  {
+   "id": "math-g1-s1-001",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "下面哪一個數最大？",
+   "choices": [
+    "8",
+    "3",
+    "10",
+    "9"
+   ],
+   "answer": 2,
+   "explain": "把 8、10、9、3 排一排，最大的是 10。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-002",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "比 7 多 1 的數是多少？",
+   "choices": [
+    "9",
+    "10",
+    "8",
+    "7"
+   ],
+   "answer": 2,
+   "explain": "7 再往後數 1 個是 8。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-003",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "從 1 數到 10，7 的下一個數是多少？",
+   "choices": [
+    "10",
+    "9",
+    "7",
+    "8"
+   ],
+   "answer": 3,
+   "explain": "1、2、3…數下去，7 的下一個是 8。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-004",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "從 1 數到 10，3 的下一個數是多少？",
+   "choices": [
+    "5",
+    "3",
+    "6",
+    "4"
+   ],
+   "answer": 3,
+   "explain": "1、2、3…數下去，3 的下一個是 4。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-005",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "比 8 多 1 的數是多少？",
+   "choices": [
+    "9",
+    "10",
+    "8",
+    "11"
+   ],
+   "answer": 0,
+   "explain": "8 再往後數 1 個是 9。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-006",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "數一數，有幾個？\n⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐",
+   "choices": [
+    "9",
+    "11",
+    "10",
+    "12"
+   ],
+   "answer": 2,
+   "explain": "一個一個數，一共有 10 個。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-007",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "數一數，有幾個？\n🎈🎈🎈🎈🎈🎈🎈🎈🎈🎈",
+   "choices": [
+    "12",
+    "9",
+    "10",
+    "11"
+   ],
+   "answer": 2,
+   "explain": "一個一個數，一共有 10 個。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-008",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "下面哪一個數最小？",
+   "choices": [
+    "3",
+    "1",
+    "6",
+    "2"
+   ],
+   "answer": 1,
+   "explain": "把 3、1、6、2 排一排，最小的是 1。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-009",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "數一數，有幾個？\n🍩🍩🍩🍩🍩🍩🍩",
+   "choices": [
+    "9",
+    "7",
+    "6",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "一個一個數，一共有 7 個。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-010",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "比 1 多 1 的數是多少？",
+   "choices": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": 2,
+   "explain": "1 再往後數 1 個是 2。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-011",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "從 1 數到 10，10 的前一個數是多少？",
+   "choices": [
+    "11",
+    "8",
+    "10",
+    "9"
+   ],
+   "answer": 3,
+   "explain": "1、2、3…數下去，10 的前一個是 9。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-012",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "數一數，有幾個？\n🚗🚗🚗🚗🚗🚗🚗",
+   "choices": [
+    "9",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "explain": "一個一個數，一共有 7 個。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-013",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "從 1 數到 10，1 的下一個數是多少？",
+   "choices": [
+    "2",
+    "1",
+    "4",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "1、2、3…數下去，1 的下一個是 2。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-014",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "從 1 數到 10，7 的前一個數是多少？",
+   "choices": [
+    "7",
+    "5",
+    "6",
+    "8"
+   ],
+   "answer": 2,
+   "explain": "1、2、3…數下去，7 的前一個是 6。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-015",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "數一數，有幾個？\n⚽⚽",
+   "choices": [
+    "4",
+    "2",
+    "1",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "一個一個數，一共有 2 個。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-016",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "從 1 數到 10，4 的前一個數是多少？",
+   "choices": [
+    "2",
+    "4",
+    "5",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "1、2、3…數下去，4 的前一個是 3。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-017",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "從 1 數到 10，4 的下一個數是多少？",
+   "choices": [
+    "6",
+    "7",
+    "4",
+    "5"
+   ],
+   "answer": 3,
+   "explain": "1、2、3…數下去，4 的下一個是 5。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-018",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "比 9 少 1 的數是多少？",
+   "choices": [
+    "10",
+    "9",
+    "7",
+    "8"
+   ],
+   "answer": 3,
+   "explain": "9 往前數 1 個是 8。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-019",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "數一數，有幾個？\n🐞🐞🐞🐞",
+   "choices": [
+    "5",
+    "4",
+    "6",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "一個一個數，一共有 4 個。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-020",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "數一數，有幾個？\n🍎",
+   "choices": [
+    "0",
+    "2",
+    "3",
+    "1"
+   ],
+   "answer": 3,
+   "explain": "一個一個數，一共有 1 個。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-021",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "比 6 少 1 的數是多少？",
+   "choices": [
+    "7",
+    "6",
+    "4",
+    "5"
+   ],
+   "answer": 3,
+   "explain": "6 往前數 1 個是 5。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-022",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "比 2 多 1 的數是多少？",
+   "choices": [
+    "5",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "explain": "2 再往後數 1 個是 3。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-023",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "從 1 數到 10，8 的前一個數是多少？",
+   "choices": [
+    "6",
+    "9",
+    "8",
+    "7"
+   ],
+   "answer": 3,
+   "explain": "1、2、3…數下去，8 的前一個是 7。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-024",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "比 8 少 1 的數是多少？",
+   "choices": [
+    "8",
+    "9",
+    "6",
+    "7"
+   ],
+   "answer": 3,
+   "explain": "8 往前數 1 個是 7。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-025",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數到 10",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "從 1 數到 10，5 的下一個數是多少？",
+   "choices": [
+    "7",
+    "5",
+    "8",
+    "6"
+   ],
+   "answer": 3,
+   "explain": "1、2、3…數下去，5 的下一個是 6。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-026",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "single",
+   "question": "7 可以分成 3 和幾？",
+   "choices": [
+    "6",
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": 1,
+   "explain": "7 分成 3 和 4。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-027",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "single",
+   "question": "桌上有 8 顆彈珠，小婷左手拿了 5 顆，右手要拿幾顆才會全部拿完？",
+   "choices": [
+    "3",
+    "4",
+    "5",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "8 分成 5 和 3。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-028",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "single",
+   "question": "8 可以分成 4 和幾？",
+   "choices": [
+    "5",
+    "4",
+    "3",
+    "6"
+   ],
+   "answer": 1,
+   "explain": "8 分成 4 和 4。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-029",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "single",
+   "question": "桌上有 9 顆蘋果，志明左手拿了 7 顆，右手要拿幾顆才會全部拿完？",
+   "choices": [
+    "1",
+    "3",
+    "4",
+    "2"
+   ],
+   "answer": 3,
+   "explain": "9 分成 7 和 2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-030",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "single",
+   "question": "桌上有 3 張貼紙，小華左手拿了 1 張，右手要拿幾張才會全部拿完？",
+   "choices": [
+    "2",
+    "1",
+    "4",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "3 分成 1 和 2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-031",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "single",
+   "question": "2 和 1 合起來是多少？",
+   "choices": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "explain": "2 和 1 合起來是 3。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-032",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "number",
+   "question": "9 可以分成 2 和幾？",
+   "answer": "7",
+   "explain": "9 分成 2 和 7。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-033",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "single",
+   "question": "7 可以分成 2 和幾？",
+   "choices": [
+    "7",
+    "5",
+    "4",
+    "6"
+   ],
+   "answer": 1,
+   "explain": "7 分成 2 和 5。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-034",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "number",
+   "question": "5 和 4 合起來是多少？",
+   "answer": "9",
+   "explain": "5 和 4 合起來是 9。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-035",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "single",
+   "question": "桌上有 3 顆糖果，佳佳左手拿了 2 顆，右手要拿幾顆才會全部拿完？",
+   "choices": [
+    "1",
+    "3",
+    "0",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "3 分成 2 和 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-036",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "single",
+   "question": "2 和 3 合起來是多少？",
+   "choices": [
+    "6",
+    "4",
+    "7",
+    "5"
+   ],
+   "answer": 3,
+   "explain": "2 和 3 合起來是 5。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-037",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "single",
+   "question": "9 可以分成 5 和幾？",
+   "choices": [
+    "3",
+    "6",
+    "5",
+    "4"
+   ],
+   "answer": 3,
+   "explain": "9 分成 5 和 4。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-038",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "single",
+   "question": "桌上有 10 本故事書，小晴左手拿了 5 本，右手要拿幾本才會全部拿完？",
+   "choices": [
+    "4",
+    "5",
+    "7",
+    "6"
+   ],
+   "answer": 1,
+   "explain": "10 分成 5 和 5。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-039",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "single",
+   "question": "桌上有 6 顆橘子，佳佳左手拿了 4 顆，右手要拿幾顆才會全部拿完？",
+   "choices": [
+    "4",
+    "3",
+    "1",
+    "2"
+   ],
+   "answer": 3,
+   "explain": "6 分成 4 和 2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-040",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "number",
+   "question": "5 和 5 合起來是多少？",
+   "answer": "10",
+   "explain": "5 和 5 合起來是 10。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-041",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "number",
+   "question": "1 和 4 合起來是多少？",
+   "answer": "5",
+   "explain": "1 和 4 合起來是 5。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-042",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "single",
+   "question": "10 可以分成 2 和幾？",
+   "choices": [
+    "10",
+    "7",
+    "9",
+    "8"
+   ],
+   "answer": 3,
+   "explain": "10 分成 2 和 8。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-043",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "single",
+   "question": "桌上有 5 顆橘子，宏宏左手拿了 2 顆，右手要拿幾顆才會全部拿完？",
+   "choices": [
+    "2",
+    "3",
+    "5",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "5 分成 2 和 3。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-044",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "single",
+   "question": "6 可以分成 1 和幾？",
+   "choices": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": 1,
+   "explain": "6 分成 1 和 5。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-045",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "single",
+   "question": "7 可以分成 1 和幾？",
+   "choices": [
+    "6",
+    "8",
+    "7",
+    "5"
+   ],
+   "answer": 0,
+   "explain": "7 分成 1 和 6。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-046",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "single",
+   "question": "桌上有 3 顆橘子，宏宏左手拿了 2 顆，右手要拿幾顆才會全部拿完？",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "3 分成 2 和 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-047",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "number",
+   "question": "8 可以分成 3 和幾？",
+   "answer": "5",
+   "explain": "8 分成 3 和 5。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-048",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "single",
+   "question": "1 和 2 合起來是多少？",
+   "choices": [
+    "4",
+    "2",
+    "5",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "1 和 2 合起來是 3。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-049",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "single",
+   "question": "桌上有 9 顆雞蛋，小晴左手拿了 8 顆，右手要拿幾顆才會全部拿完？",
+   "choices": [
+    "3",
+    "0",
+    "2",
+    "1"
+   ],
+   "answer": 3,
+   "explain": "9 分成 8 和 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-050",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "分與合",
+   "curriculum": "N-1-2",
+   "type": "single",
+   "question": "桌上有 3 顆彈珠，小翔左手拿了 1 顆，右手要拿幾顆才會全部拿完？",
+   "choices": [
+    "3",
+    "1",
+    "4",
+    "2"
+   ],
+   "answer": 3,
+   "explain": "3 分成 1 和 2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-051",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "number",
+   "question": "5 + ( ) = 6，( ) 裡是多少？",
+   "answer": "1",
+   "explain": "6 分成 5 和 1，所以是 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-052",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "number",
+   "question": "9 + ( ) = 10，( ) 裡是多少？",
+   "answer": "1",
+   "explain": "10 分成 9 和 1，所以是 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-053",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "7 + ( ) = 8，( ) 裡是多少？",
+   "choices": [
+    "3",
+    "1",
+    "2",
+    "0"
+   ],
+   "answer": 1,
+   "explain": "8 分成 7 和 1，所以是 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-054",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "小明有 8 本故事書，媽媽又給他 1 本，現在一共有幾本？",
+   "choices": [
+    "10",
+    "9",
+    "8",
+    "11"
+   ],
+   "answer": 1,
+   "explain": "8 + 1 = 9。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-055",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "7 + 3 = ?",
+   "choices": [
+    "10",
+    "9",
+    "12",
+    "11"
+   ],
+   "answer": 0,
+   "explain": "7 再往後數 3 個是 10。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-056",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "1 + ( ) = 4，( ) 裡是多少？",
+   "choices": [
+    "4",
+    "2",
+    "3",
+    "5"
+   ],
+   "answer": 2,
+   "explain": "4 分成 1 和 3，所以是 3。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-057",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "number",
+   "question": "6 + ( ) = 9，( ) 裡是多少？",
+   "answer": "3",
+   "explain": "9 分成 6 和 3，所以是 3。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-058",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "8 + 1 = ?",
+   "choices": [
+    "11",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 2,
+   "explain": "8 再往後數 1 個是 9。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-059",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "4 + ( ) = 9，( ) 裡是多少？",
+   "choices": [
+    "6",
+    "5",
+    "7",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "9 分成 4 和 5，所以是 5。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-060",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "3 + ( ) = 8，( ) 裡是多少？",
+   "choices": [
+    "4",
+    "6",
+    "5",
+    "7"
+   ],
+   "answer": 2,
+   "explain": "8 分成 3 和 5，所以是 5。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-061",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "小明有 6 枝鉛筆，媽媽又給他 1 枝，現在一共有幾枝？",
+   "choices": [
+    "8",
+    "7",
+    "9",
+    "6"
+   ],
+   "answer": 1,
+   "explain": "6 + 1 = 7。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-062",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "美美有 1 顆雞蛋，媽媽又給他 7 顆，現在一共有幾顆？",
+   "choices": [
+    "8",
+    "9",
+    "10",
+    "7"
+   ],
+   "answer": 0,
+   "explain": "1 + 7 = 8。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-063",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "小華有 8 顆雞蛋，媽媽又給他 2 顆，現在一共有幾顆？",
+   "choices": [
+    "10",
+    "11",
+    "12",
+    "9"
+   ],
+   "answer": 0,
+   "explain": "8 + 2 = 10。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-064",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "number",
+   "question": "9 + 1 = ?",
+   "answer": "10",
+   "explain": "9 再往後數 1 個是 10。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-065",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "5 + 3 = ?",
+   "choices": [
+    "9",
+    "8",
+    "10",
+    "7"
+   ],
+   "answer": 1,
+   "explain": "5 再往後數 3 個是 8。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-066",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "8 + ( ) = 10，( ) 裡是多少？",
+   "choices": [
+    "1",
+    "4",
+    "2",
+    "3"
+   ],
+   "answer": 2,
+   "explain": "10 分成 8 和 2，所以是 2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-067",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "8 + 2 = ?",
+   "choices": [
+    "10",
+    "12",
+    "11",
+    "9"
+   ],
+   "answer": 0,
+   "explain": "8 再往後數 2 個是 10。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-068",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "5 + 5 = ?",
+   "choices": [
+    "10",
+    "9",
+    "12",
+    "11"
+   ],
+   "answer": 0,
+   "explain": "5 再往後數 5 個是 10。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-069",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "number",
+   "question": "8 + ( ) = 9，( ) 裡是多少？",
+   "answer": "1",
+   "explain": "9 分成 8 和 1，所以是 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-070",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "樂樂有 2 顆蘋果，媽媽又給他 7 顆，現在一共有幾顆？",
+   "choices": [
+    "10",
+    "9",
+    "8",
+    "11"
+   ],
+   "answer": 1,
+   "explain": "2 + 7 = 9。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-071",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "小華有 3 顆彈珠，媽媽又給他 4 顆，現在一共有幾顆？",
+   "choices": [
+    "6",
+    "9",
+    "8",
+    "7"
+   ],
+   "answer": 3,
+   "explain": "3 + 4 = 7。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-072",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "number",
+   "question": "5 + ( ) = 7，( ) 裡是多少？",
+   "answer": "2",
+   "explain": "7 分成 5 和 2，所以是 2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-073",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "小翔有 8 張貼紙，媽媽又給他 2 張，現在一共有幾張？",
+   "choices": [
+    "10",
+    "9",
+    "12",
+    "11"
+   ],
+   "answer": 0,
+   "explain": "8 + 2 = 10。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-074",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "5 + ( ) = 8，( ) 裡是多少？",
+   "choices": [
+    "3",
+    "4",
+    "5",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "8 分成 5 和 3，所以是 3。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-075",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的加法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "4 + 3 = ?",
+   "choices": [
+    "7",
+    "9",
+    "8",
+    "6"
+   ],
+   "answer": 0,
+   "explain": "4 再往後數 3 個是 7。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-076",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "number",
+   "question": "4 - ( ) = 3，( ) 裡是多少？",
+   "answer": "1",
+   "explain": "4 分成 3 和 1，所以是 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-077",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "小宇有 3 顆雞蛋，送給朋友 3 顆，還剩下幾顆？",
+   "choices": [
+    "2",
+    "0",
+    "1",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "3 - 3 = 0。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-078",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "小晴有 2 個包子，送給朋友 1 個，還剩下幾個？",
+   "choices": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "answer": 0,
+   "explain": "2 - 1 = 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-079",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "志明有 5 個髮夾，送給朋友 4 個，還剩下幾個？",
+   "choices": [
+    "0",
+    "2",
+    "3",
+    "1"
+   ],
+   "answer": 3,
+   "explain": "5 - 4 = 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-080",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "2 - 2 = ?",
+   "choices": [
+    "2",
+    "10",
+    "0",
+    "1"
+   ],
+   "answer": 2,
+   "explain": "2 拿走 2 剩下 0。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-081",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "小婷有 6 顆雞蛋，送給朋友 5 顆，還剩下幾顆？",
+   "choices": [
+    "1",
+    "0",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "6 - 5 = 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-082",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "6 - 5 = ?",
+   "choices": [
+    "0",
+    "3",
+    "1",
+    "2"
+   ],
+   "answer": 2,
+   "explain": "6 拿走 5 剩下 1。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-083",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "大雄有 3 個髮夾，送給朋友 1 個，還剩下幾個？",
+   "choices": [
+    "4",
+    "2",
+    "3",
+    "1"
+   ],
+   "answer": 1,
+   "explain": "3 - 1 = 2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-084",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "佳佳有 7 顆橘子，送給朋友 4 顆，還剩下幾顆？",
+   "choices": [
+    "5",
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "7 - 4 = 3。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-085",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "7 - ( ) = 2，( ) 裡是多少？",
+   "choices": [
+    "5",
+    "6",
+    "4",
+    "7"
+   ],
+   "answer": 0,
+   "explain": "7 分成 2 和 5，所以是 5。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-086",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "宏宏有 4 張貼紙，送給朋友 1 張，還剩下幾張？",
+   "choices": [
+    "2",
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": 2,
+   "explain": "4 - 1 = 3。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-087",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "大雄有 10 個包子，送給朋友 3 個，還剩下幾個？",
+   "choices": [
+    "9",
+    "8",
+    "6",
+    "7"
+   ],
+   "answer": 3,
+   "explain": "10 - 3 = 7。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-088",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "小華有 9 張貼紙，送給朋友 4 張，還剩下幾張？",
+   "choices": [
+    "7",
+    "5",
+    "6",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "9 - 4 = 5。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-089",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "宏宏有 3 個髮夾，送給朋友 3 個，還剩下幾個？",
+   "choices": [
+    "10",
+    "1",
+    "2",
+    "0"
+   ],
+   "answer": 3,
+   "explain": "3 - 3 = 0。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-090",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "8 - ( ) = 3，( ) 裡是多少？",
+   "choices": [
+    "4",
+    "7",
+    "6",
+    "5"
+   ],
+   "answer": 3,
+   "explain": "8 分成 3 和 5，所以是 5。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-091",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "美美有 7 顆蘋果，送給朋友 2 顆，還剩下幾顆？",
+   "choices": [
+    "7",
+    "4",
+    "6",
+    "5"
+   ],
+   "answer": 3,
+   "explain": "7 - 2 = 5。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-092",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "number",
+   "question": "3 - ( ) = 2，( ) 裡是多少？",
+   "answer": "1",
+   "explain": "3 分成 2 和 1，所以是 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-093",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "number",
+   "question": "6 - 3 = ?",
+   "answer": "3",
+   "explain": "6 拿走 3 剩下 3。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-094",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "4 - 1 = ?",
+   "choices": [
+    "2",
+    "3",
+    "5",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "4 拿走 1 剩下 3。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-095",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "5 - ( ) = 3，( ) 裡是多少？",
+   "choices": [
+    "3",
+    "4",
+    "1",
+    "2"
+   ],
+   "answer": 3,
+   "explain": "5 分成 3 和 2，所以是 2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-096",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "佳佳有 5 本故事書，送給朋友 4 本，還剩下幾本？",
+   "choices": [
+    "1",
+    "3",
+    "0",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "5 - 4 = 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-097",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "number",
+   "question": "7 - 2 = ?",
+   "answer": "5",
+   "explain": "7 拿走 2 剩下 5。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-098",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "number",
+   "question": "2 - ( ) = 1，( ) 裡是多少？",
+   "answer": "1",
+   "explain": "2 分成 1 和 1，所以是 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-099",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "5 - 2 = ?",
+   "choices": [
+    "2",
+    "4",
+    "5",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "5 拿走 2 剩下 3。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-100",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "10 以內的減法",
+   "curriculum": "N-1-3",
+   "type": "single",
+   "question": "小婷有 9 張貼紙，送給朋友 7 張，還剩下幾張？",
+   "choices": [
+    "4",
+    "2",
+    "3",
+    "1"
+   ],
+   "answer": 1,
+   "explain": "9 - 7 = 2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-101",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "小朋友排成一排，宏宏從前面數是第 6 個，他前面有幾個人？",
+   "choices": [
+    "7",
+    "6",
+    "4",
+    "5"
+   ],
+   "answer": 3,
+   "explain": "第 6 個的前面有 5 個人。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-102",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "一排有 8 個人，宏宏從前面數是第 5 個，從後面數是第幾個？",
+   "choices": [
+    "4",
+    "6",
+    "3",
+    "5"
+   ],
+   "answer": 0,
+   "explain": "後面還有 3 人，所以從後面數是第 4 個。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g1-s1-103",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "小朋友排成一排，安安從前面數是第 8 個，他前面有幾個人？",
+   "choices": [
+    "8",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": 2,
+   "explain": "第 8 個的前面有 7 個人。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-104",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "小朋友排成一排，安安從前面數是第 5 個，他前面有幾個人？",
+   "choices": [
+    "4",
+    "5",
+    "6",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "第 5 個的前面有 4 個人。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-105",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "一排有 9 個人，美美從前面數是第 9 個，從後面數是第幾個？",
+   "choices": [
+    "3",
+    "0",
+    "2",
+    "1"
+   ],
+   "answer": 3,
+   "explain": "後面還有 0 人，所以從後面數是第 1 個。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g1-s1-106",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "一排有 5 個人，大雄從前面數是第 4 個，從後面數是第幾個？",
+   "choices": [
+    "4",
+    "1",
+    "3",
+    "2"
+   ],
+   "answer": 3,
+   "explain": "後面還有 1 人，所以從後面數是第 2 個。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g1-s1-107",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "一排有 10 個人，美美從前面數是第 6 個，從後面數是第幾個？",
+   "choices": [
+    "6",
+    "5",
+    "7",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "後面還有 4 人，所以從後面數是第 5 個。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g1-s1-108",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "一排有 8 個人，小芳從前面數是第 7 個，從後面數是第幾個？",
+   "choices": [
+    "4",
+    "2",
+    "3",
+    "1"
+   ],
+   "answer": 1,
+   "explain": "後面還有 1 人，所以從後面數是第 2 個。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g1-s1-109",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "一排有 8 個人，美美從前面數是第 6 個，從後面數是第幾個？",
+   "choices": [
+    "5",
+    "4",
+    "2",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "後面還有 2 人，所以從後面數是第 3 個。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g1-s1-110",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "樂樂排隊，前面有 3 個人，後面有 3 個人，這一排一共有幾個人？",
+   "choices": [
+    "7",
+    "6",
+    "8",
+    "9"
+   ],
+   "answer": 0,
+   "explain": "3 + 3 再加上樂樂自己 1 人，共 7 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g1-s1-111",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "小朋友排成一排，小翔從前面數是第 6 個，他前面有幾個人？",
+   "choices": [
+    "4",
+    "7",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "explain": "第 6 個的前面有 5 個人。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-112",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "阿傑排隊，前面有 4 個人，後面有 4 個人，這一排一共有幾個人？",
+   "choices": [
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "answer": 1,
+   "explain": "4 + 4 再加上阿傑自己 1 人，共 9 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g1-s1-113",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "小婷排隊，前面有 2 個人，後面有 2 個人，這一排一共有幾個人？",
+   "choices": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": 1,
+   "explain": "2 + 2 再加上小婷自己 1 人，共 5 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g1-s1-114",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "宏宏排隊，前面有 1 個人，後面有 1 個人，這一排一共有幾個人？",
+   "choices": [
+    "2",
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": 2,
+   "explain": "1 + 1 再加上宏宏自己 1 人，共 3 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g1-s1-115",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "小朋友排成一排，宏宏從前面數是第 5 個，他前面有幾個人？",
+   "choices": [
+    "3",
+    "5",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "explain": "第 5 個的前面有 4 個人。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-116",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "小晴排隊，前面有 5 個人，後面有 2 個人，這一排一共有幾個人？",
+   "choices": [
+    "9",
+    "8",
+    "7",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "5 + 2 再加上小晴自己 1 人，共 8 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g1-s1-117",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "小明排隊，前面有 2 個人，後面有 2 個人，這一排一共有幾個人？",
+   "choices": [
+    "6",
+    "7",
+    "5",
+    "4"
+   ],
+   "answer": 2,
+   "explain": "2 + 2 再加上小明自己 1 人，共 5 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g1-s1-118",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "小朋友排成一排，小明從前面數是第 7 個，他前面有幾個人？",
+   "choices": [
+    "7",
+    "6",
+    "8",
+    "5"
+   ],
+   "answer": 1,
+   "explain": "第 7 個的前面有 6 個人。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-119",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "小朋友排成一排，小華從前面數是第 5 個，他前面有幾個人？",
+   "choices": [
+    "3",
+    "6",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "explain": "第 5 個的前面有 4 個人。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-120",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "怡君排隊，前面有 2 個人，後面有 1 個人，這一排一共有幾個人？",
+   "choices": [
+    "4",
+    "5",
+    "6",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "2 + 1 再加上怡君自己 1 人，共 4 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g1-s1-121",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "一排有 6 個人，小芳從前面數是第 5 個，從後面數是第幾個？",
+   "choices": [
+    "4",
+    "3",
+    "1",
+    "2"
+   ],
+   "answer": 3,
+   "explain": "後面還有 1 人，所以從後面數是第 2 個。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g1-s1-122",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "一排有 9 個人，小翔從前面數是第 2 個，從後面數是第幾個？",
+   "choices": [
+    "9",
+    "7",
+    "8",
+    "10"
+   ],
+   "answer": 2,
+   "explain": "後面還有 7 人，所以從後面數是第 8 個。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g1-s1-123",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "一排有 5 個人，樂樂從前面數是第 3 個，從後面數是第幾個？",
+   "choices": [
+    "4",
+    "5",
+    "2",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "後面還有 2 人，所以從後面數是第 3 個。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g1-s1-124",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "小朋友排成一排，樂樂從前面數是第 5 個，他前面有幾個人？",
+   "choices": [
+    "4",
+    "5",
+    "3",
+    "6"
+   ],
+   "answer": 0,
+   "explain": "第 5 個的前面有 4 個人。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-125",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "第幾個",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "佳佳排隊，前面有 2 個人，後面有 4 個人，這一排一共有幾個人？",
+   "choices": [
+    "6",
+    "9",
+    "8",
+    "7"
+   ],
+   "answer": 3,
+   "explain": "2 + 4 再加上佳佳自己 1 人，共 7 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g1-s1-126",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "「魔術方塊」的形狀最像哪一種？",
+   "choices": [
+    "圓柱",
+    "長方體",
+    "正方體",
+    "球"
+   ],
+   "answer": 2,
+   "explain": "魔術方塊的形狀像正方體。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-127",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "2 個正方形一共有幾個邊？",
+   "choices": [
+    "8",
+    "7",
+    "9",
+    "10"
+   ],
+   "answer": 0,
+   "explain": "1 個正方形有 4 個邊，2 個一共 8 個。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-128",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "2 個三角形和 1 個正方形，一共有幾個角？",
+   "choices": [
+    "10",
+    "12",
+    "9",
+    "11"
+   ],
+   "answer": 0,
+   "explain": "三角形有 3 個角，正方形有 4 個，合起來 10 個。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g1-s1-129",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "「鉛筆盒」的形狀最像哪一種？",
+   "choices": [
+    "長方體",
+    "正方體",
+    "圓柱",
+    "球"
+   ],
+   "answer": 0,
+   "explain": "鉛筆盒的形狀像長方體。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-130",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "2 個正方形一共有幾個角？",
+   "choices": [
+    "8",
+    "10",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "explain": "1 個正方形有 4 個角，2 個一共 8 個。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-131",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "5 個長方形一共有幾個邊？",
+   "choices": [
+    "21",
+    "20",
+    "19",
+    "22"
+   ],
+   "answer": 1,
+   "explain": "1 個長方形有 4 個邊，5 個一共 20 個。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-132",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "1 個三角形一共有幾個邊？",
+   "choices": [
+    "3",
+    "4",
+    "5",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "1 個三角形有 3 個邊，1 個一共 3 個。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-133",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "4 個三角形一共有幾個邊？",
+   "choices": [
+    "13",
+    "11",
+    "14",
+    "12"
+   ],
+   "answer": 3,
+   "explain": "1 個三角形有 3 個邊，4 個一共 12 個。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-134",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "2 個正方形和 1 個三角形，一共有幾個角？",
+   "choices": [
+    "13",
+    "12",
+    "10",
+    "11"
+   ],
+   "answer": 3,
+   "explain": "正方形有 4 個角，三角形有 3 個，合起來 11 個。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g1-s1-135",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "5 個正方形一共有幾個邊？",
+   "choices": [
+    "21",
+    "19",
+    "20",
+    "22"
+   ],
+   "answer": 2,
+   "explain": "1 個正方形有 4 個邊，5 個一共 20 個。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-136",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "「乒乓球」的形狀最像哪一種？",
+   "choices": [
+    "正方體",
+    "圓柱",
+    "球",
+    "長方體"
+   ],
+   "answer": 2,
+   "explain": "乒乓球的形狀像球。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-137",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "3 個三角形一共有幾個角？",
+   "choices": [
+    "11",
+    "9",
+    "8",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "1 個三角形有 3 個角，3 個一共 9 個。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-138",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "「面紙盒」的形狀最像哪一種？",
+   "choices": [
+    "圓柱",
+    "長方體",
+    "球",
+    "正方體"
+   ],
+   "answer": 1,
+   "explain": "面紙盒的形狀像長方體。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-139",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "2 個三角形和 1 個長方形，一共有幾個邊？",
+   "choices": [
+    "12",
+    "11",
+    "9",
+    "10"
+   ],
+   "answer": 3,
+   "explain": "三角形有 3 個邊，長方形有 4 個，合起來 10 個。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g1-s1-140",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "3 個長方形和 1 個正方形，一共有幾個邊？",
+   "choices": [
+    "15",
+    "17",
+    "18",
+    "16"
+   ],
+   "answer": 3,
+   "explain": "長方形有 4 個邊，正方形有 4 個，合起來 16 個。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g1-s1-141",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "「冰箱」的形狀最像哪一種？",
+   "choices": [
+    "正方體",
+    "球",
+    "圓柱",
+    "長方體"
+   ],
+   "answer": 3,
+   "explain": "冰箱的形狀像長方體。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-142",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "「骰子」的形狀最像哪一種？",
+   "choices": [
+    "正方體",
+    "長方體",
+    "球",
+    "圓柱"
+   ],
+   "answer": 0,
+   "explain": "骰子的形狀像正方體。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-143",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "5 個三角形一共有幾個角？",
+   "choices": [
+    "16",
+    "14",
+    "15",
+    "17"
+   ],
+   "answer": 2,
+   "explain": "1 個三角形有 3 個角，5 個一共 15 個。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-144",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "3 個正方形一共有幾個邊？",
+   "choices": [
+    "11",
+    "13",
+    "14",
+    "12"
+   ],
+   "answer": 3,
+   "explain": "1 個正方形有 4 個邊，3 個一共 12 個。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-145",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "「罐頭」的形狀最像哪一種？",
+   "choices": [
+    "正方體",
+    "圓柱",
+    "長方體",
+    "球"
+   ],
+   "answer": 1,
+   "explain": "罐頭的形狀像圓柱。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-146",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "2 個三角形和 1 個正方形，一共有幾個邊？",
+   "choices": [
+    "10",
+    "12",
+    "11",
+    "9"
+   ],
+   "answer": 0,
+   "explain": "三角形有 3 個邊，正方形有 4 個，合起來 10 個。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g1-s1-147",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "5 個正方形一共有幾個角？",
+   "choices": [
+    "19",
+    "22",
+    "20",
+    "21"
+   ],
+   "answer": 2,
+   "explain": "1 個正方形有 4 個角，5 個一共 20 個。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-148",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "3 個長方形一共有幾個角？",
+   "choices": [
+    "12",
+    "13",
+    "11",
+    "14"
+   ],
+   "answer": 0,
+   "explain": "1 個長方形有 4 個角，3 個一共 12 個。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-149",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "「彈珠」的形狀最像哪一種？",
+   "choices": [
+    "球",
+    "圓柱",
+    "長方體",
+    "正方體"
+   ],
+   "answer": 0,
+   "explain": "彈珠的形狀像球。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-150",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "認識形狀",
+   "curriculum": "S-1-1",
+   "type": "single",
+   "question": "「磚塊」的形狀最像哪一種？",
+   "choices": [
+    "長方體",
+    "正方體",
+    "球",
+    "圓柱"
+   ],
+   "answer": 0,
+   "explain": "磚塊的形狀像長方體。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-151",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "筷子 3 個迴紋針，跳繩 10 個迴紋針，牙刷 7 個迴紋針，直尺 4 個迴紋針。哪一個最長？",
+   "choices": [
+    "直尺",
+    "牙刷",
+    "筷子",
+    "跳繩"
+   ],
+   "answer": 3,
+   "explain": "數量最多的最長，是跳繩。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-152",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "跳繩有 6 個迴紋針長，雨傘比跳繩短 4 個迴紋針，雨傘有幾個迴紋針長？",
+   "choices": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "6 - 4 = 2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-153",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "橡皮擦有 6 個積木長，課本比橡皮擦短 4 個積木，課本有幾個積木長？",
+   "choices": [
+    "2",
+    "4",
+    "1",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "6 - 4 = 2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-154",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "用積木量長度，彩色筆有 7 個積木長，牙刷有 3 個積木長。彩色筆比牙刷長幾個積木？",
+   "choices": [
+    "6",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "explain": "7 - 3 = 4。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-155",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "直尺 7 個迴紋針，筷子 8 個迴紋針，橡皮擦 5 個迴紋針，跳繩 6 個迴紋針。哪一個最短？",
+   "choices": [
+    "筷子",
+    "橡皮擦",
+    "跳繩",
+    "直尺"
+   ],
+   "answer": 1,
+   "explain": "數量最少的最短，是橡皮擦。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-156",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "雨傘有 8 個迴紋針長，筷子比雨傘短 4 個迴紋針，筷子有幾個迴紋針長？",
+   "choices": [
+    "6",
+    "4",
+    "5",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "8 - 4 = 4。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-157",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "筷子 7 個迴紋針，雨傘 4 個迴紋針，鉛筆 8 個迴紋針，彩色筆 9 個迴紋針。哪一個最長？",
+   "choices": [
+    "鉛筆",
+    "彩色筆",
+    "筷子",
+    "雨傘"
+   ],
+   "answer": 1,
+   "explain": "數量最多的最長，是彩色筆。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-158",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "用方格量長度，直尺有 4 個方格長，筷子有 1 個方格長。直尺比筷子長幾個方格？",
+   "choices": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "answer": 1,
+   "explain": "4 - 1 = 3。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-159",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "用方格量長度，鉛筆有 6 個方格長，課本有 4 個方格長。鉛筆比課本長幾個方格？",
+   "choices": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "6 - 4 = 2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-160",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "鉛筆 10 個方格，橡皮擦 8 個方格，筷子 3 個方格，雨傘 5 個方格。哪一個最長？",
+   "choices": [
+    "橡皮擦",
+    "雨傘",
+    "鉛筆",
+    "筷子"
+   ],
+   "answer": 2,
+   "explain": "數量最多的最長，是鉛筆。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-161",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "用方格量長度，鉛筆有 5 個方格長，彩色筆有 1 個方格長。鉛筆比彩色筆長幾個方格？",
+   "choices": [
+    "6",
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": 1,
+   "explain": "5 - 1 = 4。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-162",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "用迴紋針量長度，湯匙有 9 個迴紋針長，直尺有 4 個迴紋針長。湯匙比直尺長幾個迴紋針？",
+   "choices": [
+    "7",
+    "6",
+    "4",
+    "5"
+   ],
+   "answer": 3,
+   "explain": "9 - 4 = 5。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-163",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "橡皮擦有 10 個迴紋針長，雨傘比橡皮擦短 2 個迴紋針，雨傘有幾個迴紋針長？",
+   "choices": [
+    "8",
+    "9",
+    "10",
+    "7"
+   ],
+   "answer": 0,
+   "explain": "10 - 2 = 8。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-164",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "橡皮擦 6 個積木，湯匙 8 個積木，直尺 10 個積木，彩色筆 7 個積木。哪一個最長？",
+   "choices": [
+    "彩色筆",
+    "橡皮擦",
+    "湯匙",
+    "直尺"
+   ],
+   "answer": 3,
+   "explain": "數量最多的最長，是直尺。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-165",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "用方格量長度，牙刷有 10 個方格長，鉛筆有 7 個方格長。牙刷比鉛筆長幾個方格？",
+   "choices": [
+    "5",
+    "3",
+    "2",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "10 - 7 = 3。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-166",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "橡皮擦 3 個迴紋針，跳繩 6 個迴紋針，筷子 8 個迴紋針，彩色筆 5 個迴紋針。哪一個最長？",
+   "choices": [
+    "跳繩",
+    "彩色筆",
+    "橡皮擦",
+    "筷子"
+   ],
+   "answer": 3,
+   "explain": "數量最多的最長，是筷子。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-167",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "雨傘 9 個迴紋針，湯匙 10 個迴紋針，彩色筆 3 個迴紋針，鉛筆 5 個迴紋針。哪一個最短？",
+   "choices": [
+    "雨傘",
+    "湯匙",
+    "彩色筆",
+    "鉛筆"
+   ],
+   "answer": 2,
+   "explain": "數量最少的最短，是彩色筆。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-168",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "用方格量長度，課本有 7 個方格長，雨傘有 2 個方格長。課本比雨傘長幾個方格？",
+   "choices": [
+    "5",
+    "6",
+    "4",
+    "7"
+   ],
+   "answer": 0,
+   "explain": "7 - 2 = 5。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-169",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "用方格量長度，雨傘有 9 個方格長，課本有 3 個方格長。雨傘比課本長幾個方格？",
+   "choices": [
+    "8",
+    "5",
+    "7",
+    "6"
+   ],
+   "answer": 3,
+   "explain": "9 - 3 = 6。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-170",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "用積木量長度，直尺有 8 個積木長，鉛筆有 7 個積木長。直尺比鉛筆長幾個積木？",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "8 - 7 = 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-171",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "用積木量長度，筷子有 6 個積木長，課本有 5 個積木長。筷子比課本長幾個積木？",
+   "choices": [
+    "0",
+    "3",
+    "2",
+    "1"
+   ],
+   "answer": 3,
+   "explain": "6 - 5 = 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-172",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "用方格量長度，課本有 9 個方格長，鉛筆有 3 個方格長。課本比鉛筆長幾個方格？",
+   "choices": [
+    "6",
+    "8",
+    "7",
+    "5"
+   ],
+   "answer": 0,
+   "explain": "9 - 3 = 6。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-173",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "用迴紋針量長度，橡皮擦有 9 個迴紋針長，課本有 6 個迴紋針長。橡皮擦比課本長幾個迴紋針？",
+   "choices": [
+    "5",
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "9 - 6 = 3。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-174",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "用迴紋針量長度，牙刷有 5 個迴紋針長，彩色筆有 1 個迴紋針長。牙刷比彩色筆長幾個迴紋針？",
+   "choices": [
+    "3",
+    "4",
+    "6",
+    "5"
+   ],
+   "answer": 1,
+   "explain": "5 - 1 = 4。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-175",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "比長短",
+   "curriculum": "N-1-5",
+   "type": "single",
+   "question": "用方格量長度，橡皮擦有 5 個方格長，雨傘有 2 個方格長。橡皮擦比雨傘長幾個方格？",
+   "choices": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "answer": 1,
+   "explain": "5 - 2 = 3。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g1-s1-176",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "比 15 多 1 的數是多少？",
+   "choices": [
+    "15",
+    "17",
+    "16",
+    "18"
+   ],
+   "answer": 2,
+   "explain": "15 往後數 1 個是 16。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-177",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "23 是幾個十和幾個一？",
+   "choices": [
+    "2 個十和 3 個一",
+    "2 個十和 4 個一",
+    "3 個十和 2 個一",
+    "3 個十和 3 個一"
+   ],
+   "answer": 0,
+   "explain": "23 的十位是 2，個位是 3。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-178",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "16、17、( )、19，( ) 裡是多少？",
+   "choices": [
+    "19",
+    "17",
+    "20",
+    "18"
+   ],
+   "answer": 3,
+   "explain": "一個一個往後數，17 後面是 18。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-179",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "比 20 多 1 的數是多少？",
+   "choices": [
+    "23",
+    "21",
+    "20",
+    "22"
+   ],
+   "answer": 1,
+   "explain": "20 往後數 1 個是 21。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-180",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "2 個十和 8 個一是多少？",
+   "choices": [
+    "29",
+    "27",
+    "28",
+    "30"
+   ],
+   "answer": 2,
+   "explain": "2 個十是 20，再加 8 是 28。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-181",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "比 26 多 1 的數是多少？",
+   "choices": [
+    "29",
+    "26",
+    "27",
+    "28"
+   ],
+   "answer": 2,
+   "explain": "26 往後數 1 個是 27。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-182",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "12 是幾個十和幾個一？",
+   "choices": [
+    "1 個十和 2 個一",
+    "2 個十和 2 個一",
+    "2 個十和 1 個一",
+    "1 個十和 3 個一"
+   ],
+   "answer": 0,
+   "explain": "12 的十位是 1，個位是 2。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-183",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "27 是幾個十和幾個一？",
+   "choices": [
+    "7 個十和 2 個一",
+    "3 個十和 7 個一",
+    "2 個十和 8 個一",
+    "2 個十和 7 個一"
+   ],
+   "answer": 3,
+   "explain": "27 的十位是 2，個位是 7。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-184",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "14、15、( )、17，( ) 裡是多少？",
+   "choices": [
+    "15",
+    "17",
+    "18",
+    "16"
+   ],
+   "answer": 3,
+   "explain": "一個一個往後數，15 後面是 16。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-185",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "14 是幾個十和幾個一？",
+   "choices": [
+    "4 個十和 1 個一",
+    "1 個十和 5 個一",
+    "2 個十和 4 個一",
+    "1 個十和 4 個一"
+   ],
+   "answer": 3,
+   "explain": "14 的十位是 1，個位是 4。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-186",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "29 是幾個十和幾個一？",
+   "choices": [
+    "9 個十和 2 個一",
+    "2 個十和 9 個一",
+    "2 個十和 10 個一",
+    "3 個十和 9 個一"
+   ],
+   "answer": 1,
+   "explain": "29 的十位是 2，個位是 9。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-187",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "17 是幾個十和幾個一？",
+   "choices": [
+    "2 個十和 7 個一",
+    "7 個十和 1 個一",
+    "1 個十和 7 個一",
+    "1 個十和 8 個一"
+   ],
+   "answer": 2,
+   "explain": "17 的十位是 1，個位是 7。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-188",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "比 20 少 1 的數是多少？",
+   "choices": [
+    "20",
+    "18",
+    "19",
+    "21"
+   ],
+   "answer": 2,
+   "explain": "20 往前數 1 個是 19。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-189",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "11、12、( )、14，( ) 裡是多少？",
+   "choices": [
+    "15",
+    "13",
+    "12",
+    "14"
+   ],
+   "answer": 1,
+   "explain": "一個一個往後數，12 後面是 13。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-190",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "2 個十和 4 個一是多少？",
+   "choices": [
+    "26",
+    "25",
+    "23",
+    "24"
+   ],
+   "answer": 3,
+   "explain": "2 個十是 20，再加 4 是 24。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-191",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "3 個十和 0 個一是多少？",
+   "choices": [
+    "29",
+    "31",
+    "30",
+    "32"
+   ],
+   "answer": 2,
+   "explain": "3 個十是 30，再加 0 是 30。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-192",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "number",
+   "question": "2 個十和 9 個一是多少？",
+   "answer": "29",
+   "explain": "2 個十是 20，再加 9 是 29。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-193",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "26、27、( )、29，( ) 裡是多少？",
+   "choices": [
+    "27",
+    "28",
+    "30",
+    "29"
+   ],
+   "answer": 1,
+   "explain": "一個一個往後數，27 後面是 28。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-194",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "15、16、( )、18，( ) 裡是多少？",
+   "choices": [
+    "19",
+    "16",
+    "18",
+    "17"
+   ],
+   "answer": 3,
+   "explain": "一個一個往後數，16 後面是 17。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-195",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "比 25 少 1 的數是多少？",
+   "choices": [
+    "23",
+    "25",
+    "26",
+    "24"
+   ],
+   "answer": 3,
+   "explain": "25 往前數 1 個是 24。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-196",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "比 19 多 1 的數是多少？",
+   "choices": [
+    "20",
+    "22",
+    "19",
+    "21"
+   ],
+   "answer": 0,
+   "explain": "19 往後數 1 個是 20。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-197",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "比 27 少 1 的數是多少？",
+   "choices": [
+    "27",
+    "25",
+    "28",
+    "26"
+   ],
+   "answer": 3,
+   "explain": "27 往前數 1 個是 26。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-198",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "比 29 多 1 的數是多少？",
+   "choices": [
+    "30",
+    "29",
+    "31",
+    "32"
+   ],
+   "answer": 0,
+   "explain": "29 往後數 1 個是 30。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-199",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "19 是幾個十和幾個一？",
+   "choices": [
+    "1 個十和 10 個一",
+    "9 個十和 1 個一",
+    "1 個十和 9 個一",
+    "2 個十和 9 個一"
+   ],
+   "answer": 2,
+   "explain": "19 的十位是 1，個位是 9。",
+   "difficulty": 1
+  },
+  {
+   "id": "math-g1-s1-200",
+   "subject": "math",
+   "grade": 1,
+   "semester": 1,
+   "unit": "30 以內的數",
+   "curriculum": "N-1-1",
+   "type": "single",
+   "question": "比 16 少 1 的數是多少？",
+   "choices": [
+    "14",
+    "17",
+    "16",
+    "15"
+   ],
+   "answer": 3,
+   "explain": "16 往前數 1 個是 15。",
+   "difficulty": 1
+  }
+ ]
+}

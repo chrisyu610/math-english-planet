@@ -1,0 +1,3733 @@
+{
+ "subject": "math",
+ "grade": 4,
+ "semester": 2,
+ "units": [
+  {
+   "unit": "二位小數",
+   "curriculum": "N-4-7"
+  },
+  {
+   "unit": "小數加減",
+   "curriculum": "N-4-8"
+  },
+  {
+   "unit": "周長與面積",
+   "curriculum": "S-4-3"
+  },
+  {
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6"
+  },
+  {
+   "unit": "24 時制",
+   "curriculum": "N-4-13"
+  },
+  {
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9"
+  },
+  {
+   "unit": "四邊形",
+   "curriculum": "S-4-6"
+  },
+  {
+   "unit": "體積",
+   "curriculum": "N-4-14"
+  }
+ ],
+ "questions": [
+  {
+   "id": "math-g4-s2-001",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "3.47 是幾個 0.01？",
+   "choices": [
+    "34",
+    "3470",
+    "357",
+    "347"
+   ],
+   "answer": 3,
+   "explain": "3.47 裡有 347 個 0.01。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-002",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "8.86 的十分位數字是多少？",
+   "choices": [
+    "1",
+    "6",
+    "8",
+    "0"
+   ],
+   "answer": 2,
+   "explain": "8.86：個位 8、十分位 8、百分位 6。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-003",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "下面哪一個數最大？",
+   "choices": [
+    "7.87",
+    "7.06",
+    "1.03",
+    "6.19"
+   ],
+   "answer": 0,
+   "explain": "先比整數部分，再比十分位、百分位。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-004",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "下面哪一個數最小？",
+   "choices": [
+    "3.31",
+    "1.24",
+    "7.39",
+    "5.83"
+   ],
+   "answer": 1,
+   "explain": "先比整數部分，再比十分位、百分位。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-005",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "7.42 的十分位數字是多少？",
+   "choices": [
+    "7",
+    "4",
+    "2",
+    "0"
+   ],
+   "answer": 1,
+   "explain": "7.42：個位 7、十分位 4、百分位 2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-006",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "9.82 是幾個 0.01？",
+   "choices": [
+    "9820",
+    "98",
+    "982",
+    "992"
+   ],
+   "answer": 2,
+   "explain": "9.82 裡有 982 個 0.01。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-007",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "2.54 的百分位數字是多少？",
+   "choices": [
+    "4",
+    "0",
+    "5",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "2.54：個位 2、十分位 5、百分位 4。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-008",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "9.21 的百分位數字是多少？",
+   "choices": [
+    "9",
+    "1",
+    "0",
+    "2"
+   ],
+   "answer": 1,
+   "explain": "9.21：個位 9、十分位 2、百分位 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-009",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "9.23 的百分位數字是多少？",
+   "choices": [
+    "0",
+    "9",
+    "2",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "9.23：個位 9、十分位 2、百分位 3。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-010",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "8.19 是幾個 0.01？",
+   "choices": [
+    "8190",
+    "81",
+    "819",
+    "829"
+   ],
+   "answer": 2,
+   "explain": "8.19 裡有 819 個 0.01。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-011",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "9.95 的個位數字是多少？",
+   "choices": [
+    "1",
+    "0",
+    "5",
+    "9"
+   ],
+   "answer": 3,
+   "explain": "9.95：個位 9、十分位 9、百分位 5。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-012",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "1.87 的十分位數字是多少？",
+   "choices": [
+    "1",
+    "0",
+    "8",
+    "7"
+   ],
+   "answer": 2,
+   "explain": "1.87：個位 1、十分位 8、百分位 7。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-013",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "4.09 的百分位數字是多少？",
+   "choices": [
+    "1",
+    "4",
+    "0",
+    "9"
+   ],
+   "answer": 3,
+   "explain": "4.09：個位 4、十分位 0、百分位 9。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-014",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "3.32 的個位數字是多少？",
+   "choices": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "answer": 2,
+   "explain": "3.32：個位 3、十分位 3、百分位 2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-015",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "8.09 是幾個 0.01？",
+   "choices": [
+    "80",
+    "809",
+    "819",
+    "8090"
+   ],
+   "answer": 1,
+   "explain": "8.09 裡有 809 個 0.01。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-016",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "2.51 是幾個 0.01？",
+   "choices": [
+    "261",
+    "2510",
+    "25",
+    "251"
+   ],
+   "answer": 3,
+   "explain": "2.51 裡有 251 個 0.01。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-017",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "4.30 的百分位數字是多少？",
+   "choices": [
+    "0",
+    "3",
+    "4",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "4.30：個位 4、十分位 3、百分位 0。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-018",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "3.79 是幾個 0.01？",
+   "choices": [
+    "3790",
+    "37",
+    "389",
+    "379"
+   ],
+   "answer": 3,
+   "explain": "3.79 裡有 379 個 0.01。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-019",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "7.01 的個位數字是多少？",
+   "choices": [
+    "2",
+    "0",
+    "7",
+    "1"
+   ],
+   "answer": 2,
+   "explain": "7.01：個位 7、十分位 0、百分位 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-020",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "7.99 是幾個 0.01？",
+   "choices": [
+    "809",
+    "79",
+    "7990",
+    "799"
+   ],
+   "answer": 3,
+   "explain": "7.99 裡有 799 個 0.01。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-021",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "7.28 是幾個 0.01？",
+   "choices": [
+    "7280",
+    "728",
+    "72",
+    "738"
+   ],
+   "answer": 1,
+   "explain": "7.28 裡有 728 個 0.01。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-022",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "2.39 是幾個 0.01？",
+   "choices": [
+    "239",
+    "23",
+    "2390",
+    "249"
+   ],
+   "answer": 0,
+   "explain": "2.39 裡有 239 個 0.01。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-023",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "8.98 是幾個 0.01？",
+   "choices": [
+    "89",
+    "908",
+    "898",
+    "8980"
+   ],
+   "answer": 2,
+   "explain": "8.98 裡有 898 個 0.01。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-024",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "8.33 是幾個 0.01？",
+   "choices": [
+    "833",
+    "8330",
+    "843",
+    "83"
+   ],
+   "answer": 0,
+   "explain": "8.33 裡有 833 個 0.01。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-025",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "二位小數",
+   "curriculum": "N-4-7",
+   "type": "single",
+   "question": "5.43 是幾個 0.01？",
+   "choices": [
+    "54",
+    "543",
+    "5430",
+    "553"
+   ],
+   "answer": 1,
+   "explain": "5.43 裡有 543 個 0.01。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-026",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "single",
+   "question": "5.98 + 1.09 = ?",
+   "choices": [
+    "6.07",
+    "7.17",
+    "7.07",
+    "8.07"
+   ],
+   "answer": 2,
+   "explain": "小數點對齊，答案 7.07。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-027",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "number",
+   "question": "9.55 - 8.18 = ?",
+   "answer": "1.37",
+   "explain": "小數點對齊，答案 1.37。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-028",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "single",
+   "question": "3.8 + 6.17 = ?",
+   "choices": [
+    "9.97",
+    "10.97",
+    "10.07",
+    "8.97"
+   ],
+   "answer": 0,
+   "explain": "小數點對齊，答案 9.97。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-029",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "single",
+   "question": "10 - 1.5 = ?",
+   "choices": [
+    "7.5",
+    "9.5",
+    "8.6",
+    "8.5"
+   ],
+   "answer": 3,
+   "explain": "10 = 10.00，小數點對齊相減，答案 8.5。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-030",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "single",
+   "question": "2.58 + 3.84 = ?",
+   "choices": [
+    "5.42",
+    "6.52",
+    "6.42",
+    "7.42"
+   ],
+   "answer": 2,
+   "explain": "小數點對齊，答案 6.42。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-031",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "number",
+   "question": "20 - 12.61 = ?",
+   "answer": "7.39",
+   "explain": "20 = 20.00，小數點對齊相減，答案 7.39。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-032",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "number",
+   "question": "3.12 + 1.2 = ?",
+   "answer": "4.32",
+   "explain": "小數點對齊，答案 4.32。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-033",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "single",
+   "question": "5 - 4.29 = ?",
+   "choices": [
+    "0.71",
+    "1.71",
+    "0.81",
+    "0.61"
+   ],
+   "answer": 0,
+   "explain": "5 = 5.00，小數點對齊相減，答案 0.71。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-034",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "number",
+   "question": "5 - 1.99 = ?",
+   "answer": "3.01",
+   "explain": "5 = 5.00，小數點對齊相減，答案 3.01。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-035",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "single",
+   "question": "7.45 + 1.61 = ?",
+   "choices": [
+    "8.06",
+    "9.06",
+    "10.06",
+    "9.16"
+   ],
+   "answer": 1,
+   "explain": "小數點對齊，答案 9.06。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-036",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "number",
+   "question": "20 - 7.88 = ?",
+   "answer": "12.12",
+   "explain": "20 = 20.00，小數點對齊相減，答案 12.12。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-037",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "number",
+   "question": "2.55 + 2.33 = ?",
+   "answer": "4.88",
+   "explain": "小數點對齊，答案 4.88。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-038",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "number",
+   "question": "10 - 6.71 = ?",
+   "answer": "3.29",
+   "explain": "10 = 10.00，小數點對齊相減，答案 3.29。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-039",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "single",
+   "question": "6.99 - 2.04 = ?",
+   "choices": [
+    "5.05",
+    "5.95",
+    "4.95",
+    "3.95"
+   ],
+   "answer": 2,
+   "explain": "小數點對齊，答案 4.95。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-040",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "single",
+   "question": "6.41 + 3.48 = ?",
+   "choices": [
+    "8.89",
+    "10.89",
+    "9.99",
+    "9.89"
+   ],
+   "answer": 3,
+   "explain": "小數點對齊，答案 9.89。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-041",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "single",
+   "question": "8.75 - 1.8 = ?",
+   "choices": [
+    "5.95",
+    "7.05",
+    "7.95",
+    "6.95"
+   ],
+   "answer": 3,
+   "explain": "小數點對齊，答案 6.95。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-042",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "single",
+   "question": "4.09 - 2.84 = ?",
+   "choices": [
+    "1.25",
+    "1.35",
+    "0.25",
+    "2.25"
+   ],
+   "answer": 0,
+   "explain": "小數點對齊，答案 1.25。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-043",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "number",
+   "question": "5.13 - 1.19 = ?",
+   "answer": "3.94",
+   "explain": "小數點對齊，答案 3.94。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-044",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "number",
+   "question": "6.67 - 5.86 = ?",
+   "answer": "0.81",
+   "explain": "小數點對齊，答案 0.81。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-045",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "single",
+   "question": "10 - 1.15 = ?",
+   "choices": [
+    "9.85",
+    "8.85",
+    "8.95",
+    "7.85"
+   ],
+   "answer": 1,
+   "explain": "10 = 10.00，小數點對齊相減，答案 8.85。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-046",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "number",
+   "question": "20 - 11.74 = ?",
+   "answer": "8.26",
+   "explain": "20 = 20.00，小數點對齊相減，答案 8.26。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-047",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "single",
+   "question": "3.46 + 3.64 = ?",
+   "choices": [
+    "7.1",
+    "7.2",
+    "8.1",
+    "6.1"
+   ],
+   "answer": 0,
+   "explain": "小數點對齊，答案 7.1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-048",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "number",
+   "question": "5.59 + 1.31 = ?",
+   "answer": "6.9",
+   "explain": "小數點對齊，答案 6.9。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-049",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "single",
+   "question": "3.1 - 1.99 = ?",
+   "choices": [
+    "2.11",
+    "1.21",
+    "0.11",
+    "1.11"
+   ],
+   "answer": 3,
+   "explain": "小數點對齊，答案 1.11。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-050",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數加減",
+   "curriculum": "N-4-8",
+   "type": "number",
+   "question": "3.59 + 2 = ?",
+   "answer": "5.59",
+   "explain": "小數點對齊，答案 5.59。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-051",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "正方形的周長是 16 公分，邊長是幾公分？",
+   "choices": [
+    "5",
+    "4",
+    "8",
+    "9"
+   ],
+   "answer": 1,
+   "explain": "周長 ÷ 4 = 16 ÷ 4 = 4 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-052",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "長方形的面積是 30 平方公分，長是 6 公分，寬是幾公分？",
+   "choices": [
+    "5",
+    "6",
+    "4",
+    "24"
+   ],
+   "answer": 0,
+   "explain": "寬 = 面積 ÷ 長 = 30 ÷ 6 = 5 公分。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-053",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "長方形的面積是 72 平方公分，長是 18 公分，寬是幾公分？",
+   "choices": [
+    "54",
+    "4",
+    "5",
+    "18"
+   ],
+   "answer": 1,
+   "explain": "寬 = 面積 ÷ 長 = 72 ÷ 18 = 4 公分。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-054",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "正方形邊長 11 公分，面積是幾平方公分？",
+   "choices": [
+    "44",
+    "22",
+    "131",
+    "121"
+   ],
+   "answer": 3,
+   "explain": "正方形面積 = 邊長 × 邊長 = 121 平方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-055",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "長方形的面積是 50 平方公分，長是 10 公分，寬是幾公分？",
+   "choices": [
+    "5",
+    "6",
+    "40",
+    "10"
+   ],
+   "answer": 0,
+   "explain": "寬 = 面積 ÷ 長 = 50 ÷ 10 = 5 公分。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-056",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "長方形的面積是 270 平方公分，長是 18 公分，寬是幾公分？",
+   "choices": [
+    "15",
+    "252",
+    "18",
+    "16"
+   ],
+   "answer": 0,
+   "explain": "寬 = 面積 ÷ 長 = 270 ÷ 18 = 15 公分。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-057",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "正方形邊長 16 公分，面積是幾平方公分？",
+   "choices": [
+    "266",
+    "32",
+    "64",
+    "256"
+   ],
+   "answer": 3,
+   "explain": "正方形面積 = 邊長 × 邊長 = 256 平方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-058",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "正方形的周長是 96 公分，邊長是幾公分？",
+   "choices": [
+    "24",
+    "25",
+    "49",
+    "48"
+   ],
+   "answer": 0,
+   "explain": "周長 ÷ 4 = 96 ÷ 4 = 24 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-059",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "長方形的面積是 48 平方公分，長是 8 公分，寬是幾公分？",
+   "choices": [
+    "7",
+    "40",
+    "6",
+    "8"
+   ],
+   "answer": 2,
+   "explain": "寬 = 面積 ÷ 長 = 48 ÷ 8 = 6 公分。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-060",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "長方形長 19 公分、寬 10 公分，面積是幾平方公分？",
+   "choices": [
+    "200",
+    "29",
+    "190",
+    "58"
+   ],
+   "answer": 2,
+   "explain": "長方形面積 = 長 × 寬 = 19 × 10 = 190 平方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-061",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "正方形邊長 6 公分，面積是幾平方公分？",
+   "choices": [
+    "12",
+    "24",
+    "36",
+    "37"
+   ],
+   "answer": 2,
+   "explain": "正方形面積 = 邊長 × 邊長 = 36 平方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-062",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "正方形邊長 17 公分，面積是幾平方公分？",
+   "choices": [
+    "68",
+    "289",
+    "299",
+    "34"
+   ],
+   "answer": 1,
+   "explain": "正方形面積 = 邊長 × 邊長 = 289 平方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-063",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "長方形的面積是 108 平方公分，長是 12 公分，寬是幾公分？",
+   "choices": [
+    "96",
+    "12",
+    "10",
+    "9"
+   ],
+   "answer": 3,
+   "explain": "寬 = 面積 ÷ 長 = 108 ÷ 12 = 9 公分。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-064",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "正方形的周長是 120 公分，邊長是幾公分？",
+   "choices": [
+    "60",
+    "31",
+    "61",
+    "30"
+   ],
+   "answer": 3,
+   "explain": "周長 ÷ 4 = 120 ÷ 4 = 30 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-065",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "長方形長 23 公分、寬 7 公分，面積是幾平方公分？",
+   "choices": [
+    "30",
+    "161",
+    "60",
+    "171"
+   ],
+   "answer": 1,
+   "explain": "長方形面積 = 長 × 寬 = 23 × 7 = 161 平方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-066",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "長方形長 3 公分、寬 2 公分，面積是幾平方公分？",
+   "choices": [
+    "7",
+    "10",
+    "5",
+    "6"
+   ],
+   "answer": 3,
+   "explain": "長方形面積 = 長 × 寬 = 3 × 2 = 6 平方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-067",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "正方形邊長 18 公分，面積是幾平方公分？",
+   "choices": [
+    "36",
+    "324",
+    "72",
+    "334"
+   ],
+   "answer": 1,
+   "explain": "正方形面積 = 邊長 × 邊長 = 324 平方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-068",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "長方形長 5 公分、寬 3 公分，面積是幾平方公分？",
+   "choices": [
+    "16",
+    "15",
+    "8",
+    "14"
+   ],
+   "answer": 1,
+   "explain": "長方形面積 = 長 × 寬 = 5 × 3 = 15 平方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-069",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "正方形邊長 4 公分，面積是幾平方公分？",
+   "choices": [
+    "15",
+    "16",
+    "8",
+    "17"
+   ],
+   "answer": 1,
+   "explain": "正方形面積 = 邊長 × 邊長 = 16 平方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-070",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "正方形的周長是 48 公分，邊長是幾公分？",
+   "choices": [
+    "12",
+    "25",
+    "13",
+    "24"
+   ],
+   "answer": 0,
+   "explain": "周長 ÷ 4 = 48 ÷ 4 = 12 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-071",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "正方形的周長是 36 公分，邊長是幾公分？",
+   "choices": [
+    "18",
+    "10",
+    "9",
+    "19"
+   ],
+   "answer": 2,
+   "explain": "周長 ÷ 4 = 36 ÷ 4 = 9 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-072",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "長方形長 6 公分、寬 5 公分，面積是幾平方公分？",
+   "choices": [
+    "30",
+    "31",
+    "11",
+    "22"
+   ],
+   "answer": 0,
+   "explain": "長方形面積 = 長 × 寬 = 6 × 5 = 30 平方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-073",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "正方形邊長 9 公分，面積是幾平方公分？",
+   "choices": [
+    "18",
+    "81",
+    "36",
+    "82"
+   ],
+   "answer": 1,
+   "explain": "正方形面積 = 邊長 × 邊長 = 81 平方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-074",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "正方形的周長是 76 公分，邊長是幾公分？",
+   "choices": [
+    "39",
+    "19",
+    "38",
+    "20"
+   ],
+   "answer": 1,
+   "explain": "周長 ÷ 4 = 76 ÷ 4 = 19 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-075",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "周長與面積",
+   "curriculum": "S-4-3",
+   "type": "single",
+   "question": "長方形長 15 公分、寬 9 公分，面積是幾平方公分？",
+   "choices": [
+    "24",
+    "135",
+    "48",
+    "145"
+   ],
+   "answer": 1,
+   "explain": "長方形面積 = 長 × 寬 = 15 × 9 = 135 平方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-076",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "4又2/8 + 2又7/8 = ?",
+   "choices": [
+    "7又1/4",
+    "6又1/8",
+    "7又1/8",
+    "8又1/8"
+   ],
+   "answer": 2,
+   "explain": "整數加整數、分數加分數，分子滿 8 就進 1，答案 7又1/8。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-077",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "4又5/6 - 3又4/6 = ?",
+   "choices": [
+    "1又1/6",
+    "1又1/3",
+    "2又1/6",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "分數不夠減時，從整數借 1 化成 6/6，答案 1又1/6。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-078",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "2又4/5 + 2又1/5 = ?",
+   "choices": [
+    "4",
+    "5",
+    "6",
+    "5又1/5"
+   ],
+   "answer": 1,
+   "explain": "整數加整數、分數加分數，分子滿 5 就進 1，答案 5。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-079",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "2又3/8 - 1又5/8 = ?",
+   "choices": [
+    "1又3/4",
+    "3/4",
+    "5/8",
+    "7/8"
+   ],
+   "answer": 1,
+   "explain": "分數不夠減時，從整數借 1 化成 8/8，答案 3/4。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-080",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "4又1/4 + 3又3/4 = ?",
+   "choices": [
+    "9",
+    "7",
+    "8又1/4",
+    "8"
+   ],
+   "answer": 3,
+   "explain": "整數加整數、分數加分數，分子滿 4 就進 1，答案 8。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-081",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "3又8/9 + 3又3/9 = ?",
+   "choices": [
+    "6又2/9",
+    "7又2/9",
+    "8又2/9",
+    "7又1/3"
+   ],
+   "answer": 1,
+   "explain": "整數加整數、分數加分數，分子滿 9 就進 1，答案 7又2/9。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-082",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "4又4/7 + 1又1/7 = ?",
+   "choices": [
+    "6又5/7",
+    "5又6/7",
+    "4又5/7",
+    "5又5/7"
+   ],
+   "answer": 3,
+   "explain": "整數加整數、分數加分數，分子滿 7 就進 1，答案 5又5/7。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-083",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "1又1/3 + 2又1/3 = ?",
+   "choices": [
+    "3又2/3",
+    "2又2/3",
+    "4又2/3",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "整數加整數、分數加分數，分子滿 3 就進 1，答案 3又2/3。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-084",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "3又1/3 - 1又2/3 = ?",
+   "choices": [
+    "2又2/3",
+    "2",
+    "1又1/3",
+    "1又2/3"
+   ],
+   "answer": 3,
+   "explain": "分數不夠減時，從整數借 1 化成 3/3，答案 1又2/3。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-085",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "4又3/5 - 3又2/5 = ?",
+   "choices": [
+    "1又2/5",
+    "1又1/5",
+    "2又1/5",
+    "1"
+   ],
+   "answer": 1,
+   "explain": "分數不夠減時，從整數借 1 化成 5/5，答案 1又1/5。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-086",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "3又2/6 + 3又4/6 = ?",
+   "choices": [
+    "7又1/6",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "explain": "整數加整數、分數加分數，分子滿 6 就進 1，答案 7。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-087",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "2又2/5 + 3又1/5 = ?",
+   "choices": [
+    "6又3/5",
+    "5又3/5",
+    "5又4/5",
+    "4又3/5"
+   ],
+   "answer": 1,
+   "explain": "整數加整數、分數加分數，分子滿 5 就進 1，答案 5又3/5。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-088",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "4又2/4 + 2又2/4 = ?",
+   "choices": [
+    "7又1/4",
+    "8",
+    "6",
+    "7"
+   ],
+   "answer": 3,
+   "explain": "整數加整數、分數加分數，分子滿 4 就進 1，答案 7。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-089",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "4又1/5 + 3又2/5 = ?",
+   "choices": [
+    "8又3/5",
+    "7又3/5",
+    "7又4/5",
+    "6又3/5"
+   ],
+   "answer": 1,
+   "explain": "整數加整數、分數加分數，分子滿 5 就進 1，答案 7又3/5。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-090",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "1又4/6 + 1又2/6 = ?",
+   "choices": [
+    "4",
+    "3又1/6",
+    "2",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "整數加整數、分數加分數，分子滿 6 就進 1，答案 3。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-091",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "4又2/4 + 1又3/4 = ?",
+   "choices": [
+    "5又1/4",
+    "6又1/2",
+    "6又1/4",
+    "7又1/4"
+   ],
+   "answer": 2,
+   "explain": "整數加整數、分數加分數，分子滿 4 就進 1，答案 6又1/4。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-092",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "4又7/8 + 2又6/8 = ?",
+   "choices": [
+    "8又5/8",
+    "7又5/8",
+    "6又5/8",
+    "7又3/4"
+   ],
+   "answer": 1,
+   "explain": "整數加整數、分數加分數，分子滿 8 就進 1，答案 7又5/8。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-093",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "2又3/9 + 1又4/9 = ?",
+   "choices": [
+    "3又8/9",
+    "3又7/9",
+    "4又7/9",
+    "2又7/9"
+   ],
+   "answer": 1,
+   "explain": "整數加整數、分數加分數，分子滿 9 就進 1，答案 3又7/9。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-094",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "2又3/7 - 1又2/7 = ?",
+   "choices": [
+    "2又1/7",
+    "1",
+    "1又1/7",
+    "1又2/7"
+   ],
+   "answer": 2,
+   "explain": "分數不夠減時，從整數借 1 化成 7/7，答案 1又1/7。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-095",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "3又2/3 + 2又1/3 = ?",
+   "choices": [
+    "6",
+    "7",
+    "5",
+    "6又1/3"
+   ],
+   "answer": 0,
+   "explain": "整數加整數、分數加分數，分子滿 3 就進 1，答案 6。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-096",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "3又2/9 - 2又5/9 = ?",
+   "choices": [
+    "7/9",
+    "1又2/3",
+    "2/3",
+    "5/9"
+   ],
+   "answer": 2,
+   "explain": "分數不夠減時，從整數借 1 化成 9/9，答案 2/3。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-097",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "2又6/7 + 1又1/7 = ?",
+   "choices": [
+    "5",
+    "3",
+    "4又1/7",
+    "4"
+   ],
+   "answer": 3,
+   "explain": "整數加整數、分數加分數，分子滿 7 就進 1，答案 4。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-098",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "2又6/7 + 1又3/7 = ?",
+   "choices": [
+    "3又2/7",
+    "4又3/7",
+    "4又2/7",
+    "5又2/7"
+   ],
+   "answer": 2,
+   "explain": "整數加整數、分數加分數，分子滿 7 就進 1，答案 4又2/7。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-099",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "4又4/8 - 3又7/8 = ?",
+   "choices": [
+    "5/8",
+    "1又5/8",
+    "3/4",
+    "1/2"
+   ],
+   "answer": 0,
+   "explain": "分數不夠減時，從整數借 1 化成 8/8，答案 5/8。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-100",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "帶分數加減",
+   "curriculum": "N-4-6",
+   "type": "single",
+   "question": "3又5/8 - 2又4/8 = ?",
+   "choices": [
+    "1又1/8",
+    "1",
+    "2又1/8",
+    "1又1/4"
+   ],
+   "answer": 0,
+   "explain": "分數不夠減時，從整數借 1 化成 8/8，答案 1又1/8。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-101",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "從 10:25 到 15:15，經過多久？",
+   "choices": [
+    "4 小時 50 分",
+    "5 小時 50 分",
+    "4 小時 30 分",
+    "4 小時 0 分"
+   ],
+   "answer": 0,
+   "explain": "結束時刻減開始時刻，分不夠減時借 1 小時 = 60 分。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-102",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "從 10:05 到 11:35，經過多久？",
+   "choices": [
+    "1 小時 40 分",
+    "1 小時 30 分",
+    "2 小時 30 分",
+    "1 小時 10 分"
+   ],
+   "answer": 1,
+   "explain": "結束時刻減開始時刻，分不夠減時借 1 小時 = 60 分。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-103",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "下午 8 點 25 分，用 24 時制怎麼寫？",
+   "choices": [
+    "18:25",
+    "08:25",
+    "20:25",
+    "20:55"
+   ],
+   "answer": 2,
+   "explain": "下午的時刻要加 12：8 + 12 = 20。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-104",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "從 8:55 到 11:55，經過多久？",
+   "choices": [
+    "3 小時 40 分",
+    "4 小時 0 分",
+    "3 小時 10 分",
+    "3 小時 0 分"
+   ],
+   "answer": 3,
+   "explain": "結束時刻減開始時刻，分不夠減時借 1 小時 = 60 分。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-105",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "下午 8 點 50 分，用 24 時制怎麼寫？",
+   "choices": [
+    "20:50",
+    "20:20",
+    "18:50",
+    "08:50"
+   ],
+   "answer": 0,
+   "explain": "下午的時刻要加 12：8 + 12 = 20。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-106",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "從 14:30 到 16:45，經過多久？",
+   "choices": [
+    "3 小時 15 分",
+    "2 小時 25 分",
+    "2 小時 55 分",
+    "2 小時 15 分"
+   ],
+   "answer": 3,
+   "explain": "結束時刻減開始時刻，分不夠減時借 1 小時 = 60 分。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-107",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "19:25 是下午（晚上）幾點幾分？",
+   "choices": [
+    "7 點 55 分",
+    "9 點 25 分",
+    "7 點 25 分",
+    "19 點 25 分"
+   ],
+   "answer": 2,
+   "explain": "19 - 12 = 7。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-108",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "從 8:40 到 12:15，經過多久？",
+   "choices": [
+    "3 小時 15 分",
+    "3 小時 35 分",
+    "4 小時 35 分",
+    "3 小時 45 分"
+   ],
+   "answer": 1,
+   "explain": "結束時刻減開始時刻，分不夠減時借 1 小時 = 60 分。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-109",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "下午 8 點 55 分，用 24 時制怎麼寫？",
+   "choices": [
+    "20:25",
+    "20:55",
+    "18:55",
+    "08:55"
+   ],
+   "answer": 1,
+   "explain": "下午的時刻要加 12：8 + 12 = 20。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-110",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "下午 3 點 55 分，用 24 時制怎麼寫？",
+   "choices": [
+    "13:55",
+    "15:55",
+    "03:55",
+    "15:25"
+   ],
+   "answer": 1,
+   "explain": "下午的時刻要加 12：3 + 12 = 15。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-111",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "13:50 是下午（晚上）幾點幾分？",
+   "choices": [
+    "13 點 50 分",
+    "1 點 20 分",
+    "3 點 50 分",
+    "1 點 50 分"
+   ],
+   "answer": 3,
+   "explain": "13 - 12 = 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-112",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "從 14:15 到 18:40，經過多久？",
+   "choices": [
+    "5 小時 25 分",
+    "4 小時 5 分",
+    "4 小時 35 分",
+    "4 小時 25 分"
+   ],
+   "answer": 3,
+   "explain": "結束時刻減開始時刻，分不夠減時借 1 小時 = 60 分。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-113",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "23:30 是下午（晚上）幾點幾分？",
+   "choices": [
+    "11 點 30 分",
+    "13 點 30 分",
+    "11 點 00 分",
+    "23 點 30 分"
+   ],
+   "answer": 0,
+   "explain": "23 - 12 = 11。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-114",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "下午 7 點 05 分，用 24 時制怎麼寫？",
+   "choices": [
+    "07:05",
+    "17:05",
+    "19:35",
+    "19:05"
+   ],
+   "answer": 3,
+   "explain": "下午的時刻要加 12：7 + 12 = 19。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-115",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "21:10 是下午（晚上）幾點幾分？",
+   "choices": [
+    "11 點 10 分",
+    "21 點 10 分",
+    "9 點 40 分",
+    "9 點 10 分"
+   ],
+   "answer": 3,
+   "explain": "21 - 12 = 9。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-116",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "從 10:00 到 12:55，經過多久？",
+   "choices": [
+    "2 小時 35 分",
+    "2 小時 5 分",
+    "3 小時 55 分",
+    "2 小時 55 分"
+   ],
+   "answer": 3,
+   "explain": "結束時刻減開始時刻，分不夠減時借 1 小時 = 60 分。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-117",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "下午 3 點 10 分，用 24 時制怎麼寫？",
+   "choices": [
+    "13:10",
+    "15:40",
+    "03:10",
+    "15:10"
+   ],
+   "answer": 3,
+   "explain": "下午的時刻要加 12：3 + 12 = 15。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-118",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "從 8:35 到 13:55，經過多久？",
+   "choices": [
+    "5 小時 20 分",
+    "6 小時 20 分",
+    "5 小時 30 分",
+    "5 小時 0 分"
+   ],
+   "answer": 0,
+   "explain": "結束時刻減開始時刻，分不夠減時借 1 小時 = 60 分。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-119",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "14:50 是下午（晚上）幾點幾分？",
+   "choices": [
+    "2 點 20 分",
+    "14 點 50 分",
+    "2 點 50 分",
+    "4 點 50 分"
+   ],
+   "answer": 2,
+   "explain": "14 - 12 = 2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-120",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "下午 4 點 35 分，用 24 時制怎麼寫？",
+   "choices": [
+    "04:35",
+    "16:35",
+    "14:35",
+    "16:05"
+   ],
+   "answer": 1,
+   "explain": "下午的時刻要加 12：4 + 12 = 16。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-121",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "從 14:35 到 15:55，經過多久？",
+   "choices": [
+    "2 小時 20 分",
+    "1 小時 30 分",
+    "1 小時 20 分",
+    "1 小時 0 分"
+   ],
+   "answer": 2,
+   "explain": "結束時刻減開始時刻，分不夠減時借 1 小時 = 60 分。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-122",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "18:40 是下午（晚上）幾點幾分？",
+   "choices": [
+    "18 點 40 分",
+    "6 點 10 分",
+    "6 點 40 分",
+    "8 點 40 分"
+   ],
+   "answer": 2,
+   "explain": "18 - 12 = 6。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-123",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "23:45 是下午（晚上）幾點幾分？",
+   "choices": [
+    "13 點 45 分",
+    "11 點 15 分",
+    "11 點 45 分",
+    "23 點 45 分"
+   ],
+   "answer": 2,
+   "explain": "23 - 12 = 11。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-124",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "20:25 是下午（晚上）幾點幾分？",
+   "choices": [
+    "8 點 25 分",
+    "10 點 25 分",
+    "20 點 25 分",
+    "8 點 55 分"
+   ],
+   "answer": 0,
+   "explain": "20 - 12 = 8。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-125",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "24 時制",
+   "curriculum": "N-4-13",
+   "type": "single",
+   "question": "下午 5 點 05 分，用 24 時制怎麼寫？",
+   "choices": [
+    "15:05",
+    "17:35",
+    "05:05",
+    "17:05"
+   ],
+   "answer": 3,
+   "explain": "下午的時刻要加 12：5 + 12 = 17。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-126",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "single",
+   "question": "0.87 × 3 = ?",
+   "choices": [
+    "2.61",
+    "3.61",
+    "0.261",
+    "26.1"
+   ],
+   "answer": 0,
+   "explain": "87 × 3 = 261，有兩位小數，答案 2.61。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-127",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "single",
+   "question": "小婷每天跑 3.6 公里，6 天一共跑了幾公里？",
+   "choices": [
+    "216",
+    "2.16",
+    "22.6",
+    "21.6"
+   ],
+   "answer": 3,
+   "explain": "3.6 × 6 = 21.6 公里。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-128",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "single",
+   "question": "志明每天跑 5.2 公里，9 天一共跑了幾公里？",
+   "choices": [
+    "468",
+    "4.68",
+    "47.8",
+    "46.8"
+   ],
+   "answer": 3,
+   "explain": "5.2 × 9 = 46.8 公里。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-129",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "single",
+   "question": "6.5 × 7 = ?",
+   "choices": [
+    "4.55",
+    "455",
+    "45.5",
+    "46.5"
+   ],
+   "answer": 2,
+   "explain": "65 × 7 = 455，有一位小數，答案 45.5。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-130",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "single",
+   "question": "樂樂每天跑 1.6 公里，5 天一共跑了幾公里？",
+   "choices": [
+    "80",
+    "8",
+    "9",
+    "7"
+   ],
+   "answer": 1,
+   "explain": "1.6 × 5 = 8 公里。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-131",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "single",
+   "question": "小婷每天跑 2.9 公里，9 天一共跑了幾公里？",
+   "choices": [
+    "2.61",
+    "261",
+    "27.1",
+    "26.1"
+   ],
+   "answer": 3,
+   "explain": "2.9 × 9 = 26.1 公里。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-132",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "single",
+   "question": "大雄每天跑 5.2 公里，5 天一共跑了幾公里？",
+   "choices": [
+    "260",
+    "26",
+    "25",
+    "27"
+   ],
+   "answer": 1,
+   "explain": "5.2 × 5 = 26 公里。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-133",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "number",
+   "question": "3.3 × 2 = ?",
+   "answer": "6.6",
+   "explain": "33 × 2 = 66，有一位小數，答案 6.6。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-134",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "number",
+   "question": "9.4 × 4 = ?",
+   "answer": "37.6",
+   "explain": "94 × 4 = 376，有一位小數，答案 37.6。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-135",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "single",
+   "question": "小翔每天跑 2.4 公里，9 天一共跑了幾公里？",
+   "choices": [
+    "21.6",
+    "22.6",
+    "216",
+    "2.16"
+   ],
+   "answer": 0,
+   "explain": "2.4 × 9 = 21.6 公里。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-136",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "single",
+   "question": "小芳每天跑 1.5 公里，8 天一共跑了幾公里？",
+   "choices": [
+    "11",
+    "12",
+    "120",
+    "13"
+   ],
+   "answer": 1,
+   "explain": "1.5 × 8 = 12 公里。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-137",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "number",
+   "question": "2.8 × 2 = ?",
+   "answer": "5.6",
+   "explain": "28 × 2 = 56，有一位小數，答案 5.6。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-138",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "single",
+   "question": "美美每天跑 1.6 公里，9 天一共跑了幾公里？",
+   "choices": [
+    "1.44",
+    "15.4",
+    "144",
+    "14.4"
+   ],
+   "answer": 3,
+   "explain": "1.6 × 9 = 14.4 公里。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-139",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "number",
+   "question": "0.54 × 9 = ?",
+   "answer": "4.86",
+   "explain": "54 × 9 = 486，有兩位小數，答案 4.86。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-140",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "single",
+   "question": "小翔每天跑 2.1 公里，4 天一共跑了幾公里？",
+   "choices": [
+    "8.4",
+    "9.4",
+    "0.84",
+    "84"
+   ],
+   "answer": 0,
+   "explain": "2.1 × 4 = 8.4 公里。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-141",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "single",
+   "question": "美美每天跑 3.9 公里，9 天一共跑了幾公里？",
+   "choices": [
+    "35.1",
+    "3.51",
+    "351",
+    "36.1"
+   ],
+   "answer": 0,
+   "explain": "3.9 × 9 = 35.1 公里。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-142",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "single",
+   "question": "小芳每天跑 3.5 公里，6 天一共跑了幾公里？",
+   "choices": [
+    "21",
+    "20",
+    "22",
+    "210"
+   ],
+   "answer": 0,
+   "explain": "3.5 × 6 = 21 公里。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-143",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "number",
+   "question": "0.22 × 8 = ?",
+   "answer": "1.76",
+   "explain": "22 × 8 = 176，有兩位小數，答案 1.76。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-144",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "single",
+   "question": "3.3 × 8 = ?",
+   "choices": [
+    "27.4",
+    "264",
+    "2.64",
+    "26.4"
+   ],
+   "answer": 3,
+   "explain": "33 × 8 = 264，有一位小數，答案 26.4。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-145",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "single",
+   "question": "4.7 × 4 = ?",
+   "choices": [
+    "18.8",
+    "188",
+    "1.88",
+    "19.8"
+   ],
+   "answer": 0,
+   "explain": "47 × 4 = 188，有一位小數，答案 18.8。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-146",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "single",
+   "question": "0.9 × 8 = ?",
+   "choices": [
+    "7.2",
+    "72",
+    "8.2",
+    "0.72"
+   ],
+   "answer": 0,
+   "explain": "90 × 8 = 720，有兩位小數，答案 7.2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-147",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "single",
+   "question": "6.7 × 7 = ?",
+   "choices": [
+    "4.69",
+    "469",
+    "46.9",
+    "47.9"
+   ],
+   "answer": 2,
+   "explain": "67 × 7 = 469，有一位小數，答案 46.9。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-148",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "single",
+   "question": "6.1 × 5 = ?",
+   "choices": [
+    "31.5",
+    "305",
+    "3.05",
+    "30.5"
+   ],
+   "answer": 3,
+   "explain": "61 × 5 = 305，有一位小數，答案 30.5。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-149",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "number",
+   "question": "0.81 × 8 = ?",
+   "answer": "6.48",
+   "explain": "81 × 8 = 648，有兩位小數，答案 6.48。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-150",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "小數乘整數",
+   "curriculum": "N-4-9",
+   "type": "single",
+   "question": "小宇每天跑 3.6 公里，4 天一共跑了幾公里？",
+   "choices": [
+    "144",
+    "1.44",
+    "15.4",
+    "14.4"
+   ],
+   "answer": 3,
+   "explain": "3.6 × 4 = 14.4 公里。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-151",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "平行四邊形的一個角是 85 度，和它相鄰的角是幾度？",
+   "choices": [
+    "275",
+    "96",
+    "85",
+    "95"
+   ],
+   "answer": 3,
+   "explain": "平行四邊形相鄰的兩個角合起來是 180 度：180 - 85 = 95。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-152",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "平行四邊形的一個角是 56 度，它的對角是幾度？",
+   "choices": [
+    "304",
+    "57",
+    "56",
+    "124"
+   ],
+   "answer": 2,
+   "explain": "平行四邊形的對角相等。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-153",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "平行四邊形的一個角是 142 度，它的對角是幾度？",
+   "choices": [
+    "218",
+    "152",
+    "142",
+    "38"
+   ],
+   "answer": 2,
+   "explain": "平行四邊形的對角相等。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-154",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "四邊形的四個角加起來是幾度？",
+   "choices": [
+    "90",
+    "360",
+    "270",
+    "180"
+   ],
+   "answer": 1,
+   "explain": "記住各種四邊形的邊和角的性質。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-155",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "長方形的四個角都是幾度？",
+   "choices": [
+    "90",
+    "360",
+    "270",
+    "180"
+   ],
+   "answer": 0,
+   "explain": "記住各種四邊形的邊和角的性質。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-156",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "平行四邊形的一個角是 79 度，它的對角是幾度？",
+   "choices": [
+    "101",
+    "79",
+    "80",
+    "281"
+   ],
+   "answer": 1,
+   "explain": "平行四邊形的對角相等。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-157",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "平行四邊形的一個角是 49 度，和它相鄰的角是幾度？",
+   "choices": [
+    "311",
+    "49",
+    "131",
+    "141"
+   ],
+   "answer": 2,
+   "explain": "平行四邊形相鄰的兩個角合起來是 180 度：180 - 49 = 131。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-158",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "平行四邊形的一個角是 65 度，和它相鄰的角是幾度？",
+   "choices": [
+    "115",
+    "125",
+    "295",
+    "65"
+   ],
+   "answer": 0,
+   "explain": "平行四邊形相鄰的兩個角合起來是 180 度：180 - 65 = 115。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-159",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "平行四邊形的一個角是 115 度，它的對角是幾度？",
+   "choices": [
+    "65",
+    "115",
+    "245",
+    "125"
+   ],
+   "answer": 1,
+   "explain": "平行四邊形的對角相等。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-160",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "菱形有幾條邊一樣長？",
+   "choices": [
+    "1",
+    "2",
+    "4",
+    "0"
+   ],
+   "answer": 2,
+   "explain": "記住各種四邊形的邊和角的性質。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-161",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "平行四邊形的一個角是 102 度，和它相鄰的角是幾度？",
+   "choices": [
+    "102",
+    "79",
+    "258",
+    "78"
+   ],
+   "answer": 3,
+   "explain": "平行四邊形相鄰的兩個角合起來是 180 度：180 - 102 = 78。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-162",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "平行四邊形的一個角是 82 度，它的對角是幾度？",
+   "choices": [
+    "82",
+    "83",
+    "278",
+    "98"
+   ],
+   "answer": 0,
+   "explain": "平行四邊形的對角相等。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-163",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "平行四邊形的一個角是 85 度，它的對角是幾度？",
+   "choices": [
+    "85",
+    "275",
+    "95",
+    "86"
+   ],
+   "answer": 0,
+   "explain": "平行四邊形的對角相等。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-164",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "平行四邊形的一個角是 55 度，和它相鄰的角是幾度？",
+   "choices": [
+    "125",
+    "55",
+    "305",
+    "135"
+   ],
+   "answer": 0,
+   "explain": "平行四邊形相鄰的兩個角合起來是 180 度：180 - 55 = 125。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-165",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "平行四邊形的一個角是 58 度，它的對角是幾度？",
+   "choices": [
+    "122",
+    "302",
+    "59",
+    "58"
+   ],
+   "answer": 3,
+   "explain": "平行四邊形的對角相等。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-166",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "平行四邊形的一個角是 60 度，它的對角是幾度？",
+   "choices": [
+    "120",
+    "60",
+    "300",
+    "61"
+   ],
+   "answer": 1,
+   "explain": "平行四邊形的對角相等。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-167",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "平行四邊形的一個角是 140 度，和它相鄰的角是幾度？",
+   "choices": [
+    "40",
+    "140",
+    "41",
+    "220"
+   ],
+   "answer": 0,
+   "explain": "平行四邊形相鄰的兩個角合起來是 180 度：180 - 140 = 40。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-168",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "平行四邊形的一個角是 127 度，它的對角是幾度？",
+   "choices": [
+    "53",
+    "127",
+    "233",
+    "137"
+   ],
+   "answer": 1,
+   "explain": "平行四邊形的對角相等。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-169",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "平行四邊形的一個角是 130 度，和它相鄰的角是幾度？",
+   "choices": [
+    "50",
+    "130",
+    "230",
+    "51"
+   ],
+   "answer": 0,
+   "explain": "平行四邊形相鄰的兩個角合起來是 180 度：180 - 130 = 50。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-170",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "平行四邊形的一個角是 126 度，它的對角是幾度？",
+   "choices": [
+    "136",
+    "126",
+    "54",
+    "234"
+   ],
+   "answer": 1,
+   "explain": "平行四邊形的對角相等。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-171",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "平行四邊形的一個角是 144 度，和它相鄰的角是幾度？",
+   "choices": [
+    "37",
+    "144",
+    "36",
+    "216"
+   ],
+   "answer": 2,
+   "explain": "平行四邊形相鄰的兩個角合起來是 180 度：180 - 144 = 36。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g4-s2-172",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "正方形有幾組平行的對邊？",
+   "choices": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "answer": 1,
+   "explain": "記住各種四邊形的邊和角的性質。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-173",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "長方形有幾組平行的對邊？",
+   "choices": [
+    "1",
+    "0",
+    "2",
+    "3"
+   ],
+   "answer": 2,
+   "explain": "記住各種四邊形的邊和角的性質。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-174",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "平行四邊形有幾組平行的對邊？",
+   "choices": [
+    "2",
+    "1",
+    "3",
+    "0"
+   ],
+   "answer": 0,
+   "explain": "記住各種四邊形的邊和角的性質。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-175",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "四邊形",
+   "curriculum": "S-4-6",
+   "type": "single",
+   "question": "平行四邊形的一個角是 52 度，它的對角是幾度？",
+   "choices": [
+    "308",
+    "53",
+    "128",
+    "52"
+   ],
+   "answer": 3,
+   "explain": "平行四邊形的對角相等。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-176",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "一層排了 14 個 1 立方公分的積木，一共排了 6 層，體積是幾立方公分？",
+   "choices": [
+    "85",
+    "84",
+    "83",
+    "20"
+   ],
+   "answer": 1,
+   "explain": "14 × 6 = 84 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-177",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "一層排了 21 個 1 立方公分的積木，一共排了 2 層，體積是幾立方公分？",
+   "choices": [
+    "42",
+    "41",
+    "23",
+    "43"
+   ],
+   "answer": 0,
+   "explain": "21 × 2 = 42 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-178",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "用 1 立方公分的小積木，排成長 7 個、寬 3 個、高 4 層的長方體，體積是幾立方公分？",
+   "choices": [
+    "84",
+    "25",
+    "85",
+    "56"
+   ],
+   "answer": 0,
+   "explain": "7 × 3 × 4 = 84 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-179",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "一層排了 14 個 1 立方公分的積木，一共排了 5 層，體積是幾立方公分？",
+   "choices": [
+    "69",
+    "71",
+    "19",
+    "70"
+   ],
+   "answer": 3,
+   "explain": "14 × 5 = 70 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-180",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "用 1 立方公分的小積木，排成長 3 個、寬 3 個、高 3 層的長方體，體積是幾立方公分？",
+   "choices": [
+    "12",
+    "27",
+    "36",
+    "28"
+   ],
+   "answer": 1,
+   "explain": "3 × 3 × 3 = 27 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-181",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "用 1 立方公分的小積木，排成長 2 個、寬 5 個、高 6 層的長方體，體積是幾立方公分？",
+   "choices": [
+    "61",
+    "52",
+    "60",
+    "16"
+   ],
+   "answer": 2,
+   "explain": "2 × 5 × 6 = 60 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-182",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "一層排了 32 個 1 立方公分的積木，一共排了 2 層，體積是幾立方公分？",
+   "choices": [
+    "63",
+    "65",
+    "64",
+    "34"
+   ],
+   "answer": 2,
+   "explain": "32 × 2 = 64 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-183",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "一層排了 30 個 1 立方公分的積木，一共排了 6 層，體積是幾立方公分？",
+   "choices": [
+    "190",
+    "170",
+    "180",
+    "36"
+   ],
+   "answer": 2,
+   "explain": "30 × 6 = 180 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-184",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "一層排了 40 個 1 立方公分的積木，一共排了 6 層，體積是幾立方公分？",
+   "choices": [
+    "46",
+    "240",
+    "230",
+    "250"
+   ],
+   "answer": 1,
+   "explain": "40 × 6 = 240 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-185",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "一層排了 12 個 1 立方公分的積木，一共排了 2 層，體積是幾立方公分？",
+   "choices": [
+    "25",
+    "14",
+    "24",
+    "23"
+   ],
+   "answer": 2,
+   "explain": "12 × 2 = 24 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-186",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "一層排了 42 個 1 立方公分的積木，一共排了 4 層，體積是幾立方公分？",
+   "choices": [
+    "178",
+    "46",
+    "158",
+    "168"
+   ],
+   "answer": 3,
+   "explain": "42 × 4 = 168 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-187",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "用 1 立方公分的小積木，排成長 6 個、寬 5 個、高 5 層的長方體，體積是幾立方公分？",
+   "choices": [
+    "64",
+    "160",
+    "150",
+    "35"
+   ],
+   "answer": 2,
+   "explain": "6 × 5 × 5 = 150 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-188",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "用 1 立方公分的小積木，排成長 5 個、寬 4 個、高 6 層的長方體，體積是幾立方公分？",
+   "choices": [
+    "130",
+    "120",
+    "60",
+    "26"
+   ],
+   "answer": 1,
+   "explain": "5 × 4 × 6 = 120 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-189",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "用 1 立方公分的小積木，排成長 8 個、寬 2 個、高 3 層的長方體，體積是幾立方公分？",
+   "choices": [
+    "52",
+    "48",
+    "19",
+    "49"
+   ],
+   "answer": 1,
+   "explain": "8 × 2 × 3 = 48 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-190",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "一層排了 12 個 1 立方公分的積木，一共排了 6 層，體積是幾立方公分？",
+   "choices": [
+    "18",
+    "71",
+    "73",
+    "72"
+   ],
+   "answer": 3,
+   "explain": "12 × 6 = 72 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-191",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "用 1 立方公分的小積木，排成長 9 個、寬 5 個、高 6 層的長方體，體積是幾立方公分？",
+   "choices": [
+    "51",
+    "80",
+    "280",
+    "270"
+   ],
+   "answer": 3,
+   "explain": "9 × 5 × 6 = 270 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-192",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "用 1 立方公分的小積木，排成長 5 個、寬 2 個、高 3 層的長方體，體積是幾立方公分？",
+   "choices": [
+    "30",
+    "31",
+    "13",
+    "40"
+   ],
+   "answer": 0,
+   "explain": "5 × 2 × 3 = 30 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-193",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "一層排了 36 個 1 立方公分的積木，一共排了 6 層，體積是幾立方公分？",
+   "choices": [
+    "206",
+    "226",
+    "216",
+    "42"
+   ],
+   "answer": 2,
+   "explain": "36 × 6 = 216 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-194",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "一層排了 12 個 1 立方公分的積木，一共排了 3 層，體積是幾立方公分？",
+   "choices": [
+    "35",
+    "36",
+    "37",
+    "15"
+   ],
+   "answer": 1,
+   "explain": "12 × 3 = 36 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-195",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "一層排了 18 個 1 立方公分的積木，一共排了 6 層，體積是幾立方公分？",
+   "choices": [
+    "98",
+    "118",
+    "24",
+    "108"
+   ],
+   "answer": 3,
+   "explain": "18 × 6 = 108 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-196",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "一層排了 6 個 1 立方公分的積木，一共排了 2 層，體積是幾立方公分？",
+   "choices": [
+    "12",
+    "13",
+    "11",
+    "8"
+   ],
+   "answer": 0,
+   "explain": "6 × 2 = 12 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-197",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "一層排了 20 個 1 立方公分的積木，一共排了 2 層，體積是幾立方公分？",
+   "choices": [
+    "22",
+    "40",
+    "39",
+    "41"
+   ],
+   "answer": 1,
+   "explain": "20 × 2 = 40 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-198",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "用 1 立方公分的小積木，排成長 4 個、寬 6 個、高 5 層的長方體，體積是幾立方公分？",
+   "choices": [
+    "120",
+    "130",
+    "29",
+    "60"
+   ],
+   "answer": 0,
+   "explain": "4 × 6 × 5 = 120 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-199",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "用 1 立方公分的小積木，排成長 7 個、寬 2 個、高 3 層的長方體，體積是幾立方公分？",
+   "choices": [
+    "48",
+    "43",
+    "42",
+    "17"
+   ],
+   "answer": 2,
+   "explain": "7 × 2 × 3 = 42 立方公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g4-s2-200",
+   "subject": "math",
+   "grade": 4,
+   "semester": 2,
+   "unit": "體積",
+   "curriculum": "N-4-14",
+   "type": "single",
+   "question": "用 1 立方公分的小積木，排成長 5 個、寬 4 個、高 2 層的長方體，體積是幾立方公分？",
+   "choices": [
+    "40",
+    "44",
+    "22",
+    "41"
+   ],
+   "answer": 0,
+   "explain": "5 × 4 × 2 = 40 立方公分。",
+   "difficulty": 2
+  }
+ ]
+}

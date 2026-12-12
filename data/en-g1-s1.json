@@ -1,0 +1,975 @@
+{
+ "subject": "en",
+ "grade": 1,
+ "semester": 1,
+ "units": [
+  {
+   "unit": "大寫字母 A–M",
+   "curriculum": "字母"
+  },
+  {
+   "unit": "顏色",
+   "curriculum": "字彙"
+  },
+  {
+   "unit": "數字 1–10",
+   "curriculum": "字彙"
+  },
+  {
+   "unit": "打招呼",
+   "curriculum": "溝通"
+  }
+ ],
+ "questions": [
+  {
+   "id": "en-g1-s1-001",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "大寫字母 A–M",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "字母順序中，「H」的下一個字母是哪一個？",
+   "choices": [
+    "I",
+    "M",
+    "G",
+    "J"
+   ],
+   "answer": 0,
+   "explain": "A B C D … 照順序，H 後面是 I。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s1-002",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "大寫字母 A–M",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "字母順序中，「F」的下一個字母是哪一個？",
+   "choices": [
+    "E",
+    "H",
+    "K",
+    "G"
+   ],
+   "answer": 3,
+   "explain": "A B C D … 照順序，F 後面是 G。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s1-003",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "大寫字母 A–M",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "小寫字母「h」的大寫是哪一個？",
+   "choices": [
+    "R",
+    "C",
+    "H",
+    "D"
+   ],
+   "answer": 2,
+   "explain": "h 的大寫是 H。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-004",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "大寫字母 A–M",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "照字母順序排，哪一個字母最前面？\nA　F　H　L",
+   "choices": [
+    "H",
+    "A",
+    "L",
+    "F"
+   ],
+   "answer": 1,
+   "explain": "字母順序：A → F → H → L。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s1-005",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "大寫字母 A–M",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "小寫字母「l」的大寫是哪一個？",
+   "choices": [
+    "L",
+    "Z",
+    "O",
+    "N"
+   ],
+   "answer": 0,
+   "explain": "l 的大寫是 L。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-006",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "大寫字母 A–M",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "小寫字母「c」的大寫是哪一個？",
+   "choices": [
+    "V",
+    "E",
+    "C",
+    "O"
+   ],
+   "answer": 2,
+   "explain": "c 的大寫是 C。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-007",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "大寫字母 A–M",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "大寫字母「A」的小寫是哪一個？",
+   "choices": [
+    "a",
+    "k",
+    "p",
+    "q"
+   ],
+   "answer": 0,
+   "explain": "A 的小寫是 a。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-008",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "大寫字母 A–M",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "大寫字母「G」的小寫是哪一個？",
+   "choices": [
+    "q",
+    "s",
+    "g",
+    "t"
+   ],
+   "answer": 2,
+   "explain": "G 的小寫是 g。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-009",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "大寫字母 A–M",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "字母順序中，「I」的前一個字母是哪一個？",
+   "choices": [
+    "J",
+    "M",
+    "H",
+    "G"
+   ],
+   "answer": 2,
+   "explain": "照字母順序，I 前面是 H。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s1-010",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "大寫字母 A–M",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "字母順序中，「C」的前一個字母是哪一個？",
+   "choices": [
+    "B",
+    "D",
+    "A",
+    "G"
+   ],
+   "answer": 0,
+   "explain": "照字母順序，C 前面是 B。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s1-011",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "大寫字母 A–M",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "照字母順序排，哪一個字母最前面？\nB　A　E　G",
+   "choices": [
+    "A",
+    "G",
+    "B",
+    "E"
+   ],
+   "answer": 0,
+   "explain": "字母順序：A → B → E → G。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s1-012",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "大寫字母 A–M",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "照字母順序排，哪一個字母最前面？\nE　J　D　K",
+   "choices": [
+    "D",
+    "K",
+    "J",
+    "E"
+   ],
+   "answer": 0,
+   "explain": "字母順序：D → E → J → K。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s1-013",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "大寫字母 A–M",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "字母順序中，「A」的下一個字母是哪一個？",
+   "choices": [
+    "B",
+    "C",
+    "D",
+    "F"
+   ],
+   "answer": 0,
+   "explain": "A B C D … 照順序，A 後面是 B。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s1-014",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "顏色",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「黑色」的英文是哪一個？",
+   "choices": [
+    "black",
+    "blue",
+    "red",
+    "orange"
+   ],
+   "answer": 0,
+   "explain": "「黑色」的英文是 black。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-015",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "顏色",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「黃色」的英文缺了哪一個字母？\nyel_ow",
+   "choices": [
+    "f",
+    "g",
+    "m",
+    "l"
+   ],
+   "answer": 3,
+   "explain": "完整的拼法是 yellow。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s1-016",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "顏色",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：⚪",
+   "choices": [
+    "white",
+    "green",
+    "black",
+    "brown"
+   ],
+   "answer": 0,
+   "explain": "⚪ 是 white（白色）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-017",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "顏色",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🟢",
+   "choices": [
+    "green",
+    "red",
+    "orange",
+    "pink"
+   ],
+   "answer": 0,
+   "explain": "🟢 是 green（綠色）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-018",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "顏色",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「purple」是什麼意思？",
+   "choices": [
+    "黃色",
+    "橘色",
+    "紫色",
+    "粉紅色"
+   ],
+   "answer": 2,
+   "explain": "purple 的意思是「紫色」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-019",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "顏色",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：⚫",
+   "choices": [
+    "black",
+    "green",
+    "pink",
+    "brown"
+   ],
+   "answer": 0,
+   "explain": "⚫ 是 black（黑色）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-020",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "顏色",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「yellow」是什麼意思？",
+   "choices": [
+    "棕色",
+    "紅色",
+    "黃色",
+    "白色"
+   ],
+   "answer": 2,
+   "explain": "yellow 的意思是「黃色」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-021",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "顏色",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「黃色」的英文是哪一個？",
+   "choices": [
+    "red",
+    "pink",
+    "yellow",
+    "white"
+   ],
+   "answer": 2,
+   "explain": "「黃色」的英文是 yellow。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-022",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "顏色",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「棕色」的英文缺了哪一個字母？\n_rown",
+   "choices": [
+    "f",
+    "b",
+    "p",
+    "g"
+   ],
+   "answer": 1,
+   "explain": "完整的拼法是 brown。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s1-023",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "顏色",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🟤",
+   "choices": [
+    "brown",
+    "blue",
+    "purple",
+    "yellow"
+   ],
+   "answer": 0,
+   "explain": "🟤 是 brown（棕色）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-024",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "顏色",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「粉紅色」的英文是哪一個？",
+   "choices": [
+    "pink",
+    "yellow",
+    "green",
+    "black"
+   ],
+   "answer": 0,
+   "explain": "「粉紅色」的英文是 pink。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-025",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "顏色",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「紅色」的英文缺了哪一個字母？\nre_",
+   "choices": [
+    "r",
+    "d",
+    "p",
+    "k"
+   ],
+   "answer": 1,
+   "explain": "完整的拼法是 red。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s1-026",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "顏色",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「brown」是什麼意思？",
+   "choices": [
+    "棕色",
+    "紅色",
+    "粉紅色",
+    "橘色"
+   ],
+   "answer": 0,
+   "explain": "brown 的意思是「棕色」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-027",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數字 1–10",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「九」的英文是哪一個？",
+   "choices": [
+    "six",
+    "eight",
+    "three",
+    "nine"
+   ],
+   "answer": 3,
+   "explain": "「九」的英文是 nine。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-028",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數字 1–10",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「二」的英文是哪一個？",
+   "choices": [
+    "ten",
+    "seven",
+    "two",
+    "one"
+   ],
+   "answer": 2,
+   "explain": "「二」的英文是 two。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-029",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數字 1–10",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「一」的英文缺了哪一個字母？\no_e",
+   "choices": [
+    "n",
+    "r",
+    "p",
+    "l"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 one。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s1-030",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數字 1–10",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「eight」是什麼意思？",
+   "choices": [
+    "二",
+    "三",
+    "八",
+    "五"
+   ],
+   "answer": 2,
+   "explain": "eight 的意思是「八」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-031",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數字 1–10",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「four」是什麼意思？",
+   "choices": [
+    "三",
+    "七",
+    "四",
+    "六"
+   ],
+   "answer": 2,
+   "explain": "four 的意思是「四」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-032",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數字 1–10",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「四」的英文缺了哪一個字母？\nfo_r",
+   "choices": [
+    "a",
+    "e",
+    "o",
+    "u"
+   ],
+   "answer": 3,
+   "explain": "完整的拼法是 four。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s1-033",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數字 1–10",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：10",
+   "choices": [
+    "two",
+    "seven",
+    "eight",
+    "ten"
+   ],
+   "answer": 3,
+   "explain": "10 是 ten（十）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-034",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數字 1–10",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「七」的英文缺了哪一個字母？\nsev_n",
+   "choices": [
+    "e",
+    "a",
+    "o",
+    "i"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 seven。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s1-035",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數字 1–10",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「四」的英文是哪一個？",
+   "choices": [
+    "three",
+    "one",
+    "four",
+    "five"
+   ],
+   "answer": 2,
+   "explain": "「四」的英文是 four。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-036",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數字 1–10",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：6",
+   "choices": [
+    "one",
+    "six",
+    "nine",
+    "eight"
+   ],
+   "answer": 1,
+   "explain": "6 是 six（六）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-037",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數字 1–10",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「five」是什麼意思？",
+   "choices": [
+    "七",
+    "六",
+    "九",
+    "五"
+   ],
+   "answer": 3,
+   "explain": "five 的意思是「五」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-038",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "數字 1–10",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「六」的英文缺了哪一個字母？\ns_x",
+   "choices": [
+    "i",
+    "o",
+    "a",
+    "u"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 six。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s1-039",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "打招呼",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「晚安」的英文是哪一個？",
+   "choices": [
+    "goodbye",
+    "good morning",
+    "thank you",
+    "good night"
+   ],
+   "answer": 3,
+   "explain": "「晚安」的英文是 good night。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-040",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "打招呼",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「thank you」是什麼意思？",
+   "choices": [
+    "你好",
+    "再見",
+    "晚安",
+    "謝謝"
+   ],
+   "answer": 3,
+   "explain": "thank you 的意思是「謝謝」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-041",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "打招呼",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\n___, I'm Amy.",
+   "choices": [
+    "Bye",
+    "Hi",
+    "Thanks",
+    "Sorry"
+   ],
+   "answer": 1,
+   "explain": "完整句子：Hi, I'm Amy.（嗨，我是艾美。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s1-042",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "打招呼",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "看圖選英文：👋",
+   "choices": [
+    "sorry",
+    "hello",
+    "good morning",
+    "good night"
+   ],
+   "answer": 1,
+   "explain": "👋 是 hello（你好）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-043",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "打招呼",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「Good morning!」是什麼意思？",
+   "choices": [
+    "很高興認識你。",
+    "早安！",
+    "嗨，我是艾美。",
+    "謝謝你。"
+   ],
+   "answer": 1,
+   "explain": "這句話的意思是「早安！」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s1-044",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "打招呼",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「你好」的英文是哪一個？",
+   "choices": [
+    "thank you",
+    "good night",
+    "hello",
+    "sorry"
+   ],
+   "answer": 2,
+   "explain": "「你好」的英文是 hello。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-045",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "打招呼",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「你好」的英文缺了哪一個字母？\nh_llo",
+   "choices": [
+    "o",
+    "e",
+    "i",
+    "u"
+   ],
+   "answer": 1,
+   "explain": "完整的拼法是 hello。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s1-046",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "打招呼",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「謝謝」的英文是哪一個？",
+   "choices": [
+    "thank you",
+    "good night",
+    "good morning",
+    "goodbye"
+   ],
+   "answer": 0,
+   "explain": "「謝謝」的英文是 thank you。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-047",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "打招呼",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「Thank you.」是什麼意思？",
+   "choices": [
+    "早安！",
+    "晚安，明天見。",
+    "很高興認識你。",
+    "謝謝你。"
+   ],
+   "answer": 3,
+   "explain": "這句話的意思是「謝謝你。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s1-048",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "打招呼",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「sorry」是什麼意思？",
+   "choices": [
+    "再見",
+    "對不起",
+    "早安",
+    "晚安"
+   ],
+   "answer": 1,
+   "explain": "sorry 的意思是「對不起」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-049",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "打招呼",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "看圖選英文：🌙",
+   "choices": [
+    "thank you",
+    "good morning",
+    "hello",
+    "good night"
+   ],
+   "answer": 3,
+   "explain": "🌙 是 good night（晚安）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s1-050",
+   "subject": "en",
+   "grade": 1,
+   "semester": 1,
+   "unit": "打招呼",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「hello」是什麼意思？",
+   "choices": [
+    "早安",
+    "對不起",
+    "你好",
+    "謝謝"
+   ],
+   "answer": 2,
+   "explain": "hello 的意思是「你好」。",
+   "difficulty": 1
+  }
+ ]
+}

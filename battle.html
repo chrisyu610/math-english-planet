@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14112b">
+<title>怪物對戰｜數英冒險星球</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="wrap" id="main">
+  <header class="top">
+    <a class="back" href="./" aria-label="回到星球">‹</a>
+    <h1 id="title">怪物對戰</h1>
+    <button class="icon-btn" id="snd" type="button" aria-label="音效開關">🔊</button>
+  </header>
+  <section class="arena" id="arena" hidden>
+    <div class="hpline"><span class="name" id="mName">怪物</span><span class="hpbar" id="mBar"><i></i></span><span id="mHp"></span></div>
+    <span class="wave" id="wave"></span>
+    <div class="monster" id="mon"></div>
+    <div class="hpline"><span class="name">🧒 你</span><span class="hpbar" id="pBar"><i></i></span><span id="pHp"></span></div>
+    <div class="fx" id="fx"></div>
+  </section>
+  <section class="qcard" id="box"><p class="loading">題庫載入中…</p></section>
+</main>
+<script src="js/progress.js"></script>
+<script src="js/bank.js"></script>
+<script src="js/ask.js"></script>
+<script src="js/monsters.js"></script>
+<script src="js/battle.js"></script>
+</body>
+</html>

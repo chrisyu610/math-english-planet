@@ -1,0 +1,935 @@
+{
+ "subject": "en",
+ "grade": 4,
+ "semester": 2,
+ "units": [
+  {
+   "unit": "天氣",
+   "curriculum": "字彙"
+  },
+  {
+   "unit": "衣物",
+   "curriculum": "字彙"
+  },
+  {
+   "unit": "動作",
+   "curriculum": "字彙"
+  },
+  {
+   "unit": "天氣與穿著",
+   "curriculum": "句型"
+  }
+ ],
+ "questions": [
+  {
+   "id": "en-g4-s2-001",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「下雨的」的英文怎麼拼？",
+   "answer": "rainy",
+   "explain": "正確拼法：rainy。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g4-s2-002",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：❄️",
+   "choices": [
+    "snowy",
+    "cloudy",
+    "windy",
+    "cool"
+   ],
+   "answer": 0,
+   "explain": "❄️ 是 snowy（下雪的）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-003",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「溫暖的」的英文怎麼拼？",
+   "answer": "warm",
+   "explain": "正確拼法：warm。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g4-s2-004",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「天氣」的英文是哪一個？",
+   "choices": [
+    "cloudy",
+    "weather",
+    "windy",
+    "warm"
+   ],
+   "answer": 1,
+   "explain": "「天氣」的英文是 weather。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-005",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「颳風的」的英文怎麼拼？",
+   "answer": "windy",
+   "explain": "正確拼法：windy。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g4-s2-006",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🌬️",
+   "choices": [
+    "weather",
+    "sunny",
+    "windy",
+    "rainy"
+   ],
+   "answer": 2,
+   "explain": "🌬️ 是 windy（颳風的）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-007",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「天氣」的英文怎麼拼？",
+   "answer": "weather",
+   "explain": "正確拼法：weather。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g4-s2-008",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「rainy」是什麼意思？",
+   "choices": [
+    "多雲的",
+    "颳風的",
+    "涼爽的",
+    "下雨的"
+   ],
+   "answer": 3,
+   "explain": "rainy 的意思是「下雨的」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-009",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「snowy」是什麼意思？",
+   "choices": [
+    "颳風的",
+    "多雲的",
+    "天氣",
+    "下雪的"
+   ],
+   "answer": 3,
+   "explain": "snowy 的意思是「下雪的」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-010",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「weather」是什麼意思？",
+   "choices": [
+    "颳風的",
+    "天氣",
+    "多雲的",
+    "下雪的"
+   ],
+   "answer": 1,
+   "explain": "weather 的意思是「天氣」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-011",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：☀️",
+   "choices": [
+    "cloudy",
+    "weather",
+    "snowy",
+    "sunny"
+   ],
+   "answer": 3,
+   "explain": "☀️ 是 sunny（晴朗的）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-012",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「下雨的」的英文缺了哪一個字母？\n_ainy",
+   "choices": [
+    "r",
+    "c",
+    "t",
+    "l"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 rainy。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g4-s2-013",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「多雲的」的英文是哪一個？",
+   "choices": [
+    "warm",
+    "weather",
+    "hot",
+    "cloudy"
+   ],
+   "answer": 3,
+   "explain": "「多雲的」的英文是 cloudy。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-014",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "衣物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「jacket」是什麼意思？",
+   "choices": [
+    "鞋子",
+    "夾克",
+    "圍巾",
+    "襯衫"
+   ],
+   "answer": 1,
+   "explain": "jacket 的意思是「夾克」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-015",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "衣物",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「裙子」的英文怎麼拼？",
+   "answer": "skirt",
+   "explain": "正確拼法：skirt。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g4-s2-016",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "衣物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「襯衫」的英文缺了哪一個字母？\ns_irt",
+   "choices": [
+    "w",
+    "l",
+    "h",
+    "p"
+   ],
+   "answer": 2,
+   "explain": "完整的拼法是 shirt。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g4-s2-017",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "衣物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「圍巾」的英文缺了哪一個字母？\nsca_f",
+   "choices": [
+    "p",
+    "b",
+    "r",
+    "w"
+   ],
+   "answer": 2,
+   "explain": "完整的拼法是 scarf。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g4-s2-018",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "衣物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「襯衫」的英文是哪一個？",
+   "choices": [
+    "scarf",
+    "T-shirt",
+    "shirt",
+    "hat"
+   ],
+   "answer": 2,
+   "explain": "「襯衫」的英文是 shirt。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-019",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "衣物",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「棒球帽」的英文怎麼拼？",
+   "answer": "cap",
+   "explain": "正確拼法：cap。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g4-s2-020",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "衣物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「hat」是什麼意思？",
+   "choices": [
+    "襯衫",
+    "洋裝",
+    "帽子",
+    "圍巾"
+   ],
+   "answer": 2,
+   "explain": "hat 的意思是「帽子」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-021",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "衣物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「手套」的英文是哪一個？",
+   "choices": [
+    "T-shirt",
+    "shirt",
+    "pants",
+    "gloves"
+   ],
+   "answer": 3,
+   "explain": "「手套」的英文是 gloves。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-022",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "衣物",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「帽子」的英文怎麼拼？",
+   "answer": "hat",
+   "explain": "正確拼法：hat。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g4-s2-023",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "衣物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🧣",
+   "choices": [
+    "socks",
+    "gloves",
+    "scarf",
+    "pants"
+   ],
+   "answer": 2,
+   "explain": "🧣 是 scarf（圍巾）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-024",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "衣物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「洋裝」的英文是哪一個？",
+   "choices": [
+    "T-shirt",
+    "hat",
+    "dress",
+    "shirt"
+   ],
+   "answer": 2,
+   "explain": "「洋裝」的英文是 dress。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-025",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "衣物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「T-shirt」是什麼意思？",
+   "choices": [
+    "帽子",
+    "洋裝",
+    "長褲",
+    "T恤"
+   ],
+   "answer": 3,
+   "explain": "T-shirt 的意思是「T恤」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-026",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "衣物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「圍巾」的英文是哪一個？",
+   "choices": [
+    "scarf",
+    "shirt",
+    "dress",
+    "socks"
+   ],
+   "answer": 0,
+   "explain": "「圍巾」的英文是 scarf。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-027",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "動作",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🎨",
+   "choices": [
+    "draw",
+    "ride",
+    "write",
+    "cook"
+   ],
+   "answer": 0,
+   "explain": "🎨 是 draw（畫畫）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-028",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "動作",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「煮飯」的英文怎麼拼？",
+   "answer": "cook",
+   "explain": "正確拼法：cook。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g4-s2-029",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "動作",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「唱歌」的英文是哪一個？",
+   "choices": [
+    "run",
+    "sing",
+    "write",
+    "dance"
+   ],
+   "answer": 1,
+   "explain": "「唱歌」的英文是 sing。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-030",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "動作",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「走路」的英文缺了哪一個字母？\n_alk",
+   "choices": [
+    "w",
+    "n",
+    "m",
+    "d"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 walk。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g4-s2-031",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "動作",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「跳舞」的英文是哪一個？",
+   "choices": [
+    "draw",
+    "fly",
+    "run",
+    "dance"
+   ],
+   "answer": 3,
+   "explain": "「跳舞」的英文是 dance。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-032",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "動作",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「走路」的英文是哪一個？",
+   "choices": [
+    "write",
+    "jump",
+    "ride",
+    "walk"
+   ],
+   "answer": 3,
+   "explain": "「走路」的英文是 walk。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-033",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "動作",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「ride」是什麼意思？",
+   "choices": [
+    "游泳",
+    "跳舞",
+    "唱歌",
+    "騎"
+   ],
+   "answer": 3,
+   "explain": "ride 的意思是「騎」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-034",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "動作",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🏊",
+   "choices": [
+    "swim",
+    "run",
+    "draw",
+    "walk"
+   ],
+   "answer": 0,
+   "explain": "🏊 是 swim（游泳）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-035",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "動作",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「fly」是什麼意思？",
+   "choices": [
+    "煮飯",
+    "飛",
+    "寫",
+    "走路"
+   ],
+   "answer": 1,
+   "explain": "fly 的意思是「飛」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-036",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "動作",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🏃",
+   "choices": [
+    "cook",
+    "dance",
+    "run",
+    "fly"
+   ],
+   "answer": 2,
+   "explain": "🏃 是 run（跑）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g4-s2-037",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "動作",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「跳舞」的英文缺了哪一個字母？\n_ance",
+   "choices": [
+    "d",
+    "h",
+    "b",
+    "l"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 dance。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g4-s2-038",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "動作",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「畫畫」的英文缺了哪一個字母？\nd_aw",
+   "choices": [
+    "l",
+    "r",
+    "g",
+    "t"
+   ],
+   "answer": 1,
+   "explain": "完整的拼法是 draw。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g4-s2-039",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣與穿著",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「It's hot. Let's go swimming.」是什麼意思？",
+   "choices": [
+    "今天天氣怎麼樣？是陰天。",
+    "今天天氣如何？是晴天。",
+    "你喜歡這頂帽子嗎？是的，我喜歡。",
+    "好熱，我們去游泳吧。"
+   ],
+   "answer": 3,
+   "explain": "這句話的意思是「好熱，我們去游泳吧。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g4-s2-040",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣與穿著",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「These shoes are too big.」是什麼意思？",
+   "choices": [
+    "下雨了，帶你的雨傘。",
+    "這雙鞋子太大了。",
+    "好熱，我們去游泳吧。",
+    "很冷，穿上你的夾克。"
+   ],
+   "answer": 1,
+   "explain": "這句話的意思是「這雙鞋子太大了。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g4-s2-041",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣與穿著",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「How's the weather today? It's sunny.」是什麼意思？",
+   "choices": [
+    "你喜歡這頂帽子嗎？是的，我喜歡。",
+    "今天天氣怎麼樣？是陰天。",
+    "下雨了，帶你的雨傘。",
+    "今天天氣如何？是晴天。"
+   ],
+   "answer": 3,
+   "explain": "這句話的意思是「今天天氣如何？是晴天。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g4-s2-042",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣與穿著",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nIt's hot. Let's go ___.",
+   "choices": [
+    "to swimming",
+    "swim",
+    "swims",
+    "swimming"
+   ],
+   "answer": 3,
+   "explain": "完整句子：It's hot. Let's go swimming.（好熱，我們去游泳吧。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g4-s2-043",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣與穿著",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「How is it today? It's cloudy.」是什麼意思？",
+   "choices": [
+    "下雨了，帶你的雨傘。",
+    "今天天氣如何？是晴天。",
+    "好熱，我們去游泳吧。",
+    "今天天氣怎麼樣？是陰天。"
+   ],
+   "answer": 3,
+   "explain": "這句話的意思是「今天天氣怎麼樣？是陰天。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g4-s2-044",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣與穿著",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nIt's cold. Put ___ your jacket.",
+   "choices": [
+    "on",
+    "at",
+    "off",
+    "in"
+   ],
+   "answer": 0,
+   "explain": "完整句子：It's cold. Put on your jacket.（很冷，穿上你的夾克。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g4-s2-045",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣與穿著",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「Do you like this hat? Yes, I do.」是什麼意思？",
+   "choices": [
+    "你喜歡這頂帽子嗎？是的，我喜歡。",
+    "很冷，穿上你的夾克。",
+    "這雙鞋子太大了。",
+    "下雨了，帶你的雨傘。"
+   ],
+   "answer": 0,
+   "explain": "這句話的意思是「你喜歡這頂帽子嗎？是的，我喜歡。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g4-s2-046",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣與穿著",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nThese ___ are too big. (鞋子)",
+   "choices": [
+    "shoes",
+    "hat",
+    "dress",
+    "shoe"
+   ],
+   "answer": 0,
+   "explain": "完整句子：These shoes are too big.（這雙鞋子太大了。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g4-s2-047",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣與穿著",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\n___ is it today? It's cloudy.",
+   "choices": [
+    "Who",
+    "How",
+    "Where",
+    "What"
+   ],
+   "answer": 1,
+   "explain": "完整句子：How is it today? It's cloudy.（今天天氣怎麼樣？是陰天。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g4-s2-048",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣與穿著",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「It's cold. Put on your jacket.」是什麼意思？",
+   "choices": [
+    "今天天氣如何？是晴天。",
+    "這雙鞋子太大了。",
+    "好熱，我們去游泳吧。",
+    "很冷，穿上你的夾克。"
+   ],
+   "answer": 3,
+   "explain": "這句話的意思是「很冷，穿上你的夾克。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g4-s2-049",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣與穿著",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「It's rainy. Take your umbrella.」是什麼意思？",
+   "choices": [
+    "下雨了，帶你的雨傘。",
+    "很冷，穿上你的夾克。",
+    "今天天氣怎麼樣？是陰天。",
+    "今天天氣如何？是晴天。"
+   ],
+   "answer": 0,
+   "explain": "這句話的意思是「下雨了，帶你的雨傘。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g4-s2-050",
+   "subject": "en",
+   "grade": 4,
+   "semester": 2,
+   "unit": "天氣與穿著",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nIt's ___. Take your umbrella.",
+   "choices": [
+    "sunny",
+    "rainy",
+    "windy",
+    "hot"
+   ],
+   "answer": 1,
+   "explain": "完整句子：It's rainy. Take your umbrella.（下雨了，帶你的雨傘。）",
+   "difficulty": 2
+  }
+ ]
+}

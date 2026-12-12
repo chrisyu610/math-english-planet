@@ -1,0 +1,975 @@
+{
+ "subject": "en",
+ "grade": 2,
+ "semester": 1,
+ "units": [
+  {
+   "unit": "家人",
+   "curriculum": "字彙"
+  },
+  {
+   "unit": "水果",
+   "curriculum": "字彙"
+  },
+  {
+   "unit": "大小寫字母",
+   "curriculum": "字母"
+  },
+  {
+   "unit": "問候與介紹",
+   "curriculum": "溝通"
+  }
+ ],
+ "questions": [
+  {
+   "id": "en-g2-s1-001",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "家人",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：👶",
+   "choices": [
+    "baby",
+    "grandmother",
+    "sister",
+    "brother"
+   ],
+   "answer": 0,
+   "explain": "👶 是 baby（嬰兒）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-002",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "家人",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「brother」是什麼意思？",
+   "choices": [
+    "阿姨／姑姑",
+    "姊妹（姊姊或妹妹）",
+    "叔叔／舅舅",
+    "兄弟（哥哥或弟弟）"
+   ],
+   "answer": 3,
+   "explain": "brother 的意思是「兄弟（哥哥或弟弟）」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-003",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "家人",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「He is my brother.」是什麼意思？",
+   "choices": [
+    "他是我的哥哥。",
+    "這是我的爸爸。",
+    "我愛我的家人。",
+    "她是誰？她是我的姊姊。"
+   ],
+   "answer": 0,
+   "explain": "這句話的意思是「他是我的哥哥。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-004",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "家人",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「媽媽」的英文缺了哪一個字母？\nmothe_",
+   "choices": [
+    "r",
+    "p",
+    "w",
+    "s"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 mother。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-005",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "家人",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「媽媽」的英文是哪一個？",
+   "choices": [
+    "grandfather",
+    "brother",
+    "aunt",
+    "mother"
+   ],
+   "answer": 3,
+   "explain": "「媽媽」的英文是 mother。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-006",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "家人",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「奶奶／外婆」的英文是哪一個？",
+   "choices": [
+    "grandmother",
+    "aunt",
+    "family",
+    "grandfather"
+   ],
+   "answer": 0,
+   "explain": "「奶奶／外婆」的英文是 grandmother。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-007",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "家人",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「father」是什麼意思？",
+   "choices": [
+    "爸爸",
+    "爺爺／外公",
+    "兄弟（哥哥或弟弟）",
+    "奶奶／外婆"
+   ],
+   "answer": 0,
+   "explain": "father 的意思是「爸爸」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-008",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "家人",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「family」是什麼意思？",
+   "choices": [
+    "家人",
+    "媽媽",
+    "阿姨／姑姑",
+    "兄弟（哥哥或弟弟）"
+   ],
+   "answer": 0,
+   "explain": "family 的意思是「家人」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-009",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "家人",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\n___ is she? She is my sister.",
+   "choices": [
+    "Who",
+    "What",
+    "Where",
+    "How"
+   ],
+   "answer": 0,
+   "explain": "完整句子：Who is she? She is my sister.（她是誰？她是我的姊姊。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-010",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "家人",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「uncle」是什麼意思？",
+   "choices": [
+    "家人",
+    "爸爸",
+    "阿姨／姑姑",
+    "叔叔／舅舅"
+   ],
+   "answer": 3,
+   "explain": "uncle 的意思是「叔叔／舅舅」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-011",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "家人",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「家人」的英文缺了哪一個字母？\nfa_ily",
+   "choices": [
+    "g",
+    "m",
+    "h",
+    "f"
+   ],
+   "answer": 1,
+   "explain": "完整的拼法是 family。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-012",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "家人",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「叔叔／舅舅」的英文是哪一個？",
+   "choices": [
+    "uncle",
+    "brother",
+    "grandmother",
+    "mother"
+   ],
+   "answer": 0,
+   "explain": "「叔叔／舅舅」的英文是 uncle。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-013",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "家人",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「媽媽」的英文缺了哪一個字母？\nmo_her",
+   "choices": [
+    "t",
+    "k",
+    "g",
+    "d"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 mother。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-014",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "水果",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「檸檬」的英文缺了哪一個字母？\nlemo_",
+   "choices": [
+    "t",
+    "c",
+    "f",
+    "n"
+   ],
+   "answer": 3,
+   "explain": "完整的拼法是 lemon。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-015",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "水果",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🍋",
+   "choices": [
+    "watermelon",
+    "cherry",
+    "lemon",
+    "grape"
+   ],
+   "answer": 2,
+   "explain": "🍋 是 lemon（檸檬）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-016",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "水果",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「西瓜」的英文缺了哪一個字母？\nwaterm_lon",
+   "choices": [
+    "i",
+    "o",
+    "e",
+    "u"
+   ],
+   "answer": 2,
+   "explain": "完整的拼法是 watermelon。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-017",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "水果",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「orange」是什麼意思？",
+   "choices": [
+    "蘋果",
+    "櫻桃",
+    "香蕉",
+    "柳橙"
+   ],
+   "answer": 3,
+   "explain": "orange 的意思是「柳橙」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-018",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "水果",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「apple」是什麼意思？",
+   "choices": [
+    "桃子",
+    "鳳梨",
+    "蘋果",
+    "西瓜"
+   ],
+   "answer": 2,
+   "explain": "apple 的意思是「蘋果」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-019",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "水果",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「草莓」的英文缺了哪一個字母？\nstr_wberry",
+   "choices": [
+    "e",
+    "u",
+    "i",
+    "a"
+   ],
+   "answer": 3,
+   "explain": "完整的拼法是 strawberry。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-020",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "水果",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🍉",
+   "choices": [
+    "lemon",
+    "pineapple",
+    "strawberry",
+    "watermelon"
+   ],
+   "answer": 3,
+   "explain": "🍉 是 watermelon（西瓜）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-021",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "水果",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「櫻桃」的英文缺了哪一個字母？\nch_rry",
+   "choices": [
+    "e",
+    "i",
+    "a",
+    "u"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 cherry。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-022",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "水果",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「pineapple」是什麼意思？",
+   "choices": [
+    "草莓",
+    "蘋果",
+    "香蕉",
+    "鳳梨"
+   ],
+   "answer": 3,
+   "explain": "pineapple 的意思是「鳳梨」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-023",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "水果",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🍎",
+   "choices": [
+    "peach",
+    "apple",
+    "cherry",
+    "watermelon"
+   ],
+   "answer": 1,
+   "explain": "🍎 是 apple（蘋果）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-024",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "水果",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「桃子」的英文是哪一個？",
+   "choices": [
+    "peach",
+    "cherry",
+    "pineapple",
+    "banana"
+   ],
+   "answer": 0,
+   "explain": "「桃子」的英文是 peach。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-025",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "水果",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「檸檬」的英文是哪一個？",
+   "choices": [
+    "banana",
+    "strawberry",
+    "apple",
+    "lemon"
+   ],
+   "answer": 3,
+   "explain": "「檸檬」的英文是 lemon。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-026",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "水果",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「草莓」的英文缺了哪一個字母？\ns_rawberry",
+   "choices": [
+    "p",
+    "k",
+    "t",
+    "m"
+   ],
+   "answer": 2,
+   "explain": "完整的拼法是 strawberry。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-027",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "大小寫字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "大寫字母「Q」的小寫是哪一個？",
+   "choices": [
+    "q",
+    "f",
+    "t",
+    "g"
+   ],
+   "answer": 0,
+   "explain": "Q 的小寫是 q。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-028",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "大小寫字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "小寫字母「m」的大寫是哪一個？",
+   "choices": [
+    "M",
+    "T",
+    "Q",
+    "I"
+   ],
+   "answer": 0,
+   "explain": "m 的大寫是 M。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-029",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "大小寫字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "字母順序中，「R」的下一個字母是哪一個？",
+   "choices": [
+    "T",
+    "S",
+    "Q",
+    "W"
+   ],
+   "answer": 1,
+   "explain": "A B C D … 照順序，R 後面是 S。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-030",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "大小寫字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "大寫字母「P」的小寫是哪一個？",
+   "choices": [
+    "s",
+    "c",
+    "b",
+    "p"
+   ],
+   "answer": 3,
+   "explain": "P 的小寫是 p。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-031",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "大小寫字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "字母順序中，「W」的前一個字母是哪一個？",
+   "choices": [
+    "U",
+    "V",
+    "A",
+    "X"
+   ],
+   "answer": 1,
+   "explain": "照字母順序，W 前面是 V。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-032",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "大小寫字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "字母順序中，「H」的前一個字母是哪一個？",
+   "choices": [
+    "L",
+    "G",
+    "F",
+    "I"
+   ],
+   "answer": 1,
+   "explain": "照字母順序，H 前面是 G。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-033",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "大小寫字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "照字母順序排，哪一個字母最前面？\nJ　Q　G　C",
+   "choices": [
+    "Q",
+    "C",
+    "G",
+    "J"
+   ],
+   "answer": 1,
+   "explain": "字母順序：C → G → J → Q。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-034",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "大小寫字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "照字母順序排，哪一個字母最前面？\nR　F　K　I",
+   "choices": [
+    "I",
+    "K",
+    "R",
+    "F"
+   ],
+   "answer": 3,
+   "explain": "字母順序：F → I → K → R。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-035",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "大小寫字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "照字母順序排，哪一個字母最前面？\nI　H　V　C",
+   "choices": [
+    "C",
+    "V",
+    "H",
+    "I"
+   ],
+   "answer": 0,
+   "explain": "字母順序：C → H → I → V。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-036",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "大小寫字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "照字母順序排，哪一個字母最前面？\nE　Z　O　N",
+   "choices": [
+    "O",
+    "Z",
+    "N",
+    "E"
+   ],
+   "answer": 3,
+   "explain": "字母順序：E → N → O → Z。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-037",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "大小寫字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "字母順序中，「K」的前一個字母是哪一個？",
+   "choices": [
+    "L",
+    "J",
+    "I",
+    "O"
+   ],
+   "answer": 1,
+   "explain": "照字母順序，K 前面是 J。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-038",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "大小寫字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "照字母順序排，哪一個字母最前面？\nV　D　P　I",
+   "choices": [
+    "I",
+    "D",
+    "V",
+    "P"
+   ],
+   "answer": 1,
+   "explain": "字母順序：D → I → P → V。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-039",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "問候與介紹",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「See you later!」是什麼意思？",
+   "choices": [
+    "你好嗎？我很好，謝謝。",
+    "待會見！",
+    "你幾歲？我八歲。",
+    "你叫什麼名字？我叫班。"
+   ],
+   "answer": 1,
+   "explain": "這句話的意思是「待會見！」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-040",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "問候與介紹",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "看圖選英文：👀",
+   "choices": [
+    "old",
+    "fine",
+    "friend",
+    "see"
+   ],
+   "answer": 3,
+   "explain": "👀 是 see（看見）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-041",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "問候與介紹",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\n___ morning, Mr. Lin.",
+   "choices": [
+    "Hi",
+    "Fine",
+    "Good",
+    "Nice"
+   ],
+   "answer": 2,
+   "explain": "完整句子：Good morning, Mr. Lin.（林老師早安。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-042",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "問候與介紹",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「What's your name? My name is Ben.」是什麼意思？",
+   "choices": [
+    "你叫什麼名字？我叫班。",
+    "我也很高興認識你。",
+    "林老師早安。",
+    "待會見！"
+   ],
+   "answer": 0,
+   "explain": "這句話的意思是「你叫什麼名字？我叫班。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-043",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "問候與介紹",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「看見」的英文是哪一個？",
+   "choices": [
+    "fine",
+    "see",
+    "name",
+    "friend"
+   ],
+   "answer": 1,
+   "explain": "「看見」的英文是 see。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-044",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "問候與介紹",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「遇見；認識」的英文是哪一個？",
+   "choices": [
+    "meet",
+    "fine",
+    "see",
+    "old"
+   ],
+   "answer": 0,
+   "explain": "「遇見；認識」的英文是 meet。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-045",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "問候與介紹",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「老的；…歲的」的英文缺了哪一個字母？\n_ld",
+   "choices": [
+    "a",
+    "e",
+    "i",
+    "o"
+   ],
+   "answer": 3,
+   "explain": "完整的拼法是 old。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-046",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "問候與介紹",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「Nice to meet you, too.」是什麼意思？",
+   "choices": [
+    "你叫什麼名字？我叫班。",
+    "待會見！",
+    "你幾歲？我八歲。",
+    "我也很高興認識你。"
+   ],
+   "answer": 3,
+   "explain": "這句話的意思是「我也很高興認識你。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-047",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "問候與介紹",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「How old are you? I'm eight.」是什麼意思？",
+   "choices": [
+    "林老師早安。",
+    "你幾歲？我八歲。",
+    "你好嗎？我很好，謝謝。",
+    "待會見！"
+   ],
+   "answer": 1,
+   "explain": "這句話的意思是「你幾歲？我八歲。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g2-s1-048",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "問候與介紹",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「老的；…歲的」的英文是哪一個？",
+   "choices": [
+    "see",
+    "fine",
+    "meet",
+    "old"
+   ],
+   "answer": 3,
+   "explain": "「老的；…歲的」的英文是 old。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-049",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "問候與介紹",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「fine」是什麼意思？",
+   "choices": [
+    "看見",
+    "老的；…歲的",
+    "很好的",
+    "名字"
+   ],
+   "answer": 2,
+   "explain": "fine 的意思是「很好的」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g2-s1-050",
+   "subject": "en",
+   "grade": 2,
+   "semester": 1,
+   "unit": "問候與介紹",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「Good morning, Mr. Lin.」是什麼意思？",
+   "choices": [
+    "我也很高興認識你。",
+    "待會見！",
+    "林老師早安。",
+    "你好嗎？我很好，謝謝。"
+   ],
+   "answer": 2,
+   "explain": "這句話的意思是「林老師早安。」。",
+   "difficulty": 2
+  }
+ ]
+}

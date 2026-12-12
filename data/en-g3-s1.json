@@ -1,0 +1,960 @@
+{
+ "subject": "en",
+ "grade": 3,
+ "semester": 1,
+ "units": [
+  {
+   "unit": "教室用品",
+   "curriculum": "字彙"
+  },
+  {
+   "unit": "數字 11–20",
+   "curriculum": "字彙"
+  },
+  {
+   "unit": "這是什麼？",
+   "curriculum": "句型"
+  },
+  {
+   "unit": "教室用語",
+   "curriculum": "溝通"
+  }
+ ],
+ "questions": [
+  {
+   "id": "en-g3-s1-001",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用品",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🎒",
+   "choices": [
+    "glue",
+    "marker",
+    "eraser",
+    "bag"
+   ],
+   "answer": 3,
+   "explain": "🎒 是 bag（書包）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-002",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用品",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「筆記本」的英文是哪一個？",
+   "choices": [
+    "notebook",
+    "crayon",
+    "pencil",
+    "desk"
+   ],
+   "answer": 0,
+   "explain": "「筆記本」的英文是 notebook。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-003",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用品",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「膠水」的英文是哪一個？",
+   "choices": [
+    "notebook",
+    "pencil",
+    "marker",
+    "glue"
+   ],
+   "answer": 3,
+   "explain": "「膠水」的英文是 glue。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-004",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用品",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「膠水」的英文缺了哪一個字母？\ngl_e",
+   "choices": [
+    "u",
+    "o",
+    "a",
+    "e"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 glue。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s1-005",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用品",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「書桌」的英文是哪一個？",
+   "choices": [
+    "glue",
+    "desk",
+    "ruler",
+    "notebook"
+   ],
+   "answer": 1,
+   "explain": "「書桌」的英文是 desk。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-006",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用品",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🪑",
+   "choices": [
+    "book",
+    "ruler",
+    "eraser",
+    "chair"
+   ],
+   "answer": 3,
+   "explain": "🪑 是 chair（椅子）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-007",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用品",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「尺」的英文缺了哪一個字母？\nru_er",
+   "choices": [
+    "d",
+    "f",
+    "w",
+    "l"
+   ],
+   "answer": 3,
+   "explain": "完整的拼法是 ruler。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s1-008",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用品",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「原子筆」的英文缺了哪一個字母？\n_en",
+   "choices": [
+    "d",
+    "g",
+    "p",
+    "s"
+   ],
+   "answer": 2,
+   "explain": "完整的拼法是 pen。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s1-009",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用品",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🖊️",
+   "choices": [
+    "pen",
+    "bag",
+    "eraser",
+    "desk"
+   ],
+   "answer": 0,
+   "explain": "🖊️ 是 pen（原子筆）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-010",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用品",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「尺」的英文怎麼拼？",
+   "answer": "ruler",
+   "explain": "正確拼法：ruler。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g3-s1-011",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用品",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「鉛筆」的英文怎麼拼？",
+   "answer": "pencil",
+   "explain": "正確拼法：pencil。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g3-s1-012",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用品",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「尺」的英文缺了哪一個字母？\nrule_",
+   "choices": [
+    "p",
+    "k",
+    "r",
+    "f"
+   ],
+   "answer": 2,
+   "explain": "完整的拼法是 ruler。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s1-013",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用品",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「book」是什麼意思？",
+   "choices": [
+    "鉛筆",
+    "筆記本",
+    "書",
+    "椅子"
+   ],
+   "answer": 2,
+   "explain": "book 的意思是「書」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-014",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "數字 11–20",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「二十」的英文缺了哪一個字母？\nt_enty",
+   "choices": [
+    "b",
+    "n",
+    "w",
+    "r"
+   ],
+   "answer": 2,
+   "explain": "完整的拼法是 twenty。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s1-015",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "數字 11–20",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「十九」的英文缺了哪一個字母？\nnin_teen",
+   "choices": [
+    "i",
+    "a",
+    "e",
+    "o"
+   ],
+   "answer": 2,
+   "explain": "完整的拼法是 nineteen。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s1-016",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "數字 11–20",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「thirteen」是什麼意思？",
+   "choices": [
+    "十六",
+    "十三",
+    "十九",
+    "十五"
+   ],
+   "answer": 1,
+   "explain": "thirteen 的意思是「十三」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-017",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "數字 11–20",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「十五」的英文缺了哪一個字母？\n_ifteen",
+   "choices": [
+    "k",
+    "f",
+    "b",
+    "r"
+   ],
+   "answer": 1,
+   "explain": "完整的拼法是 fifteen。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s1-018",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "數字 11–20",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「sixteen」是什麼意思？",
+   "choices": [
+    "十一",
+    "十七",
+    "十三",
+    "十六"
+   ],
+   "answer": 3,
+   "explain": "sixteen 的意思是「十六」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-019",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "數字 11–20",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「二十」的英文缺了哪一個字母？\ntwen_y",
+   "choices": [
+    "c",
+    "t",
+    "d",
+    "f"
+   ],
+   "answer": 1,
+   "explain": "完整的拼法是 twenty。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s1-020",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "數字 11–20",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：11",
+   "choices": [
+    "eleven",
+    "fourteen",
+    "thirteen",
+    "sixteen"
+   ],
+   "answer": 0,
+   "explain": "11 是 eleven（十一）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-021",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "數字 11–20",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：15",
+   "choices": [
+    "twenty",
+    "nineteen",
+    "fifteen",
+    "eleven"
+   ],
+   "answer": 2,
+   "explain": "15 是 fifteen（十五）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-022",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "數字 11–20",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「twelve」是什麼意思？",
+   "choices": [
+    "十四",
+    "十二",
+    "十六",
+    "十三"
+   ],
+   "answer": 1,
+   "explain": "twelve 的意思是「十二」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-023",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "數字 11–20",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「二十」的英文是哪一個？",
+   "choices": [
+    "twelve",
+    "twenty",
+    "fourteen",
+    "eleven"
+   ],
+   "answer": 1,
+   "explain": "「二十」的英文是 twenty。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-024",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "數字 11–20",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「十一」的英文缺了哪一個字母？\nel_ven",
+   "choices": [
+    "e",
+    "o",
+    "u",
+    "i"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 eleven。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s1-025",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "數字 11–20",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「十三」的英文怎麼拼？",
+   "answer": "thirteen",
+   "explain": "正確拼法：thirteen。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g3-s1-026",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "數字 11–20",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「十二」的英文是哪一個？",
+   "choices": [
+    "fourteen",
+    "thirteen",
+    "twelve",
+    "eleven"
+   ],
+   "answer": 2,
+   "explain": "「十二」的英文是 twelve。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-027",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "這是什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「Is this your bag? No, it isn't.」是什麼意思？",
+   "choices": [
+    "這是你的書包嗎？不，它不是。",
+    "它是一本書。",
+    "它是什麼顏色？它是藍色的。",
+    "這是一枝鉛筆。"
+   ],
+   "answer": 0,
+   "explain": "這句話的意思是「這是你的書包嗎？不，它不是。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s1-028",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "這是什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「It is a book.」是什麼意思？",
+   "choices": [
+    "它是一本書。",
+    "它是尺嗎？是的，它是。",
+    "這是一個橡皮擦。",
+    "這是你的書包嗎？不，它不是。"
+   ],
+   "answer": 0,
+   "explain": "這句話的意思是「它是一本書。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s1-029",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "這是什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「Is it a ruler? Yes, it is.」是什麼意思？",
+   "choices": [
+    "這是你的書包嗎？不，它不是。",
+    "它是什麼顏色？它是藍色的。",
+    "它是尺嗎？是的，它是。",
+    "這是一個橡皮擦。"
+   ],
+   "answer": 2,
+   "explain": "這句話的意思是「它是尺嗎？是的，它是。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s1-030",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "這是什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nIs it a ruler? Yes, it ___.",
+   "choices": [
+    "is",
+    "am",
+    "do",
+    "are"
+   ],
+   "answer": 0,
+   "explain": "完整句子：Is it a ruler? Yes, it is.（它是尺嗎？是的，它是。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s1-031",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "這是什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「This is an eraser.」是什麼意思？",
+   "choices": [
+    "它是尺嗎？是的，它是。",
+    "這是一枝鉛筆。",
+    "這是一個橡皮擦。",
+    "這是你的書包嗎？不，它不是。"
+   ],
+   "answer": 2,
+   "explain": "這句話的意思是「這是一個橡皮擦。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s1-032",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "這是什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nWhat color is it? It's ___.",
+   "choices": [
+    "book",
+    "bag",
+    "big",
+    "blue"
+   ],
+   "answer": 3,
+   "explain": "完整句子：What color is it? It's blue.（它是什麼顏色？它是藍色的。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s1-033",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "這是什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「What color is it? It's blue.」是什麼意思？",
+   "choices": [
+    "它是一本書。",
+    "它是什麼顏色？它是藍色的。",
+    "這是一枝鉛筆。",
+    "這是一個橡皮擦。"
+   ],
+   "answer": 1,
+   "explain": "這句話的意思是「它是什麼顏色？它是藍色的。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s1-034",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "這是什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「What's this? It's a pen.」是什麼意思？",
+   "choices": [
+    "這是你的書包嗎？不，它不是。",
+    "這是一個橡皮擦。",
+    "這是什麼？這是一枝原子筆。",
+    "它是一本書。"
+   ],
+   "answer": 2,
+   "explain": "這句話的意思是「這是什麼？這是一枝原子筆。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s1-035",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "這是什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nWhat's ___? It's a pen.",
+   "choices": [
+    "she",
+    "he",
+    "this",
+    "it"
+   ],
+   "answer": 2,
+   "explain": "完整句子：What's this? It's a pen.（這是什麼？這是一枝原子筆。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s1-036",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "這是什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nIt ___ a book.",
+   "choices": [
+    "is",
+    "be",
+    "are",
+    "am"
+   ],
+   "answer": 0,
+   "explain": "完整句子：It is a book.（它是一本書。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s1-037",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "這是什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「This is a pencil.」是什麼意思？",
+   "choices": [
+    "這是一枝鉛筆。",
+    "這是一個橡皮擦。",
+    "這是你的書包嗎？不，它不是。",
+    "它是什麼顏色？它是藍色的。"
+   ],
+   "answer": 0,
+   "explain": "這句話的意思是「這是一枝鉛筆。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s1-038",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "這是什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nIs this your bag? No, it ___.",
+   "choices": [
+    "don't",
+    "isn't",
+    "aren't",
+    "not"
+   ],
+   "answer": 1,
+   "explain": "完整句子：Is this your bag? No, it isn't.（這是你的書包嗎？不，它不是。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g3-s1-039",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用語",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "看圖選英文：✋",
+   "choices": [
+    "Open your book.",
+    "Listen.",
+    "Raise your hand.",
+    "Close the door."
+   ],
+   "answer": 2,
+   "explain": "✋ 是 Raise your hand.（舉手。）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-040",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用語",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「打開你的書。」的英文是哪一個？",
+   "choices": [
+    "Open your book.",
+    "Sit down.",
+    "Be quiet.",
+    "Stand up."
+   ],
+   "answer": 0,
+   "explain": "「打開你的書。」的英文是 Open your book.。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-041",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用語",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「Line up.」是什麼意思？",
+   "choices": [
+    "排隊。",
+    "安靜。",
+    "看著我。",
+    "起立。"
+   ],
+   "answer": 0,
+   "explain": "Line up. 的意思是「排隊。」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-042",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用語",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「Open your book.」是什麼意思？",
+   "choices": [
+    "看著我。",
+    "打開你的書。",
+    "安靜。",
+    "關上門。"
+   ],
+   "answer": 1,
+   "explain": "Open your book. 的意思是「打開你的書。」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-043",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用語",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「坐下。」的英文是哪一個？",
+   "choices": [
+    "Sit down.",
+    "Open your book.",
+    "Look at me.",
+    "Listen."
+   ],
+   "answer": 0,
+   "explain": "「坐下。」的英文是 Sit down.。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-044",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用語",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「Come here.」是什麼意思？",
+   "choices": [
+    "坐下。",
+    "過來這裡。",
+    "打開你的書。",
+    "看著我。"
+   ],
+   "answer": 1,
+   "explain": "Come here. 的意思是「過來這裡。」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-045",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用語",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「Listen.」是什麼意思？",
+   "choices": [
+    "聽。",
+    "過來這裡。",
+    "坐下。",
+    "起立。"
+   ],
+   "answer": 0,
+   "explain": "Listen. 的意思是「聽。」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-046",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用語",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「Sit down.」是什麼意思？",
+   "choices": [
+    "過來這裡。",
+    "打開你的書。",
+    "坐下。",
+    "排隊。"
+   ],
+   "answer": 2,
+   "explain": "Sit down. 的意思是「坐下。」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-047",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用語",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「Raise your hand.」是什麼意思？",
+   "choices": [
+    "過來這裡。",
+    "打開你的書。",
+    "排隊。",
+    "舉手。"
+   ],
+   "answer": 3,
+   "explain": "Raise your hand. 的意思是「舉手。」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-048",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用語",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「Be quiet.」是什麼意思？",
+   "choices": [
+    "排隊。",
+    "打開你的書。",
+    "關上門。",
+    "安靜。"
+   ],
+   "answer": 3,
+   "explain": "Be quiet. 的意思是「安靜。」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-049",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用語",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "「Close the door.」是什麼意思？",
+   "choices": [
+    "過來這裡。",
+    "關上門。",
+    "排隊。",
+    "舉手。"
+   ],
+   "answer": 1,
+   "explain": "Close the door. 的意思是「關上門。」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g3-s1-050",
+   "subject": "en",
+   "grade": 3,
+   "semester": 1,
+   "unit": "教室用語",
+   "curriculum": "溝通",
+   "type": "single",
+   "question": "看圖選英文：👂",
+   "choices": [
+    "Listen.",
+    "Look at me.",
+    "Sit down.",
+    "Close the door."
+   ],
+   "answer": 0,
+   "explain": "👂 是 Listen.（聽。）。",
+   "difficulty": 1
+  }
+ ]
+}

@@ -1,0 +1,945 @@
+{
+ "subject": "en",
+ "grade": 6,
+ "semester": 1,
+ "units": [
+  {
+   "unit": "過去式動詞",
+   "curriculum": "字彙"
+  },
+  {
+   "unit": "時間副詞與頻率",
+   "curriculum": "字彙"
+  },
+  {
+   "unit": "運動",
+   "curriculum": "字彙"
+  },
+  {
+   "unit": "你昨天做了什麼？",
+   "curriculum": "句型"
+  }
+ ],
+ "questions": [
+  {
+   "id": "en-g6-s1-001",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "過去式動詞",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「eat」的過去式是哪一個？",
+   "choices": [
+    "eated",
+    "ate",
+    "eating",
+    "eats"
+   ],
+   "answer": 1,
+   "explain": "eat 的過去式是 ate。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-002",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "過去式動詞",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「有；吃（have 的過去式）」的英文是哪一個？",
+   "choices": [
+    "played",
+    "ate",
+    "had",
+    "wrote"
+   ],
+   "answer": 2,
+   "explain": "「有；吃（have 的過去式）」的英文是 had。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g6-s1-003",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "過去式動詞",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「have」的過去式是哪一個？",
+   "choices": [
+    "haveed",
+    "haves",
+    "haveing",
+    "had"
+   ],
+   "answer": 3,
+   "explain": "have 的過去式是 had。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-004",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "過去式動詞",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「visit」的過去式是哪一個？",
+   "choices": [
+    "visited",
+    "visits",
+    "visiting",
+    "watched"
+   ],
+   "answer": 0,
+   "explain": "visit 的過去式是 visited。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-005",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "過去式動詞",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「做（do 的過去式）」的英文是哪一個？",
+   "choices": [
+    "went",
+    "did",
+    "wrote",
+    "visited"
+   ],
+   "answer": 1,
+   "explain": "「做（do 的過去式）」的英文是 did。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g6-s1-006",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "過去式動詞",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「went」是哪一個動詞的過去式？",
+   "choices": [
+    "write",
+    "sing",
+    "go",
+    "run"
+   ],
+   "answer": 2,
+   "explain": "went 是 go 的過去式。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-007",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "過去式動詞",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「came」是什麼意思？",
+   "choices": [
+    "寫（write 的過去式）",
+    "吃（eat 的過去式）",
+    "來（come 的過去式）",
+    "去（go 的過去式）"
+   ],
+   "answer": 2,
+   "explain": "came 的意思是「來（come 的過去式）」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g6-s1-008",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "過去式動詞",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「had」是什麼意思？",
+   "choices": [
+    "吃（eat 的過去式）",
+    "觀看（watch 的過去式）",
+    "有；吃（have 的過去式）",
+    "買（buy 的過去式）"
+   ],
+   "answer": 2,
+   "explain": "had 的意思是「有；吃（have 的過去式）」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g6-s1-009",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "過去式動詞",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「拜訪（visit 的過去式）」的英文怎麼拼？",
+   "answer": "visited",
+   "explain": "正確拼法：visited。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g6-s1-010",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "過去式動詞",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「come」的過去式是哪一個？",
+   "choices": [
+    "comes",
+    "comeed",
+    "came",
+    "comeing"
+   ],
+   "answer": 2,
+   "explain": "come 的過去式是 came。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-011",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "過去式動詞",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「吃（eat 的過去式）」的英文缺了哪一個字母？\na_e",
+   "choices": [
+    "b",
+    "t",
+    "k",
+    "g"
+   ],
+   "answer": 1,
+   "explain": "完整的拼法是 ate。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-012",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "過去式動詞",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「saw」是什麼意思？",
+   "choices": [
+    "去（go 的過去式）",
+    "看見（see 的過去式）",
+    "買（buy 的過去式）",
+    "做（do 的過去式）"
+   ],
+   "answer": 1,
+   "explain": "saw 的意思是「看見（see 的過去式）」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g6-s1-013",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "過去式動詞",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「wrote」是什麼意思？",
+   "choices": [
+    "有；吃（have 的過去式）",
+    "寫（write 的過去式）",
+    "玩（play 的過去式）",
+    "吃（eat 的過去式）"
+   ],
+   "answer": 1,
+   "explain": "wrote 的意思是「寫（write 的過去式）」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g6-s1-014",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "時間副詞與頻率",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「yesterday」是什麼意思？",
+   "choices": [
+    "下星期",
+    "昨天",
+    "常常",
+    "今天早上"
+   ],
+   "answer": 1,
+   "explain": "yesterday 的意思是「昨天」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g6-s1-015",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "時間副詞與頻率",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「通常」的英文缺了哪一個字母？\nus_ally",
+   "choices": [
+    "a",
+    "o",
+    "i",
+    "u"
+   ],
+   "answer": 3,
+   "explain": "完整的拼法是 usually。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-016",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "時間副詞與頻率",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「今天早上」的英文是哪一個？",
+   "choices": [
+    "last night",
+    "this morning",
+    "never",
+    "last week"
+   ],
+   "answer": 1,
+   "explain": "「今天早上」的英文是 this morning。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g6-s1-017",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "時間副詞與頻率",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「昨天」的英文缺了哪一個字母？\nye_terday",
+   "choices": [
+    "p",
+    "s",
+    "k",
+    "h"
+   ],
+   "answer": 1,
+   "explain": "完整的拼法是 yesterday。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-018",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "時間副詞與頻率",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「有時候」的英文缺了哪一個字母？\nso_etimes",
+   "choices": [
+    "b",
+    "n",
+    "m",
+    "p"
+   ],
+   "answer": 2,
+   "explain": "完整的拼法是 sometimes。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-019",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "時間副詞與頻率",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「今天」的英文缺了哪一個字母？\nto_ay",
+   "choices": [
+    "w",
+    "b",
+    "h",
+    "d"
+   ],
+   "answer": 3,
+   "explain": "完整的拼法是 today。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-020",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "時間副詞與頻率",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「常常」的英文是哪一個？",
+   "choices": [
+    "often",
+    "yesterday",
+    "usually",
+    "next week"
+   ],
+   "answer": 0,
+   "explain": "「常常」的英文是 often。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g6-s1-021",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "時間副詞與頻率",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「通常」的英文缺了哪一個字母？\nusual_y",
+   "choices": [
+    "t",
+    "f",
+    "l",
+    "c"
+   ],
+   "answer": 2,
+   "explain": "完整的拼法是 usually。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-022",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "時間副詞與頻率",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「今天」的英文缺了哪一個字母？\ntod_y",
+   "choices": [
+    "i",
+    "e",
+    "a",
+    "o"
+   ],
+   "answer": 2,
+   "explain": "完整的拼法是 today。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-023",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "時間副詞與頻率",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「今天」的英文缺了哪一個字母？\nt_day",
+   "choices": [
+    "o",
+    "e",
+    "u",
+    "a"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 today。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-024",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "時間副詞與頻率",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「從不」的英文缺了哪一個字母？\nneve_",
+   "choices": [
+    "c",
+    "m",
+    "p",
+    "r"
+   ],
+   "answer": 3,
+   "explain": "完整的拼法是 never。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-025",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "時間副詞與頻率",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「總是」的英文怎麼拼？",
+   "answer": "always",
+   "explain": "正確拼法：always。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g6-s1-026",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "時間副詞與頻率",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「總是」的英文缺了哪一個字母？\na_ways",
+   "choices": [
+    "s",
+    "l",
+    "p",
+    "n"
+   ],
+   "answer": 1,
+   "explain": "完整的拼法是 always。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-027",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "運動",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「排球」的英文怎麼拼？",
+   "answer": "volleyball",
+   "explain": "正確拼法：volleyball。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g6-s1-028",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "運動",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「棒球」的英文是哪一個？",
+   "choices": [
+    "table tennis",
+    "soccer",
+    "baseball",
+    "dodgeball"
+   ],
+   "answer": 2,
+   "explain": "「棒球」的英文是 baseball。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g6-s1-029",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "運動",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「游泳」的英文怎麼拼？",
+   "answer": "swimming",
+   "explain": "正確拼法：swimming。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g6-s1-030",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "運動",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「網球」的英文缺了哪一個字母？\nt_nnis",
+   "choices": [
+    "a",
+    "o",
+    "u",
+    "e"
+   ],
+   "answer": 3,
+   "explain": "完整的拼法是 tennis。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-031",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "運動",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🏐",
+   "choices": [
+    "badminton",
+    "table tennis",
+    "volleyball",
+    "tennis"
+   ],
+   "answer": 2,
+   "explain": "🏐 是 volleyball（排球）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g6-s1-032",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "運動",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「籃球」的英文缺了哪一個字母？\nbasketba_l",
+   "choices": [
+    "c",
+    "d",
+    "b",
+    "l"
+   ],
+   "answer": 3,
+   "explain": "完整的拼法是 basketball。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-033",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "運動",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「baseball」是什麼意思？",
+   "choices": [
+    "羽球",
+    "籃球",
+    "棒球",
+    "網球"
+   ],
+   "answer": 2,
+   "explain": "baseball 的意思是「棒球」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g6-s1-034",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "運動",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「足球」的英文怎麼拼？",
+   "answer": "soccer",
+   "explain": "正確拼法：soccer。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g6-s1-035",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "運動",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「棒球」的英文怎麼拼？",
+   "answer": "baseball",
+   "explain": "正確拼法：baseball。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g6-s1-036",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "運動",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「jogging」是什麼意思？",
+   "choices": [
+    "慢跑",
+    "游泳",
+    "羽球",
+    "排球"
+   ],
+   "answer": 0,
+   "explain": "jogging 的意思是「慢跑」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g6-s1-037",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "運動",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「basketball」是什麼意思？",
+   "choices": [
+    "棒球",
+    "籃球",
+    "游泳",
+    "足球"
+   ],
+   "answer": 1,
+   "explain": "basketball 的意思是「籃球」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g6-s1-038",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "運動",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「排球」的英文是哪一個？",
+   "choices": [
+    "dodgeball",
+    "tennis",
+    "basketball",
+    "volleyball"
+   ],
+   "answer": 3,
+   "explain": "「排球」的英文是 volleyball。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g6-s1-039",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "你昨天做了什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nThey ___ very happy yesterday.",
+   "choices": [
+    "were",
+    "is",
+    "are",
+    "was"
+   ],
+   "answer": 0,
+   "explain": "完整句子：They were very happy yesterday.（他們昨天很開心。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-040",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "你昨天做了什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「I was at home last night.」是什麼意思？",
+   "choices": [
+    "你昨天做了什麼？我打了籃球。",
+    "我們昨晚晚餐吃了水餃。",
+    "我昨晚在家。",
+    "你昨晚看電視了嗎？是的，我看了。"
+   ],
+   "answer": 2,
+   "explain": "這句話的意思是「我昨晚在家。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-041",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "你昨天做了什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nWhat ___ you do yesterday? I played basketball.",
+   "choices": [
+    "did",
+    "do",
+    "does",
+    "are"
+   ],
+   "answer": 0,
+   "explain": "完整句子：What did you do yesterday? I played basketball.（你昨天做了什麼？我打了籃球。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-042",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "你昨天做了什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「We ate dumplings for dinner last night.」是什麼意思？",
+   "choices": [
+    "我昨晚在家。",
+    "她去動物園了嗎？不，她沒有去。",
+    "我們昨晚晚餐吃了水餃。",
+    "你昨晚看電視了嗎？是的，我看了。"
+   ],
+   "answer": 2,
+   "explain": "這句話的意思是「我們昨晚晚餐吃了水餃。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-043",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "你昨天做了什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「What did you do yesterday? I played basketball.」是什麼意思？",
+   "choices": [
+    "你昨天做了什麼？我打了籃球。",
+    "我昨天去了公園。",
+    "他們昨天很開心。",
+    "你昨晚看電視了嗎？是的，我看了。"
+   ],
+   "answer": 0,
+   "explain": "這句話的意思是「你昨天做了什麼？我打了籃球。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-044",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "你昨天做了什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nI ___ at home last night.",
+   "choices": [
+    "is",
+    "was",
+    "am",
+    "were"
+   ],
+   "answer": 1,
+   "explain": "完整句子：I was at home last night.（我昨晚在家。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-045",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "你昨天做了什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「Yesterday I went to the park.」是什麼意思？",
+   "choices": [
+    "我總是去慢跑。",
+    "我昨晚在家。",
+    "我昨天去了公園。",
+    "他們昨天很開心。"
+   ],
+   "answer": 2,
+   "explain": "這句話的意思是「我昨天去了公園。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-046",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "你昨天做了什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nYesterday I ___ to the park.",
+   "choices": [
+    "go",
+    "going",
+    "goes",
+    "went"
+   ],
+   "answer": 3,
+   "explain": "完整句子：Yesterday I went to the park.（我昨天去了公園。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-047",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "你昨天做了什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nWe ___ dumplings for dinner last night.",
+   "choices": [
+    "eats",
+    "ate",
+    "eating",
+    "eat"
+   ],
+   "answer": 1,
+   "explain": "完整句子：We ate dumplings for dinner last night.（我們昨晚晚餐吃了水餃。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-048",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "你昨天做了什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「Did you watch TV last night? Yes, I did.」是什麼意思？",
+   "choices": [
+    "我昨天去了公園。",
+    "我總是去慢跑。",
+    "你昨晚看電視了嗎？是的，我看了。",
+    "我昨晚在家。"
+   ],
+   "answer": 2,
+   "explain": "這句話的意思是「你昨晚看電視了嗎？是的，我看了。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-049",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "你昨天做了什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nI ___ go jogging. (每天都去)",
+   "choices": [
+    "never",
+    "yesterday",
+    "tomorrow",
+    "always"
+   ],
+   "answer": 3,
+   "explain": "完整句子：I always go jogging.（我總是去慢跑。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g6-s1-050",
+   "subject": "en",
+   "grade": 6,
+   "semester": 1,
+   "unit": "你昨天做了什麼？",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「They were very happy yesterday.」是什麼意思？",
+   "choices": [
+    "你昨天做了什麼？我打了籃球。",
+    "我總是去慢跑。",
+    "她去動物園了嗎？不，她沒有去。",
+    "他們昨天很開心。"
+   ],
+   "answer": 3,
+   "explain": "這句話的意思是「他們昨天很開心。」。",
+   "difficulty": 2
+  }
+ ]
+}

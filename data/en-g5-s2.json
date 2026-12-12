@@ -1,0 +1,945 @@
+{
+ "subject": "en",
+ "grade": 5,
+ "semester": 2,
+ "units": [
+  {
+   "unit": "月份",
+   "curriculum": "字彙"
+  },
+  {
+   "unit": "序數",
+   "curriculum": "字彙"
+  },
+  {
+   "unit": "現在進行式",
+   "curriculum": "句型"
+  },
+  {
+   "unit": "休閒活動",
+   "curriculum": "字彙"
+  }
+ ],
+ "questions": [
+  {
+   "id": "en-g5-s2-001",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "月份",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「十一月」的英文缺了哪一個字母？\nNovem_er",
+   "choices": [
+    "k",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": 1,
+   "explain": "完整的拼法是 November。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g5-s2-002",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "月份",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「五月」的英文缺了哪一個字母？\n_ay",
+   "choices": [
+    "r",
+    "l",
+    "m",
+    "h"
+   ],
+   "answer": 2,
+   "explain": "完整的拼法是 May。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g5-s2-003",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "月份",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「February」是什麼意思？",
+   "choices": [
+    "一月",
+    "十二月",
+    "三月",
+    "二月"
+   ],
+   "answer": 3,
+   "explain": "February 的意思是「二月」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g5-s2-004",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "月份",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「May」是什麼意思？",
+   "choices": [
+    "一月",
+    "二月",
+    "五月",
+    "九月"
+   ],
+   "answer": 2,
+   "explain": "May 的意思是「五月」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g5-s2-005",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "月份",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「March」是什麼意思？",
+   "choices": [
+    "六月",
+    "三月",
+    "五月",
+    "八月"
+   ],
+   "answer": 1,
+   "explain": "March 的意思是「三月」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g5-s2-006",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "月份",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「十一月」的英文怎麼拼？",
+   "answer": "November",
+   "explain": "正確拼法：November。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g5-s2-007",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "月份",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「十二月」的英文怎麼拼？",
+   "answer": "December",
+   "explain": "正確拼法：December。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g5-s2-008",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "月份",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「April」是什麼意思？",
+   "choices": [
+    "十二月",
+    "五月",
+    "四月",
+    "三月"
+   ],
+   "answer": 2,
+   "explain": "April 的意思是「四月」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g5-s2-009",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "月份",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「六月」的英文缺了哪一個字母？\nJun_",
+   "choices": [
+    "e",
+    "u",
+    "o",
+    "a"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 June。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g5-s2-010",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "月份",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「八月」的英文是哪一個？",
+   "choices": [
+    "October",
+    "September",
+    "June",
+    "August"
+   ],
+   "answer": 3,
+   "explain": "「八月」的英文是 August。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g5-s2-011",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "月份",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「八月」的英文缺了哪一個字母？\nAugus_",
+   "choices": [
+    "w",
+    "f",
+    "t",
+    "n"
+   ],
+   "answer": 2,
+   "explain": "完整的拼法是 August。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g5-s2-012",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "月份",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「June」是什麼意思？",
+   "choices": [
+    "十二月",
+    "二月",
+    "七月",
+    "六月"
+   ],
+   "answer": 3,
+   "explain": "June 的意思是「六月」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g5-s2-013",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "月份",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「七月」的英文怎麼拼？",
+   "answer": "July",
+   "explain": "正確拼法：July。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g5-s2-014",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "序數",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nMy birthday is in ___. (八月)",
+   "choices": [
+    "March",
+    "April",
+    "October",
+    "August"
+   ],
+   "answer": 3,
+   "explain": "完整句子：My birthday is in August.（我的生日在八月。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g5-s2-015",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "序數",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「第六」的英文是哪一個？",
+   "choices": [
+    "eighth",
+    "sixth",
+    "ninth",
+    "eleventh"
+   ],
+   "answer": 1,
+   "explain": "「第六」的英文是 sixth。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g5-s2-016",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "序數",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「第三」的英文是哪一個？",
+   "choices": [
+    "third",
+    "seventh",
+    "fourth",
+    "fifth"
+   ],
+   "answer": 0,
+   "explain": "「第三」的英文是 third。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g5-s2-017",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "序數",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「第九」的英文怎麼拼？",
+   "answer": "ninth",
+   "explain": "正確拼法：ninth。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g5-s2-018",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "序數",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nChristmas is in ___.",
+   "choices": [
+    "July",
+    "November",
+    "December",
+    "January"
+   ],
+   "answer": 2,
+   "explain": "完整句子：Christmas is in December.（聖誕節在十二月。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g5-s2-019",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "序數",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「第一」的英文怎麼拼？",
+   "answer": "first",
+   "explain": "正確拼法：first。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g5-s2-020",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "序數",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「third」是什麼意思？",
+   "choices": [
+    "第七",
+    "第一",
+    "第三",
+    "第六"
+   ],
+   "answer": 2,
+   "explain": "third 的意思是「第三」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g5-s2-021",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "序數",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「第十一」的英文是哪一個？",
+   "choices": [
+    "ninth",
+    "eighth",
+    "first",
+    "eleventh"
+   ],
+   "answer": 3,
+   "explain": "「第十一」的英文是 eleventh。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g5-s2-022",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "序數",
+   "curriculum": "字彙",
+   "type": "number",
+   "question": "拼拼看：「第八」的英文怎麼拼？",
+   "answer": "eighth",
+   "explain": "正確拼法：eighth。",
+   "difficulty": 3,
+   "input": "text"
+  },
+  {
+   "id": "en-g5-s2-023",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "序數",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「第十」的英文缺了哪一個字母？\nten_h",
+   "choices": [
+    "s",
+    "k",
+    "t",
+    "l"
+   ],
+   "answer": 2,
+   "explain": "完整的拼法是 tenth。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g5-s2-024",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "序數",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「second」是什麼意思？",
+   "choices": [
+    "第三",
+    "第八",
+    "第二",
+    "第九"
+   ],
+   "answer": 2,
+   "explain": "second 的意思是「第二」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g5-s2-025",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "序數",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「第五」的英文缺了哪一個字母？\nfift_",
+   "choices": [
+    "w",
+    "p",
+    "h",
+    "n"
+   ],
+   "answer": 2,
+   "explain": "完整的拼法是 fifth。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g5-s2-026",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "序數",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「第七」的英文缺了哪一個字母？\nsevent_",
+   "choices": [
+    "h",
+    "n",
+    "b",
+    "t"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 seventh。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g5-s2-027",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "現在進行式",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「I am reading a book.」是什麼意思？",
+   "choices": [
+    "他們在玩嗎？是的，他們在玩。",
+    "他現在正在跑步。",
+    "我正在讀一本書。",
+    "她現在正在跳舞。"
+   ],
+   "answer": 2,
+   "explain": "這句話的意思是「我正在讀一本書。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g5-s2-028",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "現在進行式",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nHe is ___ a cake. (make)",
+   "choices": [
+    "making",
+    "makes",
+    "make",
+    "makeing"
+   ],
+   "answer": 0,
+   "explain": "完整句子：He is making a cake.（他正在做蛋糕。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g5-s2-029",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "現在進行式",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「We are writing letters.」是什麼意思？",
+   "choices": [
+    "他現在正在跑步。",
+    "你在做什麼？我正在唱歌。",
+    "我們正在寫信。",
+    "我正在讀一本書。"
+   ],
+   "answer": 2,
+   "explain": "這句話的意思是「我們正在寫信。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g5-s2-030",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "現在進行式",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nHe is ___ now. (run)",
+   "choices": [
+    "run",
+    "runs",
+    "runing",
+    "running"
+   ],
+   "answer": 3,
+   "explain": "完整句子：He is running now.（他現在正在跑步。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g5-s2-031",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "現在進行式",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nThey are ___. (swim)",
+   "choices": [
+    "swim",
+    "swims",
+    "swiming",
+    "swimming"
+   ],
+   "answer": 3,
+   "explain": "完整句子：They are swimming.（他們正在游泳。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g5-s2-032",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "現在進行式",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nAre they playing? Yes, they ___.",
+   "choices": [
+    "is",
+    "do",
+    "am",
+    "are"
+   ],
+   "answer": 3,
+   "explain": "完整句子：Are they playing? Yes, they are.（他們在玩嗎？是的，他們在玩。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g5-s2-033",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "現在進行式",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「What are you doing? I am singing.」是什麼意思？",
+   "choices": [
+    "我正在讀一本書。",
+    "她現在正在跳舞。",
+    "你在做什麼？我正在唱歌。",
+    "他們正在游泳。"
+   ],
+   "answer": 2,
+   "explain": "這句話的意思是「你在做什麼？我正在唱歌。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g5-s2-034",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "現在進行式",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「Are they playing? Yes, they are.」是什麼意思？",
+   "choices": [
+    "他們在玩嗎？是的，他們在玩。",
+    "你在做什麼？我正在唱歌。",
+    "他們正在游泳。",
+    "他現在正在跑步。"
+   ],
+   "answer": 0,
+   "explain": "這句話的意思是「他們在玩嗎？是的，他們在玩。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g5-s2-035",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "現在進行式",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「She is dancing now.」是什麼意思？",
+   "choices": [
+    "他們正在游泳。",
+    "她現在正在跳舞。",
+    "他現在正在跑步。",
+    "我們正在寫信。"
+   ],
+   "answer": 1,
+   "explain": "這句話的意思是「她現在正在跳舞。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g5-s2-036",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "現在進行式",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "選出正確的答案填入空格：\nShe ___ dancing now.",
+   "choices": [
+    "am",
+    "are",
+    "be",
+    "is"
+   ],
+   "answer": 3,
+   "explain": "完整句子：She is dancing now.（她現在正在跳舞。）",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g5-s2-037",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "現在進行式",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「He is making a cake.」是什麼意思？",
+   "choices": [
+    "他正在做蛋糕。",
+    "我們正在寫信。",
+    "她現在正在跳舞。",
+    "你在做什麼？我正在唱歌。"
+   ],
+   "answer": 0,
+   "explain": "這句話的意思是「他正在做蛋糕。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g5-s2-038",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "現在進行式",
+   "curriculum": "句型",
+   "type": "single",
+   "question": "「He is running now.」是什麼意思？",
+   "choices": [
+    "他們在玩嗎？是的，他們在玩。",
+    "他正在做蛋糕。",
+    "她現在正在跳舞。",
+    "他現在正在跑步。"
+   ],
+   "answer": 3,
+   "explain": "這句話的意思是「他現在正在跑步。」。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g5-s2-039",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "休閒活動",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「listen to music」是什麼意思？",
+   "choices": [
+    "看電視",
+    "聽音樂",
+    "騎腳踏車",
+    "放風箏"
+   ],
+   "answer": 1,
+   "explain": "listen to music 的意思是「聽音樂」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g5-s2-040",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "休閒活動",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「拍照」的英文是哪一個？",
+   "choices": [
+    "go shopping",
+    "take pictures",
+    "go swimming",
+    "play badminton"
+   ],
+   "answer": 1,
+   "explain": "「拍照」的英文是 take pictures。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g5-s2-041",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "休閒活動",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：📷",
+   "choices": [
+    "go hiking",
+    "fly a kite",
+    "go swimming",
+    "take pictures"
+   ],
+   "answer": 3,
+   "explain": "📷 是 take pictures（拍照）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g5-s2-042",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "休閒活動",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「放風箏」的英文是哪一個？",
+   "choices": [
+    "go hiking",
+    "watch TV",
+    "fly a kite",
+    "take pictures"
+   ],
+   "answer": 2,
+   "explain": "「放風箏」的英文是 fly a kite。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g5-s2-043",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "休閒活動",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「看漫畫」的英文是哪一個？",
+   "choices": [
+    "ride a bike",
+    "read comics",
+    "fly a kite",
+    "go swimming"
+   ],
+   "answer": 1,
+   "explain": "「看漫畫」的英文是 read comics。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g5-s2-044",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "休閒活動",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「watch TV」是什麼意思？",
+   "choices": [
+    "看漫畫",
+    "看電視",
+    "打籃球",
+    "去健行"
+   ],
+   "answer": 1,
+   "explain": "watch TV 的意思是「看電視」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g5-s2-045",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "休閒活動",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「play the piano」是什麼意思？",
+   "choices": [
+    "去游泳",
+    "聽音樂",
+    "放風箏",
+    "彈鋼琴"
+   ],
+   "answer": 3,
+   "explain": "play the piano 的意思是「彈鋼琴」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g5-s2-046",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "休閒活動",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「go hiking」是什麼意思？",
+   "choices": [
+    "去健行",
+    "打籃球",
+    "看漫畫",
+    "聽音樂"
+   ],
+   "answer": 0,
+   "explain": "go hiking 的意思是「去健行」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g5-s2-047",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "休閒活動",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「去購物」的英文是哪一個？",
+   "choices": [
+    "watch TV",
+    "go shopping",
+    "listen to music",
+    "play basketball"
+   ],
+   "answer": 1,
+   "explain": "「去購物」的英文是 go shopping。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g5-s2-048",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "休閒活動",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「take pictures」是什麼意思？",
+   "choices": [
+    "聽音樂",
+    "打籃球",
+    "去游泳",
+    "拍照"
+   ],
+   "answer": 3,
+   "explain": "take pictures 的意思是「拍照」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g5-s2-049",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "休閒活動",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🥾",
+   "choices": [
+    "go hiking",
+    "go swimming",
+    "read comics",
+    "listen to music"
+   ],
+   "answer": 0,
+   "explain": "🥾 是 go hiking（去健行）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g5-s2-050",
+   "subject": "en",
+   "grade": 5,
+   "semester": 2,
+   "unit": "休閒活動",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「打羽球」的英文是哪一個？",
+   "choices": [
+    "play badminton",
+    "fly a kite",
+    "ride a bike",
+    "play basketball"
+   ],
+   "answer": 0,
+   "explain": "「打羽球」的英文是 play badminton。",
+   "difficulty": 1
+  }
+ ]
+}

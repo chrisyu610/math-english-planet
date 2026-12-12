@@ -1,0 +1,3595 @@
+{
+ "subject": "math",
+ "grade": 6,
+ "semester": 1,
+ "units": [
+  {
+   "unit": "分數除法",
+   "curriculum": "N-6-4"
+  },
+  {
+   "unit": "小數除法",
+   "curriculum": "N-6-5"
+  },
+  {
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1"
+  },
+  {
+   "unit": "比與比值",
+   "curriculum": "N-6-7"
+  },
+  {
+   "unit": "圓周長",
+   "curriculum": "S-6-2"
+  },
+  {
+   "unit": "圓面積",
+   "curriculum": "S-6-2"
+  },
+  {
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1"
+  },
+  {
+   "unit": "等量公理",
+   "curriculum": "R-6-2"
+  }
+ ],
+ "questions": [
+  {
+   "id": "math-g6-s1-001",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "5 ÷ 1/2 = ?",
+   "choices": [
+    "11",
+    "2又1/2",
+    "5",
+    "10"
+   ],
+   "answer": 3,
+   "explain": "5 × 2/1 = 10。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-002",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "3/7 ÷ 3/5 = ?",
+   "choices": [
+    "5/7",
+    "15/22",
+    "9/35",
+    "16/21"
+   ],
+   "answer": 0,
+   "explain": "除以一個分數等於乘以它的倒數：3/7 × 5/3 = 5/7。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-003",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "2/7 ÷ 5/6 = ?",
+   "choices": [
+    "1/3",
+    "13/35",
+    "5/21",
+    "12/35"
+   ],
+   "answer": 3,
+   "explain": "除以一個分數等於乘以它的倒數：2/7 × 6/5 = 12/35。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-004",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "5/6 ÷ 1/3 = ?",
+   "choices": [
+    "5/18",
+    "2又1/2",
+    "2又2/3",
+    "2又1/7"
+   ],
+   "answer": 1,
+   "explain": "除以一個分數等於乘以它的倒數：5/6 × 3/1 = 2又1/2。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-005",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "1/4 ÷ 2/3 = ?",
+   "choices": [
+    "1/6",
+    "1/2",
+    "1/3",
+    "3/8"
+   ],
+   "answer": 3,
+   "explain": "除以一個分數等於乘以它的倒數：1/4 × 3/2 = 3/8。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-006",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "1/2 ÷ 7/8 = ?",
+   "choices": [
+    "4/7",
+    "7/16",
+    "8/15",
+    "9/14"
+   ],
+   "answer": 0,
+   "explain": "除以一個分數等於乘以它的倒數：1/2 × 8/7 = 4/7。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-007",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "4 ÷ 6/7 = ?",
+   "choices": [
+    "4又5/6",
+    "3又3/7",
+    "4又2/3",
+    "4"
+   ],
+   "answer": 2,
+   "explain": "4 × 7/6 = 4又2/3。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-008",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "4/7 ÷ 3/4 = ?",
+   "choices": [
+    "3/7",
+    "8/11",
+    "17/21",
+    "16/21"
+   ],
+   "answer": 3,
+   "explain": "除以一個分數等於乘以它的倒數：4/7 × 4/3 = 16/21。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-009",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "3 ÷ 1/4 = ?",
+   "choices": [
+    "13",
+    "12",
+    "6",
+    "3/4"
+   ],
+   "answer": 1,
+   "explain": "3 × 4/1 = 12。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-010",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "12 ÷ 1/3 = ?",
+   "choices": [
+    "18",
+    "36",
+    "37",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "12 × 3/1 = 36。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-011",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "12 ÷ 4/7 = ?",
+   "choices": [
+    "6又6/7",
+    "21又1/4",
+    "16又4/5",
+    "21"
+   ],
+   "answer": 3,
+   "explain": "12 × 7/4 = 21。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-012",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "3/5 ÷ 5/6 = ?",
+   "choices": [
+    "1/2",
+    "9/13",
+    "19/25",
+    "18/25"
+   ],
+   "answer": 3,
+   "explain": "除以一個分數等於乘以它的倒數：3/5 × 6/5 = 18/25。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-013",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "2 公升的牛奶，每 1/5 公升裝一瓶，可以裝幾瓶？",
+   "choices": [
+    "11",
+    "9",
+    "2",
+    "10"
+   ],
+   "answer": 3,
+   "explain": "2 ÷ 1/5 = 2 × 5/1 = 10 瓶。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-014",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "24 公升的牛奶，每 2/3 公升裝一瓶，可以裝幾瓶？",
+   "choices": [
+    "36",
+    "24",
+    "37",
+    "16"
+   ],
+   "answer": 0,
+   "explain": "24 ÷ 2/3 = 24 × 3/2 = 36 瓶。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-015",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "6 ÷ 5/7 = ?",
+   "choices": [
+    "8又2/5",
+    "7",
+    "4又2/7",
+    "8又3/5"
+   ],
+   "answer": 0,
+   "explain": "6 × 7/5 = 8又2/5。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-016",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "6/7 ÷ 1/2 = ?",
+   "choices": [
+    "1又1/2",
+    "1又6/7",
+    "3/7",
+    "1又5/7"
+   ],
+   "answer": 3,
+   "explain": "除以一個分數等於乘以它的倒數：6/7 × 2/1 = 1又5/7。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-017",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "9 公升的牛奶，每 3/4 公升裝一瓶，可以裝幾瓶？",
+   "choices": [
+    "12",
+    "9",
+    "11",
+    "13"
+   ],
+   "answer": 0,
+   "explain": "9 ÷ 3/4 = 9 × 4/3 = 12 瓶。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-018",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "1/4 ÷ 1/9 = ?",
+   "choices": [
+    "2又1/4",
+    "1又4/5",
+    "2又1/2",
+    "1/36"
+   ],
+   "answer": 0,
+   "explain": "除以一個分數等於乘以它的倒數：1/4 × 9/1 = 2又1/4。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-019",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "5/7 ÷ 3/7 = ?",
+   "choices": [
+    "15/49",
+    "1又5/7",
+    "1又13/22",
+    "1又2/3"
+   ],
+   "answer": 3,
+   "explain": "除以一個分數等於乘以它的倒數：5/7 × 7/3 = 1又2/3。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-020",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "1/2 ÷ 3/4 = ?",
+   "choices": [
+    "2/3",
+    "3/8",
+    "5/6",
+    "4/7"
+   ],
+   "answer": 0,
+   "explain": "除以一個分數等於乘以它的倒數：1/2 × 4/3 = 2/3。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-021",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "15 公升的牛奶，每 3/4 公升裝一瓶，可以裝幾瓶？",
+   "choices": [
+    "21",
+    "20",
+    "15",
+    "19"
+   ],
+   "answer": 1,
+   "explain": "15 ÷ 3/4 = 15 × 4/3 = 20 瓶。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-022",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "6 公升的牛奶，每 1/3 公升裝一瓶，可以裝幾瓶？",
+   "choices": [
+    "2",
+    "19",
+    "6",
+    "18"
+   ],
+   "answer": 3,
+   "explain": "6 ÷ 1/3 = 6 × 3/1 = 18 瓶。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-023",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "4 公升的牛奶，每 1/2 公升裝一瓶，可以裝幾瓶？",
+   "choices": [
+    "2",
+    "9",
+    "4",
+    "8"
+   ],
+   "answer": 3,
+   "explain": "4 ÷ 1/2 = 4 × 2/1 = 8 瓶。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-024",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "3/5 ÷ 1/6 = ?",
+   "choices": [
+    "1/10",
+    "3又3/5",
+    "3",
+    "3又4/5"
+   ],
+   "answer": 1,
+   "explain": "除以一個分數等於乘以它的倒數：3/5 × 6/1 = 3又3/5。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-025",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "分數除法",
+   "curriculum": "N-6-4",
+   "type": "single",
+   "question": "14 公升的牛奶，每 2/3 公升裝一瓶，可以裝幾瓶？",
+   "choices": [
+    "14",
+    "20",
+    "21",
+    "22"
+   ],
+   "answer": 2,
+   "explain": "14 ÷ 2/3 = 14 × 3/2 = 21 瓶。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-026",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "number",
+   "question": "1.6 ÷ 0.4 = ?",
+   "answer": "4",
+   "explain": "同時乘以 10：16 ÷ 4 = 4。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-027",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "number",
+   "question": "0.8 ÷ 0.2 = ?",
+   "answer": "4",
+   "explain": "同時乘以 10：8 ÷ 2 = 4。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-028",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "number",
+   "question": "3 ÷ 0.6 = ?",
+   "answer": "5",
+   "explain": "被除數和除數同時乘以 10：30 ÷ 6 = 5。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-029",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "single",
+   "question": "0.78 ÷ 0.3 = ?",
+   "choices": [
+    "2.6",
+    "3.6",
+    "0.26",
+    "26"
+   ],
+   "answer": 0,
+   "explain": "同時乘以 10：7.8 ÷ 3 = 2.6。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-030",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "single",
+   "question": "20.3 ÷ 0.7 = ?",
+   "choices": [
+    "30",
+    "29",
+    "290",
+    "28"
+   ],
+   "answer": 1,
+   "explain": "被除數和除數同時乘以 10：203 ÷ 7 = 29。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-031",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "single",
+   "question": "9 ÷ 0.3 = ?",
+   "choices": [
+    "30",
+    "3",
+    "31",
+    "300"
+   ],
+   "answer": 0,
+   "explain": "被除數和除數同時乘以 10：90 ÷ 3 = 30。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-032",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "number",
+   "question": "10.5 ÷ 0.3 = ?",
+   "answer": "35",
+   "explain": "被除數和除數同時乘以 10：105 ÷ 3 = 35。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-033",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "number",
+   "question": "35.1 ÷ 0.9 = ?",
+   "answer": "39",
+   "explain": "被除數和除數同時乘以 10：351 ÷ 9 = 39。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-034",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "number",
+   "question": "4.8 ÷ 0.8 = ?",
+   "answer": "6",
+   "explain": "被除數和除數同時乘以 10：48 ÷ 8 = 6。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-035",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "single",
+   "question": "0.87 ÷ 0.3 = ?",
+   "choices": [
+    "0.29",
+    "29",
+    "2.9",
+    "3.9"
+   ],
+   "answer": 2,
+   "explain": "同時乘以 10：8.7 ÷ 3 = 2.9。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-036",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "single",
+   "question": "0.36 ÷ 0.3 = ?",
+   "choices": [
+    "0.12",
+    "12",
+    "2.2",
+    "1.2"
+   ],
+   "answer": 3,
+   "explain": "同時乘以 10：3.6 ÷ 3 = 1.2。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-037",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "single",
+   "question": "16.8 ÷ 0.8 = ?",
+   "choices": [
+    "21",
+    "20",
+    "210",
+    "22"
+   ],
+   "answer": 0,
+   "explain": "被除數和除數同時乘以 10：168 ÷ 8 = 21。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-038",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "number",
+   "question": "0.72 ÷ 0.8 = ?",
+   "answer": "0.9",
+   "explain": "同時乘以 10：7.2 ÷ 8 = 0.9。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-039",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "single",
+   "question": "0.1 ÷ 0.5 = ?",
+   "choices": [
+    "0.02",
+    "0.2",
+    "0.3",
+    "2"
+   ],
+   "answer": 1,
+   "explain": "同時乘以 10：1 ÷ 5 = 0.2。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-040",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "single",
+   "question": "1.24 ÷ 0.4 = ?",
+   "choices": [
+    "4.1",
+    "31",
+    "0.31",
+    "3.1"
+   ],
+   "answer": 3,
+   "explain": "同時乘以 10：12.4 ÷ 4 = 3.1。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-041",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "single",
+   "question": "9.9 ÷ 0.9 = ?",
+   "choices": [
+    "12",
+    "110",
+    "10",
+    "11"
+   ],
+   "answer": 3,
+   "explain": "被除數和除數同時乘以 10：99 ÷ 9 = 11。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-042",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "single",
+   "question": "15.2 ÷ 0.8 = ?",
+   "choices": [
+    "20",
+    "190",
+    "19",
+    "18"
+   ],
+   "answer": 2,
+   "explain": "被除數和除數同時乘以 10：152 ÷ 8 = 19。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-043",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "number",
+   "question": "0.45 ÷ 0.5 = ?",
+   "answer": "0.9",
+   "explain": "同時乘以 10：4.5 ÷ 5 = 0.9。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-044",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "single",
+   "question": "0.56 ÷ 0.4 = ?",
+   "choices": [
+    "1.4",
+    "14",
+    "2.4",
+    "0.14"
+   ],
+   "answer": 0,
+   "explain": "同時乘以 10：5.6 ÷ 4 = 1.4。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-045",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "single",
+   "question": "0.44 ÷ 0.2 = ?",
+   "choices": [
+    "3.2",
+    "2.2",
+    "22",
+    "0.22"
+   ],
+   "answer": 1,
+   "explain": "同時乘以 10：4.4 ÷ 2 = 2.2。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-046",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "single",
+   "question": "4 ÷ 0.4 = ?",
+   "choices": [
+    "10",
+    "1",
+    "100",
+    "11"
+   ],
+   "answer": 0,
+   "explain": "被除數和除數同時乘以 10：40 ÷ 4 = 10。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-047",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "single",
+   "question": "4.2 ÷ 0.2 = ?",
+   "choices": [
+    "21",
+    "22",
+    "210",
+    "20"
+   ],
+   "answer": 0,
+   "explain": "被除數和除數同時乘以 10：42 ÷ 2 = 21。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-048",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "single",
+   "question": "0.48 ÷ 0.4 = ?",
+   "choices": [
+    "1.2",
+    "0.12",
+    "12",
+    "2.2"
+   ],
+   "answer": 0,
+   "explain": "同時乘以 10：4.8 ÷ 4 = 1.2。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-049",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "single",
+   "question": "16.2 ÷ 0.6 = ?",
+   "choices": [
+    "270",
+    "26",
+    "28",
+    "27"
+   ],
+   "answer": 3,
+   "explain": "被除數和除數同時乘以 10：162 ÷ 6 = 27。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-050",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "小數除法",
+   "curriculum": "N-6-5",
+   "type": "single",
+   "question": "21 ÷ 0.7 = ?",
+   "choices": [
+    "30",
+    "300",
+    "3",
+    "31"
+   ],
+   "answer": 0,
+   "explain": "被除數和除數同時乘以 10：210 ÷ 7 = 30。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-051",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "有 30 顆糖果和 20 塊餅乾，要平分給一些小朋友，都剛好分完，最多可以分給幾個人？",
+   "choices": [
+    "60",
+    "10",
+    "20",
+    "50"
+   ],
+   "answer": 1,
+   "explain": "求 30 和 20 的最大公因數：10。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-052",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "兩路公車同時從總站出發，一路每 18 分鐘一班，另一路每 24 分鐘一班，至少再過幾分鐘會再一起出發？",
+   "choices": [
+    "432",
+    "72",
+    "42",
+    "6"
+   ],
+   "answer": 1,
+   "explain": "求 18 和 24 的最小公倍數：72 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-053",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "兩路公車同時從總站出發，一路每 16 分鐘一班，另一路每 36 分鐘一班，至少再過幾分鐘會再一起出發？",
+   "choices": [
+    "52",
+    "144",
+    "4",
+    "576"
+   ],
+   "answer": 1,
+   "explain": "求 16 和 36 的最小公倍數：144 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-054",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "有 54 顆糖果和 27 塊餅乾，要平分給一些小朋友，都剛好分完，最多可以分給幾個人？",
+   "choices": [
+    "54",
+    "81",
+    "28",
+    "27"
+   ],
+   "answer": 3,
+   "explain": "求 54 和 27 的最大公因數：27。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-055",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "有 15 顆糖果和 12 塊餅乾，要平分給一些小朋友，都剛好分完，最多可以分給幾個人？",
+   "choices": [
+    "6",
+    "3",
+    "27",
+    "60"
+   ],
+   "answer": 1,
+   "explain": "求 15 和 12 的最大公因數：3。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-056",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "有 44 顆糖果和 66 塊餅乾，要平分給一些小朋友，都剛好分完，最多可以分給幾個人？",
+   "choices": [
+    "110",
+    "22",
+    "44",
+    "132"
+   ],
+   "answer": 1,
+   "explain": "求 44 和 66 的最大公因數：22。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-057",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "有 36 顆糖果和 30 塊餅乾，要平分給一些小朋友，都剛好分完，最多可以分給幾個人？",
+   "choices": [
+    "180",
+    "12",
+    "6",
+    "66"
+   ],
+   "answer": 2,
+   "explain": "求 36 和 30 的最大公因數：6。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-058",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "兩路公車同時從總站出發，一路每 8 分鐘一班，另一路每 4 分鐘一班，至少再過幾分鐘會再一起出發？",
+   "choices": [
+    "8",
+    "4",
+    "32",
+    "12"
+   ],
+   "answer": 0,
+   "explain": "求 8 和 4 的最小公倍數：8 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-059",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "兩路公車同時從總站出發，一路每 8 分鐘一班，另一路每 15 分鐘一班，至少再過幾分鐘會再一起出發？",
+   "choices": [
+    "1",
+    "120",
+    "23",
+    "240"
+   ],
+   "answer": 1,
+   "explain": "求 8 和 15 的最小公倍數：120 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-060",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "兩路公車同時從總站出發，一路每 25 分鐘一班，另一路每 6 分鐘一班，至少再過幾分鐘會再一起出發？",
+   "choices": [
+    "300",
+    "31",
+    "150",
+    "1"
+   ],
+   "answer": 2,
+   "explain": "求 25 和 6 的最小公倍數：150 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-061",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "有 40 顆糖果和 16 塊餅乾，要平分給一些小朋友，都剛好分完，最多可以分給幾個人？",
+   "choices": [
+    "80",
+    "16",
+    "8",
+    "56"
+   ],
+   "answer": 2,
+   "explain": "求 40 和 16 的最大公因數：8。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-062",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "兩路公車同時從總站出發，一路每 18 分鐘一班，另一路每 36 分鐘一班，至少再過幾分鐘會再一起出發？",
+   "choices": [
+    "18",
+    "54",
+    "648",
+    "36"
+   ],
+   "answer": 3,
+   "explain": "求 18 和 36 的最小公倍數：36 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-063",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "兩路公車同時從總站出發，一路每 15 分鐘一班，另一路每 36 分鐘一班，至少再過幾分鐘會再一起出發？",
+   "choices": [
+    "180",
+    "540",
+    "3",
+    "51"
+   ],
+   "answer": 0,
+   "explain": "求 15 和 36 的最小公倍數：180 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-064",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "兩路公車同時從總站出發，一路每 9 分鐘一班，另一路每 15 分鐘一班，至少再過幾分鐘會再一起出發？",
+   "choices": [
+    "3",
+    "45",
+    "24",
+    "135"
+   ],
+   "answer": 1,
+   "explain": "求 9 和 15 的最小公倍數：45 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-065",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "有 36 顆糖果和 72 塊餅乾，要平分給一些小朋友，都剛好分完，最多可以分給幾個人？",
+   "choices": [
+    "36",
+    "37",
+    "108",
+    "72"
+   ],
+   "answer": 0,
+   "explain": "求 36 和 72 的最大公因數：36。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-066",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "兩路公車同時從總站出發，一路每 6 分鐘一班，另一路每 18 分鐘一班，至少再過幾分鐘會再一起出發？",
+   "choices": [
+    "18",
+    "24",
+    "108",
+    "6"
+   ],
+   "answer": 0,
+   "explain": "求 6 和 18 的最小公倍數：18 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-067",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "兩路公車同時從總站出發，一路每 24 分鐘一班，另一路每 15 分鐘一班，至少再過幾分鐘會再一起出發？",
+   "choices": [
+    "360",
+    "120",
+    "3",
+    "39"
+   ],
+   "answer": 1,
+   "explain": "求 24 和 15 的最小公倍數：120 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-068",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "有 24 顆糖果和 8 塊餅乾，要平分給一些小朋友，都剛好分完，最多可以分給幾個人？",
+   "choices": [
+    "24",
+    "8",
+    "16",
+    "32"
+   ],
+   "answer": 1,
+   "explain": "求 24 和 8 的最大公因數：8。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-069",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "兩路公車同時從總站出發，一路每 12 分鐘一班，另一路每 36 分鐘一班，至少再過幾分鐘會再一起出發？",
+   "choices": [
+    "36",
+    "48",
+    "432",
+    "12"
+   ],
+   "answer": 0,
+   "explain": "求 12 和 36 的最小公倍數：36 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-070",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "兩路公車同時從總站出發，一路每 12 分鐘一班，另一路每 8 分鐘一班，至少再過幾分鐘會再一起出發？",
+   "choices": [
+    "20",
+    "96",
+    "24",
+    "4"
+   ],
+   "answer": 2,
+   "explain": "求 12 和 8 的最小公倍數：24 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-071",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "有 48 顆糖果和 72 塊餅乾，要平分給一些小朋友，都剛好分完，最多可以分給幾個人？",
+   "choices": [
+    "48",
+    "120",
+    "24",
+    "144"
+   ],
+   "answer": 2,
+   "explain": "求 48 和 72 的最大公因數：24。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-072",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "兩路公車同時從總站出發，一路每 30 分鐘一班，另一路每 24 分鐘一班，至少再過幾分鐘會再一起出發？",
+   "choices": [
+    "54",
+    "6",
+    "720",
+    "120"
+   ],
+   "answer": 3,
+   "explain": "求 30 和 24 的最小公倍數：120 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-073",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "有 45 顆糖果和 36 塊餅乾，要平分給一些小朋友，都剛好分完，最多可以分給幾個人？",
+   "choices": [
+    "180",
+    "9",
+    "81",
+    "18"
+   ],
+   "answer": 1,
+   "explain": "求 45 和 36 的最大公因數：9。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-074",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "兩路公車同時從總站出發，一路每 30 分鐘一班，另一路每 6 分鐘一班，至少再過幾分鐘會再一起出發？",
+   "choices": [
+    "180",
+    "36",
+    "30",
+    "6"
+   ],
+   "answer": 2,
+   "explain": "求 30 和 6 的最小公倍數：30 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-075",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "公因數與公倍數應用",
+   "curriculum": "N-6-1",
+   "type": "single",
+   "question": "兩路公車同時從總站出發，一路每 15 分鐘一班，另一路每 18 分鐘一班，至少再過幾分鐘會再一起出發？",
+   "choices": [
+    "3",
+    "90",
+    "270",
+    "33"
+   ],
+   "answer": 1,
+   "explain": "求 15 和 18 的最小公倍數：90 分鐘。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-076",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "27 : 15 化成最簡整數比是多少？",
+   "choices": [
+    "5 : 9",
+    "9 : 5",
+    "9 : 6",
+    "10 : 5"
+   ],
+   "answer": 1,
+   "explain": "前後項同除以 3，得 9 : 5。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-077",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "6 : 16 化成最簡整數比是多少？",
+   "choices": [
+    "8 : 3",
+    "3 : 9",
+    "4 : 8",
+    "3 : 8"
+   ],
+   "answer": 3,
+   "explain": "前後項同除以 2，得 3 : 8。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-078",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "6 : 11 的比值是多少？",
+   "choices": [
+    "1又5/6",
+    "7/11",
+    "6/11",
+    "1/2"
+   ],
+   "answer": 2,
+   "explain": "比值 = 前項 ÷ 後項 = 6 ÷ 11 = 6/11。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-079",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "班上男生和女生的人數比是 6 : 2，男生有 54 人，女生有幾人？",
+   "choices": [
+    "56",
+    "19",
+    "72",
+    "18"
+   ],
+   "answer": 3,
+   "explain": "1 份是 54 ÷ 6 = 9 人，女生 2 份 = 18 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-080",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "班上男生和女生的人數比是 1 : 4，男生有 6 人，女生有幾人？",
+   "choices": [
+    "25",
+    "30",
+    "24",
+    "10"
+   ],
+   "answer": 2,
+   "explain": "1 份是 6 ÷ 1 = 6 人，女生 4 份 = 24 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-081",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "班上男生和女生的人數比是 6 : 5，男生有 36 人，女生有幾人？",
+   "choices": [
+    "31",
+    "30",
+    "41",
+    "66"
+   ],
+   "answer": 1,
+   "explain": "1 份是 36 ÷ 6 = 6 人，女生 5 份 = 30 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-082",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "8 : 4 的比值是多少？",
+   "choices": [
+    "2",
+    "1/2",
+    "2又1/4",
+    "1又3/5"
+   ],
+   "answer": 0,
+   "explain": "比值 = 前項 ÷ 後項 = 8 ÷ 4 = 2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-083",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "班上男生和女生的人數比是 6 : 5，男生有 54 人，女生有幾人？",
+   "choices": [
+    "46",
+    "45",
+    "99",
+    "59"
+   ],
+   "answer": 1,
+   "explain": "1 份是 54 ÷ 6 = 9 人，女生 5 份 = 45 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-084",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "班上男生和女生的人數比是 2 : 3，男生有 18 人，女生有幾人？",
+   "choices": [
+    "21",
+    "27",
+    "45",
+    "28"
+   ],
+   "answer": 1,
+   "explain": "1 份是 18 ÷ 2 = 9 人，女生 3 份 = 27 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-085",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "9 : 7 的比值是多少？",
+   "choices": [
+    "1又1/8",
+    "1又2/7",
+    "7/9",
+    "1又3/7"
+   ],
+   "answer": 1,
+   "explain": "比值 = 前項 ÷ 後項 = 9 ÷ 7 = 1又2/7。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-086",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "班上男生和女生的人數比是 7 : 6，男生有 42 人，女生有幾人？",
+   "choices": [
+    "48",
+    "78",
+    "37",
+    "36"
+   ],
+   "answer": 3,
+   "explain": "1 份是 42 ÷ 7 = 6 人，女生 6 份 = 36 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-087",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "班上男生和女生的人數比是 3 : 1，男生有 27 人，女生有幾人？",
+   "choices": [
+    "10",
+    "36",
+    "9",
+    "28"
+   ],
+   "answer": 2,
+   "explain": "1 份是 27 ÷ 3 = 9 人，女生 1 份 = 9 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-088",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "班上男生和女生的人數比是 2 : 4，男生有 6 人，女生有幾人？",
+   "choices": [
+    "13",
+    "12",
+    "18",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "1 份是 6 ÷ 2 = 3 人，女生 4 份 = 12 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-089",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "18 : 6 化成最簡整數比是多少？",
+   "choices": [
+    "3 : 2",
+    "3 : 1",
+    "1 : 3",
+    "4 : 1"
+   ],
+   "answer": 1,
+   "explain": "前後項同除以 6，得 3 : 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-090",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "9 : 6 的比值是多少？",
+   "choices": [
+    "1又1/2",
+    "1又2/7",
+    "2/3",
+    "1又2/3"
+   ],
+   "answer": 0,
+   "explain": "比值 = 前項 ÷ 後項 = 9 ÷ 6 = 1又1/2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-091",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "班上男生和女生的人數比是 5 : 2，男生有 15 人，女生有幾人？",
+   "choices": [
+    "17",
+    "6",
+    "7",
+    "21"
+   ],
+   "answer": 1,
+   "explain": "1 份是 15 ÷ 5 = 3 人，女生 2 份 = 6 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-092",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "班上男生和女生的人數比是 1 : 2，男生有 5 人，女生有幾人？",
+   "choices": [
+    "10",
+    "11",
+    "7",
+    "15"
+   ],
+   "answer": 0,
+   "explain": "1 份是 5 ÷ 1 = 5 人，女生 2 份 = 10 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-093",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "12 : 8 的比值是多少？",
+   "choices": [
+    "2/3",
+    "1又1/3",
+    "1又1/2",
+    "1又5/8"
+   ],
+   "answer": 2,
+   "explain": "比值 = 前項 ÷ 後項 = 12 ÷ 8 = 1又1/2。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-094",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "班上男生和女生的人數比是 3 : 7，男生有 27 人，女生有幾人？",
+   "choices": [
+    "90",
+    "34",
+    "64",
+    "63"
+   ],
+   "answer": 3,
+   "explain": "1 份是 27 ÷ 3 = 9 人，女生 7 份 = 63 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-095",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "班上男生和女生的人數比是 3 : 4，男生有 15 人，女生有幾人？",
+   "choices": [
+    "35",
+    "19",
+    "20",
+    "21"
+   ],
+   "answer": 2,
+   "explain": "1 份是 15 ÷ 3 = 5 人，女生 4 份 = 20 人。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-096",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "10 : 25 化成最簡整數比是多少？",
+   "choices": [
+    "3 : 5",
+    "5 : 2",
+    "2 : 5",
+    "2 : 6"
+   ],
+   "answer": 2,
+   "explain": "前後項同除以 5，得 2 : 5。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-097",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "12 : 4 化成最簡整數比是多少？",
+   "choices": [
+    "3 : 1",
+    "4 : 1",
+    "3 : 2",
+    "1 : 3"
+   ],
+   "answer": 0,
+   "explain": "前後項同除以 4，得 3 : 1。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-098",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "7 : 5 的比值是多少？",
+   "choices": [
+    "1又1/6",
+    "5/7",
+    "1又2/5",
+    "1又3/5"
+   ],
+   "answer": 2,
+   "explain": "比值 = 前項 ÷ 後項 = 7 ÷ 5 = 1又2/5。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-099",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "9 : 8 的比值是多少？",
+   "choices": [
+    "8/9",
+    "1又1/8",
+    "1又1/4",
+    "1"
+   ],
+   "answer": 1,
+   "explain": "比值 = 前項 ÷ 後項 = 9 ÷ 8 = 1又1/8。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-100",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "比與比值",
+   "curriculum": "N-6-7",
+   "type": "single",
+   "question": "7 : 11 的比值是多少？",
+   "choices": [
+    "7/11",
+    "1又4/7",
+    "7/12",
+    "8/11"
+   ],
+   "answer": 0,
+   "explain": "比值 = 前項 ÷ 後項 = 7 ÷ 11 = 7/11。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-101",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "圓周長是 119.32 公分，直徑是幾公分？（圓周率用 3.14）",
+   "choices": [
+    "76",
+    "38",
+    "19",
+    "39"
+   ],
+   "answer": 1,
+   "explain": "直徑 = 圓周長 ÷ 3.14 = 38 公分。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-102",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "半徑 20 公分的圓，圓周長是幾公分？（圓周率用 3.14）",
+   "choices": [
+    "1256",
+    "126.6",
+    "62.8",
+    "125.6"
+   ],
+   "answer": 3,
+   "explain": "圓周長 = 半徑 × 2 × 3.14 = 125.6。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-103",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "number",
+   "question": "半徑 4 公分的圓，圓周長是幾公分？（圓周率用 3.14）",
+   "answer": "25.12",
+   "explain": "圓周長 = 半徑 × 2 × 3.14 = 25.12。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-104",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "直徑 22 公分的圓，圓周長是幾公分？（圓周率用 3.14）",
+   "choices": [
+    "34.54",
+    "69.08",
+    "379.94",
+    "70.08"
+   ],
+   "answer": 1,
+   "explain": "圓周長 = 直徑 × 3.14 = 22 × 3.14 = 69.08。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-105",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "圓周長是 75.36 公分，直徑是幾公分？（圓周率用 3.14）",
+   "choices": [
+    "48",
+    "12",
+    "24",
+    "25"
+   ],
+   "answer": 2,
+   "explain": "直徑 = 圓周長 ÷ 3.14 = 24 公分。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-106",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "直徑 10 公分的圓，圓周長是幾公分？（圓周率用 3.14）",
+   "choices": [
+    "32.4",
+    "78.5",
+    "15.7",
+    "31.4"
+   ],
+   "answer": 3,
+   "explain": "圓周長 = 直徑 × 3.14 = 10 × 3.14 = 31.4。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-107",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "number",
+   "question": "半徑 14 公分的圓，圓周長是幾公分？（圓周率用 3.14）",
+   "answer": "87.92",
+   "explain": "圓周長 = 半徑 × 2 × 3.14 = 87.92。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-108",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "number",
+   "question": "圓周長是 6.28 公分，直徑是幾公分？（圓周率用 3.14）",
+   "answer": "2",
+   "explain": "直徑 = 圓周長 ÷ 3.14 = 2 公分。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-109",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "number",
+   "question": "半徑 17 公分的圓，圓周長是幾公分？（圓周率用 3.14）",
+   "answer": "106.76",
+   "explain": "圓周長 = 半徑 × 2 × 3.14 = 106.76。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-110",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "number",
+   "question": "半徑 12 公分的圓，圓周長是幾公分？（圓周率用 3.14）",
+   "answer": "75.36",
+   "explain": "圓周長 = 半徑 × 2 × 3.14 = 75.36。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-111",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "number",
+   "question": "直徑 20 公分的圓，圓周長是幾公分？（圓周率用 3.14）",
+   "answer": "62.8",
+   "explain": "圓周長 = 直徑 × 3.14 = 20 × 3.14 = 62.8。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-112",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "半徑 19 公分的圓，圓周長是幾公分？（圓周率用 3.14）",
+   "choices": [
+    "120.32",
+    "119.32",
+    "1133.54",
+    "59.66"
+   ],
+   "answer": 1,
+   "explain": "圓周長 = 半徑 × 2 × 3.14 = 119.32。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-113",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "number",
+   "question": "直徑 26 公分的圓，圓周長是幾公分？（圓周率用 3.14）",
+   "answer": "81.64",
+   "explain": "圓周長 = 直徑 × 3.14 = 26 × 3.14 = 81.64。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-114",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "直徑 12 公分的圓，圓周長是幾公分？（圓周率用 3.14）",
+   "choices": [
+    "18.84",
+    "38.68",
+    "113.04",
+    "37.68"
+   ],
+   "answer": 3,
+   "explain": "圓周長 = 直徑 × 3.14 = 12 × 3.14 = 37.68。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-115",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "半徑 9 公分的圓，圓周長是幾公分？（圓周率用 3.14）",
+   "choices": [
+    "254.34",
+    "56.52",
+    "28.26",
+    "57.52"
+   ],
+   "answer": 1,
+   "explain": "圓周長 = 半徑 × 2 × 3.14 = 56.52。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-116",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "半徑 13 公分的圓，圓周長是幾公分？（圓周率用 3.14）",
+   "choices": [
+    "530.66",
+    "82.64",
+    "81.64",
+    "40.82"
+   ],
+   "answer": 2,
+   "explain": "圓周長 = 半徑 × 2 × 3.14 = 81.64。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-117",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "半徑 3 公分的圓，圓周長是幾公分？（圓周率用 3.14）",
+   "choices": [
+    "28.26",
+    "18.84",
+    "9.42",
+    "19.84"
+   ],
+   "answer": 1,
+   "explain": "圓周長 = 半徑 × 2 × 3.14 = 18.84。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-118",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "number",
+   "question": "半徑 1 公分的圓，圓周長是幾公分？（圓周率用 3.14）",
+   "answer": "6.28",
+   "explain": "圓周長 = 半徑 × 2 × 3.14 = 6.28。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-119",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "number",
+   "question": "半徑 6 公分的圓，圓周長是幾公分？（圓周率用 3.14）",
+   "answer": "37.68",
+   "explain": "圓周長 = 半徑 × 2 × 3.14 = 37.68。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-120",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "number",
+   "question": "直徑 4 公分的圓，圓周長是幾公分？（圓周率用 3.14）",
+   "answer": "12.56",
+   "explain": "圓周長 = 直徑 × 3.14 = 4 × 3.14 = 12.56。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-121",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "number",
+   "question": "直徑 18 公分的圓，圓周長是幾公分？（圓周率用 3.14）",
+   "answer": "56.52",
+   "explain": "圓周長 = 直徑 × 3.14 = 18 × 3.14 = 56.52。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-122",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "number",
+   "question": "半徑 16 公分的圓，圓周長是幾公分？（圓周率用 3.14）",
+   "answer": "100.48",
+   "explain": "圓周長 = 半徑 × 2 × 3.14 = 100.48。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-123",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "半徑 7 公分的圓，圓周長是幾公分？（圓周率用 3.14）",
+   "choices": [
+    "44.96",
+    "43.96",
+    "153.86",
+    "21.98"
+   ],
+   "answer": 1,
+   "explain": "圓周長 = 半徑 × 2 × 3.14 = 43.96。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-124",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "直徑 40 公分的圓，圓周長是幾公分？（圓周率用 3.14）",
+   "choices": [
+    "62.8",
+    "126.6",
+    "125.6",
+    "1256"
+   ],
+   "answer": 2,
+   "explain": "圓周長 = 直徑 × 3.14 = 40 × 3.14 = 125.6。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-125",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓周長",
+   "curriculum": "S-6-2",
+   "type": "number",
+   "question": "圓周長是 100.48 公分，直徑是幾公分？（圓周率用 3.14）",
+   "answer": "32",
+   "explain": "直徑 = 圓周長 ÷ 3.14 = 32 公分。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-126",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "直徑 38 公分的圓，面積是幾平方公分？（圓周率用 3.14）",
+   "choices": [
+    "4534.16",
+    "1133.54",
+    "119.32",
+    "1134.54"
+   ],
+   "answer": 1,
+   "explain": "半徑是 19 公分，19 × 19 × 3.14 = 1133.54。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-127",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "半徑 13 公分的圓，面積是幾平方公分？（圓周率用 3.14）",
+   "choices": [
+    "530.66",
+    "531.66",
+    "40.82",
+    "81.64"
+   ],
+   "answer": 0,
+   "explain": "圓面積 = 半徑 × 半徑 × 3.14 = 13 × 13 × 3.14 = 530.66。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-128",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "半徑 6 公分的圓，面積是幾平方公分？（圓周率用 3.14）",
+   "choices": [
+    "113.04",
+    "37.68",
+    "18.84",
+    "114.04"
+   ],
+   "answer": 0,
+   "explain": "圓面積 = 半徑 × 半徑 × 3.14 = 6 × 6 × 3.14 = 113.04。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-129",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "number",
+   "question": "直徑 36 公分的圓，面積是幾平方公分？（圓周率用 3.14）",
+   "answer": "1017.36",
+   "explain": "半徑是 18 公分，18 × 18 × 3.14 = 1017.36。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-130",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "直徑 24 公分的圓，面積是幾平方公分？（圓周率用 3.14）",
+   "choices": [
+    "1808.64",
+    "75.36",
+    "453.16",
+    "452.16"
+   ],
+   "answer": 3,
+   "explain": "半徑是 12 公分，12 × 12 × 3.14 = 452.16。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-131",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "直徑 14 公分的圓，面積是幾平方公分？（圓周率用 3.14）",
+   "choices": [
+    "154.86",
+    "615.44",
+    "153.86",
+    "43.96"
+   ],
+   "answer": 2,
+   "explain": "半徑是 7 公分，7 × 7 × 3.14 = 153.86。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-132",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "半徑 1 公分的圓，面積是幾平方公分？（圓周率用 3.14）",
+   "choices": [
+    "4.14",
+    "6.28",
+    "3.14",
+    "2.14"
+   ],
+   "answer": 2,
+   "explain": "圓面積 = 半徑 × 半徑 × 3.14 = 1 × 1 × 3.14 = 3.14。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-133",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "number",
+   "question": "直徑 30 公分的圓，面積是幾平方公分？（圓周率用 3.14）",
+   "answer": "706.5",
+   "explain": "半徑是 15 公分，15 × 15 × 3.14 = 706.5。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-134",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "半徑 5 公分的圓，面積是幾平方公分？（圓周率用 3.14）",
+   "choices": [
+    "79.5",
+    "78.5",
+    "31.4",
+    "15.7"
+   ],
+   "answer": 1,
+   "explain": "圓面積 = 半徑 × 半徑 × 3.14 = 5 × 5 × 3.14 = 78.5。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-135",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "直徑 18 公分的圓，面積是幾平方公分？（圓周率用 3.14）",
+   "choices": [
+    "56.52",
+    "1017.36",
+    "254.34",
+    "255.34"
+   ],
+   "answer": 2,
+   "explain": "半徑是 9 公分，9 × 9 × 3.14 = 254.34。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-136",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "number",
+   "question": "半徑 26 公分的半圓，面積是幾平方公分？（圓周率用 3.14）",
+   "answer": "1061.32",
+   "explain": "26 × 26 × 3.14 ÷ 2 = 1061.32。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-137",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "number",
+   "question": "半徑 38 公分的半圓，面積是幾平方公分？（圓周率用 3.14）",
+   "answer": "2267.08",
+   "explain": "38 × 38 × 3.14 ÷ 2 = 2267.08。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-138",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "number",
+   "question": "半徑 8 公分的半圓，面積是幾平方公分？（圓周率用 3.14）",
+   "answer": "100.48",
+   "explain": "8 × 8 × 3.14 ÷ 2 = 100.48。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-139",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "直徑 32 公分的圓，面積是幾平方公分？（圓周率用 3.14）",
+   "choices": [
+    "803.84",
+    "100.48",
+    "804.84",
+    "3215.36"
+   ],
+   "answer": 0,
+   "explain": "半徑是 16 公分，16 × 16 × 3.14 = 803.84。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-140",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "number",
+   "question": "半徑 12 公分的圓，面積是幾平方公分？（圓周率用 3.14）",
+   "answer": "452.16",
+   "explain": "圓面積 = 半徑 × 半徑 × 3.14 = 12 × 12 × 3.14 = 452.16。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-141",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "直徑 40 公分的圓，面積是幾平方公分？（圓周率用 3.14）",
+   "choices": [
+    "1256",
+    "5024",
+    "1356",
+    "1156"
+   ],
+   "answer": 0,
+   "explain": "半徑是 20 公分，20 × 20 × 3.14 = 1256。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-142",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "半徑 14 公分的半圓，面積是幾平方公分？（圓周率用 3.14）",
+   "choices": [
+    "43.96",
+    "615.44",
+    "307.72",
+    "308.72"
+   ],
+   "answer": 2,
+   "explain": "14 × 14 × 3.14 ÷ 2 = 307.72。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-143",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "number",
+   "question": "半徑 24 公分的半圓，面積是幾平方公分？（圓周率用 3.14）",
+   "answer": "904.32",
+   "explain": "24 × 24 × 3.14 ÷ 2 = 904.32。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-144",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "直徑 4 公分的圓，面積是幾平方公分？（圓周率用 3.14）",
+   "choices": [
+    "13.56",
+    "11.56",
+    "50.24",
+    "12.56"
+   ],
+   "answer": 3,
+   "explain": "半徑是 2 公分，2 × 2 × 3.14 = 12.56。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-145",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "number",
+   "question": "直徑 6 公分的圓，面積是幾平方公分？（圓周率用 3.14）",
+   "answer": "28.26",
+   "explain": "半徑是 3 公分，3 × 3 × 3.14 = 28.26。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-146",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "半徑 40 公分的半圓，面積是幾平方公分？（圓周率用 3.14）",
+   "choices": [
+    "5024",
+    "2612",
+    "2512",
+    "2412"
+   ],
+   "answer": 2,
+   "explain": "40 × 40 × 3.14 ÷ 2 = 2512。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-147",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "半徑 11 公分的圓，面積是幾平方公分？（圓周率用 3.14）",
+   "choices": [
+    "380.94",
+    "379.94",
+    "69.08",
+    "34.54"
+   ],
+   "answer": 1,
+   "explain": "圓面積 = 半徑 × 半徑 × 3.14 = 11 × 11 × 3.14 = 379.94。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-148",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "直徑 8 公分的圓，面積是幾平方公分？（圓周率用 3.14）",
+   "choices": [
+    "200.96",
+    "25.12",
+    "51.24",
+    "50.24"
+   ],
+   "answer": 3,
+   "explain": "半徑是 4 公分，4 × 4 × 3.14 = 50.24。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-149",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "number",
+   "question": "半徑 12 公分的半圓，面積是幾平方公分？（圓周率用 3.14）",
+   "answer": "226.08",
+   "explain": "12 × 12 × 3.14 ÷ 2 = 226.08。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-150",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "圓面積",
+   "curriculum": "S-6-2",
+   "type": "single",
+   "question": "半徑 4 公分的圓，面積是幾平方公分？（圓周率用 3.14）",
+   "choices": [
+    "12.56",
+    "50.24",
+    "51.24",
+    "25.12"
+   ],
+   "answer": 1,
+   "explain": "圓面積 = 半徑 × 半徑 × 3.14 = 4 × 4 × 3.14 = 50.24。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-151",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "number",
+   "question": "比例尺 1 : 50000 的地圖上，兩地相距 11 公分，實際相距幾公里？",
+   "answer": "5.5",
+   "explain": "11 × 50000 = 550000 公分 = 5.5 公里。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-152",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "single",
+   "question": "把邊長 6 公分的正方形放大成 4 倍的放大圖，放大圖的邊長是幾公分？",
+   "choices": [
+    "96",
+    "10",
+    "24",
+    "25"
+   ],
+   "answer": 2,
+   "explain": "6 × 4 = 24 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-153",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "single",
+   "question": "把邊長 9 公分的正方形放大成 2 倍的放大圖，放大圖的邊長是幾公分？",
+   "choices": [
+    "19",
+    "18",
+    "36",
+    "11"
+   ],
+   "answer": 1,
+   "explain": "9 × 2 = 18 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-154",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "single",
+   "question": "比例尺 1 : 10000 的地圖上，兩地相距 5 公分，實際相距幾公里？",
+   "choices": [
+    "5",
+    "0.05",
+    "0.6",
+    "0.5"
+   ],
+   "answer": 3,
+   "explain": "5 × 10000 = 50000 公分 = 0.5 公里。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-155",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "number",
+   "question": "比例尺 1 : 100000 的地圖上，兩地相距 10 公分，實際相距幾公里？",
+   "answer": "10",
+   "explain": "10 × 100000 = 1000000 公分 = 10 公里。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-156",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "single",
+   "question": "比例尺 1 : 2000 的地圖上，兩地相距 7 公分，實際相距幾公尺？",
+   "choices": [
+    "1400",
+    "14000",
+    "140",
+    "150"
+   ],
+   "answer": 2,
+   "explain": "7 × 2000 = 14000 公分 = 140 公尺。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-157",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "single",
+   "question": "把邊長 8 公分的正方形放大成 2 倍的放大圖，放大圖的邊長是幾公分？",
+   "choices": [
+    "16",
+    "32",
+    "17",
+    "10"
+   ],
+   "answer": 0,
+   "explain": "8 × 2 = 16 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-158",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "single",
+   "question": "把邊長 3 公分的正方形放大成 3 倍的放大圖，放大圖的邊長是幾公分？",
+   "choices": [
+    "9",
+    "6",
+    "10",
+    "27"
+   ],
+   "answer": 0,
+   "explain": "3 × 3 = 9 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-159",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "single",
+   "question": "比例尺 1 : 1000 的地圖上，兩地相距 12 公分，實際相距幾公尺？",
+   "choices": [
+    "120",
+    "12000",
+    "130",
+    "1200"
+   ],
+   "answer": 0,
+   "explain": "12 × 1000 = 12000 公分 = 120 公尺。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-160",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "single",
+   "question": "比例尺 1 : 1000 的地圖上，兩地相距 3 公分，實際相距幾公尺？",
+   "choices": [
+    "31",
+    "30",
+    "300",
+    "3000"
+   ],
+   "answer": 1,
+   "explain": "3 × 1000 = 3000 公分 = 30 公尺。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-161",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "single",
+   "question": "比例尺 1 : 50000 的地圖上，兩地相距 9 公分，實際相距幾公里？",
+   "choices": [
+    "5.5",
+    "45",
+    "4.5",
+    "0.45"
+   ],
+   "answer": 2,
+   "explain": "9 × 50000 = 450000 公分 = 4.5 公里。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-162",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "single",
+   "question": "比例尺 1 : 500 的地圖上，兩地相距 7 公分，實際相距幾公尺？",
+   "choices": [
+    "36",
+    "3500",
+    "350",
+    "35"
+   ],
+   "answer": 3,
+   "explain": "7 × 500 = 3500 公分 = 35 公尺。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-163",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "number",
+   "question": "比例尺 1 : 50000 的地圖上，兩地相距 8 公分，實際相距幾公里？",
+   "answer": "4",
+   "explain": "8 × 50000 = 400000 公分 = 4 公里。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-164",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "single",
+   "question": "比例尺 1 : 500 的地圖上，兩地相距 14 公分，實際相距幾公尺？",
+   "choices": [
+    "700",
+    "70",
+    "7000",
+    "71"
+   ],
+   "answer": 1,
+   "explain": "14 × 500 = 7000 公分 = 70 公尺。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-165",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "single",
+   "question": "把邊長 9 公分的正方形放大成 5 倍的放大圖，放大圖的邊長是幾公分？",
+   "choices": [
+    "225",
+    "46",
+    "45",
+    "14"
+   ],
+   "answer": 2,
+   "explain": "9 × 5 = 45 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-166",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "single",
+   "question": "把邊長 3 公分的正方形放大成 4 倍的放大圖，放大圖的邊長是幾公分？",
+   "choices": [
+    "12",
+    "7",
+    "13",
+    "48"
+   ],
+   "answer": 0,
+   "explain": "3 × 4 = 12 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-167",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "single",
+   "question": "把邊長 7 公分的正方形放大成 4 倍的放大圖，放大圖的邊長是幾公分？",
+   "choices": [
+    "29",
+    "11",
+    "28",
+    "112"
+   ],
+   "answer": 2,
+   "explain": "7 × 4 = 28 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-168",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "single",
+   "question": "把邊長 6 公分的正方形放大成 3 倍的放大圖，放大圖的邊長是幾公分？",
+   "choices": [
+    "9",
+    "18",
+    "54",
+    "19"
+   ],
+   "answer": 1,
+   "explain": "6 × 3 = 18 公分。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-169",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "single",
+   "question": "比例尺 1 : 50000 的地圖上，兩地相距 3 公分，實際相距幾公里？",
+   "choices": [
+    "0.15",
+    "15",
+    "2.5",
+    "1.5"
+   ],
+   "answer": 3,
+   "explain": "3 × 50000 = 150000 公分 = 1.5 公里。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-170",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "single",
+   "question": "比例尺 1 : 1000 的地圖上，兩地相距 11 公分，實際相距幾公尺？",
+   "choices": [
+    "120",
+    "11000",
+    "1100",
+    "110"
+   ],
+   "answer": 3,
+   "explain": "11 × 1000 = 11000 公分 = 110 公尺。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-171",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "number",
+   "question": "比例尺 1 : 10000 的地圖上，兩地相距 7 公分，實際相距幾公里？",
+   "answer": "0.7",
+   "explain": "7 × 10000 = 70000 公分 = 0.7 公里。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-172",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "single",
+   "question": "比例尺 1 : 1000 的地圖上，兩地相距 5 公分，實際相距幾公尺？",
+   "choices": [
+    "51",
+    "50",
+    "5000",
+    "500"
+   ],
+   "answer": 1,
+   "explain": "5 × 1000 = 5000 公分 = 50 公尺。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-173",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "number",
+   "question": "比例尺 1 : 10000 的地圖上，兩地相距 12 公分，實際相距幾公里？",
+   "answer": "1.2",
+   "explain": "12 × 10000 = 120000 公分 = 1.2 公里。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-174",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "single",
+   "question": "比例尺 1 : 100000 的地圖上，兩地相距 6 公分，實際相距幾公里？",
+   "choices": [
+    "6",
+    "60",
+    "5",
+    "7"
+   ],
+   "answer": 0,
+   "explain": "6 × 100000 = 600000 公分 = 6 公里。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-175",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "縮圖與比例尺",
+   "curriculum": "S-6-1",
+   "type": "single",
+   "question": "比例尺 1 : 10000 的地圖上，兩地相距 2 公分，實際相距幾公里？",
+   "choices": [
+    "0.02",
+    "0.3",
+    "2",
+    "0.2"
+   ],
+   "answer": 3,
+   "explain": "2 × 10000 = 20000 公分 = 0.2 公里。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-176",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "number",
+   "question": "x × 7 = 31.5，x 是多少？",
+   "answer": "4.5",
+   "explain": "兩邊同除以 7：x = 4.5。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-177",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "single",
+   "question": "小華有 x 元，買了一枝 42 元的筆，剩下的錢可以怎麼表示？",
+   "choices": [
+    "x × 42 元",
+    "x - 42 元",
+    "42 - x 元",
+    "x + 42 元"
+   ],
+   "answer": 1,
+   "explain": "用掉 42 元，剩下 x - 42 元。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-178",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "single",
+   "question": "3 × x + 19 = 31，x 是多少？",
+   "choices": [
+    "10",
+    "4",
+    "23",
+    "5"
+   ],
+   "answer": 1,
+   "explain": "兩邊同減 19：3 × x = 12，兩邊同除以 3：x = 4。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-179",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "single",
+   "question": "8 × x + 18 = 162，x 是多少？",
+   "choices": [
+    "18",
+    "36",
+    "19",
+    "20"
+   ],
+   "answer": 0,
+   "explain": "兩邊同減 18：8 × x = 144，兩邊同除以 8：x = 18。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-180",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "single",
+   "question": "5 × x + 23 = 68，x 是多少？",
+   "choices": [
+    "32",
+    "9",
+    "13",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "兩邊同減 23：5 × x = 45，兩邊同除以 5：x = 9。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-181",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "single",
+   "question": "安安有 x 元，買了一枝 22 元的筆，剩下的錢可以怎麼表示？",
+   "choices": [
+    "x - 22 元",
+    "x + 22 元",
+    "x × 22 元",
+    "22 - x 元"
+   ],
+   "answer": 0,
+   "explain": "用掉 22 元，剩下 x - 22 元。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-182",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "single",
+   "question": "3 × x + 11 = 62，x 是多少？",
+   "choices": [
+    "17",
+    "20",
+    "18",
+    "28"
+   ],
+   "answer": 0,
+   "explain": "兩邊同減 11：3 × x = 51，兩邊同除以 3：x = 17。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-183",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "single",
+   "question": "小宇有 x 元，買了一枝 55 元的筆，剩下的錢可以怎麼表示？",
+   "choices": [
+    "x + 55 元",
+    "55 - x 元",
+    "x × 55 元",
+    "x - 55 元"
+   ],
+   "answer": 3,
+   "explain": "用掉 55 元，剩下 x - 55 元。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-184",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "number",
+   "question": "9 × x + 21 = 66，x 是多少？",
+   "answer": "5",
+   "explain": "兩邊同減 21：9 × x = 45，兩邊同除以 9：x = 5。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-185",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "single",
+   "question": "2 × x + 21 = 39，x 是多少？",
+   "choices": [
+    "19",
+    "9",
+    "30",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "兩邊同減 21：2 × x = 18，兩邊同除以 2：x = 9。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-186",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "single",
+   "question": "小婷有 x 元，買了一枝 59 元的筆，剩下的錢可以怎麼表示？",
+   "choices": [
+    "59 - x 元",
+    "x + 59 元",
+    "x - 59 元",
+    "x × 59 元"
+   ],
+   "answer": 2,
+   "explain": "用掉 59 元，剩下 x - 59 元。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-187",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "single",
+   "question": "阿傑有 x 元，買了一枝 24 元的筆，剩下的錢可以怎麼表示？",
+   "choices": [
+    "x - 24 元",
+    "x × 24 元",
+    "x + 24 元",
+    "24 - x 元"
+   ],
+   "answer": 0,
+   "explain": "用掉 24 元，剩下 x - 24 元。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-188",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "single",
+   "question": "x × 9 = 87.3，x 是多少？",
+   "choices": [
+    "10.7",
+    "785.7",
+    "97",
+    "9.7"
+   ],
+   "answer": 3,
+   "explain": "兩邊同除以 9：x = 9.7。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-189",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "single",
+   "question": "小華有 x 元，買了一枝 34 元的筆，剩下的錢可以怎麼表示？",
+   "choices": [
+    "x + 34 元",
+    "x × 34 元",
+    "34 - x 元",
+    "x - 34 元"
+   ],
+   "answer": 3,
+   "explain": "用掉 34 元，剩下 x - 34 元。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-190",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "number",
+   "question": "8 × x + 24 = 72，x 是多少？",
+   "answer": "6",
+   "explain": "兩邊同減 24：8 × x = 48，兩邊同除以 8：x = 6。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-191",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "single",
+   "question": "5 × x + 1 = 16，x 是多少？",
+   "choices": [
+    "3",
+    "4",
+    "5",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "兩邊同減 1：5 × x = 15，兩邊同除以 5：x = 3。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-192",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "single",
+   "question": "志明有 x 元，買了一枝 69 元的筆，剩下的錢可以怎麼表示？",
+   "choices": [
+    "x + 69 元",
+    "69 - x 元",
+    "x - 69 元",
+    "x × 69 元"
+   ],
+   "answer": 2,
+   "explain": "用掉 69 元，剩下 x - 69 元。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-193",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "single",
+   "question": "3 × x + 27 = 42，x 是多少？",
+   "choices": [
+    "6",
+    "32",
+    "14",
+    "5"
+   ],
+   "answer": 3,
+   "explain": "兩邊同減 27：3 × x = 15，兩邊同除以 3：x = 5。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-194",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "number",
+   "question": "x × 7 = 24.5，x 是多少？",
+   "answer": "3.5",
+   "explain": "兩邊同除以 7：x = 3.5。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-195",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "number",
+   "question": "5 × x + 6 = 26，x 是多少？",
+   "answer": "4",
+   "explain": "兩邊同減 6：5 × x = 20，兩邊同除以 5：x = 4。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-196",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "single",
+   "question": "阿傑有 x 元，買了一枝 69 元的筆，剩下的錢可以怎麼表示？",
+   "choices": [
+    "x + 69 元",
+    "x × 69 元",
+    "x - 69 元",
+    "69 - x 元"
+   ],
+   "answer": 2,
+   "explain": "用掉 69 元，剩下 x - 69 元。",
+   "difficulty": 2
+  },
+  {
+   "id": "math-g6-s1-197",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "number",
+   "question": "8 × x + 7 = 39，x 是多少？",
+   "answer": "4",
+   "explain": "兩邊同減 7：8 × x = 32，兩邊同除以 8：x = 4。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-198",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "single",
+   "question": "x × 4 = 10.4，x 是多少？",
+   "choices": [
+    "41.6",
+    "3.6",
+    "2.6",
+    "26"
+   ],
+   "answer": 2,
+   "explain": "兩邊同除以 4：x = 2.6。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-199",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "single",
+   "question": "7 × x + 21 = 161，x 是多少？",
+   "choices": [
+    "23",
+    "41",
+    "21",
+    "20"
+   ],
+   "answer": 3,
+   "explain": "兩邊同減 21：7 × x = 140，兩邊同除以 7：x = 20。",
+   "difficulty": 3
+  },
+  {
+   "id": "math-g6-s1-200",
+   "subject": "math",
+   "grade": 6,
+   "semester": 1,
+   "unit": "等量公理",
+   "curriculum": "R-6-2",
+   "type": "single",
+   "question": "小芳有 x 元，買了一枝 69 元的筆，剩下的錢可以怎麼表示？",
+   "choices": [
+    "x + 69 元",
+    "x - 69 元",
+    "69 - x 元",
+    "x × 69 元"
+   ],
+   "answer": 1,
+   "explain": "用掉 69 元，剩下 x - 69 元。",
+   "difficulty": 2
+  }
+ ]
+}

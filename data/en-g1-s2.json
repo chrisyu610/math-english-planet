@@ -1,0 +1,975 @@
+{
+ "subject": "en",
+ "grade": 1,
+ "semester": 2,
+ "units": [
+  {
+   "unit": "字母 N–Z",
+   "curriculum": "字母"
+  },
+  {
+   "unit": "動物",
+   "curriculum": "字彙"
+  },
+  {
+   "unit": "身體部位",
+   "curriculum": "字彙"
+  },
+  {
+   "unit": "第一個字母",
+   "curriculum": "字母"
+  }
+ ],
+ "questions": [
+  {
+   "id": "en-g1-s2-001",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "字母 N–Z",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "小寫字母「t」的大寫是哪一個？",
+   "choices": [
+    "I",
+    "Q",
+    "T",
+    "K"
+   ],
+   "answer": 2,
+   "explain": "t 的大寫是 T。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-002",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "字母 N–Z",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "照字母順序排，哪一個字母最前面？\nQ　W　N　S",
+   "choices": [
+    "S",
+    "N",
+    "Q",
+    "W"
+   ],
+   "answer": 1,
+   "explain": "字母順序：N → Q → S → W。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s2-003",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "字母 N–Z",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "字母順序中，「O」的前一個字母是哪一個？",
+   "choices": [
+    "P",
+    "M",
+    "S",
+    "N"
+   ],
+   "answer": 3,
+   "explain": "照字母順序，O 前面是 N。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s2-004",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "字母 N–Z",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "小寫字母「u」的大寫是哪一個？",
+   "choices": [
+    "P",
+    "Z",
+    "U",
+    "K"
+   ],
+   "answer": 2,
+   "explain": "u 的大寫是 U。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-005",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "字母 N–Z",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "照字母順序排，哪一個字母最前面？\nN　T　P　S",
+   "choices": [
+    "N",
+    "P",
+    "T",
+    "S"
+   ],
+   "answer": 0,
+   "explain": "字母順序：N → P → S → T。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s2-006",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "字母 N–Z",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "小寫字母「n」的大寫是哪一個？",
+   "choices": [
+    "N",
+    "K",
+    "G",
+    "H"
+   ],
+   "answer": 0,
+   "explain": "n 的大寫是 N。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-007",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "字母 N–Z",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "字母順序中，「X」的前一個字母是哪一個？",
+   "choices": [
+    "B",
+    "W",
+    "V",
+    "Y"
+   ],
+   "answer": 1,
+   "explain": "照字母順序，X 前面是 W。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s2-008",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "字母 N–Z",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "大寫字母「T」的小寫是哪一個？",
+   "choices": [
+    "e",
+    "j",
+    "u",
+    "t"
+   ],
+   "answer": 3,
+   "explain": "T 的小寫是 t。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-009",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "字母 N–Z",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "字母順序中，「Q」的前一個字母是哪一個？",
+   "choices": [
+    "U",
+    "O",
+    "P",
+    "R"
+   ],
+   "answer": 2,
+   "explain": "照字母順序，Q 前面是 P。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s2-010",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "字母 N–Z",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "大寫字母「P」的小寫是哪一個？",
+   "choices": [
+    "l",
+    "k",
+    "w",
+    "p"
+   ],
+   "answer": 3,
+   "explain": "P 的小寫是 p。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-011",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "字母 N–Z",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "大寫字母「R」的小寫是哪一個？",
+   "choices": [
+    "n",
+    "m",
+    "r",
+    "k"
+   ],
+   "answer": 2,
+   "explain": "R 的小寫是 r。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-012",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "字母 N–Z",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "字母順序中，「N」的前一個字母是哪一個？",
+   "choices": [
+    "L",
+    "M",
+    "O",
+    "R"
+   ],
+   "answer": 1,
+   "explain": "照字母順序，N 前面是 M。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s2-013",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "字母 N–Z",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "大寫字母「S」的小寫是哪一個？",
+   "choices": [
+    "s",
+    "l",
+    "o",
+    "b"
+   ],
+   "answer": 0,
+   "explain": "S 的小寫是 s。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-014",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "動物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🐦",
+   "choices": [
+    "fish",
+    "rabbit",
+    "bird",
+    "cow"
+   ],
+   "answer": 2,
+   "explain": "🐦 是 bird（鳥）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-015",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "動物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「鴨子」的英文是哪一個？",
+   "choices": [
+    "pig",
+    "duck",
+    "bear",
+    "cow"
+   ],
+   "answer": 1,
+   "explain": "「鴨子」的英文是 duck。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-016",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "動物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「cat」是什麼意思？",
+   "choices": [
+    "貓",
+    "豬",
+    "魚",
+    "熊"
+   ],
+   "answer": 0,
+   "explain": "cat 的意思是「貓」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-017",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "動物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「pig」是什麼意思？",
+   "choices": [
+    "貓",
+    "豬",
+    "魚",
+    "鴨子"
+   ],
+   "answer": 1,
+   "explain": "pig 的意思是「豬」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-018",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "動物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「貓」的英文是哪一個？",
+   "choices": [
+    "monkey",
+    "duck",
+    "pig",
+    "cat"
+   ],
+   "answer": 3,
+   "explain": "「貓」的英文是 cat。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-019",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "動物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「bear」是什麼意思？",
+   "choices": [
+    "老虎",
+    "鴨子",
+    "貓",
+    "熊"
+   ],
+   "answer": 3,
+   "explain": "bear 的意思是「熊」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-020",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "動物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🐶",
+   "choices": [
+    "pig",
+    "bear",
+    "tiger",
+    "dog"
+   ],
+   "answer": 3,
+   "explain": "🐶 是 dog（狗）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-021",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "動物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「牛」的英文缺了哪一個字母？\n_ow",
+   "choices": [
+    "c",
+    "n",
+    "h",
+    "g"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 cow。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s2-022",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "動物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「狗」的英文缺了哪一個字母？\n_og",
+   "choices": [
+    "r",
+    "h",
+    "d",
+    "g"
+   ],
+   "answer": 2,
+   "explain": "完整的拼法是 dog。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s2-023",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "動物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🐟",
+   "choices": [
+    "tiger",
+    "bear",
+    "fish",
+    "rabbit"
+   ],
+   "answer": 2,
+   "explain": "🐟 是 fish（魚）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-024",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "動物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🐮",
+   "choices": [
+    "tiger",
+    "rabbit",
+    "cow",
+    "cat"
+   ],
+   "answer": 2,
+   "explain": "🐮 是 cow（牛）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-025",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "動物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「兔子」的英文缺了哪一個字母？\nrabbi_",
+   "choices": [
+    "f",
+    "n",
+    "r",
+    "t"
+   ],
+   "answer": 3,
+   "explain": "完整的拼法是 rabbit。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s2-026",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "動物",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「duck」是什麼意思？",
+   "choices": [
+    "兔子",
+    "熊",
+    "鴨子",
+    "猴子"
+   ],
+   "answer": 2,
+   "explain": "duck 的意思是「鴨子」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-027",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "身體部位",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「鼻子」的英文是哪一個？",
+   "choices": [
+    "foot",
+    "head",
+    "leg",
+    "nose"
+   ],
+   "answer": 3,
+   "explain": "「鼻子」的英文是 nose。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-028",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "身體部位",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「頭」的英文是哪一個？",
+   "choices": [
+    "hair",
+    "eye",
+    "ear",
+    "head"
+   ],
+   "answer": 3,
+   "explain": "「頭」的英文是 head。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-029",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "身體部位",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「腿」的英文缺了哪一個字母？\nle_",
+   "choices": [
+    "h",
+    "m",
+    "g",
+    "n"
+   ],
+   "answer": 2,
+   "explain": "完整的拼法是 leg。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s2-030",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "身體部位",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：👂",
+   "choices": [
+    "hair",
+    "ear",
+    "mouth",
+    "arm"
+   ],
+   "answer": 1,
+   "explain": "👂 是 ear（耳朵）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-031",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "身體部位",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「鼻子」的英文缺了哪一個字母？\nnos_",
+   "choices": [
+    "i",
+    "o",
+    "e",
+    "u"
+   ],
+   "answer": 2,
+   "explain": "完整的拼法是 nose。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s2-032",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "身體部位",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「頭髮」的英文缺了哪一個字母？\nhai_",
+   "choices": [
+    "t",
+    "r",
+    "h",
+    "b"
+   ],
+   "answer": 1,
+   "explain": "完整的拼法是 hair。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s2-033",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "身體部位",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「nose」是什麼意思？",
+   "choices": [
+    "手",
+    "眼睛",
+    "頭髮",
+    "鼻子"
+   ],
+   "answer": 3,
+   "explain": "nose 的意思是「鼻子」。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-034",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "身體部位",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：🦵",
+   "choices": [
+    "arm",
+    "foot",
+    "leg",
+    "ear"
+   ],
+   "answer": 2,
+   "explain": "🦵 是 leg（腿）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-035",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "身體部位",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「腳」的英文缺了哪一個字母？\nf_ot",
+   "choices": [
+    "i",
+    "o",
+    "u",
+    "e"
+   ],
+   "answer": 1,
+   "explain": "完整的拼法是 foot。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s2-036",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "身體部位",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「鼻子」的英文缺了哪一個字母？\nn_se",
+   "choices": [
+    "o",
+    "e",
+    "i",
+    "a"
+   ],
+   "answer": 0,
+   "explain": "完整的拼法是 nose。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s2-037",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "身體部位",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "看圖選英文：👃",
+   "choices": [
+    "nose",
+    "ear",
+    "mouth",
+    "eye"
+   ],
+   "answer": 0,
+   "explain": "👃 是 nose（鼻子）。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-038",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "身體部位",
+   "curriculum": "字彙",
+   "type": "single",
+   "question": "「手臂」的英文是哪一個？",
+   "choices": [
+    "eye",
+    "arm",
+    "mouth",
+    "hair"
+   ],
+   "answer": 1,
+   "explain": "「手臂」的英文是 arm。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-039",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "第一個字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "「ball」的第一個字母是哪一個？",
+   "choices": [
+    "e",
+    "b",
+    "h",
+    "v"
+   ],
+   "answer": 1,
+   "explain": "ball 是 b 開頭。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-040",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "第一個字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "「red」的第一個字母是哪一個？",
+   "choices": [
+    "r",
+    "u",
+    "h",
+    "p"
+   ],
+   "answer": 0,
+   "explain": "red 是 r 開頭。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-041",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "第一個字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "「kite」的第一個字母是哪一個？",
+   "choices": [
+    "n",
+    "s",
+    "w",
+    "k"
+   ],
+   "answer": 3,
+   "explain": "kite 是 k 開頭。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-042",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "第一個字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "「cat」的第一個字母是哪一個？",
+   "choices": [
+    "z",
+    "r",
+    "c",
+    "p"
+   ],
+   "answer": 2,
+   "explain": "cat 是 c 開頭。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-043",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "第一個字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "哪一個單字是字母「w」開頭的？",
+   "choices": [
+    "moon",
+    "red",
+    "water",
+    "queen"
+   ],
+   "answer": 2,
+   "explain": "water 的第一個字母是 w。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s2-044",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "第一個字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "哪一個單字是字母「o」開頭的？",
+   "choices": [
+    "ball",
+    "jam",
+    "lion",
+    "orange"
+   ],
+   "answer": 3,
+   "explain": "orange 的第一個字母是 o。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s2-045",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "第一個字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "哪一個單字是字母「s」開頭的？",
+   "choices": [
+    "egg",
+    "yellow",
+    "water",
+    "sun"
+   ],
+   "answer": 3,
+   "explain": "sun 的第一個字母是 s。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s2-046",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "第一個字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "「zoo」的第一個字母是哪一個？",
+   "choices": [
+    "o",
+    "p",
+    "s",
+    "z"
+   ],
+   "answer": 3,
+   "explain": "zoo 是 z 開頭。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-047",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "第一個字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "哪一個單字是字母「b」開頭的？",
+   "choices": [
+    "ball",
+    "kite",
+    "sun",
+    "water"
+   ],
+   "answer": 0,
+   "explain": "ball 的第一個字母是 b。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s2-048",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "第一個字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "「van」的第一個字母是哪一個？",
+   "choices": [
+    "h",
+    "u",
+    "v",
+    "w"
+   ],
+   "answer": 2,
+   "explain": "van 是 v 開頭。",
+   "difficulty": 1
+  },
+  {
+   "id": "en-g1-s2-049",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "第一個字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "哪一個單字是字母「q」開頭的？",
+   "choices": [
+    "orange",
+    "girl",
+    "queen",
+    "yellow"
+   ],
+   "answer": 2,
+   "explain": "queen 的第一個字母是 q。",
+   "difficulty": 2
+  },
+  {
+   "id": "en-g1-s2-050",
+   "subject": "en",
+   "grade": 1,
+   "semester": 2,
+   "unit": "第一個字母",
+   "curriculum": "字母",
+   "type": "single",
+   "question": "「top」的第一個字母是哪一個？",
+   "choices": [
+    "d",
+    "e",
+    "t",
+    "m"
+   ],
+   "answer": 2,
+   "explain": "top 是 t 開頭。",
+   "difficulty": 1
+  }
+ ]
+}
