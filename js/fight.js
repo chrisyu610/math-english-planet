@@ -1,0 +1,66 @@
+/* 單場戰鬥：答對出招，答錯被攻擊，有連擊，沒有時間限制。一次只打一隻。 */
+(function(){
+'use strict';
+const BASE=20,COMBO_FROM=3,COMBO_X=1.5,PLAYER_HP=100;
+const $=id=>document.getElementById(id);
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+
+function bar(el,v,max){const p=Math.max(0,v)/max*100;el.firstChild.style.width=p+'%';el.classList.toggle('mid',p<=50&&p>25);el.classList.toggle('low',p<=25);}
+function anim(el,cls,ms){el.classList.remove(cls);void el.offsetWidth;el.classList.add(cls);setTimeout(()=>el.classList.remove(cls),ms);}
+function pop(cls,text){const d=document.createElement('div');d.className='dmg '+cls;d.textContent=text;$('arena').appendChild(d);setTimeout(()=>d.remove(),1000);}
+
+function one(opt){
+  const m=opt.monster;
+  let mhp=m.hp,php=opt.php!=null?opt.php:PLAYER_HP,combo=opt.combo||0,asked=0,right=0,wrong=[];
+  let stopped=false,settled=false,handle=null,resolveFn;
+  const done=new Promise(resolve=>{resolveFn=resolve;});
+  function finish(result){if(settled)return;settled=true;resolveFn(result);}
+  function snap(){return {stopped,win:false,php,combo,asked,right,wrong};}
+  function paint(){bar($('mBar'),mhp,m.hp);$('mHp').textContent=Math.max(0,mhp)+'/'+m.hp;bar($('pBar'),php,PLAYER_HP);$('pHp').textContent=Math.max(0,php)+'/'+PLAYER_HP;}
+
+  $('arena').hidden=false;
+  const el=$('mon');
+  el.className='monster'+(m.boss?' boss':'');
+  el.innerHTML=SXMonsters.svg(m);
+  anim(el,'enter',600);
+  $('mName').textContent=(m.boss?'👑 ':'')+m.name;
+  $('wave').textContent=opt.wave||'';
+  $('fx').innerHTML='';
+  paint();
+
+  function turn(){
+    if(stopped)return;
+    const q=opt.next();asked++;
+    handle=SXAsk.ask($('box'),q,{meta:(combo>=2?'🔥 連對 '+combo+'　':'')+'第 '+asked+' 題',done:r=>{handle=null;resolveTurn(r);}});
+  }
+
+  async function resolveTurn(r){
+    if(stopped)return;
+    if(r.ok){right++;combo++;
+      const dmg=Math.round(BASE*(combo>=COMBO_FROM?COMBO_X:1));
+      const [icon,name]=SXMonsters.SKILLS[Math.random()*SXMonsters.SKILLS.length|0];
+      $('fx').innerHTML='<span class="skill">'+icon+'</span><span class="skname">'+name+(combo>=COMBO_FROM?'　連擊！':'')+'</span>';
+      SXProgress.beep('hit');await wait(450);if(stopped)return;
+      mhp-=dmg;anim(el,'hit',450);pop('to-m','-'+dmg);paint();await wait(700);if(stopped)return;
+      $('fx').innerHTML='';
+      if(mhp<=0){el.classList.add('die');SXProgress.beep('ok');await wait(750);if(stopped)return;
+        return finish({stopped:false,win:true,php,combo,asked,right,wrong});}
+      return turn();}
+    combo=0;wrong.push(r.q);
+    anim(el,'atk',500);await wait(250);if(stopped)return;
+    php-=m.atk;SXProgress.beep('hurt');
+    anim($('arena'),'shake',400);anim(document.body,'flash',400);pop('to-p','-'+m.atk);paint();
+    if(stopped)return;
+    SXAsk.reveal($('box'),r,php<=0?'看結果':'繼續戰鬥',()=>{
+      if(stopped)return;
+      if(php<=0)finish({stopped:false,win:false,php,combo,asked,right,wrong});
+      else turn();
+    });
+  }
+
+  turn();
+  return {done,stop(){stopped=true;if(handle)handle.stop();finish(snap());}};
+}
+
+window.SXFight={one,PLAYER_HP,BASE,COMBO_FROM,COMBO_X};
+})();

@@ -1,0 +1,267 @@
+/* 大地圖：五大洲、國家、城市。進關時選科目、年級、學期。一次只打一隻。 */
+(function(){
+'use strict';
+const $=id=>document.getElementById(id),esc=SXAsk.esc;
+const q=new URLSearchParams(location.search);
+let subject=SXBank.SUBJECTS[q.get('s')]?q.get('s'):'math';
+let grade=1,sem=1;
+try{const last=JSON.parse(localStorage.getItem('sx-last-pick')||'{}');
+  if(!q.get('s')&&SXBank.SUBJECTS[last.s])subject=last.s;
+  if(last.g>=1&&last.g<=6)grade=last.g;
+  if(last.t===1||last.t===2)sem=last.t;
+}catch(e){}
+
+const snd=$('snd'),paintSnd=()=>{snd.textContent=SXProgress.sound()?'🔊':'🔇';};paintSnd();
+snd.onclick=()=>{SXProgress.sound(!SXProgress.sound());paintSnd();};
+document.documentElement.style.setProperty('--accent',SXBank.SUBJECTS[subject].color);
+
+let geo,stack=[],cur,run,page=0,note='',seq=0;
+const decks={};
+
+function story(){return SXProgress.storyGet();}
+function hideFight(){$('arena').hidden=true;$('box').hidden=true;$('view').hidden=false;if(run){run.stop();run=null;}}
+
+function shards(){
+  const s=story();
+  $('shards').innerHTML=geo.order.map(id=>{
+    const c=SXStory.continent(geo,id);
+    return '<i class="'+(s.shards.indexOf(id)>=0?'on':'')+'" title="'+esc(c.name)+'的聖物碎片"></i>';
+  }).join('');
+}
+
+function go(next){stack.push(cur);cur=next;note='';render();}
+function replace(next){cur=next;note='';render();}
+
+function back(){
+  if(run){seq++;hideFight();if(stack.length)cur=stack.pop();note='';render();return;}
+  if(!stack.length){location.href='./';return;}
+  cur=stack.pop();note='';render();
+}
+$('back').onclick=back;
+
+function stopBtn(label,sub,state){
+  return '<button type="button" class="stop '+state+'"><span class="rail"><i></i><b></b></span><span class="card"><b>'+label+'</b>'+(sub?'<small>'+sub+'</small>':'')+'</span></button>';
+}
+
+function render(){
+  hideFight();
+  shards();
+  const s=story(),view=$('view');
+  if(cur.view==='prologue')return prologue(view,!!cur.replay);
+  if(cur.view==='ending')return ending(view);
+  if(cur.view==='world')return world(view,s);
+  if(cur.view==='continent')return continent(view,s);
+  if(cur.view==='country')return country(view,s);
+  if(cur.view==='city')return cityView(view,s);
+  if(cur.view==='boss')return bossView(view,s);
+  if(cur.view==='pick')return pick(view);
+}
+
+function prologue(view,replay){
+  $('title').textContent='背景故事';
+  const last=page>=SXStory.PROLOGUE.length-1;
+  view.innerHTML='<article class="storybox"><p>'+esc(SXStory.PROLOGUE[page])+'</p>'+
+    '<p class="pager">'+(page+1)+' / '+SXStory.PROLOGUE.length+'</p>'+
+    '<button class="btn primary" id="next" type="button">'+(last?(replay?'回到地圖':'出發修正時空'):'繼續')+'</button></article>';
+  $('next').onclick=()=>{
+    if(!last){page++;return render();}
+    SXProgress.storyUpdate(st=>{st.prologue=true;});
+    page=0;stack=[];replace({view:'world'});
+  };
+}
+
+function ending(view){
+  $('title').textContent='時空穩定了';
+  view.innerHTML='<article class="storybox"><p class="bigmark">✨</p>'+SXStory.ENDING.map(p=>'<p>'+esc(p)+'</p>').join('')+
+    '<button class="btn primary" id="done" type="button">回到地圖</button></article>';
+  $('done').onclick=()=>{SXProgress.storyUpdate(st=>{st.endingSeen=true;});stack=[];replace({view:'world'});};
+}
+
+function world(view,s){
+  $('title').textContent='五大洲';
+  const doneAll=s.shards.length>=geo.order.length;
+  view.innerHTML='<p class="lead">先認識真實的地理。時空錯亂之後，把每個城市修正回來。</p>'+
+    (note?'<p class="note">'+esc(note)+'</p>':'')+
+    (doneAll?'<button class="btn storybtn" id="end" type="button">時空已經穩定，再看結局</button>':'')+
+    '<div class="route" id="route">'+geo.order.map(id=>{
+      const c=SXStory.continent(geo,id),n=SXStory.citiesOf(geo,id).length;
+      const fixed=SXStory.citiesOf(geo,id).filter(city=>SXStory.cleared(s,city.id)).length;
+      const unlocked=SXStory.open(geo,id,s);
+      const has=s.shards.indexOf(id)>=0;
+      const sub=has?'已取回聖物碎片':(unlocked?('已修正 '+fixed+' / '+n):( '先取回上一個洲的碎片'));
+      return stopBtn(esc(c.name),esc(sub),unlocked?'':'locked');
+    }).join('')+'</div>'+
+    '<button class="btn" id="again" type="button">再看背景故事</button>'+
+    '<p class="note">'+esc(geo.antarctic.name)+'：'+esc(geo.antarctic.note)+'</p>';
+  if(doneAll)$('end').onclick=()=>{page=0;go({view:'ending'});};
+  [...view.querySelectorAll('.stop')].forEach((btn,i)=>{
+    btn.onclick=()=>{
+      const id=geo.order[i];
+      if(!SXStory.open(geo,id,s)){note='先把上一個大洲的城市全部修正，打倒洲魔王，取回聖物碎片。';return render();}
+      go({view:'continent',id});
+    };
+  });
+  $('again').onclick=()=>{page=0;go({view:'prologue',replay:true});};
+}
+
+function continent(view,s){
+  const c=SXStory.continent(geo,cur.id);
+  $('title').textContent=c.name;
+  const all=SXStory.ready(geo,cur.id,s);
+  const has=s.shards.indexOf(cur.id)>=0;
+  const bossCity=SXStory.city(geo,c.bossCity);
+  const sections=cur.id==='americas'
+    ?[{title:'北美洲',list:SXStory.citiesOf(geo,cur.id).filter(x=>x.region==='north')},{title:'南美洲',list:SXStory.citiesOf(geo,cur.id).filter(x=>x.region==='south')}]
+    :[{title:'',list:SXStory.citiesOf(geo,cur.id)}];
+  view.innerHTML='<p class="lead">'+esc(c.intro)+'</p>'+
+    sections.map(sec=>{
+      const groups=SXStory.countries(sec.list);
+      return (sec.title?'<h2>'+esc(sec.title)+'</h2>':'')+'<div class="route">'+groups.map(g=>{
+        const fixed=g.cities.filter(city=>SXStory.cleared(s,city.id)).length;
+        return stopBtn(esc(g.country),esc('已修正 '+fixed+' / '+g.cities.length),'');
+      }).join('')+'</div>';
+    }).join('')+
+    '<button class="btn bossgate'+(all&&!has?' primary':'')+'" id="cboss" type="button"'+(all?'':' disabled')+'>'+
+      (has?'已取回這一洲的聖物碎片':(all?'挑戰洲魔王・'+esc(c.bossName):'洲魔王還鎖著'))+
+      '<small>'+esc(bossCity.city)+'・'+esc(c.bossHook)+'</small></button>'+
+    (note?'<p class="note">'+esc(note)+'</p>':'');
+  const buttons=[...view.querySelectorAll('.stop')];
+  const groups=sections.flatMap(sec=>SXStory.countries(sec.list));
+  buttons.forEach((btn,i)=>btn.onclick=()=>go({view:'country',continent:cur.id,country:groups[i].country}));
+  $('cboss').onclick=()=>{
+    if(has){note='這一洲的碎片已經取回。';return render();}
+    if(!all)return;
+    go({view:'boss',id:cur.id});
+  };
+}
+
+function country(view,s){
+  const list=geo.cities.filter(c=>c.continent===cur.continent&&c.country===cur.country);
+  $('title').textContent=cur.country;
+  view.innerHTML='<div class="route">'+list.map(c=>{
+    const done=SXStory.cleared(s,c.id),half=SXStory.minionDown(s,c.id)&&!done;
+    const sub=(c.capital?'首都・':'')+c.terrain+(done?'・已修正':half?'・小兵已打倒':'');
+    return stopBtn(esc(c.city),esc(sub),done?'done':'');
+  }).join('')+'</div>';
+  [...view.querySelectorAll('.stop')].forEach((btn,i)=>btn.onclick=()=>go({view:'city',id:list[i].id}));
+}
+
+function cityView(view,s){
+  const c=SXStory.city(geo,cur.id);
+  const cont=SXStory.continent(geo,c.continent);
+  const foe=SXStory.names(c.hook,c.kind);
+  const done=SXStory.cleared(s,c.id);
+  const half=SXStory.minionDown(s,c.id);
+  $('title').textContent=c.city;
+  view.innerHTML='<article class="storybox"><p>'+esc(c.fact)+'</p>'+
+    (done?'<p>這裡的時空已經修正回來，恢復原來的樣子。</p>':'<p>時空錯亂了：'+esc(c.glitch)+'</p>')+
+    '<div class="pills"><span class="pill">'+esc(c.country)+'</span><span class="pill">'+(c.capital?'首都':'城市')+'</span><span class="pill">'+esc(c.terrain)+'</span></div></article>'+
+    (done?'':'<div class="smallmap">'+
+      '<button class="node'+(half?' done':'')+'" id="minion" type="button"'+(half?' disabled':'')+'><b>小兵・'+esc(foe.minion)+'</b><small>'+(half?'已經打倒':'先挑戰這隻')+'</small></button>'+
+      '<button class="node'+(done?' done':'')+'" id="boss" type="button"'+(half?'':' disabled')+'><b>魔王・'+esc(foe.boss)+'</b><small>'+(half?'小兵倒下了，可以挑戰':'小兵還在，還沒能挑戰')+'</small></button>'+
+    '</div>')+
+    (cont.bossCity===c.id?'<p class="note">這一洲的魔王也看著'+esc(c.city)+'。城市本身修正完之後，還要等整個'+esc(cont.name)+'都恢復，才能挑戰'+esc(cont.bossName)+'。</p>':'');
+  const min=$('minion'),bos=$('boss');
+  if(min)min.onclick=()=>go({view:'pick',city:c.id,role:'minion'});
+  if(bos)bos.onclick=()=>{if(half)go({view:'pick',city:c.id,role:'boss'});};
+}
+
+function bossView(view){
+  const c=SXStory.continent(geo,cur.id);
+  const where=SXStory.city(geo,c.bossCity);
+  $('title').textContent=c.name+'魔王';
+  view.innerHTML='<article class="storybox"><p>'+esc(c.bossFact)+'</p><p>時空錯亂了：'+esc(c.bossGlitch)+'</p>'+
+    '<p>它鎮守在'+esc(where.city)+'。打倒'+esc(c.bossName)+'，取回這一洲的聖物碎片。</p></article>'+
+    '<button class="btn primary" id="fight" type="button">挑戰 '+esc(c.bossName)+'</button>';
+  $('fight').onclick=()=>go({view:'pick',continent:cur.id,role:'continent'});
+}
+
+function pick(view){
+  const role=cur.role;
+  const label=role==='continent'?SXStory.continent(geo,cur.continent).bossName:SXStory.names(SXStory.city(geo,cur.city).hook,SXStory.city(geo,cur.city).kind)[role==='boss'?'boss':'minion'];
+  $('title').textContent='選擇題目';
+  view.innerHTML='<section class="pick"><h2>挑戰 '+esc(label)+'</h2><p class="lead">這一戰要用數學還是英語？年級和學期決定題目。</p>'+
+    '<h3>科目</h3><div class="seg g2" id="subs">'+
+      ['math','en'].map(id=>'<button type="button" data-s="'+id+'">'+SXBank.SUBJECTS[id].icon+' '+SXBank.SUBJECTS[id].name+'</button>').join('')+'</div>'+
+    '<h3>年級</h3><div class="seg g6" id="grades">'+[1,2,3,4,5,6].map(g=>'<button type="button" data-g="'+g+'">'+g+'</button>').join('')+'</div>'+
+    '<h3>學期</h3><div class="seg g2" id="sems">'+[1,2].map(t=>'<button type="button" data-t="'+t+'">'+SXBank.SEM[t]+'</button>').join('')+'</div>'+
+    '<button class="btn primary" id="start" type="button" style="width:100%;margin-top:14px">開始修正</button></section>';
+  function paint(){
+    document.documentElement.style.setProperty('--accent',SXBank.SUBJECTS[subject].color);
+    view.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===subject));
+    view.querySelectorAll('[data-g]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.g===grade));
+    view.querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.t===sem));
+  }
+  view.onclick=e=>{const b=e.target.closest('[data-s],[data-g],[data-t]');if(!b)return;
+    if(b.dataset.s)subject=b.dataset.s;if(b.dataset.g)grade=+b.dataset.g;if(b.dataset.t)sem=+b.dataset.t;paint();};
+  paint();
+  $('start').onclick=begin;
+}
+
+async function dealer(){
+  const key=subject+'-g'+grade+'-s'+sem;
+  if(!decks[key]){const bank=await SXBank.load(key);decks[key]=SXBank.dealer(bank);}
+  return decks[key];
+}
+
+async function begin(){
+  const token=++seq;
+  if(run)run.stop();
+  run={stop(){}};
+  try{localStorage.setItem('sx-last-pick',JSON.stringify({s:subject,g:grade,t:sem}));}catch(e){}
+  $('view').hidden=true;$('box').hidden=false;
+  $('box').innerHTML='<p class="loading">題庫載入中…</p>';
+  let next;
+  try{next=await dealer();}
+  catch(e){
+    if(token!==seq)return;
+    run=null;
+    $('box').innerHTML='<p class="loading">'+esc(e.message)+'</p><button class="btn" id="fail" type="button">返回</button>';
+    $('fail').onclick=()=>{if(stack.length)cur=stack.pop();render();};
+    return;
+  }
+  if(token!==seq)return;
+  const entry=cur.role==='continent'?SXStory.continent(geo,cur.continent):SXStory.city(geo,cur.city);
+  const monster=SXStory.monster(entry,cur.role,grade);
+  const wave=cur.role==='continent'?'洲魔王':cur.role==='boss'?'城市魔王':'小兵';
+  $('title').textContent=monster.name;
+  run=SXFight.one({monster,next,wave});
+  const r=await run.done;
+  if(token!==seq||r.stopped)return;
+  run=null;
+  const xp=r.win?(cur.role==='continent'?36:18):Math.round(r.right*2);
+  const lv=SXProgress.addXp(xp);
+  if(r.win){
+    SXProgress.storyUpdate(st=>{
+      if(cur.role==='minion'){if(st.cities[cur.city]!=='done')st.cities[cur.city]='minion';}
+      else if(cur.role==='boss')st.cities[cur.city]='done';
+      else if(st.shards.indexOf(cur.continent)<0)st.shards.push(cur.continent);
+    });
+  }
+  SXProgress.beep(r.win?'win':'lose');
+  const after=SXProgress.storyGet();
+  const finale=r.win&&cur.role==='continent'&&after.shards.length>=geo.order.length;
+  $('arena').hidden=false;$('box').hidden=false;$('view').hidden=true;
+  $('box').innerHTML='<div class="result"><p class="big">'+(r.win?'✨':'💫')+'</p><h2>'+(r.win?(cur.role==='continent'?'取回了一片聖物碎片':'這一隻倒下了'):'這一次被打倒了')+'</h2>'+
+    '<div class="stats"><div><b>'+r.right+'/'+r.asked+'</b><small>答對</small></div><div><b>'+Math.max(0,r.php)+'</b><small>剩餘血量</small></div><div><b>+'+xp+'</b><small>經驗值</small></div></div>'+
+    (lv.up?'<p>升級了！現在是 <b>Lv '+lv.level+' '+esc(lv.title)+'</b></p>':'')+
+    (r.win&&cur.role==='minion'?'<p>回到城市後，可以挑戰魔王。</p>':'')+
+    (r.win&&cur.role==='boss'?'<p>這座城市的時空恢復了。</p>':'')+
+    (r.win&&cur.role==='continent'&&!finale?'<p>下一個大洲打開了。</p>':'')+
+    '<button class="btn primary" id="backmap" type="button">'+(finale?'看結局':'回到地圖')+'</button>'+
+    (r.wrong.length?'<h3>答錯的題目</h3><ul class="review">'+r.wrong.map(q=>'<li>'+esc(q.question)+'<small>正確答案：'+esc(SXBank.answerText(q))+(q.explain?'　'+esc(q.explain):'')+'</small></li>').join('')+'</ul>':'')+
+    '</div>';
+  $('backmap').onclick=()=>{
+    if(finale){stack=[];replace({view:'ending'});return;}
+    if(stack.length)cur=stack.pop();
+    note='';render();
+  };
+}
+
+SXStory.load().then(g=>{
+  geo=g;
+  const s=story();
+  cur={view:s.prologue?'world':'prologue'};
+  render();
+}).catch(e=>{$('view').innerHTML='<p class="loading">'+esc(e.message)+'<br><a class="btn" href="./">回到星球</a></p>';});
+})();

@@ -6,7 +6,8 @@ const LEVELS=[
   [0,'新手探險家'],[50,'見習探險家'],[150,'小小學者'],[300,'星光學者'],[500,'計算達人'],
   [800,'單字達人'],[1200,'冒險隊長'],[1700,'星球守護者'],[2300,'銀河博士'],[3000,'宇宙學霸']
 ];
-function load(){try{return Object.assign({xp:0,best:{},sound:true},JSON.parse(localStorage.getItem(KEY))||{});}catch(e){return {xp:0,best:{},sound:true};}}
+function freshStory(){return {prologue:false,cities:{},shards:[],endingSeen:false};}
+function load(){try{return Object.assign({xp:0,best:{},sound:true,story:freshStory()},JSON.parse(localStorage.getItem(KEY))||{});}catch(e){return {xp:0,best:{},sound:true,story:freshStory()};}}
 function save(d){try{localStorage.setItem(KEY,JSON.stringify(d));}catch(e){}}
 function info(xp){
   let i=0;while(i+1<LEVELS.length&&xp>=LEVELS[i+1][0])i++;
@@ -28,5 +29,10 @@ function beep(kind){if(!sound())return;try{ac=ac||new (window.AudioContext||wind
   let t=ac.currentTime;seq.forEach(([f,d])=>{const o=ac.createOscillator(),g=ac.createGain();o.type=kind==='hurt'||kind==='bad'?'sawtooth':'triangle';o.frequency.value=f;
     g.gain.setValueAtTime(.12,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+d+.02);t+=d*.9;});}catch(e){}}
 
-window.SXProgress={info,addXp,record,best,sound,renderBar,beep,total:()=>load().xp};
+function storyGet(){const s=load().story||freshStory();
+  return {prologue:!!s.prologue,endingSeen:!!s.endingSeen,cities:Object.assign({},s.cities||{}),shards:(s.shards||[]).slice()};}
+function storyUpdate(fn){const d=load();const s=Object.assign(freshStory(),d.story||{});
+  s.cities=Object.assign({},s.cities||{});s.shards=(s.shards||[]).slice();fn(s);d.story=s;save(d);return storyGet();}
+
+window.SXProgress={info,addXp,record,best,sound,renderBar,beep,total:()=>load().xp,storyGet,storyUpdate};
 })();

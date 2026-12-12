@@ -61,6 +61,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #fff;
 .modes{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
 .modes .btn{flex-direction:column;gap:0;min-height:72px}
 .modes .btn small{font-weight:500;font-size:.8rem;opacity:.85}
+.modes .storybtn{grid-column:1/-1;min-height:64px;border:2px solid var(--gold);background:transparent}
 .foot{margin-top:auto;padding-top:18px;text-align:center;color:var(--mute);font-size:.8rem}
 
 @media (min-width:900px){
@@ -140,3 +141,37 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #fff;
 @keyframes shake{20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
 @keyframes fade{to{opacity:0}}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
+
+/* ===== story map ===== */
+.shards{display:flex;gap:8px;align-items:center;min-height:28px;margin:2px 0 8px}
+.shards i{width:16px;height:16px;border-radius:50%;border:2px solid var(--gold);opacity:.35}
+.shards i.on{background:var(--gold);opacity:1}
+.lead{margin:0 0 10px;color:var(--mute)}
+.note{background:var(--card);border-radius:16px;padding:12px 14px;color:var(--mute);margin-top:12px}
+.storybox{background:var(--card);border-radius:20px;padding:16px}
+.storybox p{margin:0 0 12px;font-size:1.05rem}
+.storybox .bigmark{font-size:3rem;text-align:center;margin:0}
+.pager{color:var(--mute);font-size:.85rem}
+.pills{display:flex;gap:6px;flex-wrap:wrap;margin:0}
+.pill{font-size:.8rem;color:var(--mute);background:var(--sky);border-radius:999px;padding:2px 10px}
+.route{display:flex;flex-direction:column}
+.stop{display:flex;gap:10px;width:100%;padding:0;border:0;background:transparent;text-align:left;color:inherit}
+.stop .rail{width:18px;display:flex;flex-direction:column;align-items:center;flex:none}
+.stop .rail i{width:14px;height:14px;border-radius:50%;background:var(--accent,var(--gold));margin-top:22px;flex:none}
+.stop.locked .rail i{background:var(--line)}
+.stop.done .rail i{background:var(--hp)}
+.stop .rail b{width:3px;flex:1;background:var(--line);min-height:8px}
+.stop .card{flex:1;min-width:0;background:var(--card);border-radius:16px;padding:12px 14px;margin:6px 0;min-height:64px}
+.stop .card b{display:block;font-size:1.05rem}
+.stop .card small{display:block;color:var(--mute);font-weight:500}
+.stop.locked .card{opacity:.6}
+#view>h2{margin:14px 0 6px;font-size:1rem;color:var(--mute);font-weight:600}
+#view>.btn{width:100%;margin-top:12px}
+.bossgate{flex-direction:column;gap:2px;min-height:72px}
+.bossgate small{font-weight:500;font-size:.8rem;opacity:.85}
+.smallmap{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.node{width:100%;min-height:72px;border-radius:16px;border:0;background:var(--card);text-align:left;padding:12px 14px;font-weight:700}
+.node small{display:block;font-weight:500;color:var(--mute)}
+.node:disabled{opacity:.45}
+.node.done{outline:3px solid var(--hp)}
+.storybtn{border:2px solid var(--gold);background:transparent}

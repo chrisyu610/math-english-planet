@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#14112b">
 <title>數英冒險星球</title>
-<meta name="description" content="國小一到六年級的數學和英語練習遊戲，有答題練習和怪物對戰。">
+<meta name="description" content="國小一到六年級的數學和英語練習遊戲，有答題練習、怪物對戰和五大洲主線。">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -32,6 +32,7 @@
         <div class="modes">
           <a class="btn primary" id="goQuiz" href="quiz.html">📝 答題練習<small>一回合 10 題</small></a>
           <a class="btn primary" id="goBattle" href="battle.html">⚔️ 怪物對戰<small>答對出招打怪</small></a>
+          <a class="btn storybtn" id="goStory" href="map.html?s=math">🗺️ 主線冒險<small>五大洲，修正時空</small></a>
         </div>
       </section>
     </div>
@@ -58,7 +59,7 @@ function paint(fromGlobe){
   document.querySelectorAll('[data-g]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.g===st.g));
   document.querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.t===st.t));
   $('pickT').textContent=S[st.s].icon+' '+S[st.s].name+'：選年級和學期';
-  const q='?s='+st.s+'&g='+st.g+'&t='+st.t;$('goQuiz').href='quiz.html'+q;$('goBattle').href='battle.html'+q;
+  const q='?s='+st.s+'&g='+st.g+'&t='+st.t;$('goQuiz').href='quiz.html'+q;$('goBattle').href='battle.html'+q;$('goStory').href='map.html?s='+st.s;
   try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}
   globe.select(st.s);
   if(fromGlobe&&innerWidth<900)$('pick').scrollIntoView({behavior:'smooth',block:'nearest'});
