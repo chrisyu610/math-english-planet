@@ -6,7 +6,7 @@ const LEVELS=[
   [0,'新手探險家'],[50,'見習探險家'],[150,'小小學者'],[300,'星光學者'],[500,'計算達人'],
   [800,'單字達人'],[1200,'冒險隊長'],[1700,'星球守護者'],[2300,'銀河博士'],[3000,'宇宙學霸']
 ];
-function freshStory(){return {prologue:false,cities:{},shards:[],endingSeen:false};}
+function freshStory(){return {prologue:false,cities:{},shards:[],endingSeen:false,at:'taipei'};}
 function load(){try{return Object.assign({xp:0,best:{},sound:true,story:freshStory()},JSON.parse(localStorage.getItem(KEY))||{});}catch(e){return {xp:0,best:{},sound:true,story:freshStory()};}}
 function save(d){try{localStorage.setItem(KEY,JSON.stringify(d));}catch(e){}}
 function info(xp){
@@ -30,7 +30,7 @@ function beep(kind){if(!sound())return;try{ac=ac||new (window.AudioContext||wind
     g.gain.setValueAtTime(.12,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+d+.02);t+=d*.9;});}catch(e){}}
 
 function storyGet(){const s=load().story||freshStory();
-  return {prologue:!!s.prologue,endingSeen:!!s.endingSeen,cities:Object.assign({},s.cities||{}),shards:(s.shards||[]).slice()};}
+  return {prologue:!!s.prologue,endingSeen:!!s.endingSeen,cities:Object.assign({},s.cities||{}),shards:(s.shards||[]).slice(),at:s.at||'taipei'};}
 function storyUpdate(fn){const d=load();const s=Object.assign(freshStory(),d.story||{});
   s.cities=Object.assign({},s.cities||{});s.shards=(s.shards||[]).slice();fn(s);d.story=s;save(d);return storyGet();}
 

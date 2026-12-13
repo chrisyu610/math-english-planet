@@ -43,7 +43,29 @@ function stopBtn(label,sub,state){
   return '<button type="button" class="stop '+state+'"><span class="rail"><i></i><b></b></span><span class="card"><b>'+label+'</b>'+(sub?'<small>'+sub+'</small>':'')+'</span></button>';
 }
 
+const SCENES=['img/story-earth.jpg','img/story-places.jpg','img/story-glitch.jpg','img/story-hero.jpg'];
+const SCENE_ALT=['從太空看見地球上的五大洲','各地真實的城市、高山、河流和動物','不同時代的船隻和街道疊在一起','勇者拿著羅盤，準備修正錯亂的時空'];
+const CONT_IMG={asia:'img/story-asia.jpg',europe:'img/story-europe.jpg',africa:'img/story-africa.jpg',americas:'img/story-americas.jpg',oceania:'img/story-oceania.jpg'};
+const WORLD_PIN={asia:[36,104],europe:[50,10],africa:[4,20],americas:[18,-90],oceania:[-25,134]};
+let moving=false;
+function scene(src,alt){return '<img class="scene" src="'+src+'" alt="'+esc(alt)+'">';}
+function heroLL(s){return SXAtlas.ll(s.at)||SXAtlas.ll('taipei');}
+function mean(list){
+  const lls=list.map(c=>SXAtlas.ll(c.id)).filter(Boolean);
+  return {lat:lls.reduce((a,p)=>a+p.lat,0)/lls.length,lon:lls.reduce((a,p)=>a+p.lon,0)/lls.length};
+}
+function travel(view,id,next){
+  if(moving)return;
+  const root=view.querySelector('.atlas');
+  if(!root){next();return;}
+  moving=true;
+  root.scrollIntoView({block:'center',behavior:'smooth'});
+  SXAtlas.walk(root,id,()=>{moving=false;next();});
+}
+
 function render(){
+  SXAtlas.stop();
+  moving=false;
   hideFight();
   shards();
   const s=story(),view=$('view');
@@ -60,7 +82,7 @@ function render(){
 function prologue(view,replay){
   $('title').textContent='背景故事';
   const last=page>=SXStory.PROLOGUE.length-1;
-  view.innerHTML='<article class="storybox"><p>'+esc(SXStory.PROLOGUE[page])+'</p>'+
+  view.innerHTML=scene(SCENES[page],SCENE_ALT[page])+'<article class="storybox"><p>'+esc(SXStory.PROLOGUE[page])+'</p>'+
     '<p class="pager">'+(page+1)+' / '+SXStory.PROLOGUE.length+'</p>'+
     '<button class="btn primary" id="next" type="button">'+(last?(replay?'回到地圖':'出發修正時空'):'繼續')+'</button></article>';
   $('next').onclick=()=>{
@@ -72,7 +94,7 @@ function prologue(view,replay){
 
 function ending(view){
   $('title').textContent='時空穩定了';
-  view.innerHTML='<article class="storybox"><p class="bigmark">✨</p>'+SXStory.ENDING.map(p=>'<p>'+esc(p)+'</p>').join('')+
+  view.innerHTML=scene('img/story-ending.jpg','五片聖物碎片合起來，地球恢復平靜')+'<article class="storybox">'+SXStory.ENDING.map(p=>'<p>'+esc(p)+'</p>').join('')+
     '<button class="btn primary" id="done" type="button">回到地圖</button></article>';
   $('done').onclick=()=>{SXProgress.storyUpdate(st=>{st.endingSeen=true;});stack=[];replace({view:'world'});};
 }
@@ -80,7 +102,14 @@ function ending(view){
 function world(view,s){
   $('title').textContent='五大洲';
   const doneAll=s.shards.length>=geo.order.length;
-  view.innerHTML='<p class="lead">先認識真實的地理。時空錯亂之後，把每個城市修正回來。</p>'+
+  const hero=heroLL(s);
+  const pins=geo.order.map(id=>{
+    const c=SXStory.continent(geo,id),at=WORLD_PIN[id];
+    const unlocked=SXStory.open(geo,id,s),has=s.shards.indexOf(id)>=0;
+    return {id,name:c.name,lat:at[0],lon:at[1],pin:true,state:has?'done':unlocked?'':'locked'};
+  });
+  view.innerHTML='<p class="lead">點地圖上的大洲，勇者會跑過去。先認識真實的位置，再把錯亂的城市修正回來。</p>'+
+    SXAtlas.html({world:true,pad:0,pacific:false,focus:'',label:'地球五大洲地圖',hero,points:pins})+
     (note?'<p class="note">'+esc(note)+'</p>':'')+
     (doneAll?'<button class="btn storybtn" id="end" type="button">時空已經穩定，再看結局</button>':'')+
     '<div class="route" id="route">'+geo.order.map(id=>{
@@ -94,13 +123,12 @@ function world(view,s){
     '<button class="btn" id="again" type="button">再看背景故事</button>'+
     '<p class="note">'+esc(geo.antarctic.name)+'：'+esc(geo.antarctic.note)+'</p>';
   if(doneAll)$('end').onclick=()=>{page=0;go({view:'ending'});};
-  [...view.querySelectorAll('.stop')].forEach((btn,i)=>{
-    btn.onclick=()=>{
-      const id=geo.order[i];
-      if(!SXStory.open(geo,id,s)){note='先把上一個大洲的城市全部修正，打倒洲魔王，取回聖物碎片。';return render();}
-      go({view:'continent',id});
-    };
-  });
+  const openCont=id=>{
+    if(!SXStory.open(geo,id,s)){note='先把上一個大洲的城市全部修正，打倒洲魔王，取回聖物碎片。';return render();}
+    travel(view,id,()=>go({view:'continent',id}));
+  };
+  SXAtlas.bind(view.querySelector('.atlas'),openCont);
+  [...view.querySelectorAll('.stop')].forEach((btn,i)=>btn.onclick=()=>openCont(geo.order[i]));
   $('again').onclick=()=>{page=0;go({view:'prologue',replay:true});};
 }
 
@@ -113,7 +141,17 @@ function continent(view,s){
   const sections=cur.id==='americas'
     ?[{title:'北美洲',list:SXStory.citiesOf(geo,cur.id).filter(x=>x.region==='north')},{title:'南美洲',list:SXStory.citiesOf(geo,cur.id).filter(x=>x.region==='south')}]
     :[{title:'',list:SXStory.citiesOf(geo,cur.id)}];
-  view.innerHTML='<p class="lead">'+esc(c.intro)+'</p>'+
+  const groupsAll=sections.flatMap(sec=>SXStory.countries(sec.list));
+  const here=heroLL(s);
+  const onCont=SXStory.citiesOf(geo,cur.id).some(city=>city.id===s.at);
+  const pins=groupsAll.map(g=>{
+    const at=mean(g.cities);
+    const fixed=g.cities.filter(city=>SXStory.cleared(s,city.id)).length;
+    return {id:g.country,name:g.country,lat:at.lat,lon:at.lon,pin:true,state:fixed===g.cities.length?'done':''};
+  });
+  const lons=pins.map(p=>p.lon).concat([here.lon]);
+  view.innerHTML=scene(CONT_IMG[cur.id],c.name+'的風景，天空有一道時空裂縫')+'<p class="lead">'+esc(c.intro)+'</p>'+
+    SXAtlas.html({world:false,pad:6,dots:true,pacific:SXAtlas.pacificOf(lons),focus:cur.id,label:c.name+'地圖',hero:onCont?here:pins[0],points:pins})+
     sections.map(sec=>{
       const groups=SXStory.countries(sec.list);
       return (sec.title?'<h2>'+esc(sec.title)+'</h2>':'')+'<div class="route">'+groups.map(g=>{
@@ -125,25 +163,41 @@ function continent(view,s){
       (has?'已取回這一洲的聖物碎片':(all?'挑戰洲魔王・'+esc(c.bossName):'洲魔王還鎖著'))+
       '<small>'+esc(bossCity.city)+'・'+esc(c.bossHook)+'</small></button>'+
     (note?'<p class="note">'+esc(note)+'</p>':'');
+  const openCountry=name=>{
+    if(moving)return;
+    travel(view,name,()=>go({view:'country',continent:cur.id,country:name}));
+  };
+  SXAtlas.bind(view.querySelector('.atlas'),openCountry);
   const buttons=[...view.querySelectorAll('.stop')];
-  const groups=sections.flatMap(sec=>SXStory.countries(sec.list));
-  buttons.forEach((btn,i)=>btn.onclick=()=>go({view:'country',continent:cur.id,country:groups[i].country}));
+  buttons.forEach((btn,i)=>btn.onclick=()=>openCountry(groupsAll[i].country));
   $('cboss').onclick=()=>{
     if(has){note='這一洲的碎片已經取回。';return render();}
     if(!all)return;
-    go({view:'boss',id:cur.id});
+    travel(view,bossCity.country,()=>go({view:'boss',id:cur.id}));
   };
 }
 
 function country(view,s){
   const list=geo.cities.filter(c=>c.continent===cur.continent&&c.country===cur.country);
   $('title').textContent=cur.country;
-  view.innerHTML='<div class="route">'+list.map(c=>{
+  const here=heroLL(s);
+  const pins=list.map(c=>{const at=SXAtlas.ll(c.id);const done=SXStory.cleared(s,c.id);
+    return {id:c.id,name:c.city,lat:at.lat,lon:at.lon,pin:true,state:done?'done':''};});
+  const stand=pins.find(p=>p.id===s.at)||pins[0];
+  view.innerHTML='<p class="lead">點城市，勇者會沿著地圖跑到那裡。</p>'+
+    SXAtlas.html({world:false,pad:list.length>1?4:7,pacific:SXAtlas.pacificOf(pins.map(p=>p.lon)),focus:cur.continent,label:cur.country+'地圖',hero:stand,points:pins})+
+    '<div class="route">'+list.map(c=>{
     const done=SXStory.cleared(s,c.id),half=SXStory.minionDown(s,c.id)&&!done;
     const sub=(c.capital?'首都・':'')+c.terrain+(done?'・已修正':half?'・小兵已打倒':'');
     return stopBtn(esc(c.city),esc(sub),done?'done':'');
   }).join('')+'</div>';
-  [...view.querySelectorAll('.stop')].forEach((btn,i)=>btn.onclick=()=>go({view:'city',id:list[i].id}));
+  const openCity=id=>{
+    if(moving)return;
+    SXProgress.storyUpdate(st=>{st.at=id;});
+    travel(view,id,()=>go({view:'city',id}));
+  };
+  SXAtlas.bind(view.querySelector('.atlas'),openCity);
+  [...view.querySelectorAll('.stop')].forEach((btn,i)=>btn.onclick=()=>openCity(list[i].id));
 }
 
 function cityView(view,s){
@@ -153,7 +207,15 @@ function cityView(view,s){
   const done=SXStory.cleared(s,c.id);
   const half=SXStory.minionDown(s,c.id);
   $('title').textContent=c.city;
-  view.innerHTML='<article class="storybox"><p>'+esc(c.fact)+'</p>'+
+  const at=SXAtlas.ll(c.id),spot=SXAtlas.shore(at.lat,at.lon);
+  const hero=done?spot.boss:half?spot.minion:spot.gate;
+  const pins=[
+    {id:'minion',name:'小兵',lat:spot.minion.lat,lon:spot.minion.lon,pin:!done,state:half?'done':''},
+    {id:'boss',name:'魔王',lat:spot.boss.lat,lon:spot.boss.lon,pin:!done,state:half?'':'locked'}
+  ];
+  view.innerHTML='<p class="lead">'+(done?'這座城市的時空已經回到原來的位置。':'點小地圖上的對手，勇者會跑過去再挑戰。')+'</p>'+
+    SXAtlas.html({world:false,pad:2.4,pacific:false,focus:c.continent,label:c.city+'小地圖',hero,points:pins.filter(p=>p.pin),road:[spot.gate,spot.minion,spot.boss]})+
+    '<article class="storybox"><p>'+esc(c.fact)+'</p>'+
     (done?'<p>這裡的時空已經修正回來，恢復原來的樣子。</p>':'<p>時空錯亂了：'+esc(c.glitch)+'</p>')+
     '<div class="pills"><span class="pill">'+esc(c.country)+'</span><span class="pill">'+(c.capital?'首都':'城市')+'</span><span class="pill">'+esc(c.terrain)+'</span></div></article>'+
     (done?'':'<div class="smallmap">'+
@@ -161,19 +223,30 @@ function cityView(view,s){
       '<button class="node'+(done?' done':'')+'" id="boss" type="button"'+(half?'':' disabled')+'><b>魔王・'+esc(foe.boss)+'</b><small>'+(half?'小兵倒下了，可以挑戰':'小兵還在，還沒能挑戰')+'</small></button>'+
     '</div>')+
     (cont.bossCity===c.id?'<p class="note">這一洲的魔王也看著'+esc(c.city)+'。城市本身修正完之後，還要等整個'+esc(cont.name)+'都恢復，才能挑戰'+esc(cont.bossName)+'。</p>':'');
+  const fightAt=(role)=>{
+    if(moving)return;
+    if(role==='boss'&&!half)return;
+    travel(view,role,()=>go({view:'pick',city:c.id,role}));
+  };
+  SXAtlas.bind(view.querySelector('.atlas'),fightAt);
   const min=$('minion'),bos=$('boss');
-  if(min)min.onclick=()=>go({view:'pick',city:c.id,role:'minion'});
-  if(bos)bos.onclick=()=>{if(half)go({view:'pick',city:c.id,role:'boss'});};
+  if(min)min.onclick=()=>fightAt('minion');
+  if(bos)bos.onclick=()=>fightAt('boss');
 }
 
 function bossView(view){
   const c=SXStory.continent(geo,cur.id);
   const where=SXStory.city(geo,c.bossCity);
   $('title').textContent=c.name+'魔王';
-  view.innerHTML='<article class="storybox"><p>'+esc(c.bossFact)+'</p><p>時空錯亂了：'+esc(c.bossGlitch)+'</p>'+
+  const at=SXAtlas.ll(where.id),spot=SXAtlas.shore(at.lat,at.lon);
+  view.innerHTML=scene(CONT_IMG[cur.id],c.name+'的風景')+
+    SXAtlas.html({world:false,pad:2.6,pacific:false,focus:cur.id,label:where.city+'的洲魔王',hero:spot.gate,points:[{id:'continent',name:'洲魔王',lat:spot.boss.lat,lon:spot.boss.lon,pin:true}],road:[spot.gate,spot.boss]})+
+    '<article class="storybox"><p>'+esc(c.bossFact)+'</p><p>時空錯亂了：'+esc(c.bossGlitch)+'</p>'+
     '<p>它鎮守在'+esc(where.city)+'。打倒'+esc(c.bossName)+'，取回這一洲的聖物碎片。</p></article>'+
     '<button class="btn primary" id="fight" type="button">挑戰 '+esc(c.bossName)+'</button>';
-  $('fight').onclick=()=>go({view:'pick',continent:cur.id,role:'continent'});
+  const start=()=>{if(moving)return;travel(view,'continent',()=>go({view:'pick',continent:cur.id,role:'continent'}));};
+  SXAtlas.bind(view.querySelector('.atlas'),start);
+  $('fight').onclick=start;
 }
 
 function pick(view){
