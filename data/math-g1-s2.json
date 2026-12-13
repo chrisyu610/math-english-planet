@@ -1,3841 +1,3841 @@
 {
- "subject": "math",
- "grade": 1,
- "semester": 2,
- "units": [
-  {
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1"
-  },
-  {
-   "unit": "加法",
-   "curriculum": "N-1-3"
-  },
-  {
-   "unit": "減法",
-   "curriculum": "N-1-3"
-  },
-  {
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6"
-  },
-  {
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4"
-  },
-  {
-   "unit": "長度測量",
-   "curriculum": "N-1-5"
-  },
-  {
-   "unit": "分類與統計",
-   "curriculum": "D-1-1"
-  },
-  {
-   "unit": "找規律",
-   "curriculum": "R-1-1"
-  }
- ],
- "questions": [
-  {
-   "id": "math-g1-s2-001",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "20、25、30、( )，( ) 裡是多少？",
-   "choices": [
-    "37",
-    "34",
-    "35",
-    "36"
-   ],
-   "answer": 2,
-   "explain": "每次多 5，30 + 5 = 35。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-002",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "下面哪一個數最小？",
-   "choices": [
-    "61",
-    "35",
-    "64",
-    "43"
-   ],
-   "answer": 1,
-   "explain": "先比十位，再比個位，最小的是 35。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-003",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "74 的個位數字是多少？",
-   "choices": [
-    "5",
-    "4",
-    "3",
-    "7"
-   ],
-   "answer": 1,
-   "explain": "74 的十位是 7，個位是 4。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-004",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "5 個十和 6 個一是多少？",
-   "choices": [
-    "56",
-    "58",
-    "55",
-    "57"
-   ],
-   "answer": 0,
-   "explain": "5 個十是 50，加 6 是 56。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-005",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "8 個十和 2 個一是多少？",
-   "choices": [
-    "81",
-    "82",
-    "83",
-    "84"
-   ],
-   "answer": 1,
-   "explain": "8 個十是 80，加 2 是 82。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-006",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "下面哪一個數最大？",
-   "choices": [
-    "64",
-    "47",
-    "99",
-    "72"
-   ],
-   "answer": 2,
-   "explain": "先比十位，再比個位，最大的是 99。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-007",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "6 個十和 5 個一是多少？",
-   "choices": [
-    "66",
-    "65",
-    "67",
-    "64"
-   ],
-   "answer": 1,
-   "explain": "6 個十是 60，加 5 是 65。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-008",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "10、15、20、( )，( ) 裡是多少？",
-   "choices": [
-    "25",
-    "27",
-    "26",
-    "24"
-   ],
-   "answer": 0,
-   "explain": "每次多 5，20 + 5 = 25。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-009",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "65、70、75、( )，( ) 裡是多少？",
-   "choices": [
-    "80",
-    "79",
-    "82",
-    "81"
-   ],
-   "answer": 0,
-   "explain": "每次多 5，75 + 5 = 80。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-010",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "30、35、40、( )，( ) 裡是多少？",
-   "choices": [
-    "46",
-    "44",
-    "47",
-    "45"
-   ],
-   "answer": 3,
-   "explain": "每次多 5，40 + 5 = 45。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-011",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "86、88、90、( )，( ) 裡是多少？",
-   "choices": [
-    "91",
-    "94",
-    "93",
-    "92"
-   ],
-   "answer": 3,
-   "explain": "每次多 2，90 + 2 = 92。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-012",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "5 個十和 4 個一是多少？",
-   "choices": [
-    "53",
-    "54",
-    "56",
-    "55"
-   ],
-   "answer": 1,
-   "explain": "5 個十是 50，加 4 是 54。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-013",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "4 個十和 3 個一是多少？",
-   "choices": [
-    "42",
-    "45",
-    "44",
-    "43"
-   ],
-   "answer": 3,
-   "explain": "4 個十是 40，加 3 是 43。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-014",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "10、20、30、( )，( ) 裡是多少？",
-   "choices": [
-    "40",
-    "39",
-    "41",
-    "42"
-   ],
-   "answer": 0,
-   "explain": "每次多 10，30 + 10 = 40。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-015",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "25、30、35、( )，( ) 裡是多少？",
-   "choices": [
-    "40",
-    "42",
-    "41",
-    "39"
-   ],
-   "answer": 0,
-   "explain": "每次多 5，35 + 5 = 40。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-016",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "8 個十和 4 個一是多少？",
-   "choices": [
-    "83",
-    "85",
-    "84",
-    "86"
-   ],
-   "answer": 2,
-   "explain": "8 個十是 80，加 4 是 84。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-017",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "40、50、60、( )，( ) 裡是多少？",
-   "choices": [
-    "72",
-    "69",
-    "71",
-    "70"
-   ],
-   "answer": 3,
-   "explain": "每次多 10，60 + 10 = 70。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-018",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "60、70、80、( )，( ) 裡是多少？",
-   "choices": [
-    "90",
-    "91",
-    "89",
-    "92"
-   ],
-   "answer": 0,
-   "explain": "每次多 10，80 + 10 = 90。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-019",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "72、74、76、( )，( ) 裡是多少？",
-   "choices": [
-    "77",
-    "80",
-    "79",
-    "78"
-   ],
-   "answer": 3,
-   "explain": "每次多 2，76 + 2 = 78。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-020",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "3 個十和 4 個一是多少？",
-   "choices": [
-    "36",
-    "34",
-    "33",
-    "35"
-   ],
-   "answer": 1,
-   "explain": "3 個十是 30，加 4 是 34。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-021",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "91 的個位數字是多少？",
-   "choices": [
-    "2",
-    "0",
-    "1",
-    "9"
-   ],
-   "answer": 2,
-   "explain": "91 的十位是 9，個位是 1。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-022",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "50、60、70、( )，( ) 裡是多少？",
-   "choices": [
-    "82",
-    "81",
-    "79",
-    "80"
-   ],
-   "answer": 3,
-   "explain": "每次多 10，70 + 10 = 80。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-023",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "10、12、14、( )，( ) 裡是多少？",
-   "choices": [
-    "18",
-    "15",
-    "17",
-    "16"
-   ],
-   "answer": 3,
-   "explain": "每次多 2，14 + 2 = 16。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-024",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "30、40、50、( )，( ) 裡是多少？",
-   "choices": [
-    "61",
-    "62",
-    "60",
-    "59"
-   ],
-   "answer": 2,
-   "explain": "每次多 10，50 + 10 = 60。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-025",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "100 以內的數",
-   "curriculum": "N-1-1",
-   "type": "single",
-   "question": "7 個十和 0 個一是多少？",
-   "choices": [
-    "72",
-    "71",
-    "70",
-    "69"
-   ],
-   "answer": 2,
-   "explain": "7 個十是 70，加 0 是 70。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-026",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "美美有 42 本故事書，又買了 4 本，一共有幾本？",
-   "choices": [
-    "47",
-    "46",
-    "48",
-    "45"
-   ],
-   "answer": 1,
-   "explain": "42 + 4 = 46。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-027",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "4 + 7 = ?",
-   "choices": [
-    "12",
-    "10",
-    "13",
-    "11"
-   ],
-   "answer": 3,
-   "explain": "先湊成 10：4 + 6 = 10，再加 1，答案 11。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-028",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "71 + 13 = ?",
-   "choices": [
-    "84",
-    "85",
-    "83",
-    "86"
-   ],
-   "answer": 0,
-   "explain": "個位 1 + 3，十位 7 + 1，答案 84。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-029",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "5 + 7 = ?",
-   "choices": [
-    "11",
-    "14",
-    "12",
-    "13"
-   ],
-   "answer": 2,
-   "explain": "先湊成 10：5 + 5 = 10，再加 2，答案 12。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-030",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "8 + 9 = ?",
-   "choices": [
-    "17",
-    "16",
-    "18",
-    "19"
-   ],
-   "answer": 0,
-   "explain": "先湊成 10：8 + 2 = 10，再加 7，答案 17。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-031",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "5 + 9 = ?",
-   "choices": [
-    "14",
-    "13",
-    "16",
-    "15"
-   ],
-   "answer": 0,
-   "explain": "先湊成 10：5 + 5 = 10，再加 4，答案 14。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-032",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "阿傑有 32 張卡片，又買了 5 張，一共有幾張？",
-   "choices": [
-    "36",
-    "37",
-    "38",
-    "39"
-   ],
-   "answer": 1,
-   "explain": "32 + 5 = 37。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-033",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "70 + 10 = ?",
-   "choices": [
-    "80",
-    "79",
-    "82",
-    "81"
-   ],
-   "answer": 0,
-   "explain": "7 個十加 1 個十是 8 個十。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-034",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "80 + 10 = ?",
-   "choices": [
-    "92",
-    "89",
-    "90",
-    "91"
-   ],
-   "answer": 2,
-   "explain": "8 個十加 1 個十是 9 個十。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-035",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "40 + 20 = ?",
-   "choices": [
-    "62",
-    "60",
-    "59",
-    "61"
-   ],
-   "answer": 1,
-   "explain": "4 個十加 2 個十是 6 個十。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-036",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "68 + 30 = ?",
-   "choices": [
-    "97",
-    "100",
-    "99",
-    "98"
-   ],
-   "answer": 3,
-   "explain": "個位 8 + 0，十位 6 + 3，答案 98。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-037",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "56 + 43 = ?",
-   "choices": [
-    "101",
-    "100",
-    "99",
-    "98"
-   ],
-   "answer": 2,
-   "explain": "個位 6 + 3，十位 5 + 4，答案 99。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-038",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "20 + 10 = ?",
-   "choices": [
-    "30",
-    "29",
-    "32",
-    "31"
-   ],
-   "answer": 0,
-   "explain": "2 個十加 1 個十是 3 個十。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-039",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "9 + 9 = ?",
-   "choices": [
-    "20",
-    "17",
-    "19",
-    "18"
-   ],
-   "answer": 3,
-   "explain": "先湊成 10：9 + 1 = 10，再加 8，答案 18。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-040",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "40 + 45 = ?",
-   "choices": [
-    "84",
-    "85",
-    "86",
-    "87"
-   ],
-   "answer": 1,
-   "explain": "個位 0 + 5，十位 4 + 4，答案 85。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-041",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "36 + 61 = ?",
-   "choices": [
-    "99",
-    "97",
-    "96",
-    "98"
-   ],
-   "answer": 1,
-   "explain": "個位 6 + 1，十位 3 + 6，答案 97。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-042",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "30 + 20 = ?",
-   "choices": [
-    "50",
-    "51",
-    "49",
-    "52"
-   ],
-   "answer": 0,
-   "explain": "3 個十加 2 個十是 5 個十。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-043",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "小翔有 60 顆蘋果，又買了 9 顆，一共有幾顆？",
-   "choices": [
-    "71",
-    "69",
-    "68",
-    "70"
-   ],
-   "answer": 1,
-   "explain": "60 + 9 = 69。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-044",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "20 + 70 = ?",
-   "choices": [
-    "90",
-    "92",
-    "91",
-    "89"
-   ],
-   "answer": 0,
-   "explain": "2 個十加 7 個十是 9 個十。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-045",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "72 + 23 = ?",
-   "choices": [
-    "96",
-    "95",
-    "97",
-    "94"
-   ],
-   "answer": 1,
-   "explain": "個位 2 + 3，十位 7 + 2，答案 95。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-046",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "70 + 20 = ?",
-   "choices": [
-    "89",
-    "90",
-    "91",
-    "92"
-   ],
-   "answer": 1,
-   "explain": "7 個十加 2 個十是 9 個十。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-047",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "50 + 10 = ?",
-   "choices": [
-    "62",
-    "59",
-    "61",
-    "60"
-   ],
-   "answer": 3,
-   "explain": "5 個十加 1 個十是 6 個十。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-048",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "小婷有 10 顆橘子，又買了 2 顆，一共有幾顆？",
-   "choices": [
-    "13",
-    "11",
-    "14",
-    "12"
-   ],
-   "answer": 3,
-   "explain": "10 + 2 = 12。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-049",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "4 + 9 = ?",
-   "choices": [
-    "12",
-    "15",
-    "13",
-    "14"
-   ],
-   "answer": 2,
-   "explain": "先湊成 10：4 + 6 = 10，再加 3，答案 13。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-050",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "加法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "10 + 30 = ?",
-   "choices": [
-    "40",
-    "42",
-    "39",
-    "41"
-   ],
-   "answer": 0,
-   "explain": "1 個十加 3 個十是 4 個十。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-051",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "11 - 2 = ?",
-   "choices": [
-    "11",
-    "8",
-    "9",
-    "10"
-   ],
-   "answer": 2,
-   "explain": "先算 10 - 2 = 8，再加 1，答案 9。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-052",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "15 - 9 = ?",
-   "choices": [
-    "7",
-    "6",
-    "5",
-    "8"
-   ],
-   "answer": 1,
-   "explain": "先算 10 - 9 = 1，再加 5，答案 6。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-053",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "30 - 20 = ?",
-   "choices": [
-    "12",
-    "10",
-    "9",
-    "11"
-   ],
-   "answer": 1,
-   "explain": "3 個十減 2 個十是 1 個十。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-054",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "13 - 9 = ?",
-   "choices": [
-    "5",
-    "6",
-    "4",
-    "3"
-   ],
-   "answer": 2,
-   "explain": "先算 10 - 9 = 1，再加 3，答案 4。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-055",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "92 - 2 = ?",
-   "choices": [
-    "89",
-    "92",
-    "91",
-    "90"
-   ],
-   "answer": 3,
-   "explain": "個位 2 - 2，十位 9 - 0，答案 90。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-056",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "16 - 9 = ?",
-   "choices": [
-    "8",
-    "7",
-    "9",
-    "6"
-   ],
-   "answer": 1,
-   "explain": "先算 10 - 9 = 1，再加 6，答案 7。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-057",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "40 - 20 = ?",
-   "choices": [
-    "21",
-    "19",
-    "20",
-    "22"
-   ],
-   "answer": 2,
-   "explain": "4 個十減 2 個十是 2 個十。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-058",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "小芳有 41 個氣球，用掉了 1 個，還剩下幾個？",
-   "choices": [
-    "40",
-    "39",
-    "41",
-    "42"
-   ],
-   "answer": 0,
-   "explain": "41 - 1 = 40。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-059",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "80 - 10 = ?",
-   "choices": [
-    "69",
-    "70",
-    "72",
-    "71"
-   ],
-   "answer": 1,
-   "explain": "8 個十減 1 個十是 7 個十。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-060",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "志明有 97 顆橘子，用掉了 1 顆，還剩下幾顆？",
-   "choices": [
-    "95",
-    "97",
-    "98",
-    "96"
-   ],
-   "answer": 3,
-   "explain": "97 - 1 = 96。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-061",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "50 - 10 = ?",
-   "choices": [
-    "42",
-    "41",
-    "39",
-    "40"
-   ],
-   "answer": 3,
-   "explain": "5 個十減 1 個十是 4 個十。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-062",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "80 - 20 = ?",
-   "choices": [
-    "60",
-    "59",
-    "62",
-    "61"
-   ],
-   "answer": 0,
-   "explain": "8 個十減 2 個十是 6 個十。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-063",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "60 - 20 = ?",
-   "choices": [
-    "41",
-    "42",
-    "39",
-    "40"
-   ],
-   "answer": 3,
-   "explain": "6 個十減 2 個十是 4 個十。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-064",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "90 - 40 = ?",
-   "choices": [
-    "50",
-    "51",
-    "52",
-    "49"
-   ],
-   "answer": 0,
-   "explain": "9 個十減 4 個十是 5 個十。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-065",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "24 - 4 = ?",
-   "choices": [
-    "20",
-    "19",
-    "22",
-    "21"
-   ],
-   "answer": 0,
-   "explain": "個位 4 - 4，十位 2 - 0，答案 20。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-066",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "小華有 83 張貼紙，用掉了 3 張，還剩下幾張？",
-   "choices": [
-    "81",
-    "80",
-    "79",
-    "82"
-   ],
-   "answer": 1,
-   "explain": "83 - 3 = 80。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-067",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "小明有 31 張卡片，用掉了 1 張，還剩下幾張？",
-   "choices": [
-    "31",
-    "30",
-    "29",
-    "32"
-   ],
-   "answer": 1,
-   "explain": "31 - 1 = 30。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-068",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "安安有 73 個髮夾，用掉了 1 個，還剩下幾個？",
-   "choices": [
-    "74",
-    "71",
-    "73",
-    "72"
-   ],
-   "answer": 3,
-   "explain": "73 - 1 = 72。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-069",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "37 - 4 = ?",
-   "choices": [
-    "33",
-    "35",
-    "32",
-    "34"
-   ],
-   "answer": 0,
-   "explain": "個位 7 - 4，十位 3 - 0，答案 33。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-070",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "12 - 5 = ?",
-   "choices": [
-    "8",
-    "9",
-    "7",
-    "6"
-   ],
-   "answer": 2,
-   "explain": "先算 10 - 5 = 5，再加 2，答案 7。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-071",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "18 - 9 = ?",
-   "choices": [
-    "10",
-    "11",
-    "9",
-    "8"
-   ],
-   "answer": 2,
-   "explain": "先算 10 - 9 = 1，再加 8，答案 9。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-072",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "13 - 5 = ?",
-   "choices": [
-    "10",
-    "9",
-    "8",
-    "7"
-   ],
-   "answer": 2,
-   "explain": "先算 10 - 5 = 5，再加 3，答案 8。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-073",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "志明有 45 個包子，用掉了 1 個，還剩下幾個？",
-   "choices": [
-    "43",
-    "46",
-    "44",
-    "45"
-   ],
-   "answer": 2,
-   "explain": "45 - 1 = 44。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-074",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "17 - 9 = ?",
-   "choices": [
-    "7",
-    "10",
-    "9",
-    "8"
-   ],
-   "answer": 3,
-   "explain": "先算 10 - 9 = 1，再加 7，答案 8。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-075",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "減法",
-   "curriculum": "N-1-3",
-   "type": "single",
-   "question": "14 - 5 = ?",
-   "choices": [
-    "8",
-    "9",
-    "10",
-    "11"
-   ],
-   "answer": 1,
-   "explain": "先算 10 - 5 = 5，再加 4，答案 9。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-076",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "現在是 2 點，再過 7 小時是幾點？",
-   "choices": [
-    "10 點",
-    "9 點",
-    "8 點",
-    "9 點半"
-   ],
-   "answer": 1,
-   "explain": "2 + 7 = 9，是 9 點。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-077",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "現在是 4 點，2 小時前是幾點？",
-   "choices": [
-    "1 點",
-    "2 點",
-    "3 點",
-    "6 點"
-   ],
-   "answer": 1,
-   "explain": "4 - 2 = 2，是 2 點。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-078",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "現在是 6 點，5 小時前是幾點？",
-   "choices": [
-    "11 點",
-    "1 點",
-    "12 點",
-    "2 點"
-   ],
-   "answer": 1,
-   "explain": "6 - 5 = 1，是 1 點。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-079",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "長針指著 6，短針在 12 和 1 的中間，現在是幾點？",
-   "choices": [
-    "1 點半",
-    "12 點半",
-    "6 點",
-    "12 點"
-   ],
-   "answer": 1,
-   "explain": "長針指 6 是半點，短針剛過 12，所以是 12 點半。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-080",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "長針指著 6，短針在 9 和 10 的中間，現在是幾點？",
-   "choices": [
-    "9 點半",
-    "6 點",
-    "10 點半",
-    "9 點"
-   ],
-   "answer": 0,
-   "explain": "長針指 6 是半點，短針剛過 9，所以是 9 點半。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-081",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "長針指著 6，短針在 3 和 4 的中間，現在是幾點？",
-   "choices": [
-    "3 點",
-    "6 點",
-    "4 點半",
-    "3 點半"
-   ],
-   "answer": 3,
-   "explain": "長針指 6 是半點，短針剛過 3，所以是 3 點半。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-082",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "長針指著 12，短針指著 8，現在是幾點？",
-   "choices": [
-    "9 點",
-    "8 點",
-    "12 點",
-    "7 點"
-   ],
-   "answer": 1,
-   "explain": "長針指 12 是整點，短針指 8，所以是 8 點。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-083",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "現在是 3 點，1 小時前是幾點？",
-   "choices": [
-    "1 點",
-    "3 點",
-    "4 點",
-    "2 點"
-   ],
-   "answer": 3,
-   "explain": "3 - 1 = 2，是 2 點。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-084",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "長針指著 12，短針指著 10，現在是幾點？",
-   "choices": [
-    "12 點",
-    "9 點",
-    "11 點",
-    "10 點"
-   ],
-   "answer": 3,
-   "explain": "長針指 12 是整點，短針指 10，所以是 10 點。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-085",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "現在是 12 點，6 小時前是幾點？",
-   "choices": [
-    "6 點半",
-    "7 點",
-    "6 點",
-    "5 點"
-   ],
-   "answer": 2,
-   "explain": "12 - 6 = 6，是 6 點。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-086",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "長針指著 12，短針指著 2，現在是幾點？",
-   "choices": [
-    "2 點",
-    "3 點",
-    "12 點",
-    "1 點"
-   ],
-   "answer": 0,
-   "explain": "長針指 12 是整點，短針指 2，所以是 2 點。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-087",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "長針指著 12，短針指著 4，現在是幾點？",
-   "choices": [
-    "12 點",
-    "4 點",
-    "3 點",
-    "5 點"
-   ],
-   "answer": 1,
-   "explain": "長針指 12 是整點，短針指 4，所以是 4 點。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-088",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "現在是 7 點，再過 1 小時是幾點？",
-   "choices": [
-    "8 點半",
-    "7 點",
-    "9 點",
-    "8 點"
-   ],
-   "answer": 3,
-   "explain": "7 + 1 = 8，是 8 點。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-089",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "現在是 2 點，再過 4 小時是幾點？",
-   "choices": [
-    "7 點",
-    "6 點半",
-    "5 點",
-    "6 點"
-   ],
-   "answer": 3,
-   "explain": "2 + 4 = 6，是 6 點。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-090",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "現在是 9 點，1 小時前是幾點？",
-   "choices": [
-    "9 點",
-    "7 點",
-    "8 點",
-    "10 點"
-   ],
-   "answer": 2,
-   "explain": "9 - 1 = 8，是 8 點。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-091",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "長針指著 6，短針在 6 和 7 的中間，現在是幾點？",
-   "choices": [
-    "5 點半",
-    "7 點半",
-    "6 點",
-    "6 點半"
-   ],
-   "answer": 3,
-   "explain": "長針指 6 是半點，短針剛過 6，所以是 6 點半。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-092",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "現在是 8 點，5 小時前是幾點？",
-   "choices": [
-    "3 點",
-    "4 點",
-    "1 點",
-    "2 點"
-   ],
-   "answer": 0,
-   "explain": "8 - 5 = 3，是 3 點。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-093",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "長針指著 6，短針在 8 和 9 的中間，現在是幾點？",
-   "choices": [
-    "8 點",
-    "6 點",
-    "8 點半",
-    "9 點半"
-   ],
-   "answer": 2,
-   "explain": "長針指 6 是半點，短針剛過 8，所以是 8 點半。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-094",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "現在是 5 點，再過 6 小時是幾點？",
-   "choices": [
-    "10 點",
-    "11 點",
-    "12 點",
-    "11 點半"
-   ],
-   "answer": 1,
-   "explain": "5 + 6 = 11，是 11 點。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-095",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "現在是 6 點，再過 4 小時是幾點？",
-   "choices": [
-    "9 點",
-    "11 點",
-    "10 點半",
-    "10 點"
-   ],
-   "answer": 3,
-   "explain": "6 + 4 = 10，是 10 點。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-096",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "現在是 9 點，再過 3 小時是幾點？",
-   "choices": [
-    "12 點半",
-    "11 點",
-    "13 點",
-    "12 點"
-   ],
-   "answer": 3,
-   "explain": "9 + 3 = 12，是 12 點。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-097",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "長針指著 12，短針指著 7，現在是幾點？",
-   "choices": [
-    "7 點",
-    "12 點",
-    "8 點",
-    "6 點"
-   ],
-   "answer": 0,
-   "explain": "長針指 12 是整點，短針指 7，所以是 7 點。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g1-s2-098",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "現在是 5 點，再過 2 小時是幾點？",
-   "choices": [
-    "6 點",
-    "7 點半",
-    "8 點",
-    "7 點"
-   ],
-   "answer": 3,
-   "explain": "5 + 2 = 7，是 7 點。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-099",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "現在是 4 點，再過 2 小時是幾點？",
-   "choices": [
-    "6 點",
-    "7 點",
-    "6 點半",
-    "5 點"
-   ],
-   "answer": 0,
-   "explain": "4 + 2 = 6，是 6 點。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-100",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識時鐘",
-   "curriculum": "N-1-6",
-   "type": "single",
-   "question": "現在是 5 點，3 小時前是幾點？",
-   "choices": [
-    "8 點",
-    "1 點",
-    "3 點",
-    "2 點"
-   ],
-   "answer": 3,
-   "explain": "5 - 3 = 2，是 2 點。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-101",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "5 個 10 元和 7 個 1 元，一共幾元？",
-   "choices": [
-    "56",
-    "57",
-    "59",
-    "58"
-   ],
-   "answer": 1,
-   "explain": "5 個 10 元是 50 元，加 7 元是 57 元。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-102",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "6 個 5 元和 3 個 1 元，一共幾元？",
-   "choices": [
-    "35",
-    "34",
-    "33",
-    "32"
-   ],
-   "answer": 2,
-   "explain": "6 個 5 元是 30 元，再加 3 元。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-103",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "5 個 10 元和 4 個 1 元，一共幾元？",
-   "choices": [
-    "55",
-    "54",
-    "56",
-    "53"
-   ],
-   "answer": 1,
-   "explain": "5 個 10 元是 50 元，加 4 元是 54 元。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-104",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "買一個 24 元的氣球，付了 50 元，可以找回幾元？",
-   "choices": [
-    "25",
-    "26",
-    "27",
-    "28"
-   ],
-   "answer": 1,
-   "explain": "50 - 24 = 26。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-105",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "1 個 5 元和 4 個 1 元，一共幾元？",
-   "choices": [
-    "9",
-    "10",
-    "11",
-    "8"
-   ],
-   "answer": 0,
-   "explain": "1 個 5 元是 5 元，再加 4 元。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-106",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "1 個 50 元可以換成幾個 5 元？",
-   "choices": [
-    "10",
-    "11",
-    "9",
-    "12"
-   ],
-   "answer": 0,
-   "explain": "50 元可以換 10 個 5 元，1 個就是 10 個。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-107",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "9 個 5 元和 2 個 1 元，一共幾元？",
-   "choices": [
-    "48",
-    "49",
-    "47",
-    "46"
-   ],
-   "answer": 2,
-   "explain": "9 個 5 元是 45 元，再加 2 元。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-108",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "買一個 14 元的鉛筆，付了 50 元，可以找回幾元？",
-   "choices": [
-    "36",
-    "37",
-    "35",
-    "38"
-   ],
-   "answer": 0,
-   "explain": "50 - 14 = 36。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-109",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "8 個 5 元和 2 個 1 元，一共幾元？",
-   "choices": [
-    "44",
-    "43",
-    "41",
-    "42"
-   ],
-   "answer": 3,
-   "explain": "8 個 5 元是 40 元，再加 2 元。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-110",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "5 個 50 元可以換成幾個 5 元？",
-   "choices": [
-    "51",
-    "52",
-    "50",
-    "49"
-   ],
-   "answer": 2,
-   "explain": "50 元可以換 10 個 5 元，5 個就是 50 個。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-111",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "買一個 9 元的蠟筆，付了 50 元，可以找回幾元？",
-   "choices": [
-    "41",
-    "42",
-    "43",
-    "40"
-   ],
-   "answer": 0,
-   "explain": "50 - 9 = 41。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-112",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "4 個 50 元可以換成幾個 5 元？",
-   "choices": [
-    "41",
-    "40",
-    "39",
-    "42"
-   ],
-   "answer": 1,
-   "explain": "50 元可以換 10 個 5 元，4 個就是 40 個。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-113",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "買一個 9 元的小汽車，付了 10 元，可以找回幾元？",
-   "choices": [
-    "0",
-    "3",
-    "2",
-    "1"
-   ],
-   "answer": 3,
-   "explain": "10 - 9 = 1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-114",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "3 個 50 元可以換成幾個 10 元？",
-   "choices": [
-    "17",
-    "15",
-    "16",
-    "14"
-   ],
-   "answer": 1,
-   "explain": "50 元可以換 5 個 10 元，3 個就是 15 個。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-115",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "買一個 6 元的髮夾，付了 10 元，可以找回幾元？",
-   "choices": [
-    "3",
-    "6",
-    "4",
-    "5"
-   ],
-   "answer": 2,
-   "explain": "10 - 6 = 4。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-116",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "8 個 10 元和 2 個 1 元，一共幾元？",
-   "choices": [
-    "84",
-    "81",
-    "83",
-    "82"
-   ],
-   "answer": 3,
-   "explain": "8 個 10 元是 80 元，加 2 元是 82 元。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-117",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "買一個 6 元的卡片，付了 10 元，可以找回幾元？",
-   "choices": [
-    "5",
-    "3",
-    "4",
-    "6"
-   ],
-   "answer": 2,
-   "explain": "10 - 6 = 4。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-118",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "買一個 26 元的氣球，付了 50 元，可以找回幾元？",
-   "choices": [
-    "25",
-    "26",
-    "24",
-    "23"
-   ],
-   "answer": 2,
-   "explain": "50 - 26 = 24。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-119",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "6 個 10 元和 7 個 1 元，一共幾元？",
-   "choices": [
-    "66",
-    "67",
-    "69",
-    "68"
-   ],
-   "answer": 1,
-   "explain": "6 個 10 元是 60 元，加 7 元是 67 元。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-120",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "買一個 5 元的氣球，付了 10 元，可以找回幾元？",
-   "choices": [
-    "4",
-    "7",
-    "5",
-    "6"
-   ],
-   "answer": 2,
-   "explain": "10 - 5 = 5。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-121",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "9 個 5 元和 3 個 1 元，一共幾元？",
-   "choices": [
-    "50",
-    "47",
-    "49",
-    "48"
-   ],
-   "answer": 3,
-   "explain": "9 個 5 元是 45 元，再加 3 元。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-122",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "1 個 50 元可以換成幾個 10 元？",
-   "choices": [
-    "5",
-    "7",
-    "4",
-    "6"
-   ],
-   "answer": 0,
-   "explain": "50 元可以換 5 個 10 元，1 個就是 5 個。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-123",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "4 個 50 元可以換成幾個 10 元？",
-   "choices": [
-    "21",
-    "19",
-    "20",
-    "22"
-   ],
-   "answer": 2,
-   "explain": "50 元可以換 5 個 10 元，4 個就是 20 個。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-124",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "1 個 5 元和 3 個 1 元，一共幾元？",
-   "choices": [
-    "7",
-    "8",
-    "10",
-    "9"
-   ],
-   "answer": 1,
-   "explain": "1 個 5 元是 5 元，再加 3 元。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-125",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "認識錢幣",
-   "curriculum": "N-1-4",
-   "type": "single",
-   "question": "8 個 5 元和 3 個 1 元，一共幾元？",
-   "choices": [
-    "44",
-    "45",
-    "43",
-    "42"
-   ],
-   "answer": 2,
-   "explain": "8 個 5 元是 40 元，再加 3 元。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-126",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "量同一個講桌，用大拇指量是 10 個，用筷子量是 4 個。哪一個比較長？",
-   "choices": [
-    "筷子",
-    "一樣長",
-    "不能比較",
-    "大拇指"
-   ],
-   "answer": 0,
-   "explain": "量同一個東西，用的數量越少，表示那個單位越長，所以筷子比較長。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-127",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "用橡皮擦量，書櫃是 6 個橡皮擦長，講桌是 3 個橡皮擦長，書櫃比講桌長幾個橡皮擦？",
-   "choices": [
-    "3",
-    "5",
-    "2",
-    "4"
-   ],
-   "answer": 0,
-   "explain": "6 - 3 = 3。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-128",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "用筷子量，椅子是 8 個筷子長，書櫃是 6 個筷子長，椅子比書櫃長幾個筷子？",
-   "choices": [
-    "3",
-    "1",
-    "2",
-    "4"
-   ],
-   "answer": 2,
-   "explain": "8 - 6 = 2。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-129",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "量同一個門，用大拇指量是 8 個，用鉛筆量是 3 個。哪一個比較長？",
-   "choices": [
-    "鉛筆",
-    "一樣長",
-    "不能比較",
-    "大拇指"
-   ],
-   "answer": 0,
-   "explain": "量同一個東西，用的數量越少，表示那個單位越長，所以鉛筆比較長。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-130",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "量同一個書櫃，用大拇指量是 9 個，用手掌量是 6 個。哪一個比較長？",
-   "choices": [
-    "手掌",
-    "不能比較",
-    "一樣長",
-    "大拇指"
-   ],
-   "answer": 0,
-   "explain": "量同一個東西，用的數量越少，表示那個單位越長，所以手掌比較長。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-131",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "量同一個講桌，用大拇指量是 12 個，用手掌量是 6 個。哪一個比較長？",
-   "choices": [
-    "大拇指",
-    "不能比較",
-    "一樣長",
-    "手掌"
-   ],
-   "answer": 3,
-   "explain": "量同一個東西，用的數量越少，表示那個單位越長，所以手掌比較長。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-132",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "用橡皮擦量，書櫃是 6 個橡皮擦長，書桌是 3 個橡皮擦長，接在一起是幾個橡皮擦長？",
-   "choices": [
-    "11",
-    "8",
-    "10",
-    "9"
-   ],
-   "answer": 3,
-   "explain": "6 + 3 = 9。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-133",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "量同一個椅子，用大拇指量是 11 個，用筷子量是 5 個。哪一個比較長？",
-   "choices": [
-    "不能比較",
-    "一樣長",
-    "大拇指",
-    "筷子"
-   ],
-   "answer": 3,
-   "explain": "量同一個東西，用的數量越少，表示那個單位越長，所以筷子比較長。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-134",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "量同一個窗戶，用大拇指量是 6 個，用鉛筆量是 4 個。哪一個比較長？",
-   "choices": [
-    "大拇指",
-    "一樣長",
-    "不能比較",
-    "鉛筆"
-   ],
-   "answer": 3,
-   "explain": "量同一個東西，用的數量越少，表示那個單位越長，所以鉛筆比較長。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-135",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "用橡皮擦量，黑板是 3 個橡皮擦長，門是 6 個橡皮擦長，接在一起是幾個橡皮擦長？",
-   "choices": [
-    "8",
-    "11",
-    "9",
-    "10"
-   ],
-   "answer": 2,
-   "explain": "3 + 6 = 9。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-136",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "量同一個黑板，用大拇指量是 12 個，用筷子量是 6 個。哪一個比較長？",
-   "choices": [
-    "一樣長",
-    "不能比較",
-    "大拇指",
-    "筷子"
-   ],
-   "answer": 3,
-   "explain": "量同一個東西，用的數量越少，表示那個單位越長，所以筷子比較長。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-137",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "用筷子量，床是 8 個筷子長，書桌是 7 個筷子長，床比書桌長幾個筷子？",
-   "choices": [
-    "2",
-    "1",
-    "3",
-    "0"
-   ],
-   "answer": 1,
-   "explain": "8 - 7 = 1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-138",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "量同一個椅子，用大拇指量是 5 個，用筷子量是 3 個。哪一個比較長？",
-   "choices": [
-    "一樣長",
-    "筷子",
-    "不能比較",
-    "大拇指"
-   ],
-   "answer": 1,
-   "explain": "量同一個東西，用的數量越少，表示那個單位越長，所以筷子比較長。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-139",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "用鉛筆量，門是 4 個鉛筆長，黑板是 3 個鉛筆長，接在一起是幾個鉛筆長？",
-   "choices": [
-    "9",
-    "7",
-    "6",
-    "8"
-   ],
-   "answer": 1,
-   "explain": "4 + 3 = 7。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-140",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "用橡皮擦量，椅子是 5 個橡皮擦長，講桌是 5 個橡皮擦長，接在一起是幾個橡皮擦長？",
-   "choices": [
-    "11",
-    "12",
-    "10",
-    "9"
-   ],
-   "answer": 2,
-   "explain": "5 + 5 = 10。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-141",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "用筷子量，椅子是 4 個筷子長，窗戶是 7 個筷子長，接在一起是幾個筷子長？",
-   "choices": [
-    "13",
-    "11",
-    "10",
-    "12"
-   ],
-   "answer": 1,
-   "explain": "4 + 7 = 11。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-142",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "用橡皮擦量，窗戶是 10 個橡皮擦長，椅子是 2 個橡皮擦長，窗戶比椅子長幾個橡皮擦？",
-   "choices": [
-    "7",
-    "9",
-    "10",
-    "8"
-   ],
-   "answer": 3,
-   "explain": "10 - 2 = 8。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-143",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "用筷子量，椅子是 12 個筷子長，門是 7 個筷子長，椅子比門長幾個筷子？",
-   "choices": [
-    "6",
-    "7",
-    "5",
-    "4"
-   ],
-   "answer": 2,
-   "explain": "12 - 7 = 5。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-144",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "用筷子量，床是 8 個筷子長，書桌是 6 個筷子長，接在一起是幾個筷子長？",
-   "choices": [
-    "15",
-    "13",
-    "14",
-    "16"
-   ],
-   "answer": 2,
-   "explain": "8 + 6 = 14。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-145",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "量同一個椅子，用大拇指量是 9 個，用鉛筆量是 3 個。哪一個比較長？",
-   "choices": [
-    "鉛筆",
-    "大拇指",
-    "一樣長",
-    "不能比較"
-   ],
-   "answer": 0,
-   "explain": "量同一個東西，用的數量越少，表示那個單位越長，所以鉛筆比較長。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-146",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "用橡皮擦量，門是 7 個橡皮擦長，書櫃是 4 個橡皮擦長，門比書櫃長幾個橡皮擦？",
-   "choices": [
-    "2",
-    "3",
-    "4",
-    "5"
-   ],
-   "answer": 1,
-   "explain": "7 - 4 = 3。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-147",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "用手掌量，門是 7 個手掌長，窗戶是 6 個手掌長，接在一起是幾個手掌長？",
-   "choices": [
-    "15",
-    "12",
-    "14",
-    "13"
-   ],
-   "answer": 3,
-   "explain": "7 + 6 = 13。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-148",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "用橡皮擦量，窗戶是 9 個橡皮擦長，黑板是 8 個橡皮擦長，窗戶比黑板長幾個橡皮擦？",
-   "choices": [
-    "2",
-    "0",
-    "1",
-    "3"
-   ],
-   "answer": 2,
-   "explain": "9 - 8 = 1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-149",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "用鉛筆量，門是 3 個鉛筆長，書桌是 6 個鉛筆長，接在一起是幾個鉛筆長？",
-   "choices": [
-    "11",
-    "8",
-    "10",
-    "9"
-   ],
-   "answer": 3,
-   "explain": "3 + 6 = 9。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-150",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "長度測量",
-   "curriculum": "N-1-5",
-   "type": "single",
-   "question": "量同一個書桌，用大拇指量是 10 個，用手掌量是 5 個。哪一個比較長？",
-   "choices": [
-    "一樣長",
-    "大拇指",
-    "手掌",
-    "不能比較"
-   ],
-   "answer": 2,
-   "explain": "量同一個東西，用的數量越少，表示那個單位越長，所以手掌比較長。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-151",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "西瓜比葡萄多幾個？\n🍉🍓🍊🍉🍇🍉🍊🍊🍊🍉🍊🍇🍇🍉🍉🍓",
-   "choices": [
-    "5",
-    "4",
-    "2",
-    "3"
-   ],
-   "answer": 3,
-   "explain": "6 - 3 = 3。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-152",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "下面哪一種水果最多？\n🍎🍎🍉🍌🍉🍓🍉🍌🍎🍎",
-   "choices": [
-    "西瓜",
-    "草莓",
-    "香蕉",
-    "蘋果"
-   ],
-   "answer": 3,
-   "explain": "蘋果有 4 個，最多。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-153",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "下面哪一種水果最多？\n🍌🍉🍉🍌🍉🍓🍉🍊🍊🍌🍌🍌🍌🍉",
-   "choices": [
-    "西瓜",
-    "橘子",
-    "香蕉",
-    "草莓"
-   ],
-   "answer": 2,
-   "explain": "香蕉有 6 個，最多。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-154",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "數一數，下面有幾個草莓？\n🍓🍌🍌🍇🍌🍓🍉🍌🍓🍇🍌🍓",
-   "choices": [
-    "4",
-    "5",
-    "3",
-    "6"
-   ],
-   "answer": 0,
-   "explain": "草莓有 4 個。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-155",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "橘子比葡萄多幾個？\n🍊🍎🍉🍉🍇🍉🍇🍊🍉🍇🍉🍊🍉🍊🍎",
-   "choices": [
-    "0",
-    "1",
-    "2",
-    "3"
-   ],
-   "answer": 1,
-   "explain": "4 - 3 = 1。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-156",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "下面哪一種水果最多？\n🍊🍌🍇🍌🍊🍊🍓🍓🍌🍌🍊🍌🍌",
-   "choices": [
-    "香蕉",
-    "草莓",
-    "葡萄",
-    "橘子"
-   ],
-   "answer": 0,
-   "explain": "香蕉有 6 個，最多。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-157",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "數一數，下面有幾個橘子？\n🍎🍓🍓🍓🍉🍊🍊🍊🍊🍉🍊",
-   "choices": [
-    "5",
-    "7",
-    "4",
-    "6"
-   ],
-   "answer": 0,
-   "explain": "橘子有 5 個。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-158",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "香蕉比橘子多幾個？\n🍉🍌🍌🍊🍉🍊🍉🍉🍉🍉🍌🍊🍇🍌🍊🍌",
-   "choices": [
-    "1",
-    "0",
-    "3",
-    "2"
-   ],
-   "answer": 0,
-   "explain": "5 - 4 = 1。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-159",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "數一數，下面有幾個草莓？\n🍎🍎🍎🍎🍎🍇🍉🍓🍇🍇🍉🍎",
-   "choices": [
-    "0",
-    "1",
-    "2",
-    "3"
-   ],
-   "answer": 1,
-   "explain": "草莓有 1 個。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-160",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "下面哪一種水果最多？\n🍌🍌🍎🍊🍌🍇🍌🍌🍊🍎🍎🍎",
-   "choices": [
-    "葡萄",
-    "橘子",
-    "香蕉",
-    "蘋果"
-   ],
-   "answer": 2,
-   "explain": "香蕉有 5 個，最多。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-161",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "下面哪一種水果最多？\n🍉🍓🍓🍉🍓🍇🍓🍉🍉🍉🍇🍎🍉",
-   "choices": [
-    "葡萄",
-    "蘋果",
-    "草莓",
-    "西瓜"
-   ],
-   "answer": 3,
-   "explain": "西瓜有 6 個，最多。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-162",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "橘子比草莓多幾個？\n🍇🍎🍓🍇🍊🍊🍇🍎🍊🍇🍇",
-   "choices": [
-    "2",
-    "1",
-    "4",
-    "3"
-   ],
-   "answer": 0,
-   "explain": "3 - 1 = 2。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-163",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "數一數，下面有幾個草莓？\n🍇🍓🍓🍓🍓🍊🍊🍌🍊🍓🍌🍊🍓",
-   "choices": [
-    "6",
-    "5",
-    "7",
-    "8"
-   ],
-   "answer": 0,
-   "explain": "草莓有 6 個。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-164",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "數一數，下面有幾個香蕉？\n🍉🍌🍌🍇🍊🍌🍌🍊🍊🍊🍉🍉🍌🍌🍊",
-   "choices": [
-    "8",
-    "5",
-    "7",
-    "6"
-   ],
-   "answer": 3,
-   "explain": "香蕉有 6 個。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-165",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "下面哪一種水果最多？\n🍓🍎🍉🍎🍇🍓🍎🍎🍓🍉🍎🍉🍎🍉",
-   "choices": [
-    "草莓",
-    "蘋果",
-    "西瓜",
-    "葡萄"
-   ],
-   "answer": 1,
-   "explain": "蘋果有 6 個，最多。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-166",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "下面哪一種水果最多？\n🍎🍇🍌🍇🍇🍌🍌🍇🍎🍌🍎🍉🍌🍇🍇",
-   "choices": [
-    "香蕉",
-    "蘋果",
-    "葡萄",
-    "西瓜"
-   ],
-   "answer": 2,
-   "explain": "葡萄有 6 個，最多。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-167",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "香蕉比蘋果多幾個？\n🍌🍓🍓🍎🍇🍇🍓🍓🍓🍇🍌",
-   "choices": [
-    "0",
-    "1",
-    "3",
-    "2"
-   ],
-   "answer": 1,
-   "explain": "2 - 1 = 1。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g1-s2-168",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "數一數，下面有幾個西瓜？\n🍊🍉🍓🍌🍉🍓🍊🍓🍌🍉🍉🍌🍓🍉🍓🍉🍌🍊",
-   "choices": [
-    "8",
-    "7",
-    "6",
-    "5"
-   ],
-   "answer": 2,
-   "explain": "西瓜有 6 個。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-169",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "下面哪一種水果最多？\n🍉🍎🍊🍇🍇🍊🍎🍊🍎🍎🍎🍉🍊🍇",
-   "choices": [
-    "蘋果",
-    "西瓜",
-    "橘子",
-    "葡萄"
-   ],
-   "answer": 0,
-   "explain": "蘋果有 5 個，最多。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-170",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "數一數，下面有幾個葡萄？\n🍉🍌🍇🍉🍓🍓🍉🍉🍓🍓🍌🍌🍉🍉",
-   "choices": [
-    "3",
-    "1",
-    "2",
-    "0"
-   ],
-   "answer": 1,
-   "explain": "葡萄有 1 個。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-171",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "下面哪一種水果最多？\n🍇🍊🍊🍉🍇🍉🍉🍉🍉🍇🍇🍉🍇🍊🍓",
-   "choices": [
-    "橘子",
-    "葡萄",
-    "西瓜",
-    "草莓"
-   ],
-   "answer": 2,
-   "explain": "西瓜有 6 個，最多。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-172",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "下面哪一種水果最多？\n🍓🍎🍇🍊🍇🍎🍊🍇🍊🍎🍎🍇🍇🍓",
-   "choices": [
-    "草莓",
-    "葡萄",
-    "橘子",
-    "蘋果"
-   ],
-   "answer": 1,
-   "explain": "葡萄有 5 個，最多。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-173",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "數一數，下面有幾個草莓？\n🍓🍉🍇🍓🍇🍉🍓🍉🍓🍊🍓🍇🍇🍓",
-   "choices": [
-    "5",
-    "8",
-    "7",
-    "6"
-   ],
-   "answer": 3,
-   "explain": "草莓有 6 個。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-174",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "數一數，下面有幾個草莓？\n🍉🍓🍉🍉🍌🍌🍉🍓🍎🍎🍎🍓🍉🍎",
-   "choices": [
-    "3",
-    "2",
-    "4",
-    "5"
-   ],
-   "answer": 0,
-   "explain": "草莓有 3 個。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-175",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "分類與統計",
-   "curriculum": "D-1-1",
-   "type": "single",
-   "question": "數一數，下面有幾個西瓜？\n🍌🍌🍌🍉🍉🍇🍌🍇🍇🍇🍇🍌🍉🍌🍉🍎",
-   "choices": [
-    "5",
-    "4",
-    "3",
-    "6"
-   ],
-   "answer": 1,
-   "explain": "西瓜有 4 個。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-176",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "74、64、54、44、( )，( ) 裡是多少？",
-   "choices": [
-    "33",
-    "35",
-    "36",
-    "34"
-   ],
-   "answer": 3,
-   "explain": "每次少 10。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-177",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "44、34、24、14、( )，( ) 裡是多少？",
-   "choices": [
-    "4",
-    "6",
-    "3",
-    "5"
-   ],
-   "answer": 0,
-   "explain": "每次少 10。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-178",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "照規律排下去，( ) 裡是哪一個？\n🟡🔴🔴🟡🔴( )",
-   "choices": [
-    "❤️",
-    "🔴",
-    "🟡",
-    "🟢"
-   ],
-   "answer": 1,
-   "explain": "每 3 個重複一次：🟡🔴🔴。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-179",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "25、30、35、40、( )，( ) 裡是多少？",
-   "choices": [
-    "44",
-    "46",
-    "45",
-    "47"
-   ],
-   "answer": 2,
-   "explain": "每次多 5。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-180",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "31、26、21、16、( )，( ) 裡是多少？",
-   "choices": [
-    "11",
-    "10",
-    "13",
-    "12"
-   ],
-   "answer": 0,
-   "explain": "每次少 5。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-181",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "照規律排下去，( ) 裡是哪一個？\n⭐🔺⭐🔺⭐🔺⭐( )",
-   "choices": [
-    "⭐",
-    "🟡",
-    "🔺",
-    "🟣"
-   ],
-   "answer": 2,
-   "explain": "每 2 個重複一次：⭐🔺。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-182",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "照規律排下去，( ) 裡是哪一個？\n🔴❤️🔴❤️🔴( )",
-   "choices": [
-    "⭐",
-    "🔴",
-    "🔺",
-    "❤️"
-   ],
-   "answer": 3,
-   "explain": "每 2 個重複一次：🔴❤️。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-183",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "2、12、22、32、( )，( ) 裡是多少？",
-   "choices": [
-    "42",
-    "41",
-    "43",
-    "44"
-   ],
-   "answer": 0,
-   "explain": "每次多 10。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-184",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "46、45、44、43、( )，( ) 裡是多少？",
-   "choices": [
-    "44",
-    "43",
-    "42",
-    "41"
-   ],
-   "answer": 2,
-   "explain": "每次少 1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-185",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "35、33、31、29、( )，( ) 裡是多少？",
-   "choices": [
-    "27",
-    "26",
-    "29",
-    "28"
-   ],
-   "answer": 0,
-   "explain": "每次少 2。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-186",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "23、24、25、26、( )，( ) 裡是多少？",
-   "choices": [
-    "28",
-    "29",
-    "27",
-    "26"
-   ],
-   "answer": 2,
-   "explain": "每次多 1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-187",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "照規律排下去，( ) 裡是哪一個？\n🔴🔴🟡🔴🔴🟡( )",
-   "choices": [
-    "🟡",
-    "🔵",
-    "🔴",
-    "🔺"
-   ],
-   "answer": 2,
-   "explain": "每 3 個重複一次：🔴🔴🟡。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-188",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "10、11、12、13、( )，( ) 裡是多少？",
-   "choices": [
-    "16",
-    "13",
-    "14",
-    "15"
-   ],
-   "answer": 2,
-   "explain": "每次多 1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-189",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "88、78、68、58、( )，( ) 裡是多少？",
-   "choices": [
-    "48",
-    "47",
-    "50",
-    "49"
-   ],
-   "answer": 0,
-   "explain": "每次少 10。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-190",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "15、20、25、30、( )，( ) 裡是多少？",
-   "choices": [
-    "37",
-    "35",
-    "36",
-    "34"
-   ],
-   "answer": 1,
-   "explain": "每次多 5。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-191",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "照規律排下去，( ) 裡是哪一個？\n❤️🔵❤️🔵❤️🔵( )",
-   "choices": [
-    "🔵",
-    "⭐",
-    "🟢",
-    "❤️"
-   ],
-   "answer": 3,
-   "explain": "每 2 個重複一次：❤️🔵。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-192",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "照規律排下去，( ) 裡是哪一個？\n🔴🔵🟢🟢🔴🔵( )",
-   "choices": [
-    "🔺",
-    "🔴",
-    "🔵",
-    "🟢"
-   ],
-   "answer": 3,
-   "explain": "每 4 個重複一次：🔴🔵🟢🟢。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-193",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "照規律排下去，( ) 裡是哪一個？\n🔵🟣🟣🔵🟣🟣🔵( )",
-   "choices": [
-    "🔺",
-    "🔵",
-    "❤️",
-    "🟣"
-   ],
-   "answer": 3,
-   "explain": "每 3 個重複一次：🔵🟣🟣。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-194",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "28、38、48、58、( )，( ) 裡是多少？",
-   "choices": [
-    "68",
-    "70",
-    "69",
-    "67"
-   ],
-   "answer": 0,
-   "explain": "每次多 10。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-195",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "28、23、18、13、( )，( ) 裡是多少？",
-   "choices": [
-    "8",
-    "7",
-    "10",
-    "9"
-   ],
-   "answer": 0,
-   "explain": "每次少 5。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-196",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "6、7、8、9、( )，( ) 裡是多少？",
-   "choices": [
-    "10",
-    "9",
-    "12",
-    "11"
-   ],
-   "answer": 0,
-   "explain": "每次多 1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-197",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "照規律排下去，( ) 裡是哪一個？\n🔺🟡🔺🟡🔺🟡🔺( )",
-   "choices": [
-    "🟡",
-    "🔵",
-    "🔺",
-    "🔴"
-   ],
-   "answer": 0,
-   "explain": "每 2 個重複一次：🔺🟡。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-198",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "照規律排下去，( ) 裡是哪一個？\n🟢🔵⭐🟢🔵⭐( )",
-   "choices": [
-    "🟢",
-    "⭐",
-    "🔵",
-    "🔴"
-   ],
-   "answer": 0,
-   "explain": "每 3 個重複一次：🟢🔵⭐。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-199",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "照規律排下去，( ) 裡是哪一個？\n🟡🔵🔵🟡🔵🔵( )",
-   "choices": [
-    "🟡",
-    "🔺",
-    "🔴",
-    "🔵"
-   ],
-   "answer": 0,
-   "explain": "每 3 個重複一次：🟡🔵🔵。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g1-s2-200",
-   "subject": "math",
-   "grade": 1,
-   "semester": 2,
-   "unit": "找規律",
-   "curriculum": "R-1-1",
-   "type": "single",
-   "question": "照規律排下去，( ) 裡是哪一個？\n🔺🟣🔺🟣🔺🟣( )",
-   "choices": [
-    "🟢",
-    "🔴",
-    "🔺",
-    "🟣"
-   ],
-   "answer": 2,
-   "explain": "每 2 個重複一次：🔺🟣。",
-   "difficulty": 2
-  }
- ]
+  "subject": "math",
+  "grade": 1,
+  "semester": 2,
+  "units": [
+    {
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1"
+    },
+    {
+      "unit": "加法",
+      "curriculum": "N-1-3"
+    },
+    {
+      "unit": "減法",
+      "curriculum": "N-1-3"
+    },
+    {
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6"
+    },
+    {
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4"
+    },
+    {
+      "unit": "長度測量",
+      "curriculum": "N-1-5"
+    },
+    {
+      "unit": "分類與統計",
+      "curriculum": "D-1-1"
+    },
+    {
+      "unit": "找規律",
+      "curriculum": "R-1-1"
+    }
+  ],
+  "questions": [
+    {
+      "id": "math-g1-s2-001",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "20、25、30、( )，( ) 裡是多少？",
+      "choices": [
+        "37",
+        "34",
+        "35",
+        "36"
+      ],
+      "answer": 2,
+      "explain": "每次多 5，30 + 5 = 35。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-002",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "四個攤位的竹筍數量分別是 61、35、64、43。哪一攤最少？",
+      "choices": [
+        "61",
+        "35",
+        "64",
+        "43"
+      ],
+      "answer": 1,
+      "explain": "比較這四個數量，最少的是 35。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-003",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "74 的個位數字是多少？",
+      "choices": [
+        "5",
+        "4",
+        "3",
+        "7"
+      ],
+      "answer": 1,
+      "explain": "74 的十位是 7，個位是 4。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-004",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "5 個十和 6 個一是多少？",
+      "choices": [
+        "56",
+        "58",
+        "55",
+        "57"
+      ],
+      "answer": 0,
+      "explain": "5 個十是 50，加 6 是 56。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-005",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "8 個十和 2 個一是多少？",
+      "choices": [
+        "81",
+        "82",
+        "83",
+        "84"
+      ],
+      "answer": 1,
+      "explain": "8 個十是 80，加 2 是 82。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-006",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "四個攤位的竹筍數量分別是 64、47、99、72。哪一攤最多？",
+      "choices": [
+        "64",
+        "47",
+        "99",
+        "72"
+      ],
+      "answer": 2,
+      "explain": "比較這四個數量，最多的是 99。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-007",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "6 個十和 5 個一是多少？",
+      "choices": [
+        "66",
+        "65",
+        "67",
+        "64"
+      ],
+      "answer": 1,
+      "explain": "6 個十是 60，加 5 是 65。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-008",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "10、15、20、( )，( ) 裡是多少？",
+      "choices": [
+        "25",
+        "27",
+        "26",
+        "24"
+      ],
+      "answer": 0,
+      "explain": "每次多 5，20 + 5 = 25。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-009",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "65、70、75、( )，( ) 裡是多少？",
+      "choices": [
+        "80",
+        "79",
+        "82",
+        "81"
+      ],
+      "answer": 0,
+      "explain": "每次多 5，75 + 5 = 80。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-010",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "30、35、40、( )，( ) 裡是多少？",
+      "choices": [
+        "46",
+        "44",
+        "47",
+        "45"
+      ],
+      "answer": 3,
+      "explain": "每次多 5，40 + 5 = 45。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-011",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "86、88、90、( )，( ) 裡是多少？",
+      "choices": [
+        "91",
+        "94",
+        "93",
+        "92"
+      ],
+      "answer": 3,
+      "explain": "每次多 2，90 + 2 = 92。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-012",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "5 個十和 4 個一是多少？",
+      "choices": [
+        "53",
+        "54",
+        "56",
+        "55"
+      ],
+      "answer": 1,
+      "explain": "5 個十是 50，加 4 是 54。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-013",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "4 個十和 3 個一是多少？",
+      "choices": [
+        "42",
+        "45",
+        "44",
+        "43"
+      ],
+      "answer": 3,
+      "explain": "4 個十是 40，加 3 是 43。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-014",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "10、20、30、( )，( ) 裡是多少？",
+      "choices": [
+        "40",
+        "39",
+        "41",
+        "42"
+      ],
+      "answer": 0,
+      "explain": "每次多 10，30 + 10 = 40。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-015",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "25、30、35、( )，( ) 裡是多少？",
+      "choices": [
+        "40",
+        "42",
+        "41",
+        "39"
+      ],
+      "answer": 0,
+      "explain": "每次多 5，35 + 5 = 40。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-016",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "8 個十和 4 個一是多少？",
+      "choices": [
+        "83",
+        "85",
+        "84",
+        "86"
+      ],
+      "answer": 2,
+      "explain": "8 個十是 80，加 4 是 84。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-017",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "40、50、60、( )，( ) 裡是多少？",
+      "choices": [
+        "72",
+        "69",
+        "71",
+        "70"
+      ],
+      "answer": 3,
+      "explain": "每次多 10，60 + 10 = 70。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-018",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "60、70、80、( )，( ) 裡是多少？",
+      "choices": [
+        "90",
+        "91",
+        "89",
+        "92"
+      ],
+      "answer": 0,
+      "explain": "每次多 10，80 + 10 = 90。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-019",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "72、74、76、( )，( ) 裡是多少？",
+      "choices": [
+        "77",
+        "80",
+        "79",
+        "78"
+      ],
+      "answer": 3,
+      "explain": "每次多 2，76 + 2 = 78。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-020",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "3 個十和 4 個一是多少？",
+      "choices": [
+        "36",
+        "34",
+        "33",
+        "35"
+      ],
+      "answer": 1,
+      "explain": "3 個十是 30，加 4 是 34。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-021",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "91 的個位數字是多少？",
+      "choices": [
+        "2",
+        "0",
+        "1",
+        "9"
+      ],
+      "answer": 2,
+      "explain": "91 的十位是 9，個位是 1。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-022",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "50、60、70、( )，( ) 裡是多少？",
+      "choices": [
+        "82",
+        "81",
+        "79",
+        "80"
+      ],
+      "answer": 3,
+      "explain": "每次多 10，70 + 10 = 80。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-023",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "10、12、14、( )，( ) 裡是多少？",
+      "choices": [
+        "18",
+        "15",
+        "17",
+        "16"
+      ],
+      "answer": 3,
+      "explain": "每次多 2，14 + 2 = 16。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-024",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "30、40、50、( )，( ) 裡是多少？",
+      "choices": [
+        "61",
+        "62",
+        "60",
+        "59"
+      ],
+      "answer": 2,
+      "explain": "每次多 10，50 + 10 = 60。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-025",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "100 以內的數",
+      "curriculum": "N-1-1",
+      "type": "single",
+      "question": "7 個十和 0 個一是多少？",
+      "choices": [
+        "72",
+        "71",
+        "70",
+        "69"
+      ],
+      "answer": 2,
+      "explain": "7 個十是 70，加 0 是 70。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-026",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "美美有 42 本故事書，又買了 4 本，一共有幾本？",
+      "choices": [
+        "47",
+        "46",
+        "48",
+        "45"
+      ],
+      "answer": 1,
+      "explain": "42 + 4 = 46。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-027",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "竹籃裡有 4 張郵票，又放進 7 張。現在一共有多少張？",
+      "choices": [
+        "12",
+        "10",
+        "13",
+        "11"
+      ],
+      "answer": 3,
+      "explain": "先算 4 + 7。答案是 11。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-028",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "竹籃裡有 71 根竹筍，又放進 13 根。現在一共有多少根？",
+      "choices": [
+        "84",
+        "85",
+        "83",
+        "86"
+      ],
+      "answer": 0,
+      "explain": "先算 71 + 13。答案是 84。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-029",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "竹籃裡有 5 片地圖碎片，又放進 7 片。現在一共有多少片？",
+      "choices": [
+        "11",
+        "14",
+        "12",
+        "13"
+      ],
+      "answer": 2,
+      "explain": "先算 5 + 7。答案是 12。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-030",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "竹籃裡有 8 片地圖碎片，又放進 9 片。現在一共有多少片？",
+      "choices": [
+        "17",
+        "16",
+        "18",
+        "19"
+      ],
+      "answer": 0,
+      "explain": "先算 8 + 9。答案是 17。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-031",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "竹籃裡有 5 張船票，又放進 9 張。現在一共有多少張？",
+      "choices": [
+        "14",
+        "13",
+        "16",
+        "15"
+      ],
+      "answer": 0,
+      "explain": "先算 5 + 9。答案是 14。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-032",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "阿傑有 32 張卡片，又買了 5 張，一共有幾張？",
+      "choices": [
+        "36",
+        "37",
+        "38",
+        "39"
+      ],
+      "answer": 1,
+      "explain": "32 + 5 = 37。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-033",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "竹籃裡有 70 顆蘋果，又放進 10 顆。現在一共有多少顆？",
+      "choices": [
+        "80",
+        "79",
+        "82",
+        "81"
+      ],
+      "answer": 0,
+      "explain": "先算 70 + 10。答案是 80。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-034",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "竹籃裡有 80 顆彩色珠子，又放進 10 顆。現在一共有多少顆？",
+      "choices": [
+        "92",
+        "89",
+        "90",
+        "91"
+      ],
+      "answer": 2,
+      "explain": "先算 80 + 10。答案是 90。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-035",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "竹籃裡有 40 枝鉛筆，又放進 20 枝。現在一共有多少枝？",
+      "choices": [
+        "62",
+        "60",
+        "59",
+        "61"
+      ],
+      "answer": 1,
+      "explain": "先算 40 + 20。答案是 60。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-036",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "竹籃裡有 68 張郵票，又放進 30 張。現在一共有多少張？",
+      "choices": [
+        "97",
+        "100",
+        "99",
+        "98"
+      ],
+      "answer": 3,
+      "explain": "先算 68 + 30。答案是 98。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-037",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "竹籃裡有 56 根竹筍，又放進 43 根。現在一共有多少根？",
+      "choices": [
+        "101",
+        "100",
+        "99",
+        "98"
+      ],
+      "answer": 2,
+      "explain": "先算 56 + 43。答案是 99。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-038",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "竹籃裡有 20 片地圖碎片，又放進 10 片。現在一共有多少片？",
+      "choices": [
+        "30",
+        "29",
+        "32",
+        "31"
+      ],
+      "answer": 0,
+      "explain": "先算 20 + 10。答案是 30。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-039",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "竹籃裡有 9 張船票，又放進 9 張。現在一共有多少張？",
+      "choices": [
+        "20",
+        "17",
+        "19",
+        "18"
+      ],
+      "answer": 3,
+      "explain": "先算 9 + 9。答案是 18。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-040",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "竹籃裡有 40 張船票，又放進 45 張。現在一共有多少張？",
+      "choices": [
+        "84",
+        "85",
+        "86",
+        "87"
+      ],
+      "answer": 1,
+      "explain": "先算 40 + 45。答案是 85。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-041",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "竹籃裡有 36 本故事書，又放進 61 本。現在一共有多少本？",
+      "choices": [
+        "99",
+        "97",
+        "96",
+        "98"
+      ],
+      "answer": 1,
+      "explain": "先算 36 + 61。答案是 97。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-042",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "竹籃裡有 30 顆蘋果，又放進 20 顆。現在一共有多少顆？",
+      "choices": [
+        "50",
+        "51",
+        "49",
+        "52"
+      ],
+      "answer": 0,
+      "explain": "先算 30 + 20。答案是 50。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-043",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "小翔有 60 顆蘋果，又買了 9 顆，一共有幾顆？",
+      "choices": [
+        "71",
+        "69",
+        "68",
+        "70"
+      ],
+      "answer": 1,
+      "explain": "60 + 9 = 69。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-044",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "竹籃裡有 20 枝鉛筆，又放進 70 枝。現在一共有多少枝？",
+      "choices": [
+        "90",
+        "92",
+        "91",
+        "89"
+      ],
+      "answer": 0,
+      "explain": "先算 20 + 70。答案是 90。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-045",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "竹籃裡有 72 張郵票，又放進 23 張。現在一共有多少張？",
+      "choices": [
+        "96",
+        "95",
+        "97",
+        "94"
+      ],
+      "answer": 1,
+      "explain": "先算 72 + 23。答案是 95。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-046",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "竹籃裡有 70 根竹筍，又放進 20 根。現在一共有多少根？",
+      "choices": [
+        "89",
+        "90",
+        "91",
+        "92"
+      ],
+      "answer": 1,
+      "explain": "先算 70 + 20。答案是 90。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-047",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "竹籃裡有 50 片地圖碎片，又放進 10 片。現在一共有多少片？",
+      "choices": [
+        "62",
+        "59",
+        "61",
+        "60"
+      ],
+      "answer": 3,
+      "explain": "先算 50 + 10。答案是 60。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-048",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "小婷有 10 顆橘子，又買了 2 顆，一共有幾顆？",
+      "choices": [
+        "13",
+        "11",
+        "14",
+        "12"
+      ],
+      "answer": 3,
+      "explain": "10 + 2 = 12。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-049",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "竹籃裡有 4 本故事書，又放進 9 本。現在一共有多少本？",
+      "choices": [
+        "12",
+        "15",
+        "13",
+        "14"
+      ],
+      "answer": 2,
+      "explain": "先算 4 + 9。答案是 13。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-050",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "加法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "竹籃裡有 10 本故事書，又放進 30 本。現在一共有多少本？",
+      "choices": [
+        "40",
+        "42",
+        "39",
+        "41"
+      ],
+      "answer": 0,
+      "explain": "先算 10 + 30。答案是 40。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-051",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "口袋裡有 11 顆蘋果，用掉 2 顆。還剩多少顆？",
+      "choices": [
+        "11",
+        "8",
+        "9",
+        "10"
+      ],
+      "answer": 2,
+      "explain": "先算 11 - 2。答案是 9。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-052",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "架子上有 15 顆彩色珠子，拿走 9 顆。還剩下多少顆？",
+      "choices": [
+        "7",
+        "6",
+        "5",
+        "8"
+      ],
+      "answer": 1,
+      "explain": "先算 15 - 9。答案是 6。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-053",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "口袋裡有 30 枝鉛筆，用掉 20 枝。還剩多少枝？",
+      "choices": [
+        "12",
+        "10",
+        "9",
+        "11"
+      ],
+      "answer": 1,
+      "explain": "先算 30 - 20。答案是 10。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-054",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "架子上有 13 張郵票，拿走 9 張。還剩下多少張？",
+      "choices": [
+        "5",
+        "6",
+        "4",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "先算 13 - 9。答案是 4。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-055",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "口袋裡有 92 根竹筍，用掉 2 根。還剩多少根？",
+      "choices": [
+        "89",
+        "92",
+        "91",
+        "90"
+      ],
+      "answer": 3,
+      "explain": "先算 92 - 2。答案是 90。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-056",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "架子上有 16 片地圖碎片，拿走 9 片。還剩下多少片？",
+      "choices": [
+        "8",
+        "7",
+        "9",
+        "6"
+      ],
+      "answer": 1,
+      "explain": "先算 16 - 9。答案是 7。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-057",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "口袋裡有 40 張船票，用掉 20 張。還剩多少張？",
+      "choices": [
+        "21",
+        "19",
+        "20",
+        "22"
+      ],
+      "answer": 2,
+      "explain": "先算 40 - 20。答案是 20。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-058",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "小芳有 41 個氣球，用掉了 1 個，還剩下幾個？",
+      "choices": [
+        "40",
+        "39",
+        "41",
+        "42"
+      ],
+      "answer": 0,
+      "explain": "41 - 1 = 40。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-059",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "口袋裡有 80 顆蘋果，用掉 10 顆。還剩多少顆？",
+      "choices": [
+        "69",
+        "70",
+        "72",
+        "71"
+      ],
+      "answer": 1,
+      "explain": "先算 80 - 10。答案是 70。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-060",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "志明有 97 顆橘子，用掉了 1 顆，還剩下幾顆？",
+      "choices": [
+        "95",
+        "97",
+        "98",
+        "96"
+      ],
+      "answer": 3,
+      "explain": "97 - 1 = 96。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-061",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "架子上有 50 顆彩色珠子，拿走 10 顆。還剩下多少顆？",
+      "choices": [
+        "42",
+        "41",
+        "39",
+        "40"
+      ],
+      "answer": 3,
+      "explain": "先算 50 - 10。答案是 40。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-062",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "口袋裡有 80 枝鉛筆，用掉 20 枝。還剩多少枝？",
+      "choices": [
+        "60",
+        "59",
+        "62",
+        "61"
+      ],
+      "answer": 0,
+      "explain": "先算 80 - 20。答案是 60。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-063",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "架子上有 60 張郵票，拿走 20 張。還剩下多少張？",
+      "choices": [
+        "41",
+        "42",
+        "39",
+        "40"
+      ],
+      "answer": 3,
+      "explain": "先算 60 - 20。答案是 40。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-064",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "口袋裡有 90 根竹筍，用掉 40 根。還剩多少根？",
+      "choices": [
+        "50",
+        "51",
+        "52",
+        "49"
+      ],
+      "answer": 0,
+      "explain": "先算 90 - 40。答案是 50。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-065",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "架子上有 24 片地圖碎片，拿走 4 片。還剩下多少片？",
+      "choices": [
+        "20",
+        "19",
+        "22",
+        "21"
+      ],
+      "answer": 0,
+      "explain": "先算 24 - 4。答案是 20。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-066",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "小華有 83 張貼紙，用掉了 3 張，還剩下幾張？",
+      "choices": [
+        "81",
+        "80",
+        "79",
+        "82"
+      ],
+      "answer": 1,
+      "explain": "83 - 3 = 80。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-067",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "小明有 31 張卡片，用掉了 1 張，還剩下幾張？",
+      "choices": [
+        "31",
+        "30",
+        "29",
+        "32"
+      ],
+      "answer": 1,
+      "explain": "31 - 1 = 30。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-068",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "安安有 73 個髮夾，用掉了 1 個，還剩下幾個？",
+      "choices": [
+        "74",
+        "71",
+        "73",
+        "72"
+      ],
+      "answer": 3,
+      "explain": "73 - 1 = 72。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-069",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "架子上有 37 顆彩色珠子，拿走 4 顆。還剩下多少顆？",
+      "choices": [
+        "33",
+        "35",
+        "32",
+        "34"
+      ],
+      "answer": 0,
+      "explain": "先算 37 - 4。答案是 33。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-070",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "架子上有 12 顆彩色珠子，拿走 5 顆。還剩下多少顆？",
+      "choices": [
+        "8",
+        "9",
+        "7",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "先算 12 - 5。答案是 7。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-071",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "口袋裡有 18 枝鉛筆，用掉 9 枝。還剩多少枝？",
+      "choices": [
+        "10",
+        "11",
+        "9",
+        "8"
+      ],
+      "answer": 2,
+      "explain": "先算 18 - 9。答案是 9。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-072",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "架子上有 13 張郵票，拿走 5 張。還剩下多少張？",
+      "choices": [
+        "10",
+        "9",
+        "8",
+        "7"
+      ],
+      "answer": 2,
+      "explain": "先算 13 - 5。答案是 8。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-073",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "志明有 45 個包子，用掉了 1 個，還剩下幾個？",
+      "choices": [
+        "43",
+        "46",
+        "44",
+        "45"
+      ],
+      "answer": 2,
+      "explain": "45 - 1 = 44。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-074",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "架子上有 17 片地圖碎片，拿走 9 片。還剩下多少片？",
+      "choices": [
+        "7",
+        "10",
+        "9",
+        "8"
+      ],
+      "answer": 3,
+      "explain": "先算 17 - 9。答案是 8。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-075",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "減法",
+      "curriculum": "N-1-3",
+      "type": "single",
+      "question": "口袋裡有 14 張船票，用掉 5 張。還剩多少張？",
+      "choices": [
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "answer": 1,
+      "explain": "先算 14 - 5。答案是 9。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-076",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "現在是 2 點，再過 7 小時是幾點？",
+      "choices": [
+        "10 點",
+        "9 點",
+        "8 點",
+        "9 點半"
+      ],
+      "answer": 1,
+      "explain": "2 + 7 = 9，是 9 點。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-077",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "現在是 4 點，2 小時前是幾點？",
+      "choices": [
+        "1 點",
+        "2 點",
+        "3 點",
+        "6 點"
+      ],
+      "answer": 1,
+      "explain": "4 - 2 = 2，是 2 點。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-078",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "現在是 6 點，5 小時前是幾點？",
+      "choices": [
+        "11 點",
+        "1 點",
+        "12 點",
+        "2 點"
+      ],
+      "answer": 1,
+      "explain": "6 - 5 = 1，是 1 點。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-079",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "長針指著 6，短針在 12 和 1 的中間，現在是幾點？",
+      "choices": [
+        "1 點半",
+        "12 點半",
+        "6 點",
+        "12 點"
+      ],
+      "answer": 1,
+      "explain": "長針指 6 是半點，短針剛過 12，所以是 12 點半。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-080",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "長針指著 6，短針在 9 和 10 的中間，現在是幾點？",
+      "choices": [
+        "9 點半",
+        "6 點",
+        "10 點半",
+        "9 點"
+      ],
+      "answer": 0,
+      "explain": "長針指 6 是半點，短針剛過 9，所以是 9 點半。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-081",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "長針指著 6，短針在 3 和 4 的中間，現在是幾點？",
+      "choices": [
+        "3 點",
+        "6 點",
+        "4 點半",
+        "3 點半"
+      ],
+      "answer": 3,
+      "explain": "長針指 6 是半點，短針剛過 3，所以是 3 點半。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-082",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "長針指著 12，短針指著 8，現在是幾點？",
+      "choices": [
+        "9 點",
+        "8 點",
+        "12 點",
+        "7 點"
+      ],
+      "answer": 1,
+      "explain": "長針指 12 是整點，短針指 8，所以是 8 點。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-083",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "現在是 3 點，1 小時前是幾點？",
+      "choices": [
+        "1 點",
+        "3 點",
+        "4 點",
+        "2 點"
+      ],
+      "answer": 3,
+      "explain": "3 - 1 = 2，是 2 點。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-084",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "長針指著 12，短針指著 10，現在是幾點？",
+      "choices": [
+        "12 點",
+        "9 點",
+        "11 點",
+        "10 點"
+      ],
+      "answer": 3,
+      "explain": "長針指 12 是整點，短針指 10，所以是 10 點。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-085",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "現在是 12 點，6 小時前是幾點？",
+      "choices": [
+        "6 點半",
+        "7 點",
+        "6 點",
+        "5 點"
+      ],
+      "answer": 2,
+      "explain": "12 - 6 = 6，是 6 點。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-086",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "長針指著 12，短針指著 2，現在是幾點？",
+      "choices": [
+        "2 點",
+        "3 點",
+        "12 點",
+        "1 點"
+      ],
+      "answer": 0,
+      "explain": "長針指 12 是整點，短針指 2，所以是 2 點。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-087",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "長針指著 12，短針指著 4，現在是幾點？",
+      "choices": [
+        "12 點",
+        "4 點",
+        "3 點",
+        "5 點"
+      ],
+      "answer": 1,
+      "explain": "長針指 12 是整點，短針指 4，所以是 4 點。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-088",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "現在是 7 點，再過 1 小時是幾點？",
+      "choices": [
+        "8 點半",
+        "7 點",
+        "9 點",
+        "8 點"
+      ],
+      "answer": 3,
+      "explain": "7 + 1 = 8，是 8 點。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-089",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "現在是 2 點，再過 4 小時是幾點？",
+      "choices": [
+        "7 點",
+        "6 點半",
+        "5 點",
+        "6 點"
+      ],
+      "answer": 3,
+      "explain": "2 + 4 = 6，是 6 點。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-090",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "現在是 9 點，1 小時前是幾點？",
+      "choices": [
+        "9 點",
+        "7 點",
+        "8 點",
+        "10 點"
+      ],
+      "answer": 2,
+      "explain": "9 - 1 = 8，是 8 點。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-091",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "長針指著 6，短針在 6 和 7 的中間，現在是幾點？",
+      "choices": [
+        "5 點半",
+        "7 點半",
+        "6 點",
+        "6 點半"
+      ],
+      "answer": 3,
+      "explain": "長針指 6 是半點，短針剛過 6，所以是 6 點半。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-092",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "現在是 8 點，5 小時前是幾點？",
+      "choices": [
+        "3 點",
+        "4 點",
+        "1 點",
+        "2 點"
+      ],
+      "answer": 0,
+      "explain": "8 - 5 = 3，是 3 點。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-093",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "長針指著 6，短針在 8 和 9 的中間，現在是幾點？",
+      "choices": [
+        "8 點",
+        "6 點",
+        "8 點半",
+        "9 點半"
+      ],
+      "answer": 2,
+      "explain": "長針指 6 是半點，短針剛過 8，所以是 8 點半。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-094",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "現在是 5 點，再過 6 小時是幾點？",
+      "choices": [
+        "10 點",
+        "11 點",
+        "12 點",
+        "11 點半"
+      ],
+      "answer": 1,
+      "explain": "5 + 6 = 11，是 11 點。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-095",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "現在是 6 點，再過 4 小時是幾點？",
+      "choices": [
+        "9 點",
+        "11 點",
+        "10 點半",
+        "10 點"
+      ],
+      "answer": 3,
+      "explain": "6 + 4 = 10，是 10 點。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-096",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "現在是 9 點，再過 3 小時是幾點？",
+      "choices": [
+        "12 點半",
+        "11 點",
+        "13 點",
+        "12 點"
+      ],
+      "answer": 3,
+      "explain": "9 + 3 = 12，是 12 點。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-097",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "長針指著 12，短針指著 7，現在是幾點？",
+      "choices": [
+        "7 點",
+        "12 點",
+        "8 點",
+        "6 點"
+      ],
+      "answer": 0,
+      "explain": "長針指 12 是整點，短針指 7，所以是 7 點。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g1-s2-098",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "現在是 5 點，再過 2 小時是幾點？",
+      "choices": [
+        "6 點",
+        "7 點半",
+        "8 點",
+        "7 點"
+      ],
+      "answer": 3,
+      "explain": "5 + 2 = 7，是 7 點。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-099",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "現在是 4 點，再過 2 小時是幾點？",
+      "choices": [
+        "6 點",
+        "7 點",
+        "6 點半",
+        "5 點"
+      ],
+      "answer": 0,
+      "explain": "4 + 2 = 6，是 6 點。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-100",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識時鐘",
+      "curriculum": "N-1-6",
+      "type": "single",
+      "question": "現在是 5 點，3 小時前是幾點？",
+      "choices": [
+        "8 點",
+        "1 點",
+        "3 點",
+        "2 點"
+      ],
+      "answer": 3,
+      "explain": "5 - 3 = 2，是 2 點。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-101",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "5 個 10 元和 7 個 1 元，一共幾元？",
+      "choices": [
+        "56",
+        "57",
+        "59",
+        "58"
+      ],
+      "answer": 1,
+      "explain": "5 個 10 元是 50 元，加 7 元是 57 元。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-102",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "6 個 5 元和 3 個 1 元，一共幾元？",
+      "choices": [
+        "35",
+        "34",
+        "33",
+        "32"
+      ],
+      "answer": 2,
+      "explain": "6 個 5 元是 30 元，再加 3 元。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-103",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "5 個 10 元和 4 個 1 元，一共幾元？",
+      "choices": [
+        "55",
+        "54",
+        "56",
+        "53"
+      ],
+      "answer": 1,
+      "explain": "5 個 10 元是 50 元，加 4 元是 54 元。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-104",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "買一個 24 元的氣球，付了 50 元，可以找回幾元？",
+      "choices": [
+        "25",
+        "26",
+        "27",
+        "28"
+      ],
+      "answer": 1,
+      "explain": "50 - 24 = 26。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-105",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "1 個 5 元和 4 個 1 元，一共幾元？",
+      "choices": [
+        "9",
+        "10",
+        "11",
+        "8"
+      ],
+      "answer": 0,
+      "explain": "1 個 5 元是 5 元，再加 4 元。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-106",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "1 個 50 元可以換成幾個 5 元？",
+      "choices": [
+        "10",
+        "11",
+        "9",
+        "12"
+      ],
+      "answer": 0,
+      "explain": "50 元可以換 10 個 5 元，1 個就是 10 個。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-107",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "9 個 5 元和 2 個 1 元，一共幾元？",
+      "choices": [
+        "48",
+        "49",
+        "47",
+        "46"
+      ],
+      "answer": 2,
+      "explain": "9 個 5 元是 45 元，再加 2 元。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-108",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "買一個 14 元的鉛筆，付了 50 元，可以找回幾元？",
+      "choices": [
+        "36",
+        "37",
+        "35",
+        "38"
+      ],
+      "answer": 0,
+      "explain": "50 - 14 = 36。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-109",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "8 個 5 元和 2 個 1 元，一共幾元？",
+      "choices": [
+        "44",
+        "43",
+        "41",
+        "42"
+      ],
+      "answer": 3,
+      "explain": "8 個 5 元是 40 元，再加 2 元。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-110",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "5 個 50 元可以換成幾個 5 元？",
+      "choices": [
+        "51",
+        "52",
+        "50",
+        "49"
+      ],
+      "answer": 2,
+      "explain": "50 元可以換 10 個 5 元，5 個就是 50 個。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-111",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "買一個 9 元的蠟筆，付了 50 元，可以找回幾元？",
+      "choices": [
+        "41",
+        "42",
+        "43",
+        "40"
+      ],
+      "answer": 0,
+      "explain": "50 - 9 = 41。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-112",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "4 個 50 元可以換成幾個 5 元？",
+      "choices": [
+        "41",
+        "40",
+        "39",
+        "42"
+      ],
+      "answer": 1,
+      "explain": "50 元可以換 10 個 5 元，4 個就是 40 個。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-113",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "買一個 9 元的小汽車，付了 10 元，可以找回幾元？",
+      "choices": [
+        "0",
+        "3",
+        "2",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "10 - 9 = 1。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-114",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "3 個 50 元可以換成幾個 10 元？",
+      "choices": [
+        "17",
+        "15",
+        "16",
+        "14"
+      ],
+      "answer": 1,
+      "explain": "50 元可以換 5 個 10 元，3 個就是 15 個。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-115",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "買一個 6 元的髮夾，付了 10 元，可以找回幾元？",
+      "choices": [
+        "3",
+        "6",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "explain": "10 - 6 = 4。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-116",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "8 個 10 元和 2 個 1 元，一共幾元？",
+      "choices": [
+        "84",
+        "81",
+        "83",
+        "82"
+      ],
+      "answer": 3,
+      "explain": "8 個 10 元是 80 元，加 2 元是 82 元。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-117",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "買一個 6 元的卡片，付了 10 元，可以找回幾元？",
+      "choices": [
+        "5",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "10 - 6 = 4。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-118",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "買一個 26 元的氣球，付了 50 元，可以找回幾元？",
+      "choices": [
+        "25",
+        "26",
+        "24",
+        "23"
+      ],
+      "answer": 2,
+      "explain": "50 - 26 = 24。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-119",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "6 個 10 元和 7 個 1 元，一共幾元？",
+      "choices": [
+        "66",
+        "67",
+        "69",
+        "68"
+      ],
+      "answer": 1,
+      "explain": "6 個 10 元是 60 元，加 7 元是 67 元。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-120",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "買一個 5 元的氣球，付了 10 元，可以找回幾元？",
+      "choices": [
+        "4",
+        "7",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "10 - 5 = 5。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-121",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "9 個 5 元和 3 個 1 元，一共幾元？",
+      "choices": [
+        "50",
+        "47",
+        "49",
+        "48"
+      ],
+      "answer": 3,
+      "explain": "9 個 5 元是 45 元，再加 3 元。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-122",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "1 個 50 元可以換成幾個 10 元？",
+      "choices": [
+        "5",
+        "7",
+        "4",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "50 元可以換 5 個 10 元，1 個就是 5 個。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-123",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "4 個 50 元可以換成幾個 10 元？",
+      "choices": [
+        "21",
+        "19",
+        "20",
+        "22"
+      ],
+      "answer": 2,
+      "explain": "50 元可以換 5 個 10 元，4 個就是 20 個。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-124",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "1 個 5 元和 3 個 1 元，一共幾元？",
+      "choices": [
+        "7",
+        "8",
+        "10",
+        "9"
+      ],
+      "answer": 1,
+      "explain": "1 個 5 元是 5 元，再加 3 元。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-125",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "認識錢幣",
+      "curriculum": "N-1-4",
+      "type": "single",
+      "question": "8 個 5 元和 3 個 1 元，一共幾元？",
+      "choices": [
+        "44",
+        "45",
+        "43",
+        "42"
+      ],
+      "answer": 2,
+      "explain": "8 個 5 元是 40 元，再加 3 元。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-126",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "量同一個講桌，用大拇指量是 10 個，用筷子量是 4 個。哪一個比較長？",
+      "choices": [
+        "筷子",
+        "一樣長",
+        "不能比較",
+        "大拇指"
+      ],
+      "answer": 0,
+      "explain": "量同一個東西，用的數量越少，表示那個單位越長，所以筷子比較長。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-127",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "用橡皮擦量，書櫃是 6 個橡皮擦長，講桌是 3 個橡皮擦長，書櫃比講桌長幾個橡皮擦？",
+      "choices": [
+        "3",
+        "5",
+        "2",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "6 - 3 = 3。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-128",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "用筷子量，椅子是 8 個筷子長，書櫃是 6 個筷子長，椅子比書櫃長幾個筷子？",
+      "choices": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "8 - 6 = 2。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-129",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "量同一個門，用大拇指量是 8 個，用鉛筆量是 3 個。哪一個比較長？",
+      "choices": [
+        "鉛筆",
+        "一樣長",
+        "不能比較",
+        "大拇指"
+      ],
+      "answer": 0,
+      "explain": "量同一個東西，用的數量越少，表示那個單位越長，所以鉛筆比較長。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-130",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "量同一個書櫃，用大拇指量是 9 個，用手掌量是 6 個。哪一個比較長？",
+      "choices": [
+        "手掌",
+        "不能比較",
+        "一樣長",
+        "大拇指"
+      ],
+      "answer": 0,
+      "explain": "量同一個東西，用的數量越少，表示那個單位越長，所以手掌比較長。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-131",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "量同一個講桌，用大拇指量是 12 個，用手掌量是 6 個。哪一個比較長？",
+      "choices": [
+        "大拇指",
+        "不能比較",
+        "一樣長",
+        "手掌"
+      ],
+      "answer": 3,
+      "explain": "量同一個東西，用的數量越少，表示那個單位越長，所以手掌比較長。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-132",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "用橡皮擦量，書櫃是 6 個橡皮擦長，書桌是 3 個橡皮擦長，接在一起是幾個橡皮擦長？",
+      "choices": [
+        "11",
+        "8",
+        "10",
+        "9"
+      ],
+      "answer": 3,
+      "explain": "6 + 3 = 9。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-133",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "量同一個椅子，用大拇指量是 11 個，用筷子量是 5 個。哪一個比較長？",
+      "choices": [
+        "不能比較",
+        "一樣長",
+        "大拇指",
+        "筷子"
+      ],
+      "answer": 3,
+      "explain": "量同一個東西，用的數量越少，表示那個單位越長，所以筷子比較長。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-134",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "量同一個窗戶，用大拇指量是 6 個，用鉛筆量是 4 個。哪一個比較長？",
+      "choices": [
+        "大拇指",
+        "一樣長",
+        "不能比較",
+        "鉛筆"
+      ],
+      "answer": 3,
+      "explain": "量同一個東西，用的數量越少，表示那個單位越長，所以鉛筆比較長。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-135",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "用橡皮擦量，黑板是 3 個橡皮擦長，門是 6 個橡皮擦長，接在一起是幾個橡皮擦長？",
+      "choices": [
+        "8",
+        "11",
+        "9",
+        "10"
+      ],
+      "answer": 2,
+      "explain": "3 + 6 = 9。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-136",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "量同一個黑板，用大拇指量是 12 個，用筷子量是 6 個。哪一個比較長？",
+      "choices": [
+        "一樣長",
+        "不能比較",
+        "大拇指",
+        "筷子"
+      ],
+      "answer": 3,
+      "explain": "量同一個東西，用的數量越少，表示那個單位越長，所以筷子比較長。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-137",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "用筷子量，床是 8 個筷子長，書桌是 7 個筷子長，床比書桌長幾個筷子？",
+      "choices": [
+        "2",
+        "1",
+        "3",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "8 - 7 = 1。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-138",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "量同一個椅子，用大拇指量是 5 個，用筷子量是 3 個。哪一個比較長？",
+      "choices": [
+        "一樣長",
+        "筷子",
+        "不能比較",
+        "大拇指"
+      ],
+      "answer": 1,
+      "explain": "量同一個東西，用的數量越少，表示那個單位越長，所以筷子比較長。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-139",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "用鉛筆量，門是 4 個鉛筆長，黑板是 3 個鉛筆長，接在一起是幾個鉛筆長？",
+      "choices": [
+        "9",
+        "7",
+        "6",
+        "8"
+      ],
+      "answer": 1,
+      "explain": "4 + 3 = 7。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-140",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "用橡皮擦量，椅子是 5 個橡皮擦長，講桌是 5 個橡皮擦長，接在一起是幾個橡皮擦長？",
+      "choices": [
+        "11",
+        "12",
+        "10",
+        "9"
+      ],
+      "answer": 2,
+      "explain": "5 + 5 = 10。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-141",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "用筷子量，椅子是 4 個筷子長，窗戶是 7 個筷子長，接在一起是幾個筷子長？",
+      "choices": [
+        "13",
+        "11",
+        "10",
+        "12"
+      ],
+      "answer": 1,
+      "explain": "4 + 7 = 11。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-142",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "用橡皮擦量，窗戶是 10 個橡皮擦長，椅子是 2 個橡皮擦長，窗戶比椅子長幾個橡皮擦？",
+      "choices": [
+        "7",
+        "9",
+        "10",
+        "8"
+      ],
+      "answer": 3,
+      "explain": "10 - 2 = 8。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-143",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "用筷子量，椅子是 12 個筷子長，門是 7 個筷子長，椅子比門長幾個筷子？",
+      "choices": [
+        "6",
+        "7",
+        "5",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "12 - 7 = 5。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-144",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "用筷子量，床是 8 個筷子長，書桌是 6 個筷子長，接在一起是幾個筷子長？",
+      "choices": [
+        "15",
+        "13",
+        "14",
+        "16"
+      ],
+      "answer": 2,
+      "explain": "8 + 6 = 14。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-145",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "量同一個椅子，用大拇指量是 9 個，用鉛筆量是 3 個。哪一個比較長？",
+      "choices": [
+        "鉛筆",
+        "大拇指",
+        "一樣長",
+        "不能比較"
+      ],
+      "answer": 0,
+      "explain": "量同一個東西，用的數量越少，表示那個單位越長，所以鉛筆比較長。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-146",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "用橡皮擦量，門是 7 個橡皮擦長，書櫃是 4 個橡皮擦長，門比書櫃長幾個橡皮擦？",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "7 - 4 = 3。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-147",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "用手掌量，門是 7 個手掌長，窗戶是 6 個手掌長，接在一起是幾個手掌長？",
+      "choices": [
+        "15",
+        "12",
+        "14",
+        "13"
+      ],
+      "answer": 3,
+      "explain": "7 + 6 = 13。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-148",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "用橡皮擦量，窗戶是 9 個橡皮擦長，黑板是 8 個橡皮擦長，窗戶比黑板長幾個橡皮擦？",
+      "choices": [
+        "2",
+        "0",
+        "1",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "9 - 8 = 1。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-149",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "用鉛筆量，門是 3 個鉛筆長，書桌是 6 個鉛筆長，接在一起是幾個鉛筆長？",
+      "choices": [
+        "11",
+        "8",
+        "10",
+        "9"
+      ],
+      "answer": 3,
+      "explain": "3 + 6 = 9。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-150",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "長度測量",
+      "curriculum": "N-1-5",
+      "type": "single",
+      "question": "量同一個書桌，用大拇指量是 10 個，用手掌量是 5 個。哪一個比較長？",
+      "choices": [
+        "一樣長",
+        "大拇指",
+        "手掌",
+        "不能比較"
+      ],
+      "answer": 2,
+      "explain": "量同一個東西，用的數量越少，表示那個單位越長，所以手掌比較長。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-151",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "西瓜比葡萄多幾個？\n🍉🍓🍊🍉🍇🍉🍊🍊🍊🍉🍊🍇🍇🍉🍉🍓",
+      "choices": [
+        "5",
+        "4",
+        "2",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "6 - 3 = 3。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-152",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "下面哪一種水果最多？\n🍎🍎🍉🍌🍉🍓🍉🍌🍎🍎",
+      "choices": [
+        "西瓜",
+        "草莓",
+        "香蕉",
+        "蘋果"
+      ],
+      "answer": 3,
+      "explain": "蘋果有 4 個，最多。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-153",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "下面哪一種水果最多？\n🍌🍉🍉🍌🍉🍓🍉🍊🍊🍌🍌🍌🍌🍉",
+      "choices": [
+        "西瓜",
+        "橘子",
+        "香蕉",
+        "草莓"
+      ],
+      "answer": 2,
+      "explain": "香蕉有 6 個，最多。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-154",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "數一數，下面有幾個草莓？\n🍓🍌🍌🍇🍌🍓🍉🍌🍓🍇🍌🍓",
+      "choices": [
+        "4",
+        "5",
+        "3",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "草莓有 4 個。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-155",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "橘子比葡萄多幾個？\n🍊🍎🍉🍉🍇🍉🍇🍊🍉🍇🍉🍊🍉🍊🍎",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "4 - 3 = 1。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-156",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "下面哪一種水果最多？\n🍊🍌🍇🍌🍊🍊🍓🍓🍌🍌🍊🍌🍌",
+      "choices": [
+        "香蕉",
+        "草莓",
+        "葡萄",
+        "橘子"
+      ],
+      "answer": 0,
+      "explain": "香蕉有 6 個，最多。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-157",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "數一數，下面有幾個橘子？\n🍎🍓🍓🍓🍉🍊🍊🍊🍊🍉🍊",
+      "choices": [
+        "5",
+        "7",
+        "4",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "橘子有 5 個。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-158",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "香蕉比橘子多幾個？\n🍉🍌🍌🍊🍉🍊🍉🍉🍉🍉🍌🍊🍇🍌🍊🍌",
+      "choices": [
+        "1",
+        "0",
+        "3",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "5 - 4 = 1。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-159",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "數一數，下面有幾個草莓？\n🍎🍎🍎🍎🍎🍇🍉🍓🍇🍇🍉🍎",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "草莓有 1 個。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-160",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "下面哪一種水果最多？\n🍌🍌🍎🍊🍌🍇🍌🍌🍊🍎🍎🍎",
+      "choices": [
+        "葡萄",
+        "橘子",
+        "香蕉",
+        "蘋果"
+      ],
+      "answer": 2,
+      "explain": "香蕉有 5 個，最多。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-161",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "下面哪一種水果最多？\n🍉🍓🍓🍉🍓🍇🍓🍉🍉🍉🍇🍎🍉",
+      "choices": [
+        "葡萄",
+        "蘋果",
+        "草莓",
+        "西瓜"
+      ],
+      "answer": 3,
+      "explain": "西瓜有 6 個，最多。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-162",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "橘子比草莓多幾個？\n🍇🍎🍓🍇🍊🍊🍇🍎🍊🍇🍇",
+      "choices": [
+        "2",
+        "1",
+        "4",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "3 - 1 = 2。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-163",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "數一數，下面有幾個草莓？\n🍇🍓🍓🍓🍓🍊🍊🍌🍊🍓🍌🍊🍓",
+      "choices": [
+        "6",
+        "5",
+        "7",
+        "8"
+      ],
+      "answer": 0,
+      "explain": "草莓有 6 個。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-164",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "數一數，下面有幾個香蕉？\n🍉🍌🍌🍇🍊🍌🍌🍊🍊🍊🍉🍉🍌🍌🍊",
+      "choices": [
+        "8",
+        "5",
+        "7",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "香蕉有 6 個。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-165",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "下面哪一種水果最多？\n🍓🍎🍉🍎🍇🍓🍎🍎🍓🍉🍎🍉🍎🍉",
+      "choices": [
+        "草莓",
+        "蘋果",
+        "西瓜",
+        "葡萄"
+      ],
+      "answer": 1,
+      "explain": "蘋果有 6 個，最多。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-166",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "下面哪一種水果最多？\n🍎🍇🍌🍇🍇🍌🍌🍇🍎🍌🍎🍉🍌🍇🍇",
+      "choices": [
+        "香蕉",
+        "蘋果",
+        "葡萄",
+        "西瓜"
+      ],
+      "answer": 2,
+      "explain": "葡萄有 6 個，最多。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-167",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "香蕉比蘋果多幾個？\n🍌🍓🍓🍎🍇🍇🍓🍓🍓🍇🍌",
+      "choices": [
+        "0",
+        "1",
+        "3",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "2 - 1 = 1。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g1-s2-168",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "數一數，下面有幾個西瓜？\n🍊🍉🍓🍌🍉🍓🍊🍓🍌🍉🍉🍌🍓🍉🍓🍉🍌🍊",
+      "choices": [
+        "8",
+        "7",
+        "6",
+        "5"
+      ],
+      "answer": 2,
+      "explain": "西瓜有 6 個。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-169",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "下面哪一種水果最多？\n🍉🍎🍊🍇🍇🍊🍎🍊🍎🍎🍎🍉🍊🍇",
+      "choices": [
+        "蘋果",
+        "西瓜",
+        "橘子",
+        "葡萄"
+      ],
+      "answer": 0,
+      "explain": "蘋果有 5 個，最多。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-170",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "數一數，下面有幾個葡萄？\n🍉🍌🍇🍉🍓🍓🍉🍉🍓🍓🍌🍌🍉🍉",
+      "choices": [
+        "3",
+        "1",
+        "2",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "葡萄有 1 個。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-171",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "下面哪一種水果最多？\n🍇🍊🍊🍉🍇🍉🍉🍉🍉🍇🍇🍉🍇🍊🍓",
+      "choices": [
+        "橘子",
+        "葡萄",
+        "西瓜",
+        "草莓"
+      ],
+      "answer": 2,
+      "explain": "西瓜有 6 個，最多。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-172",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "下面哪一種水果最多？\n🍓🍎🍇🍊🍇🍎🍊🍇🍊🍎🍎🍇🍇🍓",
+      "choices": [
+        "草莓",
+        "葡萄",
+        "橘子",
+        "蘋果"
+      ],
+      "answer": 1,
+      "explain": "葡萄有 5 個，最多。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-173",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "數一數，下面有幾個草莓？\n🍓🍉🍇🍓🍇🍉🍓🍉🍓🍊🍓🍇🍇🍓",
+      "choices": [
+        "5",
+        "8",
+        "7",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "草莓有 6 個。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-174",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "數一數，下面有幾個草莓？\n🍉🍓🍉🍉🍌🍌🍉🍓🍎🍎🍎🍓🍉🍎",
+      "choices": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "草莓有 3 個。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-175",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "分類與統計",
+      "curriculum": "D-1-1",
+      "type": "single",
+      "question": "數一數，下面有幾個西瓜？\n🍌🍌🍌🍉🍉🍇🍌🍇🍇🍇🍇🍌🍉🍌🍉🍎",
+      "choices": [
+        "5",
+        "4",
+        "3",
+        "6"
+      ],
+      "answer": 1,
+      "explain": "西瓜有 4 個。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-176",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "74、64、54、44、( )，( ) 裡是多少？",
+      "choices": [
+        "33",
+        "35",
+        "36",
+        "34"
+      ],
+      "answer": 3,
+      "explain": "每次少 10。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-177",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "44、34、24、14、( )，( ) 裡是多少？",
+      "choices": [
+        "4",
+        "6",
+        "3",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "每次少 10。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-178",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "照規律排下去，( ) 裡是哪一個？\n🟡🔴🔴🟡🔴( )",
+      "choices": [
+        "❤️",
+        "🔴",
+        "🟡",
+        "🟢"
+      ],
+      "answer": 1,
+      "explain": "每 3 個重複一次：🟡🔴🔴。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-179",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "25、30、35、40、( )，( ) 裡是多少？",
+      "choices": [
+        "44",
+        "46",
+        "45",
+        "47"
+      ],
+      "answer": 2,
+      "explain": "每次多 5。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-180",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "31、26、21、16、( )，( ) 裡是多少？",
+      "choices": [
+        "11",
+        "10",
+        "13",
+        "12"
+      ],
+      "answer": 0,
+      "explain": "每次少 5。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-181",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "照規律排下去，( ) 裡是哪一個？\n⭐🔺⭐🔺⭐🔺⭐( )",
+      "choices": [
+        "⭐",
+        "🟡",
+        "🔺",
+        "🟣"
+      ],
+      "answer": 2,
+      "explain": "每 2 個重複一次：⭐🔺。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-182",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "照規律排下去，( ) 裡是哪一個？\n🔴❤️🔴❤️🔴( )",
+      "choices": [
+        "⭐",
+        "🔴",
+        "🔺",
+        "❤️"
+      ],
+      "answer": 3,
+      "explain": "每 2 個重複一次：🔴❤️。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-183",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "2、12、22、32、( )，( ) 裡是多少？",
+      "choices": [
+        "42",
+        "41",
+        "43",
+        "44"
+      ],
+      "answer": 0,
+      "explain": "每次多 10。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-184",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "46、45、44、43、( )，( ) 裡是多少？",
+      "choices": [
+        "44",
+        "43",
+        "42",
+        "41"
+      ],
+      "answer": 2,
+      "explain": "每次少 1。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-185",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "35、33、31、29、( )，( ) 裡是多少？",
+      "choices": [
+        "27",
+        "26",
+        "29",
+        "28"
+      ],
+      "answer": 0,
+      "explain": "每次少 2。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-186",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "23、24、25、26、( )，( ) 裡是多少？",
+      "choices": [
+        "28",
+        "29",
+        "27",
+        "26"
+      ],
+      "answer": 2,
+      "explain": "每次多 1。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-187",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "照規律排下去，( ) 裡是哪一個？\n🔴🔴🟡🔴🔴🟡( )",
+      "choices": [
+        "🟡",
+        "🔵",
+        "🔴",
+        "🔺"
+      ],
+      "answer": 2,
+      "explain": "每 3 個重複一次：🔴🔴🟡。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-188",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "10、11、12、13、( )，( ) 裡是多少？",
+      "choices": [
+        "16",
+        "13",
+        "14",
+        "15"
+      ],
+      "answer": 2,
+      "explain": "每次多 1。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-189",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "88、78、68、58、( )，( ) 裡是多少？",
+      "choices": [
+        "48",
+        "47",
+        "50",
+        "49"
+      ],
+      "answer": 0,
+      "explain": "每次少 10。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-190",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "15、20、25、30、( )，( ) 裡是多少？",
+      "choices": [
+        "37",
+        "35",
+        "36",
+        "34"
+      ],
+      "answer": 1,
+      "explain": "每次多 5。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-191",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "照規律排下去，( ) 裡是哪一個？\n❤️🔵❤️🔵❤️🔵( )",
+      "choices": [
+        "🔵",
+        "⭐",
+        "🟢",
+        "❤️"
+      ],
+      "answer": 3,
+      "explain": "每 2 個重複一次：❤️🔵。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-192",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "照規律排下去，( ) 裡是哪一個？\n🔴🔵🟢🟢🔴🔵( )",
+      "choices": [
+        "🔺",
+        "🔴",
+        "🔵",
+        "🟢"
+      ],
+      "answer": 3,
+      "explain": "每 4 個重複一次：🔴🔵🟢🟢。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-193",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "照規律排下去，( ) 裡是哪一個？\n🔵🟣🟣🔵🟣🟣🔵( )",
+      "choices": [
+        "🔺",
+        "🔵",
+        "❤️",
+        "🟣"
+      ],
+      "answer": 3,
+      "explain": "每 3 個重複一次：🔵🟣🟣。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-194",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "28、38、48、58、( )，( ) 裡是多少？",
+      "choices": [
+        "68",
+        "70",
+        "69",
+        "67"
+      ],
+      "answer": 0,
+      "explain": "每次多 10。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-195",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "28、23、18、13、( )，( ) 裡是多少？",
+      "choices": [
+        "8",
+        "7",
+        "10",
+        "9"
+      ],
+      "answer": 0,
+      "explain": "每次少 5。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-196",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "6、7、8、9、( )，( ) 裡是多少？",
+      "choices": [
+        "10",
+        "9",
+        "12",
+        "11"
+      ],
+      "answer": 0,
+      "explain": "每次多 1。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-197",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "照規律排下去，( ) 裡是哪一個？\n🔺🟡🔺🟡🔺🟡🔺( )",
+      "choices": [
+        "🟡",
+        "🔵",
+        "🔺",
+        "🔴"
+      ],
+      "answer": 0,
+      "explain": "每 2 個重複一次：🔺🟡。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-198",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "照規律排下去，( ) 裡是哪一個？\n🟢🔵⭐🟢🔵⭐( )",
+      "choices": [
+        "🟢",
+        "⭐",
+        "🔵",
+        "🔴"
+      ],
+      "answer": 0,
+      "explain": "每 3 個重複一次：🟢🔵⭐。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-199",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "照規律排下去，( ) 裡是哪一個？\n🟡🔵🔵🟡🔵🔵( )",
+      "choices": [
+        "🟡",
+        "🔺",
+        "🔴",
+        "🔵"
+      ],
+      "answer": 0,
+      "explain": "每 3 個重複一次：🟡🔵🔵。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g1-s2-200",
+      "subject": "math",
+      "grade": 1,
+      "semester": 2,
+      "unit": "找規律",
+      "curriculum": "R-1-1",
+      "type": "single",
+      "question": "照規律排下去，( ) 裡是哪一個？\n🔺🟣🔺🟣🔺🟣( )",
+      "choices": [
+        "🟢",
+        "🔴",
+        "🔺",
+        "🟣"
+      ],
+      "answer": 2,
+      "explain": "每 2 個重複一次：🔺🟣。",
+      "difficulty": 2
+    }
+  ]
 }

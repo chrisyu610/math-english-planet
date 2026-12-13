@@ -36,18 +36,32 @@ function horn(h,c){switch(h){
 function eyes(n,boss){const y=boss?95:100,col=boss?'#ffe14d':'#fff',pupil='#1d1438';
   const one=(x,r)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+col+'"/><circle cx="'+(x+2)+'" cy="'+(y+2)+'" r="'+(r*.5)+'" fill="'+pupil+'"/><circle cx="'+(x+4)+'" cy="'+(y-3)+'" r="'+(r*.18)+'" fill="#fff"/>';
   if(n===1)return one(100,22);if(n===3)return one(68,12)+one(100,14)+one(132,12);return one(75,15)+one(125,15);}
-function svg(m){const brow=m.boss?'<path d="M55 78 L92 88 M145 78 L108 88" stroke="#1d1438" stroke-width="6" stroke-linecap="round"/>':'';
+function parts(m){
+  const brow=m.boss?'<path d="M55 78 L92 88 M145 78 L108 88" stroke="#1d1438" stroke-width="6" stroke-linecap="round"/>':'';
   const mouth=m.boss?'<path d="M70 130 Q100 150 130 130 Z" fill="#3b0d1e"/><path d="M78 131 L84 140 L90 133 M110 133 L116 140 L122 131" fill="#fff"/>'
     :'<path d="M82 132 Q100 145 118 132" stroke="#1d1438" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="62" cy="122" r="7" fill="#ff8fb1" opacity=".6"/><circle cx="138" cy="122" r="7" fill="#ff8fb1" opacity=".6"/>';
   const extra=m.shape==='mush'?'<circle cx="65" cy="60" r="12" fill="#e24c4c"/><circle cx="130" cy="50" r="15" fill="#e24c4c"/><circle cx="100" cy="35" r="8" fill="#e24c4c"/>':'';
-  return '<svg viewBox="0 0 200 200" role="img" aria-label="'+m.name+'">'+horn(m.horn,m.body)+
+  return horn(m.horn,m.body)+
     '<path d="'+bodyPath(m.shape)+'" fill="'+m.body+'" stroke="rgba(0,0,0,.25)" stroke-width="4" stroke-linejoin="round"/>'+
-    '<ellipse cx="100" cy="140" rx="45" ry="24" fill="'+m.belly+'" opacity=".55"/>'+extra+brow+eyes(m.eyes,m.boss)+mouth+'</svg>';}
+    '<ellipse cx="100" cy="140" rx="45" ry="24" fill="'+m.belly+'" opacity=".55"/>'+extra+brow+eyes(m.eyes,m.boss)+mouth;
+}
+function svg(m,box){
+  const body=parts(m);
+  if(!(m.hook&&window.SXGlyphs&&SXGlyphs.scene))return '<svg viewBox="0 0 200 200" role="img" aria-label="'+m.name+'">'+body+'</svg>';
+  const crown=m.boss&&m.horn!=='crown'?'<path d="M76 76 L86 50 L98 70 L110 44 L122 70 L134 50 L146 76Z" fill="#ffd34d" stroke="#b8860b" stroke-width="3"/>':'';
+  return '<svg viewBox="'+(box||'0 0 200 200')+'" role="img" aria-label="'+m.name+'"><defs><clipPath id="mx"><rect width="200" height="200" rx="28"/></clipPath></defs><g clip-path="url(#mx)">'+SXGlyphs.scene(m.hook)+
+    '<g transform="translate(24,34) scale(0.76)">'+body+'</g>'+crown+'</g></svg>';
+}
+function token(kind,hook,boss){
+  const base=window.SXStory&&SXStory.look?SXStory.look(kind):{shape:'round',horn:'none',body:'#7ee8a2',belly:'#d8ffe8',eyes:2};
+  const m=Object.assign({},base,{name:hook||'怪物',hook:hook,boss:!!boss});
+  return '<span class="mark creature'+(boss?' boss':'')+'">'+svg(m,'32 40 136 148')+'</span>';
+}
 
 /* 年級越高，怪物血量越多一點，維持大約相同的題數 */
 function stage(grade){const pick=SXBank.shuffle(NORMAL.slice()).slice(0,2),boss=BOSS[Math.random()*BOSS.length|0];
   const k=1+(grade-1)*.04;return pick.concat([boss]).map(m=>Object.assign({},m,{hp:Math.round(m.hp*k)}));}
 
 const SKILLS=[['🔥','火球術'],['⚡','閃電擊'],['❄️','冰霜箭'],['🌪️','旋風斬'],['⭐','流星拳'],['💧','水砲'],['🌈','彩虹光束'],['🗡️','勇者之劍']];
-window.SXMonsters={stage,svg,SKILLS};
+window.SXMonsters={stage,svg,token,SKILLS};
 })();

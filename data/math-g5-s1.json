@@ -1,3841 +1,3841 @@
 {
- "subject": "math",
- "grade": 5,
- "semester": 1,
- "units": [
-  {
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3"
-  },
-  {
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4"
-  },
-  {
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5"
-  },
-  {
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6"
-  },
-  {
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2"
-  },
-  {
-   "unit": "小數乘法",
-   "curriculum": "N-5-8"
-  },
-  {
-   "unit": "簡便計算",
-   "curriculum": "R-5-1"
-  },
-  {
-   "unit": "線對稱",
-   "curriculum": "S-5-4"
-  }
- ],
- "questions": [
-  {
-   "id": "math-g5-s1-001",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "下面哪一個數是 14 的倍數？",
-   "choices": [
-    "85",
-    "84",
-    "83",
-    "86"
-   ],
-   "answer": 1,
-   "explain": "84 ÷ 14 = 6，所以 84 是 14 的倍數。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-002",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "45 有幾個因數？",
-   "choices": [
-    "7",
-    "8",
-    "6",
-    "5"
-   ],
-   "answer": 2,
-   "explain": "45 的因數有：1、3、5、9、15、45，共 6 個。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-003",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "下面哪一個數是 18 的因數？",
-   "choices": [
-    "8",
-    "6",
-    "14",
-    "11"
-   ],
-   "answer": 1,
-   "explain": "18 ÷ 6 = 3，可以整除，所以 6 是 18 的因數。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-004",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "下面哪一個數是 45 的因數？",
-   "choices": [
-    "7",
-    "16",
-    "31",
-    "5"
-   ],
-   "answer": 3,
-   "explain": "45 ÷ 5 = 9，可以整除，所以 5 是 45 的因數。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-005",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "59 有幾個因數？",
-   "choices": [
-    "2",
-    "3",
-    "4",
-    "1"
-   ],
-   "answer": 0,
-   "explain": "59 的因數有：1、59，共 2 個。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-006",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "下面哪一個數是 3 的倍數？",
-   "choices": [
-    "29",
-    "28",
-    "27",
-    "26"
-   ],
-   "answer": 2,
-   "explain": "27 ÷ 3 = 9，所以 27 是 3 的倍數。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-007",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "38 有幾個因數？",
-   "choices": [
-    "6",
-    "3",
-    "4",
-    "5"
-   ],
-   "answer": 2,
-   "explain": "38 的因數有：1、2、19、38，共 4 個。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-008",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "35 有幾個因數？",
-   "choices": [
-    "5",
-    "6",
-    "3",
-    "4"
-   ],
-   "answer": 3,
-   "explain": "35 的因數有：1、5、7、35，共 4 個。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-009",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "下面哪一個數是 13 的倍數？",
-   "choices": [
-    "67",
-    "66",
-    "64",
-    "65"
-   ],
-   "answer": 3,
-   "explain": "65 ÷ 13 = 5，所以 65 是 13 的倍數。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-010",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "下面哪一個數是 11 的倍數？",
-   "choices": [
-    "67",
-    "65",
-    "66",
-    "68"
-   ],
-   "answer": 2,
-   "explain": "66 ÷ 11 = 6，所以 66 是 11 的倍數。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-011",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "42 有幾個因數？",
-   "choices": [
-    "7",
-    "10",
-    "9",
-    "8"
-   ],
-   "answer": 3,
-   "explain": "42 的因數有：1、2、3、6、7、14、21、42，共 8 個。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-012",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "下面哪一個數是 60 的因數？",
-   "choices": [
-    "11",
-    "31",
-    "14",
-    "10"
-   ],
-   "answer": 3,
-   "explain": "60 ÷ 10 = 6，可以整除，所以 10 是 60 的因數。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-013",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "下面哪一個數是 5 的倍數？",
-   "choices": [
-    "39",
-    "40",
-    "41",
-    "42"
-   ],
-   "answer": 1,
-   "explain": "40 ÷ 5 = 8，所以 40 是 5 的倍數。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-014",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "下面哪一個數是 8 的倍數？",
-   "choices": [
-    "58",
-    "56",
-    "55",
-    "57"
-   ],
-   "answer": 1,
-   "explain": "56 ÷ 8 = 7，所以 56 是 8 的倍數。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-015",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "下面哪一個數是 90 的因數？",
-   "choices": [
-    "87",
-    "40",
-    "61",
-    "6"
-   ],
-   "answer": 3,
-   "explain": "90 ÷ 6 = 15，可以整除，所以 6 是 90 的因數。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-016",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "33 有幾個因數？",
-   "choices": [
-    "4",
-    "3",
-    "6",
-    "5"
-   ],
-   "answer": 0,
-   "explain": "33 的因數有：1、3、11、33，共 4 個。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-017",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "8 有幾個因數？",
-   "choices": [
-    "6",
-    "4",
-    "5",
-    "3"
-   ],
-   "answer": 1,
-   "explain": "8 的因數有：1、2、4、8，共 4 個。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-018",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "下面哪一個數是 54 的因數？",
-   "choices": [
-    "27",
-    "16",
-    "35",
-    "31"
-   ],
-   "answer": 0,
-   "explain": "54 ÷ 27 = 2，可以整除，所以 27 是 54 的因數。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-019",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "下面哪一個數是 7 的倍數？",
-   "choices": [
-    "29",
-    "30",
-    "27",
-    "28"
-   ],
-   "answer": 3,
-   "explain": "28 ÷ 7 = 4，所以 28 是 7 的倍數。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-020",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "下面哪一個數是 4 的倍數？",
-   "choices": [
-    "35",
-    "37",
-    "36",
-    "38"
-   ],
-   "answer": 2,
-   "explain": "36 ÷ 4 = 9，所以 36 是 4 的倍數。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-021",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "下面哪一個數是 96 的因數？",
-   "choices": [
-    "79",
-    "6",
-    "47",
-    "42"
-   ],
-   "answer": 1,
-   "explain": "96 ÷ 6 = 16，可以整除，所以 6 是 96 的因數。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-022",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "下面哪一個數是 20 的因數？",
-   "choices": [
-    "8",
-    "15",
-    "10",
-    "14"
-   ],
-   "answer": 2,
-   "explain": "20 ÷ 10 = 2，可以整除，所以 10 是 20 的因數。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-023",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "下面哪一個數是 56 的因數？",
-   "choices": [
-    "19",
-    "18",
-    "4",
-    "47"
-   ],
-   "answer": 2,
-   "explain": "56 ÷ 4 = 14，可以整除，所以 4 是 56 的因數。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-024",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "下面哪一個數是 40 的因數？",
-   "choices": [
-    "34",
-    "5",
-    "28",
-    "29"
-   ],
-   "answer": 1,
-   "explain": "40 ÷ 5 = 8，可以整除，所以 5 是 40 的因數。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-025",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "因數與倍數",
-   "curriculum": "N-5-3",
-   "type": "single",
-   "question": "32 有幾個因數？",
-   "choices": [
-    "7",
-    "8",
-    "5",
-    "6"
-   ],
-   "answer": 3,
-   "explain": "32 的因數有：1、2、4、8、16、32，共 6 個。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-026",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "3 和 10 的最小公倍數是多少？",
-   "choices": [
-    "33",
-    "60",
-    "30",
-    "1"
-   ],
-   "answer": 2,
-   "explain": "30 是 3 和 10 共同的倍數中最小的。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-027",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "甲燈每 9 秒閃一次，乙燈每 27 秒閃一次。兩燈同時閃過後，至少再過幾秒會再同時閃？",
-   "choices": [
-    "36",
-    "28",
-    "243",
-    "27"
-   ],
-   "answer": 3,
-   "explain": "求 9 和 27 的最小公倍數：27 秒。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-028",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "4 和 15 的最小公倍數是多少？",
-   "choices": [
-    "64",
-    "60",
-    "1",
-    "120"
-   ],
-   "answer": 1,
-   "explain": "60 是 4 和 15 共同的倍數中最小的。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-029",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "18 和 27 的最大公因數是多少？",
-   "choices": [
-    "9",
-    "54",
-    "18",
-    "4"
-   ],
-   "answer": 0,
-   "explain": "18 和 27 都能被 9 整除，而且 9 是最大的。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-030",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "42 和 12 的最大公因數是多少？",
-   "choices": [
-    "12",
-    "6",
-    "3",
-    "84"
-   ],
-   "answer": 1,
-   "explain": "42 和 12 都能被 6 整除，而且 6 是最大的。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-031",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "28 和 24 的最大公因數是多少？",
-   "choices": [
-    "8",
-    "168",
-    "4",
-    "2"
-   ],
-   "answer": 2,
-   "explain": "28 和 24 都能被 4 整除，而且 4 是最大的。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-032",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "甲燈每 16 秒閃一次，乙燈每 6 秒閃一次。兩燈同時閃過後，至少再過幾秒會再同時閃？",
-   "choices": [
-    "96",
-    "49",
-    "48",
-    "22"
-   ],
-   "answer": 2,
-   "explain": "求 16 和 6 的最小公倍數：48 秒。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-033",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "21 和 12 的最大公因數是多少？",
-   "choices": [
-    "3",
-    "84",
-    "1",
-    "6"
-   ],
-   "answer": 0,
-   "explain": "21 和 12 都能被 3 整除，而且 3 是最大的。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-034",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "甲燈每 6 秒閃一次，乙燈每 3 秒閃一次。兩燈同時閃過後，至少再過幾秒會再同時閃？",
-   "choices": [
-    "18",
-    "7",
-    "9",
-    "6"
-   ],
-   "answer": 3,
-   "explain": "求 6 和 3 的最小公倍數：6 秒。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-035",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "甲燈每 6 秒閃一次，乙燈每 14 秒閃一次。兩燈同時閃過後，至少再過幾秒會再同時閃？",
-   "choices": [
-    "42",
-    "43",
-    "84",
-    "20"
-   ],
-   "answer": 0,
-   "explain": "求 6 和 14 的最小公倍數：42 秒。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-036",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "甲燈每 9 秒閃一次，乙燈每 24 秒閃一次。兩燈同時閃過後，至少再過幾秒會再同時閃？",
-   "choices": [
-    "216",
-    "72",
-    "33",
-    "73"
-   ],
-   "answer": 1,
-   "explain": "求 9 和 24 的最小公倍數：72 秒。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-037",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "8 和 13 的最小公倍數是多少？",
-   "choices": [
-    "208",
-    "112",
-    "104",
-    "1"
-   ],
-   "answer": 2,
-   "explain": "104 是 8 和 13 共同的倍數中最小的。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-038",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "4 和 2 的最小公倍數是多少？",
-   "choices": [
-    "2",
-    "4",
-    "5",
-    "8"
-   ],
-   "answer": 1,
-   "explain": "4 是 4 和 2 共同的倍數中最小的。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-039",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "2 和 15 的最小公倍數是多少？",
-   "choices": [
-    "30",
-    "60",
-    "32",
-    "1"
-   ],
-   "answer": 0,
-   "explain": "30 是 2 和 15 共同的倍數中最小的。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-040",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "6 和 13 的最小公倍數是多少？",
-   "choices": [
-    "78",
-    "84",
-    "1",
-    "156"
-   ],
-   "answer": 0,
-   "explain": "78 是 6 和 13 共同的倍數中最小的。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-041",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "24 和 36 的最大公因數是多少？",
-   "choices": [
-    "6",
-    "12",
-    "72",
-    "24"
-   ],
-   "answer": 1,
-   "explain": "24 和 36 都能被 12 整除，而且 12 是最大的。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-042",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "甲燈每 2 秒閃一次，乙燈每 16 秒閃一次。兩燈同時閃過後，至少再過幾秒會再同時閃？",
-   "choices": [
-    "17",
-    "18",
-    "32",
-    "16"
-   ],
-   "answer": 3,
-   "explain": "求 2 和 16 的最小公倍數：16 秒。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-043",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "30 和 60 的最大公因數是多少？",
-   "choices": [
-    "15",
-    "31",
-    "60",
-    "30"
-   ],
-   "answer": 3,
-   "explain": "30 和 60 都能被 30 整除，而且 30 是最大的。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-044",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "55 和 77 的最大公因數是多少？",
-   "choices": [
-    "385",
-    "5",
-    "22",
-    "11"
-   ],
-   "answer": 3,
-   "explain": "55 和 77 都能被 11 整除，而且 11 是最大的。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-045",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "11 和 7 的最小公倍數是多少？",
-   "choices": [
-    "154",
-    "88",
-    "77",
-    "1"
-   ],
-   "answer": 2,
-   "explain": "77 是 11 和 7 共同的倍數中最小的。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-046",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "甲燈每 5 秒閃一次，乙燈每 8 秒閃一次。兩燈同時閃過後，至少再過幾秒會再同時閃？",
-   "choices": [
-    "80",
-    "13",
-    "41",
-    "40"
-   ],
-   "answer": 3,
-   "explain": "求 5 和 8 的最小公倍數：40 秒。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-047",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "6 和 2 的最小公倍數是多少？",
-   "choices": [
-    "6",
-    "2",
-    "7",
-    "12"
-   ],
-   "answer": 0,
-   "explain": "6 是 6 和 2 共同的倍數中最小的。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-048",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "甲燈每 6 秒閃一次，乙燈每 4 秒閃一次。兩燈同時閃過後，至少再過幾秒會再同時閃？",
-   "choices": [
-    "13",
-    "10",
-    "24",
-    "12"
-   ],
-   "answer": 3,
-   "explain": "求 6 和 4 的最小公倍數：12 秒。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-049",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "6 和 4 的最大公因數是多少？",
-   "choices": [
-    "12",
-    "2",
-    "4",
-    "1"
-   ],
-   "answer": 1,
-   "explain": "6 和 4 都能被 2 整除，而且 2 是最大的。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-050",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "公因數與公倍數",
-   "curriculum": "N-5-4",
-   "type": "single",
-   "question": "13 和 15 的最小公倍數是多少？",
-   "choices": [
-    "390",
-    "195",
-    "208",
-    "1"
-   ],
-   "answer": 1,
-   "explain": "195 是 13 和 15 共同的倍數中最小的。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-051",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "把 20/44 約成最簡分數是多少？",
-   "choices": [
-    "11/5",
-    "5/12",
-    "5/11",
-    "6/11"
-   ],
-   "answer": 2,
-   "explain": "分子分母同除以 4，得 5/11。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-052",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "下面哪一個分數和 7/8 一樣大？",
-   "choices": [
-    "22/24",
-    "28/33",
-    "10/11",
-    "35/40"
-   ],
-   "answer": 3,
-   "explain": "分子分母同乘 5：35/40。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-053",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "把 35/55 約成最簡分數是多少？",
-   "choices": [
-    "17/27",
-    "7/12",
-    "7/11",
-    "8/11"
-   ],
-   "answer": 2,
-   "explain": "分子分母同除以 5，得 7/11。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-054",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "下面哪一個分數和 5/7 一樣大？",
-   "choices": [
-    "25/36",
-    "31/42",
-    "15/21",
-    "11/13"
-   ],
-   "answer": 2,
-   "explain": "分子分母同乘 3：15/21。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-055",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "1/5 = ( )/15，( ) 裡是多少？",
-   "choices": [
-    "4",
-    "3",
-    "5",
-    "2"
-   ],
-   "answer": 1,
-   "explain": "分母乘 3，分子也要乘 3：1 × 3 = 3。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-056",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "下面哪一個分數和 4/7 一樣大？",
-   "choices": [
-    "12/22",
-    "9/12",
-    "8/14",
-    "21/35"
-   ],
-   "answer": 2,
-   "explain": "分子分母同乘 2：8/14。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-057",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "5/8 = ( )/16，( ) 裡是多少？",
-   "choices": [
-    "11",
-    "9",
-    "7",
-    "10"
-   ],
-   "answer": 3,
-   "explain": "分母乘 2，分子也要乘 2：5 × 2 = 10。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-058",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "2/4 = ( )/16，( ) 裡是多少？",
-   "choices": [
-    "6",
-    "8",
-    "9",
-    "7"
-   ],
-   "answer": 1,
-   "explain": "分母乘 4，分子也要乘 4：2 × 4 = 8。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-059",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "下面哪一個分數和 6/7 一樣大？",
-   "choices": [
-    "10/11",
-    "25/28",
-    "12/14",
-    "36/43"
-   ],
-   "answer": 2,
-   "explain": "分子分母同乘 2：12/14。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-060",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "下面哪一個分數和 5/9 一樣大？",
-   "choices": [
-    "9/13",
-    "25/46",
-    "21/36",
-    "10/18"
-   ],
-   "answer": 3,
-   "explain": "分子分母同乘 2：10/18。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-061",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "4/8 = ( )/16，( ) 裡是多少？",
-   "choices": [
-    "8",
-    "9",
-    "7",
-    "6"
-   ],
-   "answer": 0,
-   "explain": "分母乘 2，分子也要乘 2：4 × 2 = 8。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-062",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "把 25/55 約成最簡分數是多少？",
-   "choices": [
-    "5/12",
-    "12/27",
-    "6/11",
-    "5/11"
-   ],
-   "answer": 3,
-   "explain": "分子分母同除以 5，得 5/11。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-063",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "下面哪一個分數和 3/6 一樣大？",
-   "choices": [
-    "12/25",
-    "18/36",
-    "7/12",
-    "5/8"
-   ],
-   "answer": 1,
-   "explain": "分子分母同乘 6：18/36。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-064",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "下面哪一個分數和 6/8 一樣大？",
-   "choices": [
-    "8/10",
-    "24/33",
-    "13/16",
-    "18/24"
-   ],
-   "answer": 3,
-   "explain": "分子分母同乘 3：18/24。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-065",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "1/3 = ( )/9，( ) 裡是多少？",
-   "choices": [
-    "2",
-    "5",
-    "3",
-    "4"
-   ],
-   "answer": 2,
-   "explain": "分母乘 3，分子也要乘 3：1 × 3 = 3。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-066",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "下面哪一個分數和 1/9 一樣大？",
-   "choices": [
-    "4/12",
-    "6/54",
-    "4/37",
-    "4/27"
-   ],
-   "answer": 1,
-   "explain": "分子分母同乘 6：6/54。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-067",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "下面哪一個分數和 2/5 一樣大？",
-   "choices": [
-    "6/16",
-    "12/30",
-    "11/25",
-    "7/10"
-   ],
-   "answer": 1,
-   "explain": "分子分母同乘 6：12/30。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-068",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "6/8 = ( )/32，( ) 裡是多少？",
-   "choices": [
-    "25",
-    "23",
-    "10",
-    "24"
-   ],
-   "answer": 3,
-   "explain": "分母乘 4，分子也要乘 4：6 × 4 = 24。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-069",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "下面哪一個分數和 2/8 一樣大？",
-   "choices": [
-    "13/48",
-    "10/40",
-    "4/17",
-    "8/14"
-   ],
-   "answer": 1,
-   "explain": "分子分母同乘 5：10/40。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-070",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "把 36/44 約成最簡分數是多少？",
-   "choices": [
-    "11/9",
-    "10/11",
-    "9/12",
-    "9/11"
-   ],
-   "answer": 3,
-   "explain": "分子分母同除以 4，得 9/11。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-071",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "把 3/27 約成最簡分數是多少？",
-   "choices": [
-    "2/9",
-    "1/13",
-    "1/9",
-    "1/10"
-   ],
-   "answer": 2,
-   "explain": "分子分母同除以 3，得 1/9。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-072",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "2/9 = ( )/18，( ) 裡是多少？",
-   "choices": [
-    "3",
-    "6",
-    "5",
-    "4"
-   ],
-   "answer": 3,
-   "explain": "分母乘 2，分子也要乘 2：2 × 2 = 4。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-073",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "6/9 = ( )/45，( ) 裡是多少？",
-   "choices": [
-    "31",
-    "29",
-    "11",
-    "30"
-   ],
-   "answer": 3,
-   "explain": "分母乘 5，分子也要乘 5：6 × 5 = 30。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-074",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "下面哪一個分數和 1/5 一樣大？",
-   "choices": [
-    "2/10",
-    "3/16",
-    "7/11",
-    "7/30"
-   ],
-   "answer": 0,
-   "explain": "分子分母同乘 2：2/10。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-075",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "擴分與約分",
-   "curriculum": "N-5-5",
-   "type": "single",
-   "question": "3/5 = ( )/30，( ) 裡是多少？",
-   "choices": [
-    "18",
-    "19",
-    "9",
-    "17"
-   ],
-   "answer": 0,
-   "explain": "分母乘 6，分子也要乘 6：3 × 6 = 18。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-076",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "3/4 + 1/6 = ?",
-   "choices": [
-    "2/5",
-    "23/24",
-    "11/12",
-    "1/3"
-   ],
-   "answer": 2,
-   "explain": "先通分成分母 12：9/12 + 2/12 = 11/12。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-077",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "6/7 - 1/5 = ?",
-   "choices": [
-    "23/35",
-    "24/35",
-    "2又1/2",
-    "1又2/35"
-   ],
-   "answer": 0,
-   "explain": "先通分成分母 35：30/35 - 7/35 = 23/35。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-078",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "1/3 + 2/5 = ?",
-   "choices": [
-    "3/8",
-    "11/15",
-    "4/5",
-    "1/5"
-   ],
-   "answer": 1,
-   "explain": "先通分成分母 15：5/15 + 6/15 = 11/15。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-079",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "7/8 + 2/5 = ?",
-   "choices": [
-    "1又11/40",
-    "9/40",
-    "9/13",
-    "1又3/10"
-   ],
-   "answer": 0,
-   "explain": "先通分成分母 40：35/40 + 16/40 = 1又11/40。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-080",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "4/5 + 1/4 = ?",
-   "choices": [
-    "1又1/10",
-    "1又1/20",
-    "5/9",
-    "1/4"
-   ],
-   "answer": 1,
-   "explain": "先通分成分母 20：16/20 + 5/20 = 1又1/20。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-081",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "1/2 - 1/6 = ?",
-   "choices": [
-    "2/3",
-    "1/3",
-    "1/4",
-    "5/12"
-   ],
-   "answer": 1,
-   "explain": "先通分成分母 6：3/6 - 1/6 = 1/3。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-082",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "3/7 + 3/5 = ?",
-   "choices": [
-    "6/35",
-    "1/2",
-    "1又1/35",
-    "1又2/35"
-   ],
-   "answer": 2,
-   "explain": "先通分成分母 35：15/35 + 21/35 = 1又1/35。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-083",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "5/7 + 1/9 = ?",
-   "choices": [
-    "53/63",
-    "2/21",
-    "3/8",
-    "52/63"
-   ],
-   "answer": 3,
-   "explain": "先通分成分母 63：45/63 + 7/63 = 52/63。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-084",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "3/4 - 2/5 = ?",
-   "choices": [
-    "7/20",
-    "2/5",
-    "1",
-    "1又3/20"
-   ],
-   "answer": 0,
-   "explain": "先通分成分母 20：15/20 - 8/20 = 7/20。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-085",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "6/7 + 2/3 = ?",
-   "choices": [
-    "1又11/21",
-    "8/21",
-    "1又4/7",
-    "4/5"
-   ],
-   "answer": 0,
-   "explain": "先通分成分母 21：18/21 + 14/21 = 1又11/21。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-086",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "5/6 + 2/3 = ?",
-   "choices": [
-    "1又1/6",
-    "1又1/2",
-    "7/9",
-    "1又5/9"
-   ],
-   "answer": 1,
-   "explain": "先通分成分母 6：5/6 + 4/6 = 1又1/2。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-087",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "1/2 + 1/7 = ?",
-   "choices": [
-    "1/7",
-    "9/14",
-    "2/9",
-    "5/7"
-   ],
-   "answer": 1,
-   "explain": "先通分成分母 14：7/14 + 2/14 = 9/14。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-088",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "1/8 + 4/9 = ?",
-   "choices": [
-    "41/72",
-    "7/12",
-    "5/72",
-    "5/17"
-   ],
-   "answer": 0,
-   "explain": "先通分成分母 72：9/72 + 32/72 = 41/72。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-089",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "5/8 + 3/4 = ?",
-   "choices": [
-    "1又13/32",
-    "1",
-    "1又3/8",
-    "2/3"
-   ],
-   "answer": 2,
-   "explain": "先通分成分母 8：5/8 + 6/8 = 1又3/8。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-090",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "2/3 + 3/4 = ?",
-   "choices": [
-    "5/12",
-    "1又1/2",
-    "1又5/12",
-    "5/7"
-   ],
-   "answer": 2,
-   "explain": "先通分成分母 12：8/12 + 9/12 = 1又5/12。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-091",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "5/8 + 4/5 = ?",
-   "choices": [
-    "9/13",
-    "1又9/20",
-    "1又17/40",
-    "9/40"
-   ],
-   "answer": 2,
-   "explain": "先通分成分母 40：25/40 + 32/40 = 1又17/40。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-092",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "1/2 + 4/5 = ?",
-   "choices": [
-    "1又3/10",
-    "5/7",
-    "1又2/5",
-    "1/2"
-   ],
-   "answer": 0,
-   "explain": "先通分成分母 10：5/10 + 8/10 = 1又3/10。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-093",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "3/7 + 7/9 = ?",
-   "choices": [
-    "1又13/63",
-    "1又2/9",
-    "5/8",
-    "10/63"
-   ],
-   "answer": 0,
-   "explain": "先通分成分母 63：27/63 + 49/63 = 1又13/63。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-094",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "5/7 + 1/2 = ?",
-   "choices": [
-    "3/7",
-    "1又2/7",
-    "2/3",
-    "1又3/14"
-   ],
-   "answer": 3,
-   "explain": "先通分成分母 14：10/14 + 7/14 = 1又3/14。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-095",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "6/7 - 5/6 = ?",
-   "choices": [
-    "1/42",
-    "1",
-    "1又29/42",
-    "1/21"
-   ],
-   "answer": 0,
-   "explain": "先通分成分母 42：36/42 - 35/42 = 1/42。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-096",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "2/3 + 4/7 = ?",
-   "choices": [
-    "1又5/21",
-    "2/7",
-    "3/5",
-    "1又2/7"
-   ],
-   "answer": 0,
-   "explain": "先通分成分母 21：14/21 + 12/21 = 1又5/21。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-097",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "7/8 - 1/7 = ?",
-   "choices": [
-    "3/4",
-    "6",
-    "1又1/56",
-    "41/56"
-   ],
-   "answer": 3,
-   "explain": "先通分成分母 56：49/56 - 8/56 = 41/56。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-098",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "1/3 + 1/2 = ?",
-   "choices": [
-    "1/3",
-    "5/6",
-    "2/5",
-    "1"
-   ],
-   "answer": 1,
-   "explain": "先通分成分母 6：2/6 + 3/6 = 5/6。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-099",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "6/7 + 1/2 = ?",
-   "choices": [
-    "1/2",
-    "1又5/14",
-    "1又3/7",
-    "7/9"
-   ],
-   "answer": 1,
-   "explain": "先通分成分母 14：12/14 + 7/14 = 1又5/14。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-100",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "異分母分數加減",
-   "curriculum": "N-5-6",
-   "type": "single",
-   "question": "5/7 - 2/3 = ?",
-   "choices": [
-    "1/21",
-    "1又8/21",
-    "2/21",
-    "3/4"
-   ],
-   "answer": 0,
-   "explain": "先通分成分母 21：15/21 - 14/21 = 1/21。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-101",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "梯形的上底 23 公分、下底 28 公分、高 10 公分，面積是幾平方公分？",
-   "choices": [
-    "510",
-    "265",
-    "3220",
-    "255"
-   ],
-   "answer": 3,
-   "explain": "梯形面積 = (上底 + 下底) × 高 ÷ 2 = (23 + 28) × 10 ÷ 2 = 255。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-102",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "平行四邊形的底是 4 公分、高是 15 公分，面積是幾平方公分？",
-   "choices": [
-    "30",
-    "61",
-    "38",
-    "60"
-   ],
-   "answer": 3,
-   "explain": "平行四邊形面積 = 底 × 高 = 60 平方公分。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-103",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "梯形的上底 12 公分、下底 13 公分、高 4 公分，面積是幾平方公分？",
-   "choices": [
-    "51",
-    "100",
-    "312",
-    "50"
-   ],
-   "answer": 3,
-   "explain": "梯形面積 = (上底 + 下底) × 高 ÷ 2 = (12 + 13) × 4 ÷ 2 = 50。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-104",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "平行四邊形的底是 24 公分、高是 20 公分，面積是幾平方公分？",
-   "choices": [
-    "480",
-    "490",
-    "240",
-    "88"
-   ],
-   "answer": 0,
-   "explain": "平行四邊形面積 = 底 × 高 = 480 平方公分。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-105",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "平行四邊形的底是 25 公分、高是 14 公分，面積是幾平方公分？",
-   "choices": [
-    "175",
-    "78",
-    "360",
-    "350"
-   ],
-   "answer": 3,
-   "explain": "平行四邊形面積 = 底 × 高 = 350 平方公分。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-106",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "梯形的上底 3 公分、下底 5 公分、高 3 公分，面積是幾平方公分？",
-   "choices": [
-    "12",
-    "24",
-    "11",
-    "13"
-   ],
-   "answer": 0,
-   "explain": "梯形面積 = (上底 + 下底) × 高 ÷ 2 = (3 + 5) × 3 ÷ 2 = 12。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-107",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "平行四邊形的底是 13 公分、高是 3 公分，面積是幾平方公分？",
-   "choices": [
-    "32",
-    "40",
-    "38",
-    "39"
-   ],
-   "answer": 3,
-   "explain": "平行四邊形面積 = 底 × 高 = 39 平方公分。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-108",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "梯形的上底 6 公分、下底 22 公分、高 13 公分，面積是幾平方公分？",
-   "choices": [
-    "182",
-    "192",
-    "364",
-    "858"
-   ],
-   "answer": 0,
-   "explain": "梯形面積 = (上底 + 下底) × 高 ÷ 2 = (6 + 22) × 13 ÷ 2 = 182。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-109",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "梯形的上底 5 公分、下底 13 公分、高 3 公分，面積是幾平方公分？",
-   "choices": [
-    "27",
-    "54",
-    "28",
-    "26"
-   ],
-   "answer": 0,
-   "explain": "梯形面積 = (上底 + 下底) × 高 ÷ 2 = (5 + 13) × 3 ÷ 2 = 27。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-110",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "平行四邊形的底是 29 公分、高是 15 公分，面積是幾平方公分？",
-   "choices": [
-    "425",
-    "88",
-    "435",
-    "445"
-   ],
-   "answer": 2,
-   "explain": "平行四邊形面積 = 底 × 高 = 435 平方公分。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-111",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "三角形的底是 8 公分、高是 7 公分，面積是幾平方公分？",
-   "choices": [
-    "29",
-    "28",
-    "56",
-    "15"
-   ],
-   "answer": 1,
-   "explain": "三角形面積 = 底 × 高 ÷ 2 = 28 平方公分。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-112",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "平行四邊形的底是 26 公分、高是 13 公分，面積是幾平方公分？",
-   "choices": [
-    "348",
-    "78",
-    "169",
-    "338"
-   ],
-   "answer": 3,
-   "explain": "平行四邊形面積 = 底 × 高 = 338 平方公分。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-113",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "平行四邊形的底是 24 公分、高是 16 公分，面積是幾平方公分？",
-   "choices": [
-    "80",
-    "384",
-    "192",
-    "394"
-   ],
-   "answer": 1,
-   "explain": "平行四邊形面積 = 底 × 高 = 384 平方公分。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-114",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "三角形的底是 16 公分、高是 15 公分，面積是幾平方公分？",
-   "choices": [
-    "130",
-    "240",
-    "31",
-    "120"
-   ],
-   "answer": 3,
-   "explain": "三角形面積 = 底 × 高 ÷ 2 = 120 平方公分。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-115",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "平行四邊形的底是 28 公分、高是 12 公分，面積是幾平方公分？",
-   "choices": [
-    "346",
-    "80",
-    "168",
-    "336"
-   ],
-   "answer": 3,
-   "explain": "平行四邊形面積 = 底 × 高 = 336 平方公分。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-116",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "梯形的上底 16 公分、下底 17 公分、高 16 公分，面積是幾平方公分？",
-   "choices": [
-    "2176",
-    "274",
-    "528",
-    "264"
-   ],
-   "answer": 3,
-   "explain": "梯形面積 = (上底 + 下底) × 高 ÷ 2 = (16 + 17) × 16 ÷ 2 = 264。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-117",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "梯形的上底 13 公分、下底 22 公分、高 6 公分，面積是幾平方公分？",
-   "choices": [
-    "105",
-    "858",
-    "115",
-    "210"
-   ],
-   "answer": 0,
-   "explain": "梯形面積 = (上底 + 下底) × 高 ÷ 2 = (13 + 22) × 6 ÷ 2 = 105。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-118",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "三角形的底是 10 公分、高是 9 公分，面積是幾平方公分？",
-   "choices": [
-    "90",
-    "19",
-    "45",
-    "46"
-   ],
-   "answer": 2,
-   "explain": "三角形面積 = 底 × 高 ÷ 2 = 45 平方公分。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-119",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "平行四邊形的底是 18 公分、高是 10 公分，面積是幾平方公分？",
-   "choices": [
-    "90",
-    "56",
-    "180",
-    "190"
-   ],
-   "answer": 2,
-   "explain": "平行四邊形面積 = 底 × 高 = 180 平方公分。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-120",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "梯形的上底 7 公分、下底 25 公分、高 5 公分，面積是幾平方公分？",
-   "choices": [
-    "80",
-    "81",
-    "160",
-    "79"
-   ],
-   "answer": 0,
-   "explain": "梯形面積 = (上底 + 下底) × 高 ÷ 2 = (7 + 25) × 5 ÷ 2 = 80。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-121",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "三角形的底是 30 公分、高是 13 公分，面積是幾平方公分？",
-   "choices": [
-    "195",
-    "390",
-    "43",
-    "205"
-   ],
-   "answer": 0,
-   "explain": "三角形面積 = 底 × 高 ÷ 2 = 195 平方公分。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-122",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "平行四邊形的底是 22 公分、高是 11 公分，面積是幾平方公分？",
-   "choices": [
-    "252",
-    "66",
-    "242",
-    "121"
-   ],
-   "answer": 2,
-   "explain": "平行四邊形面積 = 底 × 高 = 242 平方公分。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-123",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "梯形的上底 3 公分、下底 9 公分、高 5 公分，面積是幾平方公分？",
-   "choices": [
-    "60",
-    "31",
-    "30",
-    "29"
-   ],
-   "answer": 2,
-   "explain": "梯形面積 = (上底 + 下底) × 高 ÷ 2 = (3 + 9) × 5 ÷ 2 = 30。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-124",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "梯形的上底 10 公分、下底 13 公分、高 6 公分，面積是幾平方公分？",
-   "choices": [
-    "69",
-    "390",
-    "138",
-    "70"
-   ],
-   "answer": 0,
-   "explain": "梯形面積 = (上底 + 下底) × 高 ÷ 2 = (10 + 13) × 6 ÷ 2 = 69。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-125",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "多邊形面積",
-   "curriculum": "S-5-2",
-   "type": "single",
-   "question": "梯形的上底 4 公分、下底 27 公分、高 12 公分，面積是幾平方公分？",
-   "choices": [
-    "648",
-    "186",
-    "372",
-    "196"
-   ],
-   "answer": 1,
-   "explain": "梯形面積 = (上底 + 下底) × 高 ÷ 2 = (4 + 27) × 12 ÷ 2 = 186。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-126",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "7.78 × 1000 = ?",
-   "choices": [
-    "7880",
-    "7780",
-    "778",
-    "77800"
-   ],
-   "answer": 1,
-   "explain": "乘以 1000，小數點往右移 3 位，答案 7780。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-127",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "6.4 × 1.4 = ?",
-   "choices": [
-    "89.6",
-    "8.96",
-    "0.896",
-    "9.96"
-   ],
-   "answer": 1,
-   "explain": "64 × 14 = 896，共兩位小數，答案 8.96。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-128",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "1.9 × 0.9 = ?",
-   "choices": [
-    "1.71",
-    "2.71",
-    "17.1",
-    "0.171"
-   ],
-   "answer": 0,
-   "explain": "19 × 9 = 171，共兩位小數，答案 1.71。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-129",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "7.6 × 1.7 = ?",
-   "choices": [
-    "1.292",
-    "129.2",
-    "12.92",
-    "13.92"
-   ],
-   "answer": 2,
-   "explain": "76 × 17 = 1292，共兩位小數，答案 12.92。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-130",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "7.1 × 0.4 = ?",
-   "choices": [
-    "2.84",
-    "0.284",
-    "28.4",
-    "3.84"
-   ],
-   "answer": 0,
-   "explain": "71 × 4 = 284，共兩位小數，答案 2.84。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-131",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "4.07 × 10 = ?",
-   "choices": [
-    "4.07",
-    "407",
-    "40.7",
-    "41.7"
-   ],
-   "answer": 2,
-   "explain": "乘以 10，小數點往右移 1 位，答案 40.7。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-132",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "4.58 × 10 = ?",
-   "choices": [
-    "4.58",
-    "45.8",
-    "46.8",
-    "458"
-   ],
-   "answer": 1,
-   "explain": "乘以 10，小數點往右移 1 位，答案 45.8。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-133",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "4.26 × 100 = ?",
-   "choices": [
-    "426",
-    "436",
-    "416",
-    "4260"
-   ],
-   "answer": 0,
-   "explain": "乘以 100，小數點往右移 2 位，答案 426。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-134",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "2.7 × 0.7 = ?",
-   "choices": [
-    "18.9",
-    "1.89",
-    "2.89",
-    "0.189"
-   ],
-   "answer": 1,
-   "explain": "27 × 7 = 189，共兩位小數，答案 1.89。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-135",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "2.5 × 0.3 = ?",
-   "choices": [
-    "0.85",
-    "0.075",
-    "7.5",
-    "0.75"
-   ],
-   "answer": 3,
-   "explain": "25 × 3 = 75，共兩位小數，答案 0.75。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-136",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "6.2 × 0.9 = ?",
-   "choices": [
-    "0.558",
-    "5.58",
-    "55.8",
-    "6.58"
-   ],
-   "answer": 1,
-   "explain": "62 × 9 = 558，共兩位小數，答案 5.58。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-137",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "6.94 × 100 = ?",
-   "choices": [
-    "684",
-    "694",
-    "6940",
-    "704"
-   ],
-   "answer": 1,
-   "explain": "乘以 100，小數點往右移 2 位，答案 694。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-138",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "4.6 × 0.3 = ?",
-   "choices": [
-    "2.38",
-    "1.38",
-    "0.138",
-    "13.8"
-   ],
-   "answer": 1,
-   "explain": "46 × 3 = 138，共兩位小數，答案 1.38。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-139",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "3.74 × 1000 = ?",
-   "choices": [
-    "374",
-    "3740",
-    "3840",
-    "37400"
-   ],
-   "answer": 1,
-   "explain": "乘以 1000，小數點往右移 3 位，答案 3740。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-140",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "5.3 × 0.9 = ?",
-   "choices": [
-    "0.477",
-    "4.77",
-    "47.7",
-    "5.77"
-   ],
-   "answer": 1,
-   "explain": "53 × 9 = 477，共兩位小數，答案 4.77。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-141",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "2.5 × 4 = ?",
-   "choices": [
-    "100",
-    "1",
-    "11",
-    "10"
-   ],
-   "answer": 3,
-   "explain": "25 × 40 = 1000，共兩位小數，答案 10。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-142",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "6.35 × 1000 = ?",
-   "choices": [
-    "635",
-    "6350",
-    "63500",
-    "6450"
-   ],
-   "answer": 1,
-   "explain": "乘以 1000，小數點往右移 3 位，答案 6350。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-143",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "9.3 × 2.5 = ?",
-   "choices": [
-    "232.5",
-    "24.25",
-    "2.325",
-    "23.25"
-   ],
-   "answer": 3,
-   "explain": "93 × 25 = 2325，共兩位小數，答案 23.25。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-144",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "4.33 × 1000 = ?",
-   "choices": [
-    "433",
-    "43300",
-    "4430",
-    "4330"
-   ],
-   "answer": 3,
-   "explain": "乘以 1000，小數點往右移 3 位，答案 4330。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-145",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "9.4 × 2.1 = ?",
-   "choices": [
-    "19.74",
-    "20.74",
-    "197.4",
-    "1.974"
-   ],
-   "answer": 0,
-   "explain": "94 × 21 = 1974，共兩位小數，答案 19.74。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-146",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "5.74 × 100 = ?",
-   "choices": [
-    "584",
-    "564",
-    "5740",
-    "574"
-   ],
-   "answer": 3,
-   "explain": "乘以 100，小數點往右移 2 位，答案 574。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-147",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "1.3 × 1.8 = ?",
-   "choices": [
-    "23.4",
-    "3.34",
-    "0.234",
-    "2.34"
-   ],
-   "answer": 3,
-   "explain": "13 × 18 = 234，共兩位小數，答案 2.34。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-148",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "4.3 × 1.6 = ?",
-   "choices": [
-    "0.688",
-    "68.8",
-    "7.88",
-    "6.88"
-   ],
-   "answer": 3,
-   "explain": "43 × 16 = 688，共兩位小數，答案 6.88。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-149",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "5.73 × 10 = ?",
-   "choices": [
-    "573",
-    "58.3",
-    "5.73",
-    "57.3"
-   ],
-   "answer": 3,
-   "explain": "乘以 10，小數點往右移 1 位，答案 57.3。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-150",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "小數乘法",
-   "curriculum": "N-5-8",
-   "type": "single",
-   "question": "6 × 0.9 = ?",
-   "choices": [
-    "0.54",
-    "6.4",
-    "54",
-    "5.4"
-   ],
-   "answer": 3,
-   "explain": "60 × 9 = 540，共兩位小數，答案 5.4。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-151",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "41 × 80 + 41 × 20 = ?",
-   "choices": [
-    "4100",
-    "3300",
-    "4000",
-    "4200"
-   ],
-   "answer": 0,
-   "explain": "提出共同的 41：41 × (80 + 20) = 41 × 100 = 4100。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-152",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "(84 + 16) × 5 = ?",
-   "choices": [
-    "500",
-    "164",
-    "510",
-    "490"
-   ],
-   "answer": 0,
-   "explain": "括號裡是 100，100 × 5 = 500。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-153",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "99 × 10 = ?",
-   "choices": [
-    "990",
-    "980",
-    "1000",
-    "1010"
-   ],
-   "answer": 0,
-   "explain": "99 × 10 = 100 × 10 - 10 = 990。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-154",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "99 × 37 = ?",
-   "choices": [
-    "3563",
-    "3663",
-    "3700",
-    "3763"
-   ],
-   "answer": 1,
-   "explain": "99 × 37 = 100 × 37 - 37 = 3663。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-155",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "(47 + 53) × 5 = ?",
-   "choices": [
-    "500",
-    "490",
-    "312",
-    "510"
-   ],
-   "answer": 0,
-   "explain": "括號裡是 100，100 × 5 = 500。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-156",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "99 × 6 = ?",
-   "choices": [
-    "584",
-    "594",
-    "600",
-    "604"
-   ],
-   "answer": 1,
-   "explain": "99 × 6 = 100 × 6 - 6 = 594。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-157",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "(85 + 15) × 9 = ?",
-   "choices": [
-    "910",
-    "900",
-    "220",
-    "890"
-   ],
-   "answer": 1,
-   "explain": "括號裡是 100，100 × 9 = 900。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-158",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "99 × 15 = ?",
-   "choices": [
-    "1485",
-    "1500",
-    "1385",
-    "1585"
-   ],
-   "answer": 0,
-   "explain": "99 × 15 = 100 × 15 - 15 = 1485。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-159",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "125 × 19 × 8 = ?",
-   "choices": [
-    "2383",
-    "19000",
-    "19100",
-    "18900"
-   ],
-   "answer": 1,
-   "explain": "先算 125 × 8 = 1000，再乘 19。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-160",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "(84 + 16) × 6 = ?",
-   "choices": [
-    "600",
-    "590",
-    "180",
-    "610"
-   ],
-   "answer": 0,
-   "explain": "括號裡是 100，100 × 6 = 600。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-161",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "(33 + 67) × 8 = ?",
-   "choices": [
-    "810",
-    "569",
-    "790",
-    "800"
-   ],
-   "answer": 3,
-   "explain": "括號裡是 100，100 × 8 = 800。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-162",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "99 × 24 = ?",
-   "choices": [
-    "2400",
-    "2276",
-    "2476",
-    "2376"
-   ],
-   "answer": 3,
-   "explain": "99 × 24 = 100 × 24 - 24 = 2376。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-163",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "(63 + 37) × 4 = ?",
-   "choices": [
-    "410",
-    "390",
-    "211",
-    "400"
-   ],
-   "answer": 3,
-   "explain": "括號裡是 100，100 × 4 = 400。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-164",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "99 × 30 = ?",
-   "choices": [
-    "3000",
-    "2970",
-    "3070",
-    "2870"
-   ],
-   "answer": 1,
-   "explain": "99 × 30 = 100 × 30 - 30 = 2970。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-165",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "125 × 16 × 8 = ?",
-   "choices": [
-    "16100",
-    "16000",
-    "15900",
-    "2008"
-   ],
-   "answer": 1,
-   "explain": "先算 125 × 8 = 1000，再乘 16。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-166",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "20 × 34 × 5 = ?",
-   "choices": [
-    "685",
-    "3400",
-    "3300",
-    "3500"
-   ],
-   "answer": 1,
-   "explain": "先算 20 × 5 = 100，再乘 34。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-167",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "(39 + 61) × 3 = ?",
-   "choices": [
-    "290",
-    "300",
-    "222",
-    "310"
-   ],
-   "answer": 1,
-   "explain": "括號裡是 100，100 × 3 = 300。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-168",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "12 × 19 + 12 × 81 = ?",
-   "choices": [
-    "1200",
-    "1100",
-    "1300",
-    "309"
-   ],
-   "answer": 0,
-   "explain": "提出共同的 12：12 × (19 + 81) = 12 × 100 = 1200。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-169",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "25 × 8 × 4 = ?",
-   "choices": [
-    "810",
-    "800",
-    "204",
-    "790"
-   ],
-   "answer": 1,
-   "explain": "先算 25 × 4 = 100，再乘 8。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-170",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "99 × 48 = ?",
-   "choices": [
-    "4800",
-    "4652",
-    "4752",
-    "4852"
-   ],
-   "answer": 2,
-   "explain": "99 × 48 = 100 × 48 - 48 = 4752。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-171",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "125 × 33 × 8 = ?",
-   "choices": [
-    "33000",
-    "32900",
-    "33100",
-    "4133"
-   ],
-   "answer": 0,
-   "explain": "先算 125 × 8 = 1000，再乘 33。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-172",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "26 × 46 + 26 × 54 = ?",
-   "choices": [
-    "2500",
-    "1250",
-    "2600",
-    "2700"
-   ],
-   "answer": 2,
-   "explain": "提出共同的 26：26 × (46 + 54) = 26 × 100 = 2600。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-173",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "(63 + 37) × 6 = ?",
-   "choices": [
-    "285",
-    "610",
-    "590",
-    "600"
-   ],
-   "answer": 3,
-   "explain": "括號裡是 100，100 × 6 = 600。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-174",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "(15 + 85) × 3 = ?",
-   "choices": [
-    "270",
-    "310",
-    "300",
-    "290"
-   ],
-   "answer": 2,
-   "explain": "括號裡是 100，100 × 3 = 300。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-175",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "簡便計算",
-   "curriculum": "R-5-1",
-   "type": "single",
-   "question": "22 × 20 + 22 × 80 = ?",
-   "choices": [
-    "2200",
-    "2100",
-    "2300",
-    "520"
-   ],
-   "answer": 0,
-   "explain": "提出共同的 22：22 × (20 + 80) = 22 × 100 = 2200。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-176",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "長方形有幾條對稱軸？",
-   "choices": [
-    "2",
-    "3",
-    "1",
-    "0"
-   ],
-   "answer": 0,
-   "explain": "長方形有 2 條對稱軸。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-177",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "線對稱圖形上，A 點到對稱軸的距離是 2 公分，A 的對稱點到對稱軸的距離是幾公分？",
-   "choices": [
-    "2",
-    "4",
-    "1",
-    "3"
-   ],
-   "answer": 0,
-   "explain": "對稱點到對稱軸的距離相等，都是 2 公分。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-178",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "正三角形有幾條對稱軸？",
-   "choices": [
-    "6",
-    "3",
-    "4",
-    "5"
-   ],
-   "answer": 1,
-   "explain": "正三角形有 3 條對稱軸。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-179",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "平行四邊形（不是長方形或菱形）有幾條對稱軸？",
-   "choices": [
-    "3",
-    "2",
-    "0",
-    "4"
-   ],
-   "answer": 2,
-   "explain": "平行四邊形（不是長方形或菱形）有 0 條對稱軸。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-180",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "菱形有幾條對稱軸？",
-   "choices": [
-    "0",
-    "3",
-    "2",
-    "1"
-   ],
-   "answer": 2,
-   "explain": "菱形有 2 條對稱軸。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-181",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "線對稱圖形上，A 點和它的對稱點相距 32 公分，A 點到對稱軸的距離是幾公分？",
-   "choices": [
-    "15",
-    "17",
-    "32",
-    "16"
-   ],
-   "answer": 3,
-   "explain": "對稱軸在正中間，32 ÷ 2 = 16 公分。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-182",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "線對稱圖形上，A 點到對稱軸的距離是 12 公分，A 的對稱點到對稱軸的距離是幾公分？",
-   "choices": [
-    "24",
-    "12",
-    "11",
-    "13"
-   ],
-   "answer": 1,
-   "explain": "對稱點到對稱軸的距離相等，都是 12 公分。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-183",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "正八邊形有幾條對稱軸？",
-   "choices": [
-    "1",
-    "8",
-    "0",
-    "2"
-   ],
-   "answer": 1,
-   "explain": "正八邊形有 8 條對稱軸。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-184",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "線對稱圖形上，A 點和它的對稱點相距 4 公分，A 點到對稱軸的距離是幾公分？",
-   "choices": [
-    "4",
-    "2",
-    "1",
-    "3"
-   ],
-   "answer": 1,
-   "explain": "對稱軸在正中間，4 ÷ 2 = 2 公分。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-185",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "線對稱圖形上，A 點和它的對稱點相距 40 公分，A 點到對稱軸的距離是幾公分？",
-   "choices": [
-    "20",
-    "40",
-    "21",
-    "19"
-   ],
-   "answer": 0,
-   "explain": "對稱軸在正中間，40 ÷ 2 = 20 公分。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-186",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "線對稱圖形上，A 點和它的對稱點相距 10 公分，A 點到對稱軸的距離是幾公分？",
-   "choices": [
-    "4",
-    "10",
-    "5",
-    "6"
-   ],
-   "answer": 2,
-   "explain": "對稱軸在正中間，10 ÷ 2 = 5 公分。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-187",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "正五邊形有幾條對稱軸？",
-   "choices": [
-    "5",
-    "3",
-    "4",
-    "6"
-   ],
-   "answer": 0,
-   "explain": "正五邊形有 5 條對稱軸。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-188",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "線對稱圖形上，A 點和它的對稱點相距 22 公分，A 點到對稱軸的距離是幾公分？",
-   "choices": [
-    "11",
-    "10",
-    "22",
-    "12"
-   ],
-   "answer": 0,
-   "explain": "對稱軸在正中間，22 ÷ 2 = 11 公分。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-189",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "線對稱圖形上，A 點到對稱軸的距離是 3 公分，A 的對稱點到對稱軸的距離是幾公分？",
-   "choices": [
-    "6",
-    "3",
-    "4",
-    "2"
-   ],
-   "answer": 1,
-   "explain": "對稱點到對稱軸的距離相等，都是 3 公分。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-190",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "正六邊形有幾條對稱軸？",
-   "choices": [
-    "2",
-    "6",
-    "3",
-    "1"
-   ],
-   "answer": 1,
-   "explain": "正六邊形有 6 條對稱軸。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-191",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "線對稱圖形上，A 點到對稱軸的距離是 15 公分，A 的對稱點到對稱軸的距離是幾公分？",
-   "choices": [
-    "16",
-    "14",
-    "15",
-    "30"
-   ],
-   "answer": 2,
-   "explain": "對稱點到對稱軸的距離相等，都是 15 公分。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-192",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "線對稱圖形上，A 點和它的對稱點相距 16 公分，A 點到對稱軸的距離是幾公分？",
-   "choices": [
-    "9",
-    "7",
-    "8",
-    "16"
-   ],
-   "answer": 2,
-   "explain": "對稱軸在正中間，16 ÷ 2 = 8 公分。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-193",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "線對稱圖形上，A 點和它的對稱點相距 30 公分，A 點到對稱軸的距離是幾公分？",
-   "choices": [
-    "14",
-    "30",
-    "15",
-    "16"
-   ],
-   "answer": 2,
-   "explain": "對稱軸在正中間，30 ÷ 2 = 15 公分。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-194",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "線對稱圖形上，A 點和它的對稱點相距 6 公分，A 點到對稱軸的距離是幾公分？",
-   "choices": [
-    "3",
-    "4",
-    "2",
-    "6"
-   ],
-   "answer": 0,
-   "explain": "對稱軸在正中間，6 ÷ 2 = 3 公分。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-195",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "線對稱圖形上，A 點和它的對稱點相距 28 公分，A 點到對稱軸的距離是幾公分？",
-   "choices": [
-    "13",
-    "14",
-    "15",
-    "28"
-   ],
-   "answer": 1,
-   "explain": "對稱軸在正中間，28 ÷ 2 = 14 公分。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-196",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "線對稱圖形上，A 點到對稱軸的距離是 19 公分，A 的對稱點到對稱軸的距離是幾公分？",
-   "choices": [
-    "19",
-    "18",
-    "20",
-    "38"
-   ],
-   "answer": 0,
-   "explain": "對稱點到對稱軸的距離相等，都是 19 公分。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-197",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "線對稱圖形上，A 點和它的對稱點相距 38 公分，A 點到對稱軸的距離是幾公分？",
-   "choices": [
-    "38",
-    "18",
-    "19",
-    "20"
-   ],
-   "answer": 2,
-   "explain": "對稱軸在正中間，38 ÷ 2 = 19 公分。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-198",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "線對稱圖形上，A 點到對稱軸的距離是 13 公分，A 的對稱點到對稱軸的距離是幾公分？",
-   "choices": [
-    "14",
-    "12",
-    "26",
-    "13"
-   ],
-   "answer": 3,
-   "explain": "對稱點到對稱軸的距離相等，都是 13 公分。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g5-s1-199",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "線對稱圖形上，A 點和它的對稱點相距 20 公分，A 點到對稱軸的距離是幾公分？",
-   "choices": [
-    "10",
-    "9",
-    "11",
-    "20"
-   ],
-   "answer": 0,
-   "explain": "對稱軸在正中間，20 ÷ 2 = 10 公分。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g5-s1-200",
-   "subject": "math",
-   "grade": 5,
-   "semester": 1,
-   "unit": "線對稱",
-   "curriculum": "S-5-4",
-   "type": "single",
-   "question": "線對稱圖形上，A 點到對稱軸的距離是 4 公分，A 的對稱點到對稱軸的距離是幾公分？",
-   "choices": [
-    "4",
-    "5",
-    "3",
-    "8"
-   ],
-   "answer": 0,
-   "explain": "對稱點到對稱軸的距離相等，都是 4 公分。",
-   "difficulty": 2
-  }
- ]
+  "subject": "math",
+  "grade": 5,
+  "semester": 1,
+  "units": [
+    {
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3"
+    },
+    {
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4"
+    },
+    {
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5"
+    },
+    {
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6"
+    },
+    {
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2"
+    },
+    {
+      "unit": "小數乘法",
+      "curriculum": "N-5-8"
+    },
+    {
+      "unit": "簡便計算",
+      "curriculum": "R-5-1"
+    },
+    {
+      "unit": "線對稱",
+      "curriculum": "S-5-4"
+    }
+  ],
+  "questions": [
+    {
+      "id": "math-g5-s1-001",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "下面哪一個數是 14 的倍數？",
+      "choices": [
+        "85",
+        "84",
+        "83",
+        "86"
+      ],
+      "answer": 1,
+      "explain": "84 ÷ 14 = 6，所以 84 是 14 的倍數。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-002",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "45 有幾個因數？",
+      "choices": [
+        "7",
+        "8",
+        "6",
+        "5"
+      ],
+      "answer": 2,
+      "explain": "45 的因數有：1、3、5、9、15、45，共 6 個。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-003",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "下面哪一個數是 18 的因數？",
+      "choices": [
+        "8",
+        "6",
+        "14",
+        "11"
+      ],
+      "answer": 1,
+      "explain": "18 ÷ 6 = 3，可以整除，所以 6 是 18 的因數。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-004",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "下面哪一個數是 45 的因數？",
+      "choices": [
+        "7",
+        "16",
+        "31",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "45 ÷ 5 = 9，可以整除，所以 5 是 45 的因數。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-005",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "59 有幾個因數？",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "59 的因數有：1、59，共 2 個。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-006",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "下面哪一個數是 3 的倍數？",
+      "choices": [
+        "29",
+        "28",
+        "27",
+        "26"
+      ],
+      "answer": 2,
+      "explain": "27 ÷ 3 = 9，所以 27 是 3 的倍數。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-007",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "38 有幾個因數？",
+      "choices": [
+        "6",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "explain": "38 的因數有：1、2、19、38，共 4 個。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-008",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "35 有幾個因數？",
+      "choices": [
+        "5",
+        "6",
+        "3",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "35 的因數有：1、5、7、35，共 4 個。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-009",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "下面哪一個數是 13 的倍數？",
+      "choices": [
+        "67",
+        "66",
+        "64",
+        "65"
+      ],
+      "answer": 3,
+      "explain": "65 ÷ 13 = 5，所以 65 是 13 的倍數。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-010",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "下面哪一個數是 11 的倍數？",
+      "choices": [
+        "67",
+        "65",
+        "66",
+        "68"
+      ],
+      "answer": 2,
+      "explain": "66 ÷ 11 = 6，所以 66 是 11 的倍數。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-011",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "42 有幾個因數？",
+      "choices": [
+        "7",
+        "10",
+        "9",
+        "8"
+      ],
+      "answer": 3,
+      "explain": "42 的因數有：1、2、3、6、7、14、21、42，共 8 個。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-012",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "下面哪一個數是 60 的因數？",
+      "choices": [
+        "11",
+        "31",
+        "14",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "60 ÷ 10 = 6，可以整除，所以 10 是 60 的因數。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-013",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "下面哪一個數是 5 的倍數？",
+      "choices": [
+        "39",
+        "40",
+        "41",
+        "42"
+      ],
+      "answer": 1,
+      "explain": "40 ÷ 5 = 8，所以 40 是 5 的倍數。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-014",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "下面哪一個數是 8 的倍數？",
+      "choices": [
+        "58",
+        "56",
+        "55",
+        "57"
+      ],
+      "answer": 1,
+      "explain": "56 ÷ 8 = 7，所以 56 是 8 的倍數。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-015",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "下面哪一個數是 90 的因數？",
+      "choices": [
+        "87",
+        "40",
+        "61",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "90 ÷ 6 = 15，可以整除，所以 6 是 90 的因數。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-016",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "33 有幾個因數？",
+      "choices": [
+        "4",
+        "3",
+        "6",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "33 的因數有：1、3、11、33，共 4 個。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-017",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "8 有幾個因數？",
+      "choices": [
+        "6",
+        "4",
+        "5",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "8 的因數有：1、2、4、8，共 4 個。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-018",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "下面哪一個數是 54 的因數？",
+      "choices": [
+        "27",
+        "16",
+        "35",
+        "31"
+      ],
+      "answer": 0,
+      "explain": "54 ÷ 27 = 2，可以整除，所以 27 是 54 的因數。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-019",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "下面哪一個數是 7 的倍數？",
+      "choices": [
+        "29",
+        "30",
+        "27",
+        "28"
+      ],
+      "answer": 3,
+      "explain": "28 ÷ 7 = 4，所以 28 是 7 的倍數。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-020",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "下面哪一個數是 4 的倍數？",
+      "choices": [
+        "35",
+        "37",
+        "36",
+        "38"
+      ],
+      "answer": 2,
+      "explain": "36 ÷ 4 = 9，所以 36 是 4 的倍數。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-021",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "下面哪一個數是 96 的因數？",
+      "choices": [
+        "79",
+        "6",
+        "47",
+        "42"
+      ],
+      "answer": 1,
+      "explain": "96 ÷ 6 = 16，可以整除，所以 6 是 96 的因數。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-022",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "下面哪一個數是 20 的因數？",
+      "choices": [
+        "8",
+        "15",
+        "10",
+        "14"
+      ],
+      "answer": 2,
+      "explain": "20 ÷ 10 = 2，可以整除，所以 10 是 20 的因數。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-023",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "下面哪一個數是 56 的因數？",
+      "choices": [
+        "19",
+        "18",
+        "4",
+        "47"
+      ],
+      "answer": 2,
+      "explain": "56 ÷ 4 = 14，可以整除，所以 4 是 56 的因數。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-024",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "下面哪一個數是 40 的因數？",
+      "choices": [
+        "34",
+        "5",
+        "28",
+        "29"
+      ],
+      "answer": 1,
+      "explain": "40 ÷ 5 = 8，可以整除，所以 5 是 40 的因數。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-025",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "因數與倍數",
+      "curriculum": "N-5-3",
+      "type": "single",
+      "question": "32 有幾個因數？",
+      "choices": [
+        "7",
+        "8",
+        "5",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "32 的因數有：1、2、4、8、16、32，共 6 個。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-026",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "3 和 10 的最小公倍數是多少？",
+      "choices": [
+        "33",
+        "60",
+        "30",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "30 是 3 和 10 共同的倍數中最小的。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-027",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "甲燈每 9 秒閃一次，乙燈每 27 秒閃一次。兩燈同時閃過後，至少再過幾秒會再同時閃？",
+      "choices": [
+        "36",
+        "28",
+        "243",
+        "27"
+      ],
+      "answer": 3,
+      "explain": "求 9 和 27 的最小公倍數：27 秒。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-028",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "4 和 15 的最小公倍數是多少？",
+      "choices": [
+        "64",
+        "60",
+        "1",
+        "120"
+      ],
+      "answer": 1,
+      "explain": "60 是 4 和 15 共同的倍數中最小的。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-029",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "18 和 27 的最大公因數是多少？",
+      "choices": [
+        "9",
+        "54",
+        "18",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "18 和 27 都能被 9 整除，而且 9 是最大的。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-030",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "42 和 12 的最大公因數是多少？",
+      "choices": [
+        "12",
+        "6",
+        "3",
+        "84"
+      ],
+      "answer": 1,
+      "explain": "42 和 12 都能被 6 整除，而且 6 是最大的。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-031",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "28 和 24 的最大公因數是多少？",
+      "choices": [
+        "8",
+        "168",
+        "4",
+        "2"
+      ],
+      "answer": 2,
+      "explain": "28 和 24 都能被 4 整除，而且 4 是最大的。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-032",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "甲燈每 16 秒閃一次，乙燈每 6 秒閃一次。兩燈同時閃過後，至少再過幾秒會再同時閃？",
+      "choices": [
+        "96",
+        "49",
+        "48",
+        "22"
+      ],
+      "answer": 2,
+      "explain": "求 16 和 6 的最小公倍數：48 秒。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-033",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "21 和 12 的最大公因數是多少？",
+      "choices": [
+        "3",
+        "84",
+        "1",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "21 和 12 都能被 3 整除，而且 3 是最大的。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-034",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "甲燈每 6 秒閃一次，乙燈每 3 秒閃一次。兩燈同時閃過後，至少再過幾秒會再同時閃？",
+      "choices": [
+        "18",
+        "7",
+        "9",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "求 6 和 3 的最小公倍數：6 秒。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-035",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "甲燈每 6 秒閃一次，乙燈每 14 秒閃一次。兩燈同時閃過後，至少再過幾秒會再同時閃？",
+      "choices": [
+        "42",
+        "43",
+        "84",
+        "20"
+      ],
+      "answer": 0,
+      "explain": "求 6 和 14 的最小公倍數：42 秒。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-036",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "甲燈每 9 秒閃一次，乙燈每 24 秒閃一次。兩燈同時閃過後，至少再過幾秒會再同時閃？",
+      "choices": [
+        "216",
+        "72",
+        "33",
+        "73"
+      ],
+      "answer": 1,
+      "explain": "求 9 和 24 的最小公倍數：72 秒。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-037",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "8 和 13 的最小公倍數是多少？",
+      "choices": [
+        "208",
+        "112",
+        "104",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "104 是 8 和 13 共同的倍數中最小的。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-038",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "4 和 2 的最小公倍數是多少？",
+      "choices": [
+        "2",
+        "4",
+        "5",
+        "8"
+      ],
+      "answer": 1,
+      "explain": "4 是 4 和 2 共同的倍數中最小的。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-039",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "2 和 15 的最小公倍數是多少？",
+      "choices": [
+        "30",
+        "60",
+        "32",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "30 是 2 和 15 共同的倍數中最小的。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-040",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "6 和 13 的最小公倍數是多少？",
+      "choices": [
+        "78",
+        "84",
+        "1",
+        "156"
+      ],
+      "answer": 0,
+      "explain": "78 是 6 和 13 共同的倍數中最小的。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-041",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "24 和 36 的最大公因數是多少？",
+      "choices": [
+        "6",
+        "12",
+        "72",
+        "24"
+      ],
+      "answer": 1,
+      "explain": "24 和 36 都能被 12 整除，而且 12 是最大的。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-042",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "甲燈每 2 秒閃一次，乙燈每 16 秒閃一次。兩燈同時閃過後，至少再過幾秒會再同時閃？",
+      "choices": [
+        "17",
+        "18",
+        "32",
+        "16"
+      ],
+      "answer": 3,
+      "explain": "求 2 和 16 的最小公倍數：16 秒。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-043",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "30 和 60 的最大公因數是多少？",
+      "choices": [
+        "15",
+        "31",
+        "60",
+        "30"
+      ],
+      "answer": 3,
+      "explain": "30 和 60 都能被 30 整除，而且 30 是最大的。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-044",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "55 和 77 的最大公因數是多少？",
+      "choices": [
+        "385",
+        "5",
+        "22",
+        "11"
+      ],
+      "answer": 3,
+      "explain": "55 和 77 都能被 11 整除，而且 11 是最大的。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-045",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "11 和 7 的最小公倍數是多少？",
+      "choices": [
+        "154",
+        "88",
+        "77",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "77 是 11 和 7 共同的倍數中最小的。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-046",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "甲燈每 5 秒閃一次，乙燈每 8 秒閃一次。兩燈同時閃過後，至少再過幾秒會再同時閃？",
+      "choices": [
+        "80",
+        "13",
+        "41",
+        "40"
+      ],
+      "answer": 3,
+      "explain": "求 5 和 8 的最小公倍數：40 秒。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-047",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "6 和 2 的最小公倍數是多少？",
+      "choices": [
+        "6",
+        "2",
+        "7",
+        "12"
+      ],
+      "answer": 0,
+      "explain": "6 是 6 和 2 共同的倍數中最小的。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-048",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "甲燈每 6 秒閃一次，乙燈每 4 秒閃一次。兩燈同時閃過後，至少再過幾秒會再同時閃？",
+      "choices": [
+        "13",
+        "10",
+        "24",
+        "12"
+      ],
+      "answer": 3,
+      "explain": "求 6 和 4 的最小公倍數：12 秒。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-049",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "6 和 4 的最大公因數是多少？",
+      "choices": [
+        "12",
+        "2",
+        "4",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "6 和 4 都能被 2 整除，而且 2 是最大的。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-050",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "公因數與公倍數",
+      "curriculum": "N-5-4",
+      "type": "single",
+      "question": "13 和 15 的最小公倍數是多少？",
+      "choices": [
+        "390",
+        "195",
+        "208",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "195 是 13 和 15 共同的倍數中最小的。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-051",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "把 20/44 約成最簡分數是多少？",
+      "choices": [
+        "11/5",
+        "5/12",
+        "5/11",
+        "6/11"
+      ],
+      "answer": 2,
+      "explain": "分子分母同除以 4，得 5/11。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-052",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "下面哪一個分數和 7/8 一樣大？",
+      "choices": [
+        "22/24",
+        "28/33",
+        "10/11",
+        "35/40"
+      ],
+      "answer": 3,
+      "explain": "分子分母同乘 5：35/40。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-053",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "把 35/55 約成最簡分數是多少？",
+      "choices": [
+        "17/27",
+        "7/12",
+        "7/11",
+        "8/11"
+      ],
+      "answer": 2,
+      "explain": "分子分母同除以 5，得 7/11。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-054",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "下面哪一個分數和 5/7 一樣大？",
+      "choices": [
+        "25/36",
+        "31/42",
+        "15/21",
+        "11/13"
+      ],
+      "answer": 2,
+      "explain": "分子分母同乘 3：15/21。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-055",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "1/5 = ( )/15，( ) 裡是多少？",
+      "choices": [
+        "4",
+        "3",
+        "5",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "分母乘 3，分子也要乘 3：1 × 3 = 3。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-056",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "下面哪一個分數和 4/7 一樣大？",
+      "choices": [
+        "12/22",
+        "9/12",
+        "8/14",
+        "21/35"
+      ],
+      "answer": 2,
+      "explain": "分子分母同乘 2：8/14。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-057",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "5/8 = ( )/16，( ) 裡是多少？",
+      "choices": [
+        "11",
+        "9",
+        "7",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "分母乘 2，分子也要乘 2：5 × 2 = 10。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-058",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "2/4 = ( )/16，( ) 裡是多少？",
+      "choices": [
+        "6",
+        "8",
+        "9",
+        "7"
+      ],
+      "answer": 1,
+      "explain": "分母乘 4，分子也要乘 4：2 × 4 = 8。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-059",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "下面哪一個分數和 6/7 一樣大？",
+      "choices": [
+        "10/11",
+        "25/28",
+        "12/14",
+        "36/43"
+      ],
+      "answer": 2,
+      "explain": "分子分母同乘 2：12/14。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-060",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "下面哪一個分數和 5/9 一樣大？",
+      "choices": [
+        "9/13",
+        "25/46",
+        "21/36",
+        "10/18"
+      ],
+      "answer": 3,
+      "explain": "分子分母同乘 2：10/18。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-061",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "4/8 = ( )/16，( ) 裡是多少？",
+      "choices": [
+        "8",
+        "9",
+        "7",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "分母乘 2，分子也要乘 2：4 × 2 = 8。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-062",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "把 25/55 約成最簡分數是多少？",
+      "choices": [
+        "5/12",
+        "12/27",
+        "6/11",
+        "5/11"
+      ],
+      "answer": 3,
+      "explain": "分子分母同除以 5，得 5/11。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-063",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "下面哪一個分數和 3/6 一樣大？",
+      "choices": [
+        "12/25",
+        "18/36",
+        "7/12",
+        "5/8"
+      ],
+      "answer": 1,
+      "explain": "分子分母同乘 6：18/36。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-064",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "下面哪一個分數和 6/8 一樣大？",
+      "choices": [
+        "8/10",
+        "24/33",
+        "13/16",
+        "18/24"
+      ],
+      "answer": 3,
+      "explain": "分子分母同乘 3：18/24。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-065",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "1/3 = ( )/9，( ) 裡是多少？",
+      "choices": [
+        "2",
+        "5",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "分母乘 3，分子也要乘 3：1 × 3 = 3。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-066",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "下面哪一個分數和 1/9 一樣大？",
+      "choices": [
+        "4/12",
+        "6/54",
+        "4/37",
+        "4/27"
+      ],
+      "answer": 1,
+      "explain": "分子分母同乘 6：6/54。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-067",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "下面哪一個分數和 2/5 一樣大？",
+      "choices": [
+        "6/16",
+        "12/30",
+        "11/25",
+        "7/10"
+      ],
+      "answer": 1,
+      "explain": "分子分母同乘 6：12/30。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-068",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "6/8 = ( )/32，( ) 裡是多少？",
+      "choices": [
+        "25",
+        "23",
+        "10",
+        "24"
+      ],
+      "answer": 3,
+      "explain": "分母乘 4，分子也要乘 4：6 × 4 = 24。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-069",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "下面哪一個分數和 2/8 一樣大？",
+      "choices": [
+        "13/48",
+        "10/40",
+        "4/17",
+        "8/14"
+      ],
+      "answer": 1,
+      "explain": "分子分母同乘 5：10/40。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-070",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "把 36/44 約成最簡分數是多少？",
+      "choices": [
+        "11/9",
+        "10/11",
+        "9/12",
+        "9/11"
+      ],
+      "answer": 3,
+      "explain": "分子分母同除以 4，得 9/11。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-071",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "把 3/27 約成最簡分數是多少？",
+      "choices": [
+        "2/9",
+        "1/13",
+        "1/9",
+        "1/10"
+      ],
+      "answer": 2,
+      "explain": "分子分母同除以 3，得 1/9。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-072",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "2/9 = ( )/18，( ) 裡是多少？",
+      "choices": [
+        "3",
+        "6",
+        "5",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "分母乘 2，分子也要乘 2：2 × 2 = 4。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-073",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "6/9 = ( )/45，( ) 裡是多少？",
+      "choices": [
+        "31",
+        "29",
+        "11",
+        "30"
+      ],
+      "answer": 3,
+      "explain": "分母乘 5，分子也要乘 5：6 × 5 = 30。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-074",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "下面哪一個分數和 1/5 一樣大？",
+      "choices": [
+        "2/10",
+        "3/16",
+        "7/11",
+        "7/30"
+      ],
+      "answer": 0,
+      "explain": "分子分母同乘 2：2/10。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-075",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "擴分與約分",
+      "curriculum": "N-5-5",
+      "type": "single",
+      "question": "3/5 = ( )/30，( ) 裡是多少？",
+      "choices": [
+        "18",
+        "19",
+        "9",
+        "17"
+      ],
+      "answer": 0,
+      "explain": "分母乘 6，分子也要乘 6：3 × 6 = 18。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-076",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "一杯果汁先倒了 3/4 公升，再倒 1/6 公升。一共是幾公升？",
+      "choices": [
+        "2/5",
+        "23/24",
+        "11/12",
+        "1/3"
+      ],
+      "answer": 2,
+      "explain": "先算 3/4 + 1/6。答案是 11/12。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-077",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "水壺裡有 6/7 公升水，喝掉 1/5 公升。還剩幾公升？",
+      "choices": [
+        "23/35",
+        "24/35",
+        "2又1/2",
+        "1又2/35"
+      ],
+      "answer": 0,
+      "explain": "先算 6/7 - 1/5。答案是 23/35。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-078",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "一杯果汁先倒了 1/3 公升，再倒 2/5 公升。一共是幾公升？",
+      "choices": [
+        "3/8",
+        "11/15",
+        "4/5",
+        "1/5"
+      ],
+      "answer": 1,
+      "explain": "先算 1/3 + 2/5。答案是 11/15。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-079",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "一杯果汁先倒了 7/8 公升，再倒 2/5 公升。一共是幾公升？",
+      "choices": [
+        "1又11/40",
+        "9/40",
+        "9/13",
+        "1又3/10"
+      ],
+      "answer": 0,
+      "explain": "先算 7/8 + 2/5。答案是 1又11/40。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-080",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "一杯果汁先倒了 4/5 公升，再倒 1/4 公升。一共是幾公升？",
+      "choices": [
+        "1又1/10",
+        "1又1/20",
+        "5/9",
+        "1/4"
+      ],
+      "answer": 1,
+      "explain": "先算 4/5 + 1/4。答案是 1又1/20。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-081",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "水壺裡有 1/2 公升水，喝掉 1/6 公升。還剩幾公升？",
+      "choices": [
+        "2/3",
+        "1/3",
+        "1/4",
+        "5/12"
+      ],
+      "answer": 1,
+      "explain": "先算 1/2 - 1/6。答案是 1/3。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-082",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "一杯果汁先倒了 3/7 公升，再倒 3/5 公升。一共是幾公升？",
+      "choices": [
+        "6/35",
+        "1/2",
+        "1又1/35",
+        "1又2/35"
+      ],
+      "answer": 2,
+      "explain": "先算 3/7 + 3/5。答案是 1又1/35。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-083",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "一杯果汁先倒了 5/7 公升，再倒 1/9 公升。一共是幾公升？",
+      "choices": [
+        "53/63",
+        "2/21",
+        "3/8",
+        "52/63"
+      ],
+      "answer": 3,
+      "explain": "先算 5/7 + 1/9。答案是 52/63。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-084",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "水壺裡有 3/4 公升水，喝掉 2/5 公升。還剩幾公升？",
+      "choices": [
+        "7/20",
+        "2/5",
+        "1",
+        "1又3/20"
+      ],
+      "answer": 0,
+      "explain": "先算 3/4 - 2/5。答案是 7/20。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-085",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "一杯果汁先倒了 6/7 公升，再倒 2/3 公升。一共是幾公升？",
+      "choices": [
+        "1又11/21",
+        "8/21",
+        "1又4/7",
+        "4/5"
+      ],
+      "answer": 0,
+      "explain": "先算 6/7 + 2/3。答案是 1又11/21。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-086",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "一杯果汁先倒了 5/6 公升，再倒 2/3 公升。一共是幾公升？",
+      "choices": [
+        "1又1/6",
+        "1又1/2",
+        "7/9",
+        "1又5/9"
+      ],
+      "answer": 1,
+      "explain": "先算 5/6 + 2/3。答案是 1又1/2。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-087",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "一杯果汁先倒了 1/2 公升，再倒 1/7 公升。一共是幾公升？",
+      "choices": [
+        "1/7",
+        "9/14",
+        "2/9",
+        "5/7"
+      ],
+      "answer": 1,
+      "explain": "先算 1/2 + 1/7。答案是 9/14。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-088",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "一杯果汁先倒了 1/8 公升，再倒 4/9 公升。一共是幾公升？",
+      "choices": [
+        "41/72",
+        "7/12",
+        "5/72",
+        "5/17"
+      ],
+      "answer": 0,
+      "explain": "先算 1/8 + 4/9。答案是 41/72。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-089",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "一杯果汁先倒了 5/8 公升，再倒 3/4 公升。一共是幾公升？",
+      "choices": [
+        "1又13/32",
+        "1",
+        "1又3/8",
+        "2/3"
+      ],
+      "answer": 2,
+      "explain": "先算 5/8 + 3/4。答案是 1又3/8。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-090",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "一杯果汁先倒了 2/3 公升，再倒 3/4 公升。一共是幾公升？",
+      "choices": [
+        "5/12",
+        "1又1/2",
+        "1又5/12",
+        "5/7"
+      ],
+      "answer": 2,
+      "explain": "先算 2/3 + 3/4。答案是 1又5/12。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-091",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "一杯果汁先倒了 5/8 公升，再倒 4/5 公升。一共是幾公升？",
+      "choices": [
+        "9/13",
+        "1又9/20",
+        "1又17/40",
+        "9/40"
+      ],
+      "answer": 2,
+      "explain": "先算 5/8 + 4/5。答案是 1又17/40。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-092",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "一杯果汁先倒了 1/2 公升，再倒 4/5 公升。一共是幾公升？",
+      "choices": [
+        "1又3/10",
+        "5/7",
+        "1又2/5",
+        "1/2"
+      ],
+      "answer": 0,
+      "explain": "先算 1/2 + 4/5。答案是 1又3/10。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-093",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "一杯果汁先倒了 3/7 公升，再倒 7/9 公升。一共是幾公升？",
+      "choices": [
+        "1又13/63",
+        "1又2/9",
+        "5/8",
+        "10/63"
+      ],
+      "answer": 0,
+      "explain": "先算 3/7 + 7/9。答案是 1又13/63。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-094",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "一杯果汁先倒了 5/7 公升，再倒 1/2 公升。一共是幾公升？",
+      "choices": [
+        "3/7",
+        "1又2/7",
+        "2/3",
+        "1又3/14"
+      ],
+      "answer": 3,
+      "explain": "先算 5/7 + 1/2。答案是 1又3/14。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-095",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "水壺裡有 6/7 公升水，喝掉 5/6 公升。還剩幾公升？",
+      "choices": [
+        "1/42",
+        "1",
+        "1又29/42",
+        "1/21"
+      ],
+      "answer": 0,
+      "explain": "先算 6/7 - 5/6。答案是 1/42。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-096",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "一杯果汁先倒了 2/3 公升，再倒 4/7 公升。一共是幾公升？",
+      "choices": [
+        "1又5/21",
+        "2/7",
+        "3/5",
+        "1又2/7"
+      ],
+      "answer": 0,
+      "explain": "先算 2/3 + 4/7。答案是 1又5/21。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-097",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "水壺裡有 7/8 公升水，喝掉 1/7 公升。還剩幾公升？",
+      "choices": [
+        "3/4",
+        "6",
+        "1又1/56",
+        "41/56"
+      ],
+      "answer": 3,
+      "explain": "先算 7/8 - 1/7。答案是 41/56。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-098",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "一杯果汁先倒了 1/3 公升，再倒 1/2 公升。一共是幾公升？",
+      "choices": [
+        "1/3",
+        "5/6",
+        "2/5",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "先算 1/3 + 1/2。答案是 5/6。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-099",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "一杯果汁先倒了 6/7 公升，再倒 1/2 公升。一共是幾公升？",
+      "choices": [
+        "1/2",
+        "1又5/14",
+        "1又3/7",
+        "7/9"
+      ],
+      "answer": 1,
+      "explain": "先算 6/7 + 1/2。答案是 1又5/14。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-100",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "異分母分數加減",
+      "curriculum": "N-5-6",
+      "type": "single",
+      "question": "水壺裡有 5/7 公升水，喝掉 2/3 公升。還剩幾公升？",
+      "choices": [
+        "1/21",
+        "1又8/21",
+        "2/21",
+        "3/4"
+      ],
+      "answer": 0,
+      "explain": "先算 5/7 - 2/3。答案是 1/21。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-101",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "梯形的上底 23 公分、下底 28 公分、高 10 公分，面積是幾平方公分？",
+      "choices": [
+        "510",
+        "265",
+        "3220",
+        "255"
+      ],
+      "answer": 3,
+      "explain": "梯形面積 = (上底 + 下底) × 高 ÷ 2 = (23 + 28) × 10 ÷ 2 = 255。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-102",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "平行四邊形的底是 4 公分、高是 15 公分，面積是幾平方公分？",
+      "choices": [
+        "30",
+        "61",
+        "38",
+        "60"
+      ],
+      "answer": 3,
+      "explain": "平行四邊形面積 = 底 × 高 = 60 平方公分。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-103",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "梯形的上底 12 公分、下底 13 公分、高 4 公分，面積是幾平方公分？",
+      "choices": [
+        "51",
+        "100",
+        "312",
+        "50"
+      ],
+      "answer": 3,
+      "explain": "梯形面積 = (上底 + 下底) × 高 ÷ 2 = (12 + 13) × 4 ÷ 2 = 50。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-104",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "平行四邊形的底是 24 公分、高是 20 公分，面積是幾平方公分？",
+      "choices": [
+        "480",
+        "490",
+        "240",
+        "88"
+      ],
+      "answer": 0,
+      "explain": "平行四邊形面積 = 底 × 高 = 480 平方公分。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-105",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "平行四邊形的底是 25 公分、高是 14 公分，面積是幾平方公分？",
+      "choices": [
+        "175",
+        "78",
+        "360",
+        "350"
+      ],
+      "answer": 3,
+      "explain": "平行四邊形面積 = 底 × 高 = 350 平方公分。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-106",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "梯形的上底 3 公分、下底 5 公分、高 3 公分，面積是幾平方公分？",
+      "choices": [
+        "12",
+        "24",
+        "11",
+        "13"
+      ],
+      "answer": 0,
+      "explain": "梯形面積 = (上底 + 下底) × 高 ÷ 2 = (3 + 5) × 3 ÷ 2 = 12。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-107",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "平行四邊形的底是 13 公分、高是 3 公分，面積是幾平方公分？",
+      "choices": [
+        "32",
+        "40",
+        "38",
+        "39"
+      ],
+      "answer": 3,
+      "explain": "平行四邊形面積 = 底 × 高 = 39 平方公分。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-108",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "梯形的上底 6 公分、下底 22 公分、高 13 公分，面積是幾平方公分？",
+      "choices": [
+        "182",
+        "192",
+        "364",
+        "858"
+      ],
+      "answer": 0,
+      "explain": "梯形面積 = (上底 + 下底) × 高 ÷ 2 = (6 + 22) × 13 ÷ 2 = 182。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-109",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "梯形的上底 5 公分、下底 13 公分、高 3 公分，面積是幾平方公分？",
+      "choices": [
+        "27",
+        "54",
+        "28",
+        "26"
+      ],
+      "answer": 0,
+      "explain": "梯形面積 = (上底 + 下底) × 高 ÷ 2 = (5 + 13) × 3 ÷ 2 = 27。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-110",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "平行四邊形的底是 29 公分、高是 15 公分，面積是幾平方公分？",
+      "choices": [
+        "425",
+        "88",
+        "435",
+        "445"
+      ],
+      "answer": 2,
+      "explain": "平行四邊形面積 = 底 × 高 = 435 平方公分。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-111",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "三角形的底是 8 公分、高是 7 公分，面積是幾平方公分？",
+      "choices": [
+        "29",
+        "28",
+        "56",
+        "15"
+      ],
+      "answer": 1,
+      "explain": "三角形面積 = 底 × 高 ÷ 2 = 28 平方公分。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-112",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "平行四邊形的底是 26 公分、高是 13 公分，面積是幾平方公分？",
+      "choices": [
+        "348",
+        "78",
+        "169",
+        "338"
+      ],
+      "answer": 3,
+      "explain": "平行四邊形面積 = 底 × 高 = 338 平方公分。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-113",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "平行四邊形的底是 24 公分、高是 16 公分，面積是幾平方公分？",
+      "choices": [
+        "80",
+        "384",
+        "192",
+        "394"
+      ],
+      "answer": 1,
+      "explain": "平行四邊形面積 = 底 × 高 = 384 平方公分。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-114",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "三角形的底是 16 公分、高是 15 公分，面積是幾平方公分？",
+      "choices": [
+        "130",
+        "240",
+        "31",
+        "120"
+      ],
+      "answer": 3,
+      "explain": "三角形面積 = 底 × 高 ÷ 2 = 120 平方公分。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-115",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "平行四邊形的底是 28 公分、高是 12 公分，面積是幾平方公分？",
+      "choices": [
+        "346",
+        "80",
+        "168",
+        "336"
+      ],
+      "answer": 3,
+      "explain": "平行四邊形面積 = 底 × 高 = 336 平方公分。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-116",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "梯形的上底 16 公分、下底 17 公分、高 16 公分，面積是幾平方公分？",
+      "choices": [
+        "2176",
+        "274",
+        "528",
+        "264"
+      ],
+      "answer": 3,
+      "explain": "梯形面積 = (上底 + 下底) × 高 ÷ 2 = (16 + 17) × 16 ÷ 2 = 264。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-117",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "梯形的上底 13 公分、下底 22 公分、高 6 公分，面積是幾平方公分？",
+      "choices": [
+        "105",
+        "858",
+        "115",
+        "210"
+      ],
+      "answer": 0,
+      "explain": "梯形面積 = (上底 + 下底) × 高 ÷ 2 = (13 + 22) × 6 ÷ 2 = 105。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-118",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "三角形的底是 10 公分、高是 9 公分，面積是幾平方公分？",
+      "choices": [
+        "90",
+        "19",
+        "45",
+        "46"
+      ],
+      "answer": 2,
+      "explain": "三角形面積 = 底 × 高 ÷ 2 = 45 平方公分。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-119",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "平行四邊形的底是 18 公分、高是 10 公分，面積是幾平方公分？",
+      "choices": [
+        "90",
+        "56",
+        "180",
+        "190"
+      ],
+      "answer": 2,
+      "explain": "平行四邊形面積 = 底 × 高 = 180 平方公分。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-120",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "梯形的上底 7 公分、下底 25 公分、高 5 公分，面積是幾平方公分？",
+      "choices": [
+        "80",
+        "81",
+        "160",
+        "79"
+      ],
+      "answer": 0,
+      "explain": "梯形面積 = (上底 + 下底) × 高 ÷ 2 = (7 + 25) × 5 ÷ 2 = 80。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-121",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "三角形的底是 30 公分、高是 13 公分，面積是幾平方公分？",
+      "choices": [
+        "195",
+        "390",
+        "43",
+        "205"
+      ],
+      "answer": 0,
+      "explain": "三角形面積 = 底 × 高 ÷ 2 = 195 平方公分。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-122",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "平行四邊形的底是 22 公分、高是 11 公分，面積是幾平方公分？",
+      "choices": [
+        "252",
+        "66",
+        "242",
+        "121"
+      ],
+      "answer": 2,
+      "explain": "平行四邊形面積 = 底 × 高 = 242 平方公分。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-123",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "梯形的上底 3 公分、下底 9 公分、高 5 公分，面積是幾平方公分？",
+      "choices": [
+        "60",
+        "31",
+        "30",
+        "29"
+      ],
+      "answer": 2,
+      "explain": "梯形面積 = (上底 + 下底) × 高 ÷ 2 = (3 + 9) × 5 ÷ 2 = 30。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-124",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "梯形的上底 10 公分、下底 13 公分、高 6 公分，面積是幾平方公分？",
+      "choices": [
+        "69",
+        "390",
+        "138",
+        "70"
+      ],
+      "answer": 0,
+      "explain": "梯形面積 = (上底 + 下底) × 高 ÷ 2 = (10 + 13) × 6 ÷ 2 = 69。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-125",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "多邊形面積",
+      "curriculum": "S-5-2",
+      "type": "single",
+      "question": "梯形的上底 4 公分、下底 27 公分、高 12 公分，面積是幾平方公分？",
+      "choices": [
+        "648",
+        "186",
+        "372",
+        "196"
+      ],
+      "answer": 1,
+      "explain": "梯形面積 = (上底 + 下底) × 高 ÷ 2 = (4 + 27) × 12 ÷ 2 = 186。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-126",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "每條路上有 7.78 張船票，這樣的路有 1000 條。一共有多少張？",
+      "choices": [
+        "7880",
+        "7780",
+        "778",
+        "77800"
+      ],
+      "answer": 1,
+      "explain": "先算 7.78 × 1000。答案是 7780。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-127",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "有 1.4 箱故事書，每箱 6.4 本。一共有多少本？",
+      "choices": [
+        "89.6",
+        "8.96",
+        "0.896",
+        "9.96"
+      ],
+      "answer": 1,
+      "explain": "先算 6.4 × 1.4。答案是 8.96。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-128",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "每條路上有 1.9 張蘋果，這樣的路有 0.9 條。一共有多少顆？",
+      "choices": [
+        "1.71",
+        "2.71",
+        "17.1",
+        "0.171"
+      ],
+      "answer": 0,
+      "explain": "先算 1.9 × 0.9。答案是 1.71。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-129",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "有 1.7 箱彩色珠子，每箱 7.6 顆。一共有多少顆？",
+      "choices": [
+        "1.292",
+        "129.2",
+        "12.92",
+        "13.92"
+      ],
+      "answer": 2,
+      "explain": "先算 7.6 × 1.7。答案是 12.92。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-130",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "有 0.4 箱彩色珠子，每箱 7.1 顆。一共有多少顆？",
+      "choices": [
+        "2.84",
+        "0.284",
+        "28.4",
+        "3.84"
+      ],
+      "answer": 0,
+      "explain": "先算 7.1 × 0.4。答案是 2.84。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-131",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "每條路上有 4.07 張鉛筆，這樣的路有 10 條。一共有多少枝？",
+      "choices": [
+        "4.07",
+        "407",
+        "40.7",
+        "41.7"
+      ],
+      "answer": 2,
+      "explain": "先算 4.07 × 10。答案是 40.7。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-132",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "有 10 箱郵票，每箱 4.58 張。一共有多少張？",
+      "choices": [
+        "4.58",
+        "45.8",
+        "46.8",
+        "458"
+      ],
+      "answer": 1,
+      "explain": "先算 4.58 × 10。答案是 45.8。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-133",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "每條路上有 4.26 張竹筍，這樣的路有 100 條。一共有多少根？",
+      "choices": [
+        "426",
+        "436",
+        "416",
+        "4260"
+      ],
+      "answer": 0,
+      "explain": "先算 4.26 × 100。答案是 426。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-134",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "有 0.7 箱地圖碎片，每箱 2.7 片。一共有多少片？",
+      "choices": [
+        "18.9",
+        "1.89",
+        "2.89",
+        "0.189"
+      ],
+      "answer": 1,
+      "explain": "先算 2.7 × 0.7。答案是 1.89。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-135",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "每條路上有 2.5 張船票，這樣的路有 0.3 條。一共有多少張？",
+      "choices": [
+        "0.85",
+        "0.075",
+        "7.5",
+        "0.75"
+      ],
+      "answer": 3,
+      "explain": "先算 2.5 × 0.3。答案是 0.75。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-136",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "有 0.9 箱故事書，每箱 6.2 本。一共有多少本？",
+      "choices": [
+        "0.558",
+        "5.58",
+        "55.8",
+        "6.58"
+      ],
+      "answer": 1,
+      "explain": "先算 6.2 × 0.9。答案是 5.58。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-137",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "每條路上有 6.94 張蘋果，這樣的路有 100 條。一共有多少顆？",
+      "choices": [
+        "684",
+        "694",
+        "6940",
+        "704"
+      ],
+      "answer": 1,
+      "explain": "先算 6.94 × 100。答案是 694。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-138",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "有 0.3 箱彩色珠子，每箱 4.6 顆。一共有多少顆？",
+      "choices": [
+        "2.38",
+        "1.38",
+        "0.138",
+        "13.8"
+      ],
+      "answer": 1,
+      "explain": "先算 4.6 × 0.3。答案是 1.38。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-139",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "每條路上有 3.74 張鉛筆，這樣的路有 1000 條。一共有多少枝？",
+      "choices": [
+        "374",
+        "3740",
+        "3840",
+        "37400"
+      ],
+      "answer": 1,
+      "explain": "先算 3.74 × 1000。答案是 3740。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-140",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "每條路上有 5.3 張鉛筆，這樣的路有 0.9 條。一共有多少枝？",
+      "choices": [
+        "0.477",
+        "4.77",
+        "47.7",
+        "5.77"
+      ],
+      "answer": 1,
+      "explain": "先算 5.3 × 0.9。答案是 4.77。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-141",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "有 4 箱郵票，每箱 2.5 張。一共有多少張？",
+      "choices": [
+        "100",
+        "1",
+        "11",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "先算 2.5 × 4。答案是 10。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-142",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "每條路上有 6.35 張竹筍，這樣的路有 1000 條。一共有多少根？",
+      "choices": [
+        "635",
+        "6350",
+        "63500",
+        "6450"
+      ],
+      "answer": 1,
+      "explain": "先算 6.35 × 1000。答案是 6350。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-143",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "有 2.5 箱地圖碎片，每箱 9.3 片。一共有多少片？",
+      "choices": [
+        "232.5",
+        "24.25",
+        "2.325",
+        "23.25"
+      ],
+      "answer": 3,
+      "explain": "先算 9.3 × 2.5。答案是 23.25。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-144",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "每條路上有 4.33 張船票，這樣的路有 1000 條。一共有多少張？",
+      "choices": [
+        "433",
+        "43300",
+        "4430",
+        "4330"
+      ],
+      "answer": 3,
+      "explain": "先算 4.33 × 1000。答案是 4330。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-145",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "有 2.1 箱故事書，每箱 9.4 本。一共有多少本？",
+      "choices": [
+        "19.74",
+        "20.74",
+        "197.4",
+        "1.974"
+      ],
+      "answer": 0,
+      "explain": "先算 9.4 × 2.1。答案是 19.74。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-146",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "每條路上有 5.74 張蘋果，這樣的路有 100 條。一共有多少顆？",
+      "choices": [
+        "584",
+        "564",
+        "5740",
+        "574"
+      ],
+      "answer": 3,
+      "explain": "先算 5.74 × 100。答案是 574。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-147",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "有 1.8 箱彩色珠子，每箱 1.3 顆。一共有多少顆？",
+      "choices": [
+        "23.4",
+        "3.34",
+        "0.234",
+        "2.34"
+      ],
+      "answer": 3,
+      "explain": "先算 1.3 × 1.8。答案是 2.34。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-148",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "每條路上有 4.3 張鉛筆，這樣的路有 1.6 條。一共有多少枝？",
+      "choices": [
+        "0.688",
+        "68.8",
+        "7.88",
+        "6.88"
+      ],
+      "answer": 3,
+      "explain": "先算 4.3 × 1.6。答案是 6.88。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-149",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "有 10 箱郵票，每箱 5.73 張。一共有多少張？",
+      "choices": [
+        "573",
+        "58.3",
+        "5.73",
+        "57.3"
+      ],
+      "answer": 3,
+      "explain": "先算 5.73 × 10。答案是 57.3。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-150",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "小數乘法",
+      "curriculum": "N-5-8",
+      "type": "single",
+      "question": "有 0.9 箱郵票，每箱 6 張。一共有多少張？",
+      "choices": [
+        "0.54",
+        "6.4",
+        "54",
+        "5.4"
+      ],
+      "answer": 3,
+      "explain": "先算 6 × 0.9。答案是 5.4。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-151",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "41 盒各有 80 顆珠子，41 袋各有 20 顆。一共有幾顆？",
+      "choices": [
+        "4100",
+        "3300",
+        "4000",
+        "4200"
+      ],
+      "answer": 0,
+      "explain": "先算 41 × 80 + 41 × 20。答案是 4100。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-152",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "一箱有 84 本故事書、另一箱有 16 本，這樣的箱子有 5 箱。一共有幾本？",
+      "choices": [
+        "500",
+        "164",
+        "510",
+        "490"
+      ],
+      "answer": 0,
+      "explain": "先算 (84 + 16) × 5。答案是 500。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-153",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "每條路上有 99 張船票，這樣的路有 10 條。一共有多少張？",
+      "choices": [
+        "990",
+        "980",
+        "1000",
+        "1010"
+      ],
+      "answer": 0,
+      "explain": "先算 99 × 10。答案是 990。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-154",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "有 37 箱故事書，每箱 99 本。一共有多少本？",
+      "choices": [
+        "3563",
+        "3663",
+        "3700",
+        "3763"
+      ],
+      "answer": 1,
+      "explain": "先算 99 × 37。答案是 3663。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-155",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "一箱有 47 本故事書、另一箱有 53 本，這樣的箱子有 5 箱。一共有幾本？",
+      "choices": [
+        "500",
+        "490",
+        "312",
+        "510"
+      ],
+      "answer": 0,
+      "explain": "先算 (47 + 53) × 5。答案是 500。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-156",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "有 6 箱彩色珠子，每箱 99 顆。一共有多少顆？",
+      "choices": [
+        "584",
+        "594",
+        "600",
+        "604"
+      ],
+      "answer": 1,
+      "explain": "先算 99 × 6。答案是 594。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-157",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "一箱有 85 本故事書、另一箱有 15 本，這樣的箱子有 9 箱。一共有幾本？",
+      "choices": [
+        "910",
+        "900",
+        "220",
+        "890"
+      ],
+      "answer": 1,
+      "explain": "先算 (85 + 15) × 9。答案是 900。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-158",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "有 15 箱郵票，每箱 99 張。一共有多少張？",
+      "choices": [
+        "1485",
+        "1500",
+        "1385",
+        "1585"
+      ],
+      "answer": 0,
+      "explain": "先算 99 × 15。答案是 1485。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-159",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "書架有 125 層，每層 19 排，每排 8 本。一共有幾本？",
+      "choices": [
+        "2383",
+        "19000",
+        "19100",
+        "18900"
+      ],
+      "answer": 1,
+      "explain": "先算 125 × 19 × 8。答案是 19000。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-160",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "一箱有 84 本故事書、另一箱有 16 本，這樣的箱子有 6 箱。一共有幾本？",
+      "choices": [
+        "600",
+        "590",
+        "180",
+        "610"
+      ],
+      "answer": 0,
+      "explain": "先算 (84 + 16) × 6。答案是 600。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-161",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "一箱有 33 本故事書、另一箱有 67 本，這樣的箱子有 8 箱。一共有幾本？",
+      "choices": [
+        "810",
+        "569",
+        "790",
+        "800"
+      ],
+      "answer": 3,
+      "explain": "先算 (33 + 67) × 8。答案是 800。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-162",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "每條路上有 99 張船票，這樣的路有 24 條。一共有多少張？",
+      "choices": [
+        "2400",
+        "2276",
+        "2476",
+        "2376"
+      ],
+      "answer": 3,
+      "explain": "先算 99 × 24。答案是 2376。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-163",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "一箱有 63 本故事書、另一箱有 37 本，這樣的箱子有 4 箱。一共有幾本？",
+      "choices": [
+        "410",
+        "390",
+        "211",
+        "400"
+      ],
+      "answer": 3,
+      "explain": "先算 (63 + 37) × 4。答案是 400。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-164",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "每條路上有 99 張蘋果，這樣的路有 30 條。一共有多少顆？",
+      "choices": [
+        "3000",
+        "2970",
+        "3070",
+        "2870"
+      ],
+      "answer": 1,
+      "explain": "先算 99 × 30。答案是 2970。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-165",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "書架有 125 層，每層 16 排，每排 8 本。一共有幾本？",
+      "choices": [
+        "16100",
+        "16000",
+        "15900",
+        "2008"
+      ],
+      "answer": 1,
+      "explain": "先算 125 × 16 × 8。答案是 16000。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-166",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "書架有 20 層，每層 34 排，每排 5 本。一共有幾本？",
+      "choices": [
+        "685",
+        "3400",
+        "3300",
+        "3500"
+      ],
+      "answer": 1,
+      "explain": "先算 20 × 34 × 5。答案是 3400。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-167",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "一箱有 39 本故事書、另一箱有 61 本，這樣的箱子有 3 箱。一共有幾本？",
+      "choices": [
+        "290",
+        "300",
+        "222",
+        "310"
+      ],
+      "answer": 1,
+      "explain": "先算 (39 + 61) × 3。答案是 300。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-168",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "12 盒各有 19 顆珠子，12 袋各有 81 顆。一共有幾顆？",
+      "choices": [
+        "1200",
+        "1100",
+        "1300",
+        "309"
+      ],
+      "answer": 0,
+      "explain": "先算 12 × 19 + 12 × 81。答案是 1200。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-169",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "書架有 25 層，每層 8 排，每排 4 本。一共有幾本？",
+      "choices": [
+        "810",
+        "800",
+        "204",
+        "790"
+      ],
+      "answer": 1,
+      "explain": "先算 25 × 8 × 4。答案是 800。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-170",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "有 48 箱地圖碎片，每箱 99 片。一共有多少片？",
+      "choices": [
+        "4800",
+        "4652",
+        "4752",
+        "4852"
+      ],
+      "answer": 2,
+      "explain": "先算 99 × 48。答案是 4752。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-171",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "書架有 125 層，每層 33 排，每排 8 本。一共有幾本？",
+      "choices": [
+        "33000",
+        "32900",
+        "33100",
+        "4133"
+      ],
+      "answer": 0,
+      "explain": "先算 125 × 33 × 8。答案是 33000。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-172",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "26 盒各有 46 顆珠子，26 袋各有 54 顆。一共有幾顆？",
+      "choices": [
+        "2500",
+        "1250",
+        "2600",
+        "2700"
+      ],
+      "answer": 2,
+      "explain": "先算 26 × 46 + 26 × 54。答案是 2600。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-173",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "一箱有 63 本故事書、另一箱有 37 本，這樣的箱子有 6 箱。一共有幾本？",
+      "choices": [
+        "285",
+        "610",
+        "590",
+        "600"
+      ],
+      "answer": 3,
+      "explain": "先算 (63 + 37) × 6。答案是 600。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-174",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "一箱有 15 本故事書、另一箱有 85 本，這樣的箱子有 3 箱。一共有幾本？",
+      "choices": [
+        "270",
+        "310",
+        "300",
+        "290"
+      ],
+      "answer": 2,
+      "explain": "先算 (15 + 85) × 3。答案是 300。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-175",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "簡便計算",
+      "curriculum": "R-5-1",
+      "type": "single",
+      "question": "22 盒各有 20 顆珠子，22 袋各有 80 顆。一共有幾顆？",
+      "choices": [
+        "2200",
+        "2100",
+        "2300",
+        "520"
+      ],
+      "answer": 0,
+      "explain": "先算 22 × 20 + 22 × 80。答案是 2200。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-176",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "長方形有幾條對稱軸？",
+      "choices": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "長方形有 2 條對稱軸。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-177",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "線對稱圖形上，A 點到對稱軸的距離是 2 公分，A 的對稱點到對稱軸的距離是幾公分？",
+      "choices": [
+        "2",
+        "4",
+        "1",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "對稱點到對稱軸的距離相等，都是 2 公分。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-178",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "正三角形有幾條對稱軸？",
+      "choices": [
+        "6",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "正三角形有 3 條對稱軸。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-179",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "平行四邊形（不是長方形或菱形）有幾條對稱軸？",
+      "choices": [
+        "3",
+        "2",
+        "0",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "平行四邊形（不是長方形或菱形）有 0 條對稱軸。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-180",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "菱形有幾條對稱軸？",
+      "choices": [
+        "0",
+        "3",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "explain": "菱形有 2 條對稱軸。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-181",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "線對稱圖形上，A 點和它的對稱點相距 32 公分，A 點到對稱軸的距離是幾公分？",
+      "choices": [
+        "15",
+        "17",
+        "32",
+        "16"
+      ],
+      "answer": 3,
+      "explain": "對稱軸在正中間，32 ÷ 2 = 16 公分。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-182",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "線對稱圖形上，A 點到對稱軸的距離是 12 公分，A 的對稱點到對稱軸的距離是幾公分？",
+      "choices": [
+        "24",
+        "12",
+        "11",
+        "13"
+      ],
+      "answer": 1,
+      "explain": "對稱點到對稱軸的距離相等，都是 12 公分。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-183",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "正八邊形有幾條對稱軸？",
+      "choices": [
+        "1",
+        "8",
+        "0",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "正八邊形有 8 條對稱軸。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-184",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "線對稱圖形上，A 點和它的對稱點相距 4 公分，A 點到對稱軸的距離是幾公分？",
+      "choices": [
+        "4",
+        "2",
+        "1",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "對稱軸在正中間，4 ÷ 2 = 2 公分。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-185",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "線對稱圖形上，A 點和它的對稱點相距 40 公分，A 點到對稱軸的距離是幾公分？",
+      "choices": [
+        "20",
+        "40",
+        "21",
+        "19"
+      ],
+      "answer": 0,
+      "explain": "對稱軸在正中間，40 ÷ 2 = 20 公分。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-186",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "線對稱圖形上，A 點和它的對稱點相距 10 公分，A 點到對稱軸的距離是幾公分？",
+      "choices": [
+        "4",
+        "10",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "對稱軸在正中間，10 ÷ 2 = 5 公分。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-187",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "正五邊形有幾條對稱軸？",
+      "choices": [
+        "5",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "正五邊形有 5 條對稱軸。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-188",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "線對稱圖形上，A 點和它的對稱點相距 22 公分，A 點到對稱軸的距離是幾公分？",
+      "choices": [
+        "11",
+        "10",
+        "22",
+        "12"
+      ],
+      "answer": 0,
+      "explain": "對稱軸在正中間，22 ÷ 2 = 11 公分。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-189",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "線對稱圖形上，A 點到對稱軸的距離是 3 公分，A 的對稱點到對稱軸的距離是幾公分？",
+      "choices": [
+        "6",
+        "3",
+        "4",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "對稱點到對稱軸的距離相等，都是 3 公分。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-190",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "正六邊形有幾條對稱軸？",
+      "choices": [
+        "2",
+        "6",
+        "3",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "正六邊形有 6 條對稱軸。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-191",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "線對稱圖形上，A 點到對稱軸的距離是 15 公分，A 的對稱點到對稱軸的距離是幾公分？",
+      "choices": [
+        "16",
+        "14",
+        "15",
+        "30"
+      ],
+      "answer": 2,
+      "explain": "對稱點到對稱軸的距離相等，都是 15 公分。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-192",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "線對稱圖形上，A 點和它的對稱點相距 16 公分，A 點到對稱軸的距離是幾公分？",
+      "choices": [
+        "9",
+        "7",
+        "8",
+        "16"
+      ],
+      "answer": 2,
+      "explain": "對稱軸在正中間，16 ÷ 2 = 8 公分。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-193",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "線對稱圖形上，A 點和它的對稱點相距 30 公分，A 點到對稱軸的距離是幾公分？",
+      "choices": [
+        "14",
+        "30",
+        "15",
+        "16"
+      ],
+      "answer": 2,
+      "explain": "對稱軸在正中間，30 ÷ 2 = 15 公分。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-194",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "線對稱圖形上，A 點和它的對稱點相距 6 公分，A 點到對稱軸的距離是幾公分？",
+      "choices": [
+        "3",
+        "4",
+        "2",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "對稱軸在正中間，6 ÷ 2 = 3 公分。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-195",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "線對稱圖形上，A 點和它的對稱點相距 28 公分，A 點到對稱軸的距離是幾公分？",
+      "choices": [
+        "13",
+        "14",
+        "15",
+        "28"
+      ],
+      "answer": 1,
+      "explain": "對稱軸在正中間，28 ÷ 2 = 14 公分。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-196",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "線對稱圖形上，A 點到對稱軸的距離是 19 公分，A 的對稱點到對稱軸的距離是幾公分？",
+      "choices": [
+        "19",
+        "18",
+        "20",
+        "38"
+      ],
+      "answer": 0,
+      "explain": "對稱點到對稱軸的距離相等，都是 19 公分。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-197",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "線對稱圖形上，A 點和它的對稱點相距 38 公分，A 點到對稱軸的距離是幾公分？",
+      "choices": [
+        "38",
+        "18",
+        "19",
+        "20"
+      ],
+      "answer": 2,
+      "explain": "對稱軸在正中間，38 ÷ 2 = 19 公分。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-198",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "線對稱圖形上，A 點到對稱軸的距離是 13 公分，A 的對稱點到對稱軸的距離是幾公分？",
+      "choices": [
+        "14",
+        "12",
+        "26",
+        "13"
+      ],
+      "answer": 3,
+      "explain": "對稱點到對稱軸的距離相等，都是 13 公分。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g5-s1-199",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "線對稱圖形上，A 點和它的對稱點相距 20 公分，A 點到對稱軸的距離是幾公分？",
+      "choices": [
+        "10",
+        "9",
+        "11",
+        "20"
+      ],
+      "answer": 0,
+      "explain": "對稱軸在正中間，20 ÷ 2 = 10 公分。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g5-s1-200",
+      "subject": "math",
+      "grade": 5,
+      "semester": 1,
+      "unit": "線對稱",
+      "curriculum": "S-5-4",
+      "type": "single",
+      "question": "線對稱圖形上，A 點到對稱軸的距離是 4 公分，A 的對稱點到對稱軸的距離是幾公分？",
+      "choices": [
+        "4",
+        "5",
+        "3",
+        "8"
+      ],
+      "answer": 0,
+      "explain": "對稱點到對稱軸的距離相等，都是 4 公分。",
+      "difficulty": 2
+    }
+  ]
 }

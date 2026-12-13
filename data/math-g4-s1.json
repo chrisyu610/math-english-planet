@@ -1,3841 +1,3841 @@
 {
- "subject": "math",
- "grade": 4,
- "semester": 1,
- "units": [
-  {
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1"
-  },
-  {
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2"
-  },
-  {
-   "unit": "多位數除法",
-   "curriculum": "N-4-3"
-  },
-  {
-   "unit": "角度",
-   "curriculum": "S-4-1"
-  },
-  {
-   "unit": "三角形",
-   "curriculum": "S-4-4"
-  },
-  {
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5"
-  },
-  {
-   "unit": "概數",
-   "curriculum": "N-4-11"
-  },
-  {
-   "unit": "四則運算",
-   "curriculum": "R-4-1"
-  }
- ],
- "questions": [
-  {
-   "id": "math-g4-s1-001",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "3959 萬 9061 寫成數字是多少？",
-   "choices": [
-    "39599061",
-    "395909061",
-    "3968061",
-    "39599161"
-   ],
-   "answer": 0,
-   "explain": "3959 萬 = 39590000，加 9061 = 39599061。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-002",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "83279046 的十萬位數字是多少？",
-   "choices": [
-    "1",
-    "4",
-    "3",
-    "2"
-   ],
-   "answer": 3,
-   "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-003",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "78334966 的百萬位數字是多少？",
-   "choices": [
-    "8",
-    "2",
-    "1",
-    "3"
-   ],
-   "answer": 0,
-   "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-004",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "3124 萬 229 寫成數字是多少？",
-   "choices": [
-    "31240329",
-    "31240229",
-    "3124229",
-    "312400229"
-   ],
-   "answer": 1,
-   "explain": "3124 萬 = 31240000，加 229 = 31240229。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-005",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "下面哪一個數最小？",
-   "choices": [
-    "32113175",
-    "73539726",
-    "20145262",
-    "84451755"
-   ],
-   "answer": 2,
-   "explain": "先比位數，位數一樣再從最高位比起。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-006",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "66346501 的千位數字是多少？",
-   "choices": [
-    "6",
-    "7",
-    "4",
-    "5"
-   ],
-   "answer": 0,
-   "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-007",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "下面哪一個數最大？",
-   "choices": [
-    "15872135",
-    "14448365",
-    "23442481",
-    "18526567"
-   ],
-   "answer": 2,
-   "explain": "先比位數，位數一樣再從最高位比起。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-008",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "92630516 的百萬位數字是多少？",
-   "choices": [
-    "5",
-    "7",
-    "2",
-    "6"
-   ],
-   "answer": 2,
-   "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-009",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "15367363 的千位數字是多少？",
-   "choices": [
-    "3",
-    "1",
-    "2",
-    "7"
-   ],
-   "answer": 3,
-   "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-010",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "5734 萬 5656 寫成數字是多少？",
-   "choices": [
-    "5739656",
-    "57345756",
-    "573405656",
-    "57345656"
-   ],
-   "answer": 3,
-   "explain": "5734 萬 = 57340000，加 5656 = 57345656。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-011",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "16634373 的十萬位數字是多少？",
-   "choices": [
-    "6",
-    "2",
-    "1",
-    "3"
-   ],
-   "answer": 0,
-   "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-012",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "70568430 的萬位數字是多少？",
-   "choices": [
-    "2",
-    "1",
-    "0",
-    "6"
-   ],
-   "answer": 3,
-   "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-013",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "9007297 的萬位數字是多少？",
-   "choices": [
-    "2",
-    "3",
-    "4",
-    "0"
-   ],
-   "answer": 3,
-   "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-014",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "78759558 的千位數字是多少？",
-   "choices": [
-    "3",
-    "9",
-    "5",
-    "4"
-   ],
-   "answer": 1,
-   "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-015",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "85824709 的千位數字是多少？",
-   "choices": [
-    "2",
-    "4",
-    "3",
-    "5"
-   ],
-   "answer": 1,
-   "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-016",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "9933 萬 8790 寫成數字是多少？",
-   "choices": [
-    "993308790",
-    "99338790",
-    "99338890",
-    "9941790"
-   ],
-   "answer": 1,
-   "explain": "9933 萬 = 99330000，加 8790 = 99338790。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-017",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "9059 萬 8606 寫成數字是多少？",
-   "choices": [
-    "90598706",
-    "9067606",
-    "90598606",
-    "905908606"
-   ],
-   "answer": 2,
-   "explain": "9059 萬 = 90590000，加 8606 = 90598606。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-018",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "74343075 的千位數字是多少？",
-   "choices": [
-    "5",
-    "7",
-    "3",
-    "6"
-   ],
-   "answer": 2,
-   "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-019",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "71167142 的百萬位數字是多少？",
-   "choices": [
-    "6",
-    "1",
-    "8",
-    "7"
-   ],
-   "answer": 1,
-   "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-020",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "2078 萬 5478 寫成數字是多少？",
-   "choices": [
-    "20785478",
-    "20785578",
-    "2083478",
-    "207805478"
-   ],
-   "answer": 0,
-   "explain": "2078 萬 = 20780000，加 5478 = 20785478。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-021",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "49635593 的百萬位數字是多少？",
-   "choices": [
-    "5",
-    "3",
-    "9",
-    "4"
-   ],
-   "answer": 2,
-   "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-022",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "71578713 的百萬位數字是多少？",
-   "choices": [
-    "7",
-    "6",
-    "1",
-    "8"
-   ],
-   "answer": 2,
-   "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-023",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "81681595 的千位數字是多少？",
-   "choices": [
-    "1",
-    "4",
-    "3",
-    "5"
-   ],
-   "answer": 0,
-   "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-024",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "5092 萬 5279 寫成數字是多少？",
-   "choices": [
-    "50925279",
-    "50925379",
-    "509205279",
-    "5097279"
-   ],
-   "answer": 0,
-   "explain": "5092 萬 = 50920000，加 5279 = 50925279。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-025",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "一億以內的數",
-   "curriculum": "N-4-1",
-   "type": "single",
-   "question": "70237868 的十萬位數字是多少？",
-   "choices": [
-    "2",
-    "5",
-    "7",
-    "6"
-   ],
-   "answer": 0,
-   "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-026",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "158 × 54 = ?",
-   "choices": [
-    "8532",
-    "8632",
-    "8374",
-    "8432"
-   ],
-   "answer": 0,
-   "explain": "用直式分兩次乘再相加，答案 8532。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-027",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "988 × 30 = ?",
-   "choices": [
-    "29740",
-    "29640",
-    "29540",
-    "28652"
-   ],
-   "answer": 1,
-   "explain": "用直式分兩次乘再相加，答案 29640。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-028",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "254 × 44 = ?",
-   "choices": [
-    "11176",
-    "11076",
-    "10922",
-    "11276"
-   ],
-   "answer": 0,
-   "explain": "用直式分兩次乘再相加，答案 11176。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-029",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "80 × 92 = ?",
-   "choices": [
-    "7370",
-    "7280",
-    "880",
-    "7360"
-   ],
-   "answer": 3,
-   "explain": "80 × 2 = 160，80 × 90 = 7200，相加得 7360。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-030",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "247 × 48 = ?",
-   "choices": [
-    "11956",
-    "11609",
-    "11856",
-    "11756"
-   ],
-   "answer": 2,
-   "explain": "用直式分兩次乘再相加，答案 11856。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-031",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "91 × 67 = ?",
-   "choices": [
-    "1183",
-    "6107",
-    "6006",
-    "6097"
-   ],
-   "answer": 3,
-   "explain": "91 × 7 = 637，91 × 60 = 5460，相加得 6097。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-032",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "190 × 30 = ?",
-   "choices": [
-    "570",
-    "5800",
-    "57000",
-    "5700"
-   ],
-   "answer": 3,
-   "explain": "先算 19 × 3 = 57，再補兩個 0。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-033",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "389 × 37 = ?",
-   "choices": [
-    "14493",
-    "14293",
-    "14393",
-    "14004"
-   ],
-   "answer": 2,
-   "explain": "用直式分兩次乘再相加，答案 14393。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-034",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "884 × 45 = ?",
-   "choices": [
-    "39780",
-    "39680",
-    "38896",
-    "39880"
-   ],
-   "answer": 0,
-   "explain": "用直式分兩次乘再相加，答案 39780。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-035",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "413 × 46 = ?",
-   "choices": [
-    "18585",
-    "18998",
-    "19098",
-    "18898"
-   ],
-   "answer": 1,
-   "explain": "用直式分兩次乘再相加，答案 18998。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-036",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "230 × 50 = ?",
-   "choices": [
-    "11500",
-    "1150",
-    "11600",
-    "115000"
-   ],
-   "answer": 0,
-   "explain": "先算 23 × 5 = 115，再補兩個 0。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-037",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "838 × 42 = ?",
-   "choices": [
-    "35096",
-    "35196",
-    "35296",
-    "34358"
-   ],
-   "answer": 1,
-   "explain": "用直式分兩次乘再相加，答案 35196。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-038",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "290 × 70 = ?",
-   "choices": [
-    "20400",
-    "20300",
-    "203000",
-    "2030"
-   ],
-   "answer": 1,
-   "explain": "先算 29 × 7 = 203，再補兩個 0。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-039",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "355 × 23 = ?",
-   "choices": [
-    "7810",
-    "8065",
-    "8165",
-    "8265"
-   ],
-   "answer": 2,
-   "explain": "用直式分兩次乘再相加，答案 8165。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-040",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "22 × 70 = ?",
-   "choices": [
-    "154",
-    "1518",
-    "1550",
-    "1540"
-   ],
-   "answer": 3,
-   "explain": "22 × 0 = 0，22 × 70 = 1540，相加得 1540。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-041",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "940 × 60 = ?",
-   "choices": [
-    "56400",
-    "5640",
-    "564000",
-    "56500"
-   ],
-   "answer": 0,
-   "explain": "先算 94 × 6 = 564，再補兩個 0。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-042",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "440 × 70 = ?",
-   "choices": [
-    "3080",
-    "30900",
-    "308000",
-    "30800"
-   ],
-   "answer": 3,
-   "explain": "先算 44 × 7 = 308，再補兩個 0。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-043",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "98 × 95 = ?",
-   "choices": [
-    "9310",
-    "9320",
-    "9212",
-    "1372"
-   ],
-   "answer": 0,
-   "explain": "98 × 5 = 490，98 × 90 = 8820，相加得 9310。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-044",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "459 × 21 = ?",
-   "choices": [
-    "9739",
-    "9639",
-    "9539",
-    "9180"
-   ],
-   "answer": 1,
-   "explain": "用直式分兩次乘再相加，答案 9639。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-045",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "75 × 31 = ?",
-   "choices": [
-    "2325",
-    "2250",
-    "300",
-    "2335"
-   ],
-   "answer": 0,
-   "explain": "75 × 1 = 75，75 × 30 = 2250，相加得 2325。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-046",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "75 × 13 = ?",
-   "choices": [
-    "900",
-    "975",
-    "300",
-    "985"
-   ],
-   "answer": 1,
-   "explain": "75 × 3 = 225，75 × 10 = 750，相加得 975。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-047",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "13 × 93 = ?",
-   "choices": [
-    "1219",
-    "156",
-    "1196",
-    "1209"
-   ],
-   "answer": 3,
-   "explain": "13 × 3 = 39，13 × 90 = 1170，相加得 1209。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-048",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "490 × 50 = ?",
-   "choices": [
-    "245000",
-    "24600",
-    "2450",
-    "24500"
-   ],
-   "answer": 3,
-   "explain": "先算 49 × 5 = 245，再補兩個 0。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-049",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "983 × 14 = ?",
-   "choices": [
-    "13662",
-    "12779",
-    "13862",
-    "13762"
-   ],
-   "answer": 3,
-   "explain": "用直式分兩次乘再相加，答案 13762。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-050",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數乘法",
-   "curriculum": "N-4-2",
-   "type": "single",
-   "question": "130 × 30 = ?",
-   "choices": [
-    "3900",
-    "390",
-    "39000",
-    "4000"
-   ],
-   "answer": 0,
-   "explain": "先算 13 × 3 = 39，再補兩個 0。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-051",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "1564 ÷ 17 = ?",
-   "choices": [
-    "93",
-    "91",
-    "92",
-    "102"
-   ],
-   "answer": 2,
-   "explain": "17 × 92 = 1564，所以答案是 92。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-052",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "378 ÷ 18 = ?",
-   "choices": [
-    "21",
-    "22",
-    "31",
-    "20"
-   ],
-   "answer": 0,
-   "explain": "18 × 21 = 378，所以答案是 21。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-053",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "792 ÷ 22 = ?",
-   "choices": [
-    "46",
-    "35",
-    "36",
-    "37"
-   ],
-   "answer": 2,
-   "explain": "22 × 36 = 792，所以答案是 36。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-054",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "510 本故事書，每 15 本裝一箱，可以裝幾箱？",
-   "choices": [
-    "34",
-    "15",
-    "33",
-    "35"
-   ],
-   "answer": 0,
-   "explain": "510 ÷ 15 = 34 箱。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-055",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "1166 個髮夾，每 22 個裝一箱，可以裝幾箱？",
-   "choices": [
-    "54",
-    "22",
-    "53",
-    "52"
-   ],
-   "answer": 2,
-   "explain": "1166 ÷ 22 = 53 箱。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-056",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "568 ÷ 19 = ?",
-   "choices": [
-    "28 餘 18",
-    "29 餘 17",
-    "29 餘 36",
-    "30 餘 17"
-   ],
-   "answer": 1,
-   "explain": "19 × 29 = 551，568 - 551 = 17。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-057",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "232 張卡片，每 29 張裝一箱，可以裝幾箱？",
-   "choices": [
-    "7",
-    "29",
-    "9",
-    "8"
-   ],
-   "answer": 3,
-   "explain": "232 ÷ 29 = 8 箱。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-058",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "1344 枝蠟筆，每 28 枝裝一箱，可以裝幾箱？",
-   "choices": [
-    "48",
-    "49",
-    "28",
-    "47"
-   ],
-   "answer": 0,
-   "explain": "1344 ÷ 28 = 48 箱。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-059",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "2592 ÷ 27 = ?",
-   "choices": [
-    "95",
-    "96",
-    "106",
-    "97"
-   ],
-   "answer": 1,
-   "explain": "27 × 96 = 2592，所以答案是 96。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-060",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "2010 ÷ 30 = ?",
-   "choices": [
-    "67",
-    "68",
-    "77",
-    "66"
-   ],
-   "answer": 0,
-   "explain": "30 × 67 = 2010，所以答案是 67。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-061",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "840 ÷ 20 = ?",
-   "choices": [
-    "42",
-    "52",
-    "43",
-    "41"
-   ],
-   "answer": 0,
-   "explain": "20 × 42 = 840，所以答案是 42。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-062",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "700 顆彈珠，每 25 顆裝一箱，可以裝幾箱？",
-   "choices": [
-    "29",
-    "28",
-    "27",
-    "25"
-   ],
-   "answer": 1,
-   "explain": "700 ÷ 25 = 28 箱。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-063",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "2926 ÷ 38 = ?",
-   "choices": [
-    "77",
-    "76",
-    "78",
-    "87"
-   ],
-   "answer": 0,
-   "explain": "38 × 77 = 2926，所以答案是 77。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-064",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "2688 ÷ 28 = ?",
-   "choices": [
-    "96",
-    "106",
-    "97",
-    "95"
-   ],
-   "answer": 0,
-   "explain": "28 × 96 = 2688，所以答案是 96。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-065",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "621 ÷ 31 = ?",
-   "choices": [
-    "20 餘 32",
-    "21 餘 1",
-    "20 餘 1",
-    "19 餘 2"
-   ],
-   "answer": 2,
-   "explain": "31 × 20 = 620，621 - 620 = 1。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-066",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "1386 ÷ 39 = ?",
-   "choices": [
-    "35 餘 21",
-    "35 餘 60",
-    "36 餘 21",
-    "34 餘 22"
-   ],
-   "answer": 0,
-   "explain": "39 × 35 = 1365，1386 - 1365 = 21。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-067",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "1288 ÷ 28 = ?",
-   "choices": [
-    "46",
-    "56",
-    "47",
-    "45"
-   ],
-   "answer": 0,
-   "explain": "28 × 46 = 1288，所以答案是 46。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-068",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "448 ÷ 21 = ?",
-   "choices": [
-    "20 餘 8",
-    "22 餘 7",
-    "21 餘 7",
-    "21 餘 28"
-   ],
-   "answer": 2,
-   "explain": "21 × 21 = 441，448 - 441 = 7。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-069",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "252 ÷ 18 = ?",
-   "choices": [
-    "24",
-    "14",
-    "13",
-    "15"
-   ],
-   "answer": 1,
-   "explain": "18 × 14 = 252，所以答案是 14。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-070",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "311 ÷ 14 = ?",
-   "choices": [
-    "22 餘 3",
-    "23 餘 3",
-    "21 餘 4",
-    "22 餘 17"
-   ],
-   "answer": 0,
-   "explain": "14 × 22 = 308，311 - 308 = 3。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-071",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "650 ÷ 19 = ?",
-   "choices": [
-    "34 餘 23",
-    "34 餘 4",
-    "33 餘 5",
-    "35 餘 4"
-   ],
-   "answer": 1,
-   "explain": "19 × 34 = 646，650 - 646 = 4。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-072",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "1419 本故事書，每 33 本裝一箱，可以裝幾箱？",
-   "choices": [
-    "43",
-    "44",
-    "33",
-    "42"
-   ],
-   "answer": 0,
-   "explain": "1419 ÷ 33 = 43 箱。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-073",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "698 ÷ 38 = ?",
-   "choices": [
-    "19 餘 14",
-    "18 餘 14",
-    "17 餘 15",
-    "18 餘 52"
-   ],
-   "answer": 1,
-   "explain": "38 × 18 = 684，698 - 684 = 14。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-074",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "509 ÷ 26 = ?",
-   "choices": [
-    "19 餘 41",
-    "19 餘 15",
-    "18 餘 16",
-    "20 餘 15"
-   ],
-   "answer": 1,
-   "explain": "26 × 19 = 494，509 - 494 = 15。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-075",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "多位數除法",
-   "curriculum": "N-4-3",
-   "type": "single",
-   "question": "762 ÷ 23 = ?",
-   "choices": [
-    "32 餘 4",
-    "33 餘 26",
-    "33 餘 3",
-    "34 餘 3"
-   ],
-   "answer": 2,
-   "explain": "23 × 33 = 759，762 - 759 = 3。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-076",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "一個 45 度的角和另一個角合起來是直角，另一個角是幾度？",
-   "choices": [
-    "135",
-    "44",
-    "45",
-    "46"
-   ],
-   "answer": 2,
-   "explain": "90 - 45 = 45 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-077",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "一個周角（轉一圈）是幾度？",
-   "choices": [
-    "100",
-    "360",
-    "180",
-    "270"
-   ],
-   "answer": 1,
-   "explain": "直角 90 度、平角 180 度、周角 360 度。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g4-s1-078",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "一個 16 度的角和另一個角合起來是直角，另一個角是幾度？",
-   "choices": [
-    "75",
-    "74",
-    "164",
-    "73"
-   ],
-   "answer": 1,
-   "explain": "90 - 16 = 74 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-079",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "1 點整時，鐘面上長針和短針的夾角是幾度？（取比較小的角）",
-   "choices": [
-    "5",
-    "30",
-    "31",
-    "60"
-   ],
-   "answer": 1,
-   "explain": "鐘面每一大格 30 度，1 點相差 1 格，1 × 30 = 30 度。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-080",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "一個 82 度的角和另一個角合起來是直角，另一個角是幾度？",
-   "choices": [
-    "98",
-    "9",
-    "8",
-    "7"
-   ],
-   "answer": 2,
-   "explain": "90 - 82 = 8 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-081",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "2 點整時，鐘面上長針和短針的夾角是幾度？（取比較小的角）",
-   "choices": [
-    "10",
-    "60",
-    "90",
-    "61"
-   ],
-   "answer": 1,
-   "explain": "鐘面每一大格 30 度，2 點相差 2 格，2 × 30 = 60 度。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-082",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "一個 49 度的角和另一個角合起來是平角，另一個角是幾度？",
-   "choices": [
-    "141",
-    "311",
-    "41",
-    "131"
-   ],
-   "answer": 3,
-   "explain": "180 - 49 = 131 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-083",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "三個直角合起來是幾度？",
-   "choices": [
-    "45",
-    "90",
-    "180",
-    "270"
-   ],
-   "answer": 3,
-   "explain": "直角 90 度、平角 180 度、周角 360 度。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g4-s1-084",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "一個 49 度的角和另一個角合起來是直角，另一個角是幾度？",
-   "choices": [
-    "41",
-    "42",
-    "131",
-    "40"
-   ],
-   "answer": 0,
-   "explain": "90 - 49 = 41 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-085",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "6 點整時，鐘面上長針和短針的夾角是幾度？（取比較小的角）",
-   "choices": [
-    "30",
-    "190",
-    "180",
-    "210"
-   ],
-   "answer": 2,
-   "explain": "鐘面每一大格 30 度，6 點相差 6 格，6 × 30 = 180 度。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-086",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "直角是幾度？",
-   "choices": [
-    "180",
-    "90",
-    "45",
-    "270"
-   ],
-   "answer": 1,
-   "explain": "直角 90 度、平角 180 度、周角 360 度。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g4-s1-087",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "5 點整時，鐘面上長針和短針的夾角是幾度？（取比較小的角）",
-   "choices": [
-    "180",
-    "150",
-    "160",
-    "25"
-   ],
-   "answer": 1,
-   "explain": "鐘面每一大格 30 度，5 點相差 5 格，5 × 30 = 150 度。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-088",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "一個 13 度的角和另一個角合起來是直角，另一個角是幾度？",
-   "choices": [
-    "167",
-    "78",
-    "76",
-    "77"
-   ],
-   "answer": 3,
-   "explain": "90 - 13 = 77 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-089",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "一個 60 度的角和另一個角合起來是直角，另一個角是幾度？",
-   "choices": [
-    "30",
-    "29",
-    "31",
-    "120"
-   ],
-   "answer": 0,
-   "explain": "90 - 60 = 30 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-090",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "一個 60 度的角和另一個角合起來是平角，另一個角是幾度？",
-   "choices": [
-    "130",
-    "30",
-    "300",
-    "120"
-   ],
-   "answer": 3,
-   "explain": "180 - 60 = 120 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-091",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "一個 72 度的角和另一個角合起來是直角，另一個角是幾度？",
-   "choices": [
-    "17",
-    "19",
-    "108",
-    "18"
-   ],
-   "answer": 3,
-   "explain": "90 - 72 = 18 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-092",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "一個 144 度的角和另一個角合起來是平角，另一個角是幾度？",
-   "choices": [
-    "37",
-    "216",
-    "154",
-    "36"
-   ],
-   "answer": 3,
-   "explain": "180 - 144 = 36 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-093",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "一個 97 度的角和另一個角合起來是平角，另一個角是幾度？",
-   "choices": [
-    "107",
-    "84",
-    "83",
-    "263"
-   ],
-   "answer": 2,
-   "explain": "180 - 97 = 83 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-094",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "一個 40 度的角和另一個角合起來是直角，另一個角是幾度？",
-   "choices": [
-    "51",
-    "50",
-    "49",
-    "140"
-   ],
-   "answer": 1,
-   "explain": "90 - 40 = 50 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-095",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "一個 142 度的角和另一個角合起來是平角，另一個角是幾度？",
-   "choices": [
-    "39",
-    "152",
-    "38",
-    "218"
-   ],
-   "answer": 2,
-   "explain": "180 - 142 = 38 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-096",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "平角是幾度？",
-   "choices": [
-    "100",
-    "180",
-    "270",
-    "360"
-   ],
-   "answer": 1,
-   "explain": "直角 90 度、平角 180 度、周角 360 度。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g4-s1-097",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "一個 50 度的角和另一個角合起來是直角，另一個角是幾度？",
-   "choices": [
-    "41",
-    "130",
-    "39",
-    "40"
-   ],
-   "answer": 3,
-   "explain": "90 - 50 = 40 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-098",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "兩個直角合起來是幾度？",
-   "choices": [
-    "180",
-    "270",
-    "360",
-    "100"
-   ],
-   "answer": 0,
-   "explain": "直角 90 度、平角 180 度、周角 360 度。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g4-s1-099",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "一個 20 度的角和另一個角合起來是直角，另一個角是幾度？",
-   "choices": [
-    "70",
-    "71",
-    "69",
-    "160"
-   ],
-   "answer": 0,
-   "explain": "90 - 20 = 70 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-100",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "角度",
-   "curriculum": "S-4-1",
-   "type": "single",
-   "question": "一個 33 度的角和另一個角合起來是直角，另一個角是幾度？",
-   "choices": [
-    "57",
-    "147",
-    "56",
-    "58"
-   ],
-   "answer": 0,
-   "explain": "90 - 33 = 57 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-101",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "三角形兩個角是 52 度和 26 度，第三個角是幾度？",
-   "choices": [
-    "102",
-    "282",
-    "112",
-    "12"
-   ],
-   "answer": 0,
-   "explain": "三角形三個角合起來 180 度，180 - 52 - 26 = 102 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-102",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "三角形兩個角是 95 度和 27 度，第三個角是幾度？",
-   "choices": [
-    "238",
-    "58",
-    "122",
-    "59"
-   ],
-   "answer": 1,
-   "explain": "三角形三個角合起來 180 度，180 - 95 - 27 = 58 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-103",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "等腰三角形的頂角是 136 度，一個底角是幾度？",
-   "choices": [
-    "22",
-    "23",
-    "21",
-    "44"
-   ],
-   "answer": 0,
-   "explain": "(180 - 136) ÷ 2 = 22 度。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-104",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "三角形兩個角是 22 度和 30 度，第三個角是幾度？",
-   "choices": [
-    "38",
-    "308",
-    "128",
-    "138"
-   ],
-   "answer": 2,
-   "explain": "三角形三個角合起來 180 度，180 - 22 - 30 = 128 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-105",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "直角三角形的兩個銳角加起來是幾度？",
-   "choices": [
-    "90",
-    "60",
-    "45",
-    "180"
-   ],
-   "answer": 0,
-   "explain": "記住三角形的性質：三個角和為 180 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-106",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "等腰三角形的頂角是 22 度，一個底角是幾度？",
-   "choices": [
-    "79",
-    "78",
-    "80",
-    "158"
-   ],
-   "answer": 0,
-   "explain": "(180 - 22) ÷ 2 = 79 度。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-107",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "正三角形有幾條邊一樣長？",
-   "choices": [
-    "2",
-    "3",
-    "1",
-    "0"
-   ],
-   "answer": 1,
-   "explain": "記住三角形的性質：三個角和為 180 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-108",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "三角形兩個角是 67 度和 83 度，第三個角是幾度？",
-   "choices": [
-    "150",
-    "210",
-    "30",
-    "31"
-   ],
-   "answer": 2,
-   "explain": "三角形三個角合起來 180 度，180 - 67 - 83 = 30 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-109",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "等腰三角形的頂角是 50 度，一個底角是幾度？",
-   "choices": [
-    "65",
-    "64",
-    "130",
-    "66"
-   ],
-   "answer": 0,
-   "explain": "(180 - 50) ÷ 2 = 65 度。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-110",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "等腰三角形的頂角是 128 度，一個底角是幾度？",
-   "choices": [
-    "52",
-    "27",
-    "26",
-    "25"
-   ],
-   "answer": 2,
-   "explain": "(180 - 128) ÷ 2 = 26 度。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-111",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "等腰三角形的頂角是 152 度，一個底角是幾度？",
-   "choices": [
-    "14",
-    "28",
-    "13",
-    "15"
-   ],
-   "answer": 0,
-   "explain": "(180 - 152) ÷ 2 = 14 度。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-112",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "等腰三角形的頂角是 54 度，一個底角是幾度？",
-   "choices": [
-    "64",
-    "126",
-    "62",
-    "63"
-   ],
-   "answer": 3,
-   "explain": "(180 - 54) ÷ 2 = 63 度。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-113",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "等腰三角形的頂角是 114 度，一個底角是幾度？",
-   "choices": [
-    "32",
-    "33",
-    "34",
-    "66"
-   ],
-   "answer": 1,
-   "explain": "(180 - 114) ÷ 2 = 33 度。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-114",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "三角形兩個角是 47 度和 59 度，第三個角是幾度？",
-   "choices": [
-    "254",
-    "106",
-    "74",
-    "75"
-   ],
-   "answer": 2,
-   "explain": "三角形三個角合起來 180 度，180 - 47 - 59 = 74 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-115",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "等腰三角形的頂角是 144 度，一個底角是幾度？",
-   "choices": [
-    "17",
-    "19",
-    "18",
-    "36"
-   ],
-   "answer": 2,
-   "explain": "(180 - 144) ÷ 2 = 18 度。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-116",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "等腰三角形的頂角是 148 度，一個底角是幾度？",
-   "choices": [
-    "32",
-    "15",
-    "16",
-    "17"
-   ],
-   "answer": 2,
-   "explain": "(180 - 148) ÷ 2 = 16 度。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-117",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "三角形兩個角是 78 度和 56 度，第三個角是幾度？",
-   "choices": [
-    "134",
-    "226",
-    "47",
-    "46"
-   ],
-   "answer": 3,
-   "explain": "三角形三個角合起來 180 度，180 - 78 - 56 = 46 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-118",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "三角形兩個角是 95 度和 25 度，第三個角是幾度？",
-   "choices": [
-    "60",
-    "240",
-    "61",
-    "120"
-   ],
-   "answer": 0,
-   "explain": "三角形三個角合起來 180 度，180 - 95 - 25 = 60 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-119",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "一個三角形最多有幾個直角？",
-   "choices": [
-    "0",
-    "1",
-    "3",
-    "2"
-   ],
-   "answer": 1,
-   "explain": "記住三角形的性質：三個角和為 180 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-120",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "一個三角形最多有幾個鈍角？",
-   "choices": [
-    "0",
-    "2",
-    "1",
-    "3"
-   ],
-   "answer": 2,
-   "explain": "記住三角形的性質：三個角和為 180 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-121",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "等腰三角形的頂角是 30 度，一個底角是幾度？",
-   "choices": [
-    "150",
-    "76",
-    "75",
-    "74"
-   ],
-   "answer": 2,
-   "explain": "(180 - 30) ÷ 2 = 75 度。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-122",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "三角形兩個角是 86 度和 51 度，第三個角是幾度？",
-   "choices": [
-    "137",
-    "223",
-    "43",
-    "44"
-   ],
-   "answer": 2,
-   "explain": "三角形三個角合起來 180 度，180 - 86 - 51 = 43 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-123",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "等腰三角形的頂角是 80 度，一個底角是幾度？",
-   "choices": [
-    "49",
-    "50",
-    "51",
-    "100"
-   ],
-   "answer": 1,
-   "explain": "(180 - 80) ÷ 2 = 50 度。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-124",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "三角形兩個角是 58 度和 86 度，第三個角是幾度？",
-   "choices": [
-    "216",
-    "36",
-    "144",
-    "37"
-   ],
-   "answer": 1,
-   "explain": "三角形三個角合起來 180 度，180 - 58 - 86 = 36 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-125",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "三角形",
-   "curriculum": "S-4-4",
-   "type": "single",
-   "question": "三角形兩個角是 98 度和 30 度，第三個角是幾度？",
-   "choices": [
-    "52",
-    "232",
-    "53",
-    "128"
-   ],
-   "answer": 0,
-   "explain": "三角形三個角合起來 180 度，180 - 98 - 30 = 52 度。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-126",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "2又1/5 化成假分數是多少？",
-   "choices": [
-    "7/5",
-    "11/5",
-    "3/5",
-    "12/5"
-   ],
-   "answer": 1,
-   "explain": "2 × 5 + 1 = 11，所以是 11/5。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-127",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "26/9 化成帶分數是多少？",
-   "choices": [
-    "2又7/9",
-    "8又2/9",
-    "3又8/9",
-    "2又8/9"
-   ],
-   "answer": 3,
-   "explain": "26 ÷ 9 = 2 餘 8，所以是 2又8/9。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-128",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "4/2 等於多少？",
-   "choices": [
-    "4",
-    "2",
-    "1",
-    "3"
-   ],
-   "answer": 1,
-   "explain": "4 ÷ 2 = 2。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-129",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "5又6/7 化成假分數是多少？",
-   "choices": [
-    "42/7",
-    "11/7",
-    "41/7",
-    "37/7"
-   ],
-   "answer": 2,
-   "explain": "5 × 7 + 6 = 41，所以是 41/7。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-130",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "45/9 等於多少？",
-   "choices": [
-    "6",
-    "45",
-    "9",
-    "5"
-   ],
-   "answer": 3,
-   "explain": "45 ÷ 9 = 5。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-131",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "36/9 等於多少？",
-   "choices": [
-    "9",
-    "36",
-    "5",
-    "4"
-   ],
-   "answer": 3,
-   "explain": "36 ÷ 9 = 4。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-132",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "35/8 化成帶分數是多少？",
-   "choices": [
-    "4又4/8",
-    "5又3/8",
-    "3又4/8",
-    "4又3/8"
-   ],
-   "answer": 3,
-   "explain": "35 ÷ 8 = 4 餘 3，所以是 4又3/8。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-133",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "26/5 化成帶分數是多少？",
-   "choices": [
-    "5又2/5",
-    "5又1/5",
-    "6又1/5",
-    "1又5/5"
-   ],
-   "answer": 1,
-   "explain": "26 ÷ 5 = 5 餘 1，所以是 5又1/5。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-134",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "11/2 化成帶分數是多少？",
-   "choices": [
-    "5又1/2",
-    "1又5/2",
-    "2又1/11",
-    "6又1/2"
-   ],
-   "answer": 0,
-   "explain": "11 ÷ 2 = 5 餘 1，所以是 5又1/2。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-135",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "2又2/9 化成假分數是多少？",
-   "choices": [
-    "4/9",
-    "13/9",
-    "21/9",
-    "20/9"
-   ],
-   "answer": 3,
-   "explain": "2 × 9 + 2 = 20，所以是 20/9。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-136",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "46/8 化成帶分數是多少？",
-   "choices": [
-    "5又6/8",
-    "6又6/8",
-    "5又7/8",
-    "6又5/8"
-   ],
-   "answer": 0,
-   "explain": "46 ÷ 8 = 5 餘 6，所以是 5又6/8。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-137",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "3又3/5 化成假分數是多少？",
-   "choices": [
-    "18/5",
-    "6/5",
-    "14/5",
-    "19/5"
-   ],
-   "answer": 0,
-   "explain": "3 × 5 + 3 = 18，所以是 18/5。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-138",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "28/7 等於多少？",
-   "choices": [
-    "28",
-    "5",
-    "4",
-    "7"
-   ],
-   "answer": 2,
-   "explain": "28 ÷ 7 = 4。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-139",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "4又7/9 化成假分數是多少？",
-   "choices": [
-    "44/9",
-    "43/9",
-    "37/9",
-    "11/9"
-   ],
-   "answer": 1,
-   "explain": "4 × 9 + 7 = 43，所以是 43/9。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-140",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "2又3/7 化成假分數是多少？",
-   "choices": [
-    "18/7",
-    "5/7",
-    "17/7",
-    "13/7"
-   ],
-   "answer": 2,
-   "explain": "2 × 7 + 3 = 17，所以是 17/7。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-141",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "8/4 等於多少？",
-   "choices": [
-    "3",
-    "2",
-    "4",
-    "8"
-   ],
-   "answer": 1,
-   "explain": "8 ÷ 4 = 2。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-142",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "17/3 化成帶分數是多少？",
-   "choices": [
-    "6又2/3",
-    "5又2/3",
-    "5又1/3",
-    "2又5/3"
-   ],
-   "answer": 1,
-   "explain": "17 ÷ 3 = 5 餘 2，所以是 5又2/3。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-143",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "35/7 等於多少？",
-   "choices": [
-    "7",
-    "6",
-    "35",
-    "5"
-   ],
-   "answer": 3,
-   "explain": "35 ÷ 7 = 5。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-144",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "1又4/7 化成假分數是多少？",
-   "choices": [
-    "12/7",
-    "11/7",
-    "7/7",
-    "5/7"
-   ],
-   "answer": 1,
-   "explain": "1 × 7 + 4 = 11，所以是 11/7。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-145",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "2又1/2 化成假分數是多少？",
-   "choices": [
-    "5/2",
-    "3/2",
-    "4/2",
-    "6/2"
-   ],
-   "answer": 0,
-   "explain": "2 × 2 + 1 = 5，所以是 5/2。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-146",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "36/7 化成帶分數是多少？",
-   "choices": [
-    "5又1/7",
-    "6又1/7",
-    "5又2/7",
-    "1又5/7"
-   ],
-   "answer": 0,
-   "explain": "36 ÷ 7 = 5 餘 1，所以是 5又1/7。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-147",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "4又2/4 化成假分數是多少？",
-   "choices": [
-    "12/4",
-    "18/4",
-    "6/4",
-    "19/4"
-   ],
-   "answer": 1,
-   "explain": "4 × 4 + 2 = 18，所以是 18/4。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-148",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "24/7 化成帶分數是多少？",
-   "choices": [
-    "3又4/7",
-    "4又3/7",
-    "3又3/7",
-    "7又3/24"
-   ],
-   "answer": 2,
-   "explain": "24 ÷ 7 = 3 餘 3，所以是 3又3/7。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-149",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "10/8 化成帶分數是多少？",
-   "choices": [
-    "2又2/8",
-    "2又1/8",
-    "1又2/8",
-    "1又3/8"
-   ],
-   "answer": 2,
-   "explain": "10 ÷ 8 = 1 餘 2，所以是 1又2/8。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-150",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "假分數與帶分數",
-   "curriculum": "N-4-5",
-   "type": "single",
-   "question": "16/8 等於多少？",
-   "choices": [
-    "3",
-    "2",
-    "16",
-    "8"
-   ],
-   "answer": 1,
-   "explain": "16 ÷ 8 = 2。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-151",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用無條件捨去法，把 18195 取概數到千位，是多少？",
-   "choices": [
-    "17000",
-    "19000",
-    "18000",
-    "18200"
-   ],
-   "answer": 2,
-   "explain": "千位以下全部捨去，答案 18000。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-152",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用四捨五入法，把 48386 取概數到百位，是多少？",
-   "choices": [
-    "48400",
-    "48300",
-    "48390",
-    "48500"
-   ],
-   "answer": 0,
-   "explain": "看百位的下一位：8，5 以上進位，答案 48400。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-153",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用無條件捨去法，把 62680 取概數到萬位，是多少？",
-   "choices": [
-    "60000",
-    "50000",
-    "70000",
-    "63000"
-   ],
-   "answer": 0,
-   "explain": "萬位以下全部捨去，答案 60000。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-154",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用四捨五入法，把 61904 取概數到千位，是多少？",
-   "choices": [
-    "61900",
-    "61000",
-    "63000",
-    "62000"
-   ],
-   "answer": 3,
-   "explain": "看千位的下一位：9，5 以上進位，答案 62000。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-155",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用四捨五入法，把 63780 取概數到萬位，是多少？",
-   "choices": [
-    "60000",
-    "70000",
-    "64000",
-    "50000"
-   ],
-   "answer": 0,
-   "explain": "看萬位的下一位：3，4 以下捨去，答案 60000。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-156",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用無條件捨去法，把 21651 取概數到百位，是多少？",
-   "choices": [
-    "21600",
-    "21650",
-    "21500",
-    "21700"
-   ],
-   "answer": 0,
-   "explain": "百位以下全部捨去，答案 21600。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-157",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用四捨五入法，把 88130 取概數到千位，是多少？",
-   "choices": [
-    "88100",
-    "87000",
-    "89000",
-    "88000"
-   ],
-   "answer": 3,
-   "explain": "看千位的下一位：1，4 以下捨去，答案 88000。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-158",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用四捨五入法，把 96132 取概數到千位，是多少？",
-   "choices": [
-    "96000",
-    "95000",
-    "96100",
-    "97000"
-   ],
-   "answer": 0,
-   "explain": "看千位的下一位：1，4 以下捨去，答案 96000。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-159",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用無條件捨去法，把 52880 取概數到千位，是多少？",
-   "choices": [
-    "51000",
-    "53000",
-    "52000",
-    "52900"
-   ],
-   "answer": 2,
-   "explain": "千位以下全部捨去，答案 52000。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-160",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用無條件進入法，把 84837 取概數到百位，是多少？",
-   "choices": [
-    "84900",
-    "85000",
-    "84800",
-    "84840"
-   ],
-   "answer": 0,
-   "explain": "百位以下只要不是 0 就進 1，答案 84900。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-161",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用無條件進入法，把 59249 取概數到萬位，是多少？",
-   "choices": [
-    "59000",
-    "50000",
-    "60000",
-    "70000"
-   ],
-   "answer": 2,
-   "explain": "萬位以下只要不是 0 就進 1，答案 60000。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-162",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用無條件進入法，把 93294 取概數到千位，是多少？",
-   "choices": [
-    "93300",
-    "93000",
-    "94000",
-    "95000"
-   ],
-   "answer": 2,
-   "explain": "千位以下只要不是 0 就進 1，答案 94000。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-163",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用無條件捨去法，把 78395 取概數到百位，是多少？",
-   "choices": [
-    "78300",
-    "78400",
-    "78500",
-    "78200"
-   ],
-   "answer": 0,
-   "explain": "百位以下全部捨去，答案 78300。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-164",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用無條件進入法，把 89247 取概數到萬位，是多少？",
-   "choices": [
-    "89000",
-    "80000",
-    "100000",
-    "90000"
-   ],
-   "answer": 3,
-   "explain": "萬位以下只要不是 0 就進 1，答案 90000。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-165",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用無條件捨去法，把 68461 取概數到百位，是多少？",
-   "choices": [
-    "68460",
-    "68500",
-    "68400",
-    "68300"
-   ],
-   "answer": 2,
-   "explain": "百位以下全部捨去，答案 68400。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-166",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用無條件捨去法，把 79799 取概數到千位，是多少？",
-   "choices": [
-    "79800",
-    "79000",
-    "78000",
-    "80000"
-   ],
-   "answer": 1,
-   "explain": "千位以下全部捨去，答案 79000。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-167",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用無條件進入法，把 81081 取概數到千位，是多少？",
-   "choices": [
-    "83000",
-    "82000",
-    "81000",
-    "81100"
-   ],
-   "answer": 1,
-   "explain": "千位以下只要不是 0 就進 1，答案 82000。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-168",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用無條件進入法，把 77643 取概數到萬位，是多少？",
-   "choices": [
-    "90000",
-    "80000",
-    "70000",
-    "78000"
-   ],
-   "answer": 1,
-   "explain": "萬位以下只要不是 0 就進 1，答案 80000。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-169",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用四捨五入法，把 70407 取概數到百位，是多少？",
-   "choices": [
-    "70300",
-    "70410",
-    "70500",
-    "70400"
-   ],
-   "answer": 3,
-   "explain": "看百位的下一位：0，4 以下捨去，答案 70400。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-170",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用無條件進入法，把 49588 取概數到百位，是多少？",
-   "choices": [
-    "49600",
-    "49590",
-    "49700",
-    "49500"
-   ],
-   "answer": 0,
-   "explain": "百位以下只要不是 0 就進 1，答案 49600。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-171",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用無條件捨去法，把 53001 取概數到千位，是多少？",
-   "choices": [
-    "53000",
-    "52000",
-    "54000",
-    "55000"
-   ],
-   "answer": 0,
-   "explain": "千位以下全部捨去，答案 53000。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-172",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用四捨五入法，把 31259 取概數到百位，是多少？",
-   "choices": [
-    "31260",
-    "31300",
-    "31400",
-    "31200"
-   ],
-   "answer": 1,
-   "explain": "看百位的下一位：5，5 以上進位，答案 31300。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-173",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用無條件進入法，把 98313 取概數到百位，是多少？",
-   "choices": [
-    "98300",
-    "98500",
-    "98310",
-    "98400"
-   ],
-   "answer": 3,
-   "explain": "百位以下只要不是 0 就進 1，答案 98400。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-174",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用無條件捨去法，把 81050 取概數到千位，是多少？",
-   "choices": [
-    "81000",
-    "82000",
-    "80000",
-    "81100"
-   ],
-   "answer": 0,
-   "explain": "千位以下全部捨去，答案 81000。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-175",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "概數",
-   "curriculum": "N-4-11",
-   "type": "single",
-   "question": "用無條件進入法，把 97924 取概數到萬位，是多少？",
-   "choices": [
-    "100000",
-    "90000",
-    "98000",
-    "110000"
-   ],
-   "answer": 0,
-   "explain": "萬位以下只要不是 0 就進 1，答案 100000。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-176",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "71 + 8 × 2 = ?",
-   "choices": [
-    "87",
-    "158",
-    "88",
-    "86"
-   ],
-   "answer": 0,
-   "explain": "先乘後加：8 × 2 = 16，71 + 16 = 87。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-177",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "109 - 77 ÷ 7 = ?",
-   "choices": [
-    "4",
-    "98",
-    "99",
-    "97"
-   ],
-   "answer": 1,
-   "explain": "先除後減：77 ÷ 7 = 11，109 - 11 = 98。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-178",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "(21 + 8) × 4 = ?",
-   "choices": [
-    "116",
-    "53",
-    "106",
-    "126"
-   ],
-   "answer": 0,
-   "explain": "先算括號：29 × 4 = 116。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-179",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "57 + 4 × 3 = ?",
-   "choices": [
-    "70",
-    "183",
-    "68",
-    "69"
-   ],
-   "answer": 3,
-   "explain": "先乘後加：4 × 3 = 12，57 + 12 = 69。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-180",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "62 - 21 ÷ 3 = ?",
-   "choices": [
-    "55",
-    "54",
-    "56",
-    "13"
-   ],
-   "answer": 0,
-   "explain": "先除後減：21 ÷ 3 = 7，62 - 7 = 55。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-181",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "58 - 45 ÷ 9 = ?",
-   "choices": [
-    "54",
-    "1",
-    "52",
-    "53"
-   ],
-   "answer": 3,
-   "explain": "先除後減：45 ÷ 9 = 5，58 - 5 = 53。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-182",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "(28 + 6) × 8 = ?",
-   "choices": [
-    "282",
-    "262",
-    "76",
-    "272"
-   ],
-   "answer": 3,
-   "explain": "先算括號：34 × 8 = 272。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-183",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "103 - 63 ÷ 7 = ?",
-   "choices": [
-    "5",
-    "93",
-    "95",
-    "94"
-   ],
-   "answer": 3,
-   "explain": "先除後減：63 ÷ 7 = 9，103 - 9 = 94。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-184",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "38 + 3 × 4 = ?",
-   "choices": [
-    "50",
-    "49",
-    "164",
-    "51"
-   ],
-   "answer": 0,
-   "explain": "先乘後加：3 × 4 = 12，38 + 12 = 50。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-185",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "46 - 16 ÷ 8 = ?",
-   "choices": [
-    "44",
-    "43",
-    "3",
-    "45"
-   ],
-   "answer": 0,
-   "explain": "先除後減：16 ÷ 8 = 2，46 - 2 = 44。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-186",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "35 - 32 ÷ 4 = ?",
-   "choices": [
-    "28",
-    "27",
-    "35",
-    "26"
-   ],
-   "answer": 1,
-   "explain": "先除後減：32 ÷ 4 = 8，35 - 8 = 27。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-187",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "28 - 12 ÷ 4 = ?",
-   "choices": [
-    "25",
-    "24",
-    "26",
-    "4"
-   ],
-   "answer": 0,
-   "explain": "先除後減：12 ÷ 4 = 3，28 - 3 = 25。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-188",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "小婷買了 4 本 59 元的筆記本和 1 枝 37 元的筆，一共要付幾元？",
-   "choices": [
-    "273",
-    "384",
-    "283",
-    "263"
-   ],
-   "answer": 0,
-   "explain": "59 × 4 + 37 = 273 元。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-189",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "怡君買了 5 本 23 元的筆記本和 1 枝 21 元的筆，一共要付幾元？",
-   "choices": [
-    "220",
-    "136",
-    "146",
-    "126"
-   ],
-   "answer": 1,
-   "explain": "23 × 5 + 21 = 136 元。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-190",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "(16 + 3) × 8 = ?",
-   "choices": [
-    "162",
-    "40",
-    "142",
-    "152"
-   ],
-   "answer": 3,
-   "explain": "先算括號：19 × 8 = 152。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-191",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "42 + 6 × 4 = ?",
-   "choices": [
-    "67",
-    "192",
-    "65",
-    "66"
-   ],
-   "answer": 3,
-   "explain": "先乘後加：6 × 4 = 24，42 + 24 = 66。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-192",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "宏宏買了 2 本 51 元的筆記本和 1 枝 40 元的筆，一共要付幾元？",
-   "choices": [
-    "182",
-    "142",
-    "132",
-    "152"
-   ],
-   "answer": 1,
-   "explain": "51 × 2 + 40 = 142 元。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-193",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "135 - 60 ÷ 5 = ?",
-   "choices": [
-    "133",
-    "113",
-    "123",
-    "15"
-   ],
-   "answer": 2,
-   "explain": "先除後減：60 ÷ 5 = 12，135 - 12 = 123。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g4-s1-194",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "小婷買了 5 本 35 元的筆記本和 1 枝 39 元的筆，一共要付幾元？",
-   "choices": [
-    "204",
-    "224",
-    "214",
-    "370"
-   ],
-   "answer": 2,
-   "explain": "35 × 5 + 39 = 214 元。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-195",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "88 + 7 × 4 = ?",
-   "choices": [
-    "116",
-    "126",
-    "380",
-    "106"
-   ],
-   "answer": 0,
-   "explain": "先乘後加：7 × 4 = 28，88 + 28 = 116。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-196",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "怡君買了 2 本 20 元的筆記本和 1 枝 25 元的筆，一共要付幾元？",
-   "choices": [
-    "65",
-    "64",
-    "90",
-    "66"
-   ],
-   "answer": 0,
-   "explain": "20 × 2 + 25 = 65 元。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-197",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "小芳買了 6 本 39 元的筆記本和 1 枝 33 元的筆，一共要付幾元？",
-   "choices": [
-    "277",
-    "267",
-    "432",
-    "257"
-   ],
-   "answer": 1,
-   "explain": "39 × 6 + 33 = 267 元。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-198",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "美美買了 5 本 53 元的筆記本和 1 枝 35 元的筆，一共要付幾元？",
-   "choices": [
-    "440",
-    "300",
-    "310",
-    "290"
-   ],
-   "answer": 1,
-   "explain": "53 × 5 + 35 = 300 元。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-199",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "(35 + 10) × 9 = ?",
-   "choices": [
-    "405",
-    "125",
-    "395",
-    "415"
-   ],
-   "answer": 0,
-   "explain": "先算括號：45 × 9 = 405。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g4-s1-200",
-   "subject": "math",
-   "grade": 4,
-   "semester": 1,
-   "unit": "四則運算",
-   "curriculum": "R-4-1",
-   "type": "single",
-   "question": "(33 + 8) × 8 = ?",
-   "choices": [
-    "97",
-    "338",
-    "328",
-    "318"
-   ],
-   "answer": 2,
-   "explain": "先算括號：41 × 8 = 328。",
-   "difficulty": 2
-  }
- ]
+  "subject": "math",
+  "grade": 4,
+  "semester": 1,
+  "units": [
+    {
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1"
+    },
+    {
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2"
+    },
+    {
+      "unit": "多位數除法",
+      "curriculum": "N-4-3"
+    },
+    {
+      "unit": "角度",
+      "curriculum": "S-4-1"
+    },
+    {
+      "unit": "三角形",
+      "curriculum": "S-4-4"
+    },
+    {
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5"
+    },
+    {
+      "unit": "概數",
+      "curriculum": "N-4-11"
+    },
+    {
+      "unit": "四則運算",
+      "curriculum": "R-4-1"
+    }
+  ],
+  "questions": [
+    {
+      "id": "math-g4-s1-001",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "3959 萬 9061 寫成數字是多少？",
+      "choices": [
+        "39599061",
+        "395909061",
+        "3968061",
+        "39599161"
+      ],
+      "answer": 0,
+      "explain": "3959 萬 = 39590000，加 9061 = 39599061。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-002",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "83279046 的十萬位數字是多少？",
+      "choices": [
+        "1",
+        "4",
+        "3",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-003",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "78334966 的百萬位數字是多少？",
+      "choices": [
+        "8",
+        "2",
+        "1",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-004",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "3124 萬 229 寫成數字是多少？",
+      "choices": [
+        "31240329",
+        "31240229",
+        "3124229",
+        "312400229"
+      ],
+      "answer": 1,
+      "explain": "3124 萬 = 31240000，加 229 = 31240229。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-005",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "四個攤位的竹筍數量分別是 32113175、73539726、20145262、84451755。哪一攤最少？",
+      "choices": [
+        "32113175",
+        "73539726",
+        "20145262",
+        "84451755"
+      ],
+      "answer": 2,
+      "explain": "比較這四個數量，最少的是 20145262。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-006",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "66346501 的千位數字是多少？",
+      "choices": [
+        "6",
+        "7",
+        "4",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-007",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "四個攤位的竹筍數量分別是 15872135、14448365、23442481、18526567。哪一攤最多？",
+      "choices": [
+        "15872135",
+        "14448365",
+        "23442481",
+        "18526567"
+      ],
+      "answer": 2,
+      "explain": "比較這四個數量，最多的是 23442481。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-008",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "92630516 的百萬位數字是多少？",
+      "choices": [
+        "5",
+        "7",
+        "2",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-009",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "15367363 的千位數字是多少？",
+      "choices": [
+        "3",
+        "1",
+        "2",
+        "7"
+      ],
+      "answer": 3,
+      "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-010",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "5734 萬 5656 寫成數字是多少？",
+      "choices": [
+        "5739656",
+        "57345756",
+        "573405656",
+        "57345656"
+      ],
+      "answer": 3,
+      "explain": "5734 萬 = 57340000，加 5656 = 57345656。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-011",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "16634373 的十萬位數字是多少？",
+      "choices": [
+        "6",
+        "2",
+        "1",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-012",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "70568430 的萬位數字是多少？",
+      "choices": [
+        "2",
+        "1",
+        "0",
+        "6"
+      ],
+      "answer": 3,
+      "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-013",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "9007297 的萬位數字是多少？",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-014",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "78759558 的千位數字是多少？",
+      "choices": [
+        "3",
+        "9",
+        "5",
+        "4"
+      ],
+      "answer": 1,
+      "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-015",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "85824709 的千位數字是多少？",
+      "choices": [
+        "2",
+        "4",
+        "3",
+        "5"
+      ],
+      "answer": 1,
+      "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-016",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "9933 萬 8790 寫成數字是多少？",
+      "choices": [
+        "993308790",
+        "99338790",
+        "99338890",
+        "9941790"
+      ],
+      "answer": 1,
+      "explain": "9933 萬 = 99330000，加 8790 = 99338790。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-017",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "9059 萬 8606 寫成數字是多少？",
+      "choices": [
+        "90598706",
+        "9067606",
+        "90598606",
+        "905908606"
+      ],
+      "answer": 2,
+      "explain": "9059 萬 = 90590000，加 8606 = 90598606。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-018",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "74343075 的千位數字是多少？",
+      "choices": [
+        "5",
+        "7",
+        "3",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-019",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "71167142 的百萬位數字是多少？",
+      "choices": [
+        "6",
+        "1",
+        "8",
+        "7"
+      ],
+      "answer": 1,
+      "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-020",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "2078 萬 5478 寫成數字是多少？",
+      "choices": [
+        "20785478",
+        "20785578",
+        "2083478",
+        "207805478"
+      ],
+      "answer": 0,
+      "explain": "2078 萬 = 20780000，加 5478 = 20785478。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-021",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "49635593 的百萬位數字是多少？",
+      "choices": [
+        "5",
+        "3",
+        "9",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-022",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "71578713 的百萬位數字是多少？",
+      "choices": [
+        "7",
+        "6",
+        "1",
+        "8"
+      ],
+      "answer": 2,
+      "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-023",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "81681595 的千位數字是多少？",
+      "choices": [
+        "1",
+        "4",
+        "3",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-024",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "5092 萬 5279 寫成數字是多少？",
+      "choices": [
+        "50925279",
+        "50925379",
+        "509205279",
+        "5097279"
+      ],
+      "answer": 0,
+      "explain": "5092 萬 = 50920000，加 5279 = 50925279。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-025",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "一億以內的數",
+      "curriculum": "N-4-1",
+      "type": "single",
+      "question": "70237868 的十萬位數字是多少？",
+      "choices": [
+        "2",
+        "5",
+        "7",
+        "6"
+      ],
+      "answer": 0,
+      "explain": "從個位往左數：個、十、百、千、萬、十萬、百萬、千萬。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-026",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "每條路上有 158 張竹筍，這樣的路有 54 條。一共有多少根？",
+      "choices": [
+        "8532",
+        "8632",
+        "8374",
+        "8432"
+      ],
+      "answer": 0,
+      "explain": "先算 158 × 54。答案是 8532。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-027",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "有 30 箱地圖碎片，每箱 988 片。一共有多少片？",
+      "choices": [
+        "29740",
+        "29640",
+        "29540",
+        "28652"
+      ],
+      "answer": 1,
+      "explain": "先算 988 × 30。答案是 29640。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-028",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "每條路上有 254 張船票，這樣的路有 44 條。一共有多少張？",
+      "choices": [
+        "11176",
+        "11076",
+        "10922",
+        "11276"
+      ],
+      "answer": 0,
+      "explain": "先算 254 × 44。答案是 11176。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-029",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "有 92 箱故事書，每箱 80 本。一共有多少本？",
+      "choices": [
+        "7370",
+        "7280",
+        "880",
+        "7360"
+      ],
+      "answer": 3,
+      "explain": "先算 80 × 92。答案是 7360。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-030",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "有 48 箱故事書，每箱 247 本。一共有多少本？",
+      "choices": [
+        "11956",
+        "11609",
+        "11856",
+        "11756"
+      ],
+      "answer": 2,
+      "explain": "先算 247 × 48。答案是 11856。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-031",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "每條路上有 91 張蘋果，這樣的路有 67 條。一共有多少顆？",
+      "choices": [
+        "1183",
+        "6107",
+        "6006",
+        "6097"
+      ],
+      "answer": 3,
+      "explain": "先算 91 × 67。答案是 6097。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-032",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "有 30 箱彩色珠子，每箱 190 顆。一共有多少顆？",
+      "choices": [
+        "570",
+        "5800",
+        "57000",
+        "5700"
+      ],
+      "answer": 3,
+      "explain": "先算 190 × 30。答案是 5700。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-033",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "每條路上有 389 張鉛筆，這樣的路有 37 條。一共有多少枝？",
+      "choices": [
+        "14493",
+        "14293",
+        "14393",
+        "14004"
+      ],
+      "answer": 2,
+      "explain": "先算 389 × 37。答案是 14393。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-034",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "有 45 箱郵票，每箱 884 張。一共有多少張？",
+      "choices": [
+        "39780",
+        "39680",
+        "38896",
+        "39880"
+      ],
+      "answer": 0,
+      "explain": "先算 884 × 45。答案是 39780。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-035",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "每條路上有 413 張竹筍，這樣的路有 46 條。一共有多少根？",
+      "choices": [
+        "18585",
+        "18998",
+        "19098",
+        "18898"
+      ],
+      "answer": 1,
+      "explain": "先算 413 × 46。答案是 18998。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-036",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "有 50 箱地圖碎片，每箱 230 片。一共有多少片？",
+      "choices": [
+        "11500",
+        "1150",
+        "11600",
+        "115000"
+      ],
+      "answer": 0,
+      "explain": "先算 230 × 50。答案是 11500。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-037",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "每條路上有 838 張船票，這樣的路有 42 條。一共有多少張？",
+      "choices": [
+        "35096",
+        "35196",
+        "35296",
+        "34358"
+      ],
+      "answer": 1,
+      "explain": "先算 838 × 42。答案是 35196。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-038",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "有 70 箱故事書，每箱 290 本。一共有多少本？",
+      "choices": [
+        "20400",
+        "20300",
+        "203000",
+        "2030"
+      ],
+      "answer": 1,
+      "explain": "先算 290 × 70。答案是 20300。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-039",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "每條路上有 355 張蘋果，這樣的路有 23 條。一共有多少顆？",
+      "choices": [
+        "7810",
+        "8065",
+        "8165",
+        "8265"
+      ],
+      "answer": 2,
+      "explain": "先算 355 × 23。答案是 8165。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-040",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "每條路上有 22 張蘋果，這樣的路有 70 條。一共有多少顆？",
+      "choices": [
+        "154",
+        "1518",
+        "1550",
+        "1540"
+      ],
+      "answer": 3,
+      "explain": "先算 22 × 70。答案是 1540。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-041",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "有 60 箱彩色珠子，每箱 940 顆。一共有多少顆？",
+      "choices": [
+        "56400",
+        "5640",
+        "564000",
+        "56500"
+      ],
+      "answer": 0,
+      "explain": "先算 940 × 60。答案是 56400。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-042",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "每條路上有 440 張鉛筆，這樣的路有 70 條。一共有多少枝？",
+      "choices": [
+        "3080",
+        "30900",
+        "308000",
+        "30800"
+      ],
+      "answer": 3,
+      "explain": "先算 440 × 70。答案是 30800。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-043",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "有 95 箱郵票，每箱 98 張。一共有多少張？",
+      "choices": [
+        "9310",
+        "9320",
+        "9212",
+        "1372"
+      ],
+      "answer": 0,
+      "explain": "先算 98 × 95。答案是 9310。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-044",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "每條路上有 459 張竹筍，這樣的路有 21 條。一共有多少根？",
+      "choices": [
+        "9739",
+        "9639",
+        "9539",
+        "9180"
+      ],
+      "answer": 1,
+      "explain": "先算 459 × 21。答案是 9639。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-045",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "有 31 箱地圖碎片，每箱 75 片。一共有多少片？",
+      "choices": [
+        "2325",
+        "2250",
+        "300",
+        "2335"
+      ],
+      "answer": 0,
+      "explain": "先算 75 × 31。答案是 2325。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-046",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "每條路上有 75 張船票，這樣的路有 13 條。一共有多少張？",
+      "choices": [
+        "900",
+        "975",
+        "300",
+        "985"
+      ],
+      "answer": 1,
+      "explain": "先算 75 × 13。答案是 975。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-047",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "有 93 箱故事書，每箱 13 本。一共有多少本？",
+      "choices": [
+        "1219",
+        "156",
+        "1196",
+        "1209"
+      ],
+      "answer": 3,
+      "explain": "先算 13 × 93。答案是 1209。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-048",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "每條路上有 490 張蘋果，這樣的路有 50 條。一共有多少顆？",
+      "choices": [
+        "245000",
+        "24600",
+        "2450",
+        "24500"
+      ],
+      "answer": 3,
+      "explain": "先算 490 × 50。答案是 24500。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-049",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "有 14 箱彩色珠子，每箱 983 顆。一共有多少顆？",
+      "choices": [
+        "13662",
+        "12779",
+        "13862",
+        "13762"
+      ],
+      "answer": 3,
+      "explain": "先算 983 × 14。答案是 13762。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-050",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數乘法",
+      "curriculum": "N-4-2",
+      "type": "single",
+      "question": "有 30 箱彩色珠子，每箱 130 顆。一共有多少顆？",
+      "choices": [
+        "3900",
+        "390",
+        "39000",
+        "4000"
+      ],
+      "answer": 0,
+      "explain": "先算 130 × 30。答案是 3900。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-051",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "1564 枝鉛筆要平分給 17 人，每人分到多少枝？",
+      "choices": [
+        "93",
+        "91",
+        "92",
+        "102"
+      ],
+      "answer": 2,
+      "explain": "先算 1564 ÷ 17。答案是 92。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-052",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "378 張郵票要平分給 18 人，每人分到多少張？",
+      "choices": [
+        "21",
+        "22",
+        "31",
+        "20"
+      ],
+      "answer": 0,
+      "explain": "先算 378 ÷ 18。答案是 21。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-053",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "792 根竹筍要平分給 22 人，每人分到多少根？",
+      "choices": [
+        "46",
+        "35",
+        "36",
+        "37"
+      ],
+      "answer": 2,
+      "explain": "先算 792 ÷ 22。答案是 36。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-054",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "510 本故事書，每 15 本裝一箱，可以裝幾箱？",
+      "choices": [
+        "34",
+        "15",
+        "33",
+        "35"
+      ],
+      "answer": 0,
+      "explain": "510 ÷ 15 = 34 箱。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-055",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "1166 個髮夾，每 22 個裝一箱，可以裝幾箱？",
+      "choices": [
+        "54",
+        "22",
+        "53",
+        "52"
+      ],
+      "answer": 2,
+      "explain": "1166 ÷ 22 = 53 箱。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-056",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "568 本故事書要平分給 19 人，每人分到多少本？",
+      "choices": [
+        "28 餘 18",
+        "29 餘 17",
+        "29 餘 36",
+        "30 餘 17"
+      ],
+      "answer": 1,
+      "explain": "先算 568 ÷ 19。答案是 29 餘 17。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-057",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "232 張卡片，每 29 張裝一箱，可以裝幾箱？",
+      "choices": [
+        "7",
+        "29",
+        "9",
+        "8"
+      ],
+      "answer": 3,
+      "explain": "232 ÷ 29 = 8 箱。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-058",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "1344 枝蠟筆，每 28 枝裝一箱，可以裝幾箱？",
+      "choices": [
+        "48",
+        "49",
+        "28",
+        "47"
+      ],
+      "answer": 0,
+      "explain": "1344 ÷ 28 = 48 箱。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-059",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "2592 枝鉛筆要平分給 27 人，每人分到多少枝？",
+      "choices": [
+        "95",
+        "96",
+        "106",
+        "97"
+      ],
+      "answer": 1,
+      "explain": "先算 2592 ÷ 27。答案是 96。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-060",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "2010 枝鉛筆要平分給 30 人，每人分到多少枝？",
+      "choices": [
+        "67",
+        "68",
+        "77",
+        "66"
+      ],
+      "answer": 0,
+      "explain": "先算 2010 ÷ 30。答案是 67。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-061",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "840 張郵票要平分給 20 人，每人分到多少張？",
+      "choices": [
+        "42",
+        "52",
+        "43",
+        "41"
+      ],
+      "answer": 0,
+      "explain": "先算 840 ÷ 20。答案是 42。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-062",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "700 顆彈珠，每 25 顆裝一箱，可以裝幾箱？",
+      "choices": [
+        "29",
+        "28",
+        "27",
+        "25"
+      ],
+      "answer": 1,
+      "explain": "700 ÷ 25 = 28 箱。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-063",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "2926 片地圖碎片要平分給 38 人，每人分到多少片？",
+      "choices": [
+        "77",
+        "76",
+        "78",
+        "87"
+      ],
+      "answer": 0,
+      "explain": "先算 2926 ÷ 38。答案是 77。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-064",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "2688 張船票要平分給 28 人，每人分到多少張？",
+      "choices": [
+        "96",
+        "106",
+        "97",
+        "95"
+      ],
+      "answer": 0,
+      "explain": "先算 2688 ÷ 28。答案是 96。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-065",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "621 本故事書要平分給 31 人，每人分到多少本？",
+      "choices": [
+        "20 餘 32",
+        "21 餘 1",
+        "20 餘 1",
+        "19 餘 2"
+      ],
+      "answer": 2,
+      "explain": "先算 621 ÷ 31。答案是 20 餘 1。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-066",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "1386 顆蘋果要平分給 39 人，每人分到多少顆？",
+      "choices": [
+        "35 餘 21",
+        "35 餘 60",
+        "36 餘 21",
+        "34 餘 22"
+      ],
+      "answer": 0,
+      "explain": "先算 1386 ÷ 39。答案是 35 餘 21。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-067",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "1288 顆彩色珠子要平分給 28 人，每人分到多少顆？",
+      "choices": [
+        "46",
+        "56",
+        "47",
+        "45"
+      ],
+      "answer": 0,
+      "explain": "先算 1288 ÷ 28。答案是 46。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-068",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "448 枝鉛筆要平分給 21 人，每人分到多少枝？",
+      "choices": [
+        "20 餘 8",
+        "22 餘 7",
+        "21 餘 7",
+        "21 餘 28"
+      ],
+      "answer": 2,
+      "explain": "先算 448 ÷ 21。答案是 21 餘 7。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-069",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "252 張郵票要平分給 18 人，每人分到多少張？",
+      "choices": [
+        "24",
+        "14",
+        "13",
+        "15"
+      ],
+      "answer": 1,
+      "explain": "先算 252 ÷ 18。答案是 14。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-070",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "311 張郵票要平分給 14 人，每人分到多少張？",
+      "choices": [
+        "22 餘 3",
+        "23 餘 3",
+        "21 餘 4",
+        "22 餘 17"
+      ],
+      "answer": 0,
+      "explain": "先算 311 ÷ 14。答案是 22 餘 3。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-071",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "650 根竹筍要平分給 19 人，每人分到多少根？",
+      "choices": [
+        "34 餘 23",
+        "34 餘 4",
+        "33 餘 5",
+        "35 餘 4"
+      ],
+      "answer": 1,
+      "explain": "先算 650 ÷ 19。答案是 34 餘 4。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-072",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "1419 本故事書，每 33 本裝一箱，可以裝幾箱？",
+      "choices": [
+        "43",
+        "44",
+        "33",
+        "42"
+      ],
+      "answer": 0,
+      "explain": "1419 ÷ 33 = 43 箱。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-073",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "698 張船票要平分給 38 人，每人分到多少張？",
+      "choices": [
+        "19 餘 14",
+        "18 餘 14",
+        "17 餘 15",
+        "18 餘 52"
+      ],
+      "answer": 1,
+      "explain": "先算 698 ÷ 38。答案是 18 餘 14。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-074",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "509 本故事書要平分給 26 人，每人分到多少本？",
+      "choices": [
+        "19 餘 41",
+        "19 餘 15",
+        "18 餘 16",
+        "20 餘 15"
+      ],
+      "answer": 1,
+      "explain": "先算 509 ÷ 26。答案是 19 餘 15。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-075",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "多位數除法",
+      "curriculum": "N-4-3",
+      "type": "single",
+      "question": "762 顆蘋果要平分給 23 人，每人分到多少顆？",
+      "choices": [
+        "32 餘 4",
+        "33 餘 26",
+        "33 餘 3",
+        "34 餘 3"
+      ],
+      "answer": 2,
+      "explain": "先算 762 ÷ 23。答案是 33 餘 3。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-076",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "一個 45 度的角和另一個角合起來是直角，另一個角是幾度？",
+      "choices": [
+        "135",
+        "44",
+        "45",
+        "46"
+      ],
+      "answer": 2,
+      "explain": "90 - 45 = 45 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-077",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "一個周角（轉一圈）是幾度？",
+      "choices": [
+        "100",
+        "360",
+        "180",
+        "270"
+      ],
+      "answer": 1,
+      "explain": "直角 90 度、平角 180 度、周角 360 度。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g4-s1-078",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "一個 16 度的角和另一個角合起來是直角，另一個角是幾度？",
+      "choices": [
+        "75",
+        "74",
+        "164",
+        "73"
+      ],
+      "answer": 1,
+      "explain": "90 - 16 = 74 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-079",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "1 點整時，鐘面上長針和短針的夾角是幾度？（取比較小的角）",
+      "choices": [
+        "5",
+        "30",
+        "31",
+        "60"
+      ],
+      "answer": 1,
+      "explain": "鐘面每一大格 30 度，1 點相差 1 格，1 × 30 = 30 度。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-080",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "一個 82 度的角和另一個角合起來是直角，另一個角是幾度？",
+      "choices": [
+        "98",
+        "9",
+        "8",
+        "7"
+      ],
+      "answer": 2,
+      "explain": "90 - 82 = 8 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-081",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "2 點整時，鐘面上長針和短針的夾角是幾度？（取比較小的角）",
+      "choices": [
+        "10",
+        "60",
+        "90",
+        "61"
+      ],
+      "answer": 1,
+      "explain": "鐘面每一大格 30 度，2 點相差 2 格，2 × 30 = 60 度。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-082",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "一個 49 度的角和另一個角合起來是平角，另一個角是幾度？",
+      "choices": [
+        "141",
+        "311",
+        "41",
+        "131"
+      ],
+      "answer": 3,
+      "explain": "180 - 49 = 131 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-083",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "三個直角合起來是幾度？",
+      "choices": [
+        "45",
+        "90",
+        "180",
+        "270"
+      ],
+      "answer": 3,
+      "explain": "直角 90 度、平角 180 度、周角 360 度。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g4-s1-084",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "一個 49 度的角和另一個角合起來是直角，另一個角是幾度？",
+      "choices": [
+        "41",
+        "42",
+        "131",
+        "40"
+      ],
+      "answer": 0,
+      "explain": "90 - 49 = 41 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-085",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "6 點整時，鐘面上長針和短針的夾角是幾度？（取比較小的角）",
+      "choices": [
+        "30",
+        "190",
+        "180",
+        "210"
+      ],
+      "answer": 2,
+      "explain": "鐘面每一大格 30 度，6 點相差 6 格，6 × 30 = 180 度。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-086",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "直角是幾度？",
+      "choices": [
+        "180",
+        "90",
+        "45",
+        "270"
+      ],
+      "answer": 1,
+      "explain": "直角 90 度、平角 180 度、周角 360 度。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g4-s1-087",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "5 點整時，鐘面上長針和短針的夾角是幾度？（取比較小的角）",
+      "choices": [
+        "180",
+        "150",
+        "160",
+        "25"
+      ],
+      "answer": 1,
+      "explain": "鐘面每一大格 30 度，5 點相差 5 格，5 × 30 = 150 度。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-088",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "一個 13 度的角和另一個角合起來是直角，另一個角是幾度？",
+      "choices": [
+        "167",
+        "78",
+        "76",
+        "77"
+      ],
+      "answer": 3,
+      "explain": "90 - 13 = 77 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-089",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "一個 60 度的角和另一個角合起來是直角，另一個角是幾度？",
+      "choices": [
+        "30",
+        "29",
+        "31",
+        "120"
+      ],
+      "answer": 0,
+      "explain": "90 - 60 = 30 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-090",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "一個 60 度的角和另一個角合起來是平角，另一個角是幾度？",
+      "choices": [
+        "130",
+        "30",
+        "300",
+        "120"
+      ],
+      "answer": 3,
+      "explain": "180 - 60 = 120 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-091",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "一個 72 度的角和另一個角合起來是直角，另一個角是幾度？",
+      "choices": [
+        "17",
+        "19",
+        "108",
+        "18"
+      ],
+      "answer": 3,
+      "explain": "90 - 72 = 18 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-092",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "一個 144 度的角和另一個角合起來是平角，另一個角是幾度？",
+      "choices": [
+        "37",
+        "216",
+        "154",
+        "36"
+      ],
+      "answer": 3,
+      "explain": "180 - 144 = 36 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-093",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "一個 97 度的角和另一個角合起來是平角，另一個角是幾度？",
+      "choices": [
+        "107",
+        "84",
+        "83",
+        "263"
+      ],
+      "answer": 2,
+      "explain": "180 - 97 = 83 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-094",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "一個 40 度的角和另一個角合起來是直角，另一個角是幾度？",
+      "choices": [
+        "51",
+        "50",
+        "49",
+        "140"
+      ],
+      "answer": 1,
+      "explain": "90 - 40 = 50 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-095",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "一個 142 度的角和另一個角合起來是平角，另一個角是幾度？",
+      "choices": [
+        "39",
+        "152",
+        "38",
+        "218"
+      ],
+      "answer": 2,
+      "explain": "180 - 142 = 38 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-096",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "平角是幾度？",
+      "choices": [
+        "100",
+        "180",
+        "270",
+        "360"
+      ],
+      "answer": 1,
+      "explain": "直角 90 度、平角 180 度、周角 360 度。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g4-s1-097",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "一個 50 度的角和另一個角合起來是直角，另一個角是幾度？",
+      "choices": [
+        "41",
+        "130",
+        "39",
+        "40"
+      ],
+      "answer": 3,
+      "explain": "90 - 50 = 40 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-098",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "兩個直角合起來是幾度？",
+      "choices": [
+        "180",
+        "270",
+        "360",
+        "100"
+      ],
+      "answer": 0,
+      "explain": "直角 90 度、平角 180 度、周角 360 度。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g4-s1-099",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "一個 20 度的角和另一個角合起來是直角，另一個角是幾度？",
+      "choices": [
+        "70",
+        "71",
+        "69",
+        "160"
+      ],
+      "answer": 0,
+      "explain": "90 - 20 = 70 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-100",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "角度",
+      "curriculum": "S-4-1",
+      "type": "single",
+      "question": "一個 33 度的角和另一個角合起來是直角，另一個角是幾度？",
+      "choices": [
+        "57",
+        "147",
+        "56",
+        "58"
+      ],
+      "answer": 0,
+      "explain": "90 - 33 = 57 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-101",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "三角形兩個角是 52 度和 26 度，第三個角是幾度？",
+      "choices": [
+        "102",
+        "282",
+        "112",
+        "12"
+      ],
+      "answer": 0,
+      "explain": "三角形三個角合起來 180 度，180 - 52 - 26 = 102 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-102",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "三角形兩個角是 95 度和 27 度，第三個角是幾度？",
+      "choices": [
+        "238",
+        "58",
+        "122",
+        "59"
+      ],
+      "answer": 1,
+      "explain": "三角形三個角合起來 180 度，180 - 95 - 27 = 58 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-103",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "等腰三角形的頂角是 136 度，一個底角是幾度？",
+      "choices": [
+        "22",
+        "23",
+        "21",
+        "44"
+      ],
+      "answer": 0,
+      "explain": "(180 - 136) ÷ 2 = 22 度。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-104",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "三角形兩個角是 22 度和 30 度，第三個角是幾度？",
+      "choices": [
+        "38",
+        "308",
+        "128",
+        "138"
+      ],
+      "answer": 2,
+      "explain": "三角形三個角合起來 180 度，180 - 22 - 30 = 128 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-105",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "直角三角形的兩個銳角加起來是幾度？",
+      "choices": [
+        "90",
+        "60",
+        "45",
+        "180"
+      ],
+      "answer": 0,
+      "explain": "記住三角形的性質：三個角和為 180 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-106",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "等腰三角形的頂角是 22 度，一個底角是幾度？",
+      "choices": [
+        "79",
+        "78",
+        "80",
+        "158"
+      ],
+      "answer": 0,
+      "explain": "(180 - 22) ÷ 2 = 79 度。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-107",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "正三角形有幾條邊一樣長？",
+      "choices": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "記住三角形的性質：三個角和為 180 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-108",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "三角形兩個角是 67 度和 83 度，第三個角是幾度？",
+      "choices": [
+        "150",
+        "210",
+        "30",
+        "31"
+      ],
+      "answer": 2,
+      "explain": "三角形三個角合起來 180 度，180 - 67 - 83 = 30 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-109",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "等腰三角形的頂角是 50 度，一個底角是幾度？",
+      "choices": [
+        "65",
+        "64",
+        "130",
+        "66"
+      ],
+      "answer": 0,
+      "explain": "(180 - 50) ÷ 2 = 65 度。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-110",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "等腰三角形的頂角是 128 度，一個底角是幾度？",
+      "choices": [
+        "52",
+        "27",
+        "26",
+        "25"
+      ],
+      "answer": 2,
+      "explain": "(180 - 128) ÷ 2 = 26 度。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-111",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "等腰三角形的頂角是 152 度，一個底角是幾度？",
+      "choices": [
+        "14",
+        "28",
+        "13",
+        "15"
+      ],
+      "answer": 0,
+      "explain": "(180 - 152) ÷ 2 = 14 度。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-112",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "等腰三角形的頂角是 54 度，一個底角是幾度？",
+      "choices": [
+        "64",
+        "126",
+        "62",
+        "63"
+      ],
+      "answer": 3,
+      "explain": "(180 - 54) ÷ 2 = 63 度。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-113",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "等腰三角形的頂角是 114 度，一個底角是幾度？",
+      "choices": [
+        "32",
+        "33",
+        "34",
+        "66"
+      ],
+      "answer": 1,
+      "explain": "(180 - 114) ÷ 2 = 33 度。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-114",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "三角形兩個角是 47 度和 59 度，第三個角是幾度？",
+      "choices": [
+        "254",
+        "106",
+        "74",
+        "75"
+      ],
+      "answer": 2,
+      "explain": "三角形三個角合起來 180 度，180 - 47 - 59 = 74 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-115",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "等腰三角形的頂角是 144 度，一個底角是幾度？",
+      "choices": [
+        "17",
+        "19",
+        "18",
+        "36"
+      ],
+      "answer": 2,
+      "explain": "(180 - 144) ÷ 2 = 18 度。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-116",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "等腰三角形的頂角是 148 度，一個底角是幾度？",
+      "choices": [
+        "32",
+        "15",
+        "16",
+        "17"
+      ],
+      "answer": 2,
+      "explain": "(180 - 148) ÷ 2 = 16 度。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-117",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "三角形兩個角是 78 度和 56 度，第三個角是幾度？",
+      "choices": [
+        "134",
+        "226",
+        "47",
+        "46"
+      ],
+      "answer": 3,
+      "explain": "三角形三個角合起來 180 度，180 - 78 - 56 = 46 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-118",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "三角形兩個角是 95 度和 25 度，第三個角是幾度？",
+      "choices": [
+        "60",
+        "240",
+        "61",
+        "120"
+      ],
+      "answer": 0,
+      "explain": "三角形三個角合起來 180 度，180 - 95 - 25 = 60 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-119",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "一個三角形最多有幾個直角？",
+      "choices": [
+        "0",
+        "1",
+        "3",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "記住三角形的性質：三個角和為 180 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-120",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "一個三角形最多有幾個鈍角？",
+      "choices": [
+        "0",
+        "2",
+        "1",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "記住三角形的性質：三個角和為 180 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-121",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "等腰三角形的頂角是 30 度，一個底角是幾度？",
+      "choices": [
+        "150",
+        "76",
+        "75",
+        "74"
+      ],
+      "answer": 2,
+      "explain": "(180 - 30) ÷ 2 = 75 度。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-122",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "三角形兩個角是 86 度和 51 度，第三個角是幾度？",
+      "choices": [
+        "137",
+        "223",
+        "43",
+        "44"
+      ],
+      "answer": 2,
+      "explain": "三角形三個角合起來 180 度，180 - 86 - 51 = 43 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-123",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "等腰三角形的頂角是 80 度，一個底角是幾度？",
+      "choices": [
+        "49",
+        "50",
+        "51",
+        "100"
+      ],
+      "answer": 1,
+      "explain": "(180 - 80) ÷ 2 = 50 度。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-124",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "三角形兩個角是 58 度和 86 度，第三個角是幾度？",
+      "choices": [
+        "216",
+        "36",
+        "144",
+        "37"
+      ],
+      "answer": 1,
+      "explain": "三角形三個角合起來 180 度，180 - 58 - 86 = 36 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-125",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "三角形",
+      "curriculum": "S-4-4",
+      "type": "single",
+      "question": "三角形兩個角是 98 度和 30 度，第三個角是幾度？",
+      "choices": [
+        "52",
+        "232",
+        "53",
+        "128"
+      ],
+      "answer": 0,
+      "explain": "三角形三個角合起來 180 度，180 - 98 - 30 = 52 度。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-126",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "2又1/5 化成假分數是多少？",
+      "choices": [
+        "7/5",
+        "11/5",
+        "3/5",
+        "12/5"
+      ],
+      "answer": 1,
+      "explain": "2 × 5 + 1 = 11，所以是 11/5。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-127",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "26/9 化成帶分數是多少？",
+      "choices": [
+        "2又7/9",
+        "8又2/9",
+        "3又8/9",
+        "2又8/9"
+      ],
+      "answer": 3,
+      "explain": "26 ÷ 9 = 2 餘 8，所以是 2又8/9。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-128",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "4/2 等於多少？",
+      "choices": [
+        "4",
+        "2",
+        "1",
+        "3"
+      ],
+      "answer": 1,
+      "explain": "4 ÷ 2 = 2。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-129",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "5又6/7 化成假分數是多少？",
+      "choices": [
+        "42/7",
+        "11/7",
+        "41/7",
+        "37/7"
+      ],
+      "answer": 2,
+      "explain": "5 × 7 + 6 = 41，所以是 41/7。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-130",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "45/9 等於多少？",
+      "choices": [
+        "6",
+        "45",
+        "9",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "45 ÷ 9 = 5。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-131",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "36/9 等於多少？",
+      "choices": [
+        "9",
+        "36",
+        "5",
+        "4"
+      ],
+      "answer": 3,
+      "explain": "36 ÷ 9 = 4。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-132",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "35/8 化成帶分數是多少？",
+      "choices": [
+        "4又4/8",
+        "5又3/8",
+        "3又4/8",
+        "4又3/8"
+      ],
+      "answer": 3,
+      "explain": "35 ÷ 8 = 4 餘 3，所以是 4又3/8。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-133",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "26/5 化成帶分數是多少？",
+      "choices": [
+        "5又2/5",
+        "5又1/5",
+        "6又1/5",
+        "1又5/5"
+      ],
+      "answer": 1,
+      "explain": "26 ÷ 5 = 5 餘 1，所以是 5又1/5。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-134",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "11/2 化成帶分數是多少？",
+      "choices": [
+        "5又1/2",
+        "1又5/2",
+        "2又1/11",
+        "6又1/2"
+      ],
+      "answer": 0,
+      "explain": "11 ÷ 2 = 5 餘 1，所以是 5又1/2。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-135",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "2又2/9 化成假分數是多少？",
+      "choices": [
+        "4/9",
+        "13/9",
+        "21/9",
+        "20/9"
+      ],
+      "answer": 3,
+      "explain": "2 × 9 + 2 = 20，所以是 20/9。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-136",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "46/8 化成帶分數是多少？",
+      "choices": [
+        "5又6/8",
+        "6又6/8",
+        "5又7/8",
+        "6又5/8"
+      ],
+      "answer": 0,
+      "explain": "46 ÷ 8 = 5 餘 6，所以是 5又6/8。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-137",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "3又3/5 化成假分數是多少？",
+      "choices": [
+        "18/5",
+        "6/5",
+        "14/5",
+        "19/5"
+      ],
+      "answer": 0,
+      "explain": "3 × 5 + 3 = 18，所以是 18/5。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-138",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "28/7 等於多少？",
+      "choices": [
+        "28",
+        "5",
+        "4",
+        "7"
+      ],
+      "answer": 2,
+      "explain": "28 ÷ 7 = 4。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-139",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "4又7/9 化成假分數是多少？",
+      "choices": [
+        "44/9",
+        "43/9",
+        "37/9",
+        "11/9"
+      ],
+      "answer": 1,
+      "explain": "4 × 9 + 7 = 43，所以是 43/9。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-140",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "2又3/7 化成假分數是多少？",
+      "choices": [
+        "18/7",
+        "5/7",
+        "17/7",
+        "13/7"
+      ],
+      "answer": 2,
+      "explain": "2 × 7 + 3 = 17，所以是 17/7。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-141",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "8/4 等於多少？",
+      "choices": [
+        "3",
+        "2",
+        "4",
+        "8"
+      ],
+      "answer": 1,
+      "explain": "8 ÷ 4 = 2。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-142",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "17/3 化成帶分數是多少？",
+      "choices": [
+        "6又2/3",
+        "5又2/3",
+        "5又1/3",
+        "2又5/3"
+      ],
+      "answer": 1,
+      "explain": "17 ÷ 3 = 5 餘 2，所以是 5又2/3。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-143",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "35/7 等於多少？",
+      "choices": [
+        "7",
+        "6",
+        "35",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "35 ÷ 7 = 5。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-144",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "1又4/7 化成假分數是多少？",
+      "choices": [
+        "12/7",
+        "11/7",
+        "7/7",
+        "5/7"
+      ],
+      "answer": 1,
+      "explain": "1 × 7 + 4 = 11，所以是 11/7。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-145",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "2又1/2 化成假分數是多少？",
+      "choices": [
+        "5/2",
+        "3/2",
+        "4/2",
+        "6/2"
+      ],
+      "answer": 0,
+      "explain": "2 × 2 + 1 = 5，所以是 5/2。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-146",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "36/7 化成帶分數是多少？",
+      "choices": [
+        "5又1/7",
+        "6又1/7",
+        "5又2/7",
+        "1又5/7"
+      ],
+      "answer": 0,
+      "explain": "36 ÷ 7 = 5 餘 1，所以是 5又1/7。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-147",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "4又2/4 化成假分數是多少？",
+      "choices": [
+        "12/4",
+        "18/4",
+        "6/4",
+        "19/4"
+      ],
+      "answer": 1,
+      "explain": "4 × 4 + 2 = 18，所以是 18/4。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-148",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "24/7 化成帶分數是多少？",
+      "choices": [
+        "3又4/7",
+        "4又3/7",
+        "3又3/7",
+        "7又3/24"
+      ],
+      "answer": 2,
+      "explain": "24 ÷ 7 = 3 餘 3，所以是 3又3/7。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-149",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "10/8 化成帶分數是多少？",
+      "choices": [
+        "2又2/8",
+        "2又1/8",
+        "1又2/8",
+        "1又3/8"
+      ],
+      "answer": 2,
+      "explain": "10 ÷ 8 = 1 餘 2，所以是 1又2/8。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-150",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "假分數與帶分數",
+      "curriculum": "N-4-5",
+      "type": "single",
+      "question": "16/8 等於多少？",
+      "choices": [
+        "3",
+        "2",
+        "16",
+        "8"
+      ],
+      "answer": 1,
+      "explain": "16 ÷ 8 = 2。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-151",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用無條件捨去法，把 18195 取概數到千位，是多少？",
+      "choices": [
+        "17000",
+        "19000",
+        "18000",
+        "18200"
+      ],
+      "answer": 2,
+      "explain": "千位以下全部捨去，答案 18000。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-152",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用四捨五入法，把 48386 取概數到百位，是多少？",
+      "choices": [
+        "48400",
+        "48300",
+        "48390",
+        "48500"
+      ],
+      "answer": 0,
+      "explain": "看百位的下一位：8，5 以上進位，答案 48400。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-153",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用無條件捨去法，把 62680 取概數到萬位，是多少？",
+      "choices": [
+        "60000",
+        "50000",
+        "70000",
+        "63000"
+      ],
+      "answer": 0,
+      "explain": "萬位以下全部捨去，答案 60000。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-154",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用四捨五入法，把 61904 取概數到千位，是多少？",
+      "choices": [
+        "61900",
+        "61000",
+        "63000",
+        "62000"
+      ],
+      "answer": 3,
+      "explain": "看千位的下一位：9，5 以上進位，答案 62000。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-155",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用四捨五入法，把 63780 取概數到萬位，是多少？",
+      "choices": [
+        "60000",
+        "70000",
+        "64000",
+        "50000"
+      ],
+      "answer": 0,
+      "explain": "看萬位的下一位：3，4 以下捨去，答案 60000。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-156",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用無條件捨去法，把 21651 取概數到百位，是多少？",
+      "choices": [
+        "21600",
+        "21650",
+        "21500",
+        "21700"
+      ],
+      "answer": 0,
+      "explain": "百位以下全部捨去，答案 21600。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-157",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用四捨五入法，把 88130 取概數到千位，是多少？",
+      "choices": [
+        "88100",
+        "87000",
+        "89000",
+        "88000"
+      ],
+      "answer": 3,
+      "explain": "看千位的下一位：1，4 以下捨去，答案 88000。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-158",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用四捨五入法，把 96132 取概數到千位，是多少？",
+      "choices": [
+        "96000",
+        "95000",
+        "96100",
+        "97000"
+      ],
+      "answer": 0,
+      "explain": "看千位的下一位：1，4 以下捨去，答案 96000。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-159",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用無條件捨去法，把 52880 取概數到千位，是多少？",
+      "choices": [
+        "51000",
+        "53000",
+        "52000",
+        "52900"
+      ],
+      "answer": 2,
+      "explain": "千位以下全部捨去，答案 52000。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-160",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用無條件進入法，把 84837 取概數到百位，是多少？",
+      "choices": [
+        "84900",
+        "85000",
+        "84800",
+        "84840"
+      ],
+      "answer": 0,
+      "explain": "百位以下只要不是 0 就進 1，答案 84900。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-161",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用無條件進入法，把 59249 取概數到萬位，是多少？",
+      "choices": [
+        "59000",
+        "50000",
+        "60000",
+        "70000"
+      ],
+      "answer": 2,
+      "explain": "萬位以下只要不是 0 就進 1，答案 60000。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-162",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用無條件進入法，把 93294 取概數到千位，是多少？",
+      "choices": [
+        "93300",
+        "93000",
+        "94000",
+        "95000"
+      ],
+      "answer": 2,
+      "explain": "千位以下只要不是 0 就進 1，答案 94000。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-163",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用無條件捨去法，把 78395 取概數到百位，是多少？",
+      "choices": [
+        "78300",
+        "78400",
+        "78500",
+        "78200"
+      ],
+      "answer": 0,
+      "explain": "百位以下全部捨去，答案 78300。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-164",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用無條件進入法，把 89247 取概數到萬位，是多少？",
+      "choices": [
+        "89000",
+        "80000",
+        "100000",
+        "90000"
+      ],
+      "answer": 3,
+      "explain": "萬位以下只要不是 0 就進 1，答案 90000。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-165",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用無條件捨去法，把 68461 取概數到百位，是多少？",
+      "choices": [
+        "68460",
+        "68500",
+        "68400",
+        "68300"
+      ],
+      "answer": 2,
+      "explain": "百位以下全部捨去，答案 68400。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-166",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用無條件捨去法，把 79799 取概數到千位，是多少？",
+      "choices": [
+        "79800",
+        "79000",
+        "78000",
+        "80000"
+      ],
+      "answer": 1,
+      "explain": "千位以下全部捨去，答案 79000。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-167",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用無條件進入法，把 81081 取概數到千位，是多少？",
+      "choices": [
+        "83000",
+        "82000",
+        "81000",
+        "81100"
+      ],
+      "answer": 1,
+      "explain": "千位以下只要不是 0 就進 1，答案 82000。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-168",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用無條件進入法，把 77643 取概數到萬位，是多少？",
+      "choices": [
+        "90000",
+        "80000",
+        "70000",
+        "78000"
+      ],
+      "answer": 1,
+      "explain": "萬位以下只要不是 0 就進 1，答案 80000。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-169",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用四捨五入法，把 70407 取概數到百位，是多少？",
+      "choices": [
+        "70300",
+        "70410",
+        "70500",
+        "70400"
+      ],
+      "answer": 3,
+      "explain": "看百位的下一位：0，4 以下捨去，答案 70400。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-170",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用無條件進入法，把 49588 取概數到百位，是多少？",
+      "choices": [
+        "49600",
+        "49590",
+        "49700",
+        "49500"
+      ],
+      "answer": 0,
+      "explain": "百位以下只要不是 0 就進 1，答案 49600。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-171",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用無條件捨去法，把 53001 取概數到千位，是多少？",
+      "choices": [
+        "53000",
+        "52000",
+        "54000",
+        "55000"
+      ],
+      "answer": 0,
+      "explain": "千位以下全部捨去，答案 53000。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-172",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用四捨五入法，把 31259 取概數到百位，是多少？",
+      "choices": [
+        "31260",
+        "31300",
+        "31400",
+        "31200"
+      ],
+      "answer": 1,
+      "explain": "看百位的下一位：5，5 以上進位，答案 31300。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-173",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用無條件進入法，把 98313 取概數到百位，是多少？",
+      "choices": [
+        "98300",
+        "98500",
+        "98310",
+        "98400"
+      ],
+      "answer": 3,
+      "explain": "百位以下只要不是 0 就進 1，答案 98400。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-174",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用無條件捨去法，把 81050 取概數到千位，是多少？",
+      "choices": [
+        "81000",
+        "82000",
+        "80000",
+        "81100"
+      ],
+      "answer": 0,
+      "explain": "千位以下全部捨去，答案 81000。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-175",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "概數",
+      "curriculum": "N-4-11",
+      "type": "single",
+      "question": "用無條件進入法，把 97924 取概數到萬位，是多少？",
+      "choices": [
+        "100000",
+        "90000",
+        "98000",
+        "110000"
+      ],
+      "answer": 0,
+      "explain": "萬位以下只要不是 0 就進 1，答案 100000。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-176",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "籃子裡原來有 71 根竹筍，又拿來 8 捆、每捆 2 根。現在一共有幾根？",
+      "choices": [
+        "87",
+        "158",
+        "88",
+        "86"
+      ],
+      "answer": 0,
+      "explain": "先算 71 + 8 × 2。答案是 87。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-177",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "架子上有 109 本書，其中 77 本要平分放進 7 個書包，其餘留在架子上。架子上留下幾本？",
+      "choices": [
+        "4",
+        "98",
+        "99",
+        "97"
+      ],
+      "answer": 1,
+      "explain": "先算 109 - 77 ÷ 7。答案是 98。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-178",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "一箱有 21 本故事書、另一箱有 8 本，這樣的箱子有 4 箱。一共有幾本？",
+      "choices": [
+        "116",
+        "53",
+        "106",
+        "126"
+      ],
+      "answer": 0,
+      "explain": "先算 (21 + 8) × 4。答案是 116。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-179",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "籃子裡原來有 57 根竹筍，又拿來 4 捆、每捆 3 根。現在一共有幾根？",
+      "choices": [
+        "70",
+        "183",
+        "68",
+        "69"
+      ],
+      "answer": 3,
+      "explain": "先算 57 + 4 × 3。答案是 69。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-180",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "架子上有 62 本書，其中 21 本要平分放進 3 個書包，其餘留在架子上。架子上留下幾本？",
+      "choices": [
+        "55",
+        "54",
+        "56",
+        "13"
+      ],
+      "answer": 0,
+      "explain": "先算 62 - 21 ÷ 3。答案是 55。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-181",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "架子上有 58 本書，其中 45 本要平分放進 9 個書包，其餘留在架子上。架子上留下幾本？",
+      "choices": [
+        "54",
+        "1",
+        "52",
+        "53"
+      ],
+      "answer": 3,
+      "explain": "先算 58 - 45 ÷ 9。答案是 53。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-182",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "一箱有 28 本故事書、另一箱有 6 本，這樣的箱子有 8 箱。一共有幾本？",
+      "choices": [
+        "282",
+        "262",
+        "76",
+        "272"
+      ],
+      "answer": 3,
+      "explain": "先算 (28 + 6) × 8。答案是 272。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-183",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "架子上有 103 本書，其中 63 本要平分放進 7 個書包，其餘留在架子上。架子上留下幾本？",
+      "choices": [
+        "5",
+        "93",
+        "95",
+        "94"
+      ],
+      "answer": 3,
+      "explain": "先算 103 - 63 ÷ 7。答案是 94。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-184",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "籃子裡原來有 38 根竹筍，又拿來 3 捆、每捆 4 根。現在一共有幾根？",
+      "choices": [
+        "50",
+        "49",
+        "164",
+        "51"
+      ],
+      "answer": 0,
+      "explain": "先算 38 + 3 × 4。答案是 50。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-185",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "架子上有 46 本書，其中 16 本要平分放進 8 個書包，其餘留在架子上。架子上留下幾本？",
+      "choices": [
+        "44",
+        "43",
+        "3",
+        "45"
+      ],
+      "answer": 0,
+      "explain": "先算 46 - 16 ÷ 8。答案是 44。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-186",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "架子上有 35 本書，其中 32 本要平分放進 4 個書包，其餘留在架子上。架子上留下幾本？",
+      "choices": [
+        "28",
+        "27",
+        "35",
+        "26"
+      ],
+      "answer": 1,
+      "explain": "先算 35 - 32 ÷ 4。答案是 27。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-187",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "架子上有 28 本書，其中 12 本要平分放進 4 個書包，其餘留在架子上。架子上留下幾本？",
+      "choices": [
+        "25",
+        "24",
+        "26",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "先算 28 - 12 ÷ 4。答案是 25。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-188",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "小婷買了 4 本 59 元的筆記本和 1 枝 37 元的筆，一共要付幾元？",
+      "choices": [
+        "273",
+        "384",
+        "283",
+        "263"
+      ],
+      "answer": 0,
+      "explain": "59 × 4 + 37 = 273 元。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-189",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "怡君買了 5 本 23 元的筆記本和 1 枝 21 元的筆，一共要付幾元？",
+      "choices": [
+        "220",
+        "136",
+        "146",
+        "126"
+      ],
+      "answer": 1,
+      "explain": "23 × 5 + 21 = 136 元。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-190",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "一箱有 16 本故事書、另一箱有 3 本，這樣的箱子有 8 箱。一共有幾本？",
+      "choices": [
+        "162",
+        "40",
+        "142",
+        "152"
+      ],
+      "answer": 3,
+      "explain": "先算 (16 + 3) × 8。答案是 152。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-191",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "籃子裡原來有 42 根竹筍，又拿來 6 捆、每捆 4 根。現在一共有幾根？",
+      "choices": [
+        "67",
+        "192",
+        "65",
+        "66"
+      ],
+      "answer": 3,
+      "explain": "先算 42 + 6 × 4。答案是 66。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-192",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "宏宏買了 2 本 51 元的筆記本和 1 枝 40 元的筆，一共要付幾元？",
+      "choices": [
+        "182",
+        "142",
+        "132",
+        "152"
+      ],
+      "answer": 1,
+      "explain": "51 × 2 + 40 = 142 元。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-193",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "架子上有 135 本書，其中 60 本要平分放進 5 個書包，其餘留在架子上。架子上留下幾本？",
+      "choices": [
+        "133",
+        "113",
+        "123",
+        "15"
+      ],
+      "answer": 2,
+      "explain": "先算 135 - 60 ÷ 5。答案是 123。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g4-s1-194",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "小婷買了 5 本 35 元的筆記本和 1 枝 39 元的筆，一共要付幾元？",
+      "choices": [
+        "204",
+        "224",
+        "214",
+        "370"
+      ],
+      "answer": 2,
+      "explain": "35 × 5 + 39 = 214 元。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-195",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "籃子裡原來有 88 根竹筍，又拿來 7 捆、每捆 4 根。現在一共有幾根？",
+      "choices": [
+        "116",
+        "126",
+        "380",
+        "106"
+      ],
+      "answer": 0,
+      "explain": "先算 88 + 7 × 4。答案是 116。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-196",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "怡君買了 2 本 20 元的筆記本和 1 枝 25 元的筆，一共要付幾元？",
+      "choices": [
+        "65",
+        "64",
+        "90",
+        "66"
+      ],
+      "answer": 0,
+      "explain": "20 × 2 + 25 = 65 元。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-197",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "小芳買了 6 本 39 元的筆記本和 1 枝 33 元的筆，一共要付幾元？",
+      "choices": [
+        "277",
+        "267",
+        "432",
+        "257"
+      ],
+      "answer": 1,
+      "explain": "39 × 6 + 33 = 267 元。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-198",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "美美買了 5 本 53 元的筆記本和 1 枝 35 元的筆，一共要付幾元？",
+      "choices": [
+        "440",
+        "300",
+        "310",
+        "290"
+      ],
+      "answer": 1,
+      "explain": "53 × 5 + 35 = 300 元。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-199",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "一箱有 35 本故事書、另一箱有 10 本，這樣的箱子有 9 箱。一共有幾本？",
+      "choices": [
+        "405",
+        "125",
+        "395",
+        "415"
+      ],
+      "answer": 0,
+      "explain": "先算 (35 + 10) × 9。答案是 405。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g4-s1-200",
+      "subject": "math",
+      "grade": 4,
+      "semester": 1,
+      "unit": "四則運算",
+      "curriculum": "R-4-1",
+      "type": "single",
+      "question": "一箱有 33 本故事書、另一箱有 8 本，這樣的箱子有 8 箱。一共有幾本？",
+      "choices": [
+        "97",
+        "338",
+        "328",
+        "318"
+      ],
+      "answer": 2,
+      "explain": "先算 (33 + 8) × 8。答案是 328。",
+      "difficulty": 2
+    }
+  ]
 }

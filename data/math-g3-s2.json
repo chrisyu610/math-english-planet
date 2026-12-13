@@ -1,3841 +1,3841 @@
 {
- "subject": "math",
- "grade": 3,
- "semester": 2,
- "units": [
-  {
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4"
-  },
-  {
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5"
-  },
-  {
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13"
-  },
-  {
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14"
-  },
-  {
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10"
-  },
-  {
-   "unit": "一位小數",
-   "curriculum": "N-3-11"
-  },
-  {
-   "unit": "圓",
-   "curriculum": "S-3-3"
-  },
-  {
-   "unit": "統計表",
-   "curriculum": "D-3-1"
-  }
- ],
- "questions": [
-  {
-   "id": "math-g3-s2-001",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "773 ÷ 7 = ?",
-   "choices": [
-    "111 餘 3",
-    "110 餘 10",
-    "110 餘 3",
-    "109 餘 4"
-   ],
-   "answer": 2,
-   "explain": "7 × 110 = 770，773 - 770 = 3。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-002",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "409 ÷ 4 = ?",
-   "choices": [
-    "103 餘 1",
-    "102 餘 1",
-    "101 餘 2",
-    "102 餘 5"
-   ],
-   "answer": 1,
-   "explain": "4 × 102 = 408，409 - 408 = 1。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-003",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "1032 ÷ 9 = ?",
-   "choices": [
-    "115 餘 6",
-    "114 餘 15",
-    "113 餘 7",
-    "114 餘 6"
-   ],
-   "answer": 3,
-   "explain": "9 × 114 = 1026，1032 - 1026 = 6。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-004",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "129 台小汽車平分給 3 個班，每班分到幾台？",
-   "choices": [
-    "42",
-    "46",
-    "43",
-    "44"
-   ],
-   "answer": 2,
-   "explain": "129 ÷ 3 = 43。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-005",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "482 ÷ 8 = ?",
-   "choices": [
-    "59 餘 3",
-    "60 餘 2",
-    "61 餘 2",
-    "60 餘 10"
-   ],
-   "answer": 1,
-   "explain": "8 × 60 = 480，482 - 480 = 2。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-006",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "959 ÷ 9 = ?",
-   "choices": [
-    "106 餘 14",
-    "106 餘 5",
-    "107 餘 5",
-    "105 餘 6"
-   ],
-   "answer": 1,
-   "explain": "9 × 106 = 954，959 - 954 = 5。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-007",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "413 ÷ 5 = ?",
-   "choices": [
-    "82 餘 3",
-    "82 餘 8",
-    "83 餘 3",
-    "81 餘 4"
-   ],
-   "answer": 0,
-   "explain": "5 × 82 = 410，413 - 410 = 3。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-008",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "733 ÷ 9 = ?",
-   "choices": [
-    "81 餘 4",
-    "80 餘 5",
-    "81 餘 13",
-    "82 餘 4"
-   ],
-   "answer": 0,
-   "explain": "9 × 81 = 729，733 - 729 = 4。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-009",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "704 ÷ 8 = ?",
-   "choices": [
-    "88",
-    "98",
-    "89",
-    "87"
-   ],
-   "answer": 0,
-   "explain": "用直式從高位除起，答案 88。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-010",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "348 ÷ 6 = ?",
-   "choices": [
-    "68",
-    "58",
-    "59",
-    "57"
-   ],
-   "answer": 1,
-   "explain": "用直式從高位除起，答案 58。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-011",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "208 ÷ 4 = ?",
-   "choices": [
-    "52",
-    "51",
-    "62",
-    "53"
-   ],
-   "answer": 0,
-   "explain": "用直式從高位除起，答案 52。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-012",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "223 ÷ 2 = ?",
-   "choices": [
-    "111 餘 1",
-    "110 餘 2",
-    "111 餘 3",
-    "112 餘 1"
-   ],
-   "answer": 0,
-   "explain": "2 × 111 = 222，223 - 222 = 1。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-013",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "728 ÷ 8 = ?",
-   "choices": [
-    "90",
-    "91",
-    "92",
-    "101"
-   ],
-   "answer": 1,
-   "explain": "用直式從高位除起，答案 91。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-014",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "87 ÷ 3 = ?",
-   "choices": [
-    "39",
-    "28",
-    "30",
-    "29"
-   ],
-   "answer": 3,
-   "explain": "用直式從高位除起，答案 29。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-015",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "80 ÷ 5 = ?",
-   "choices": [
-    "26",
-    "17",
-    "16",
-    "15"
-   ],
-   "answer": 2,
-   "explain": "用直式從高位除起，答案 16。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-016",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "420 顆橘子平分給 7 個班，每班分到幾顆？",
-   "choices": [
-    "61",
-    "60",
-    "59",
-    "67"
-   ],
-   "answer": 1,
-   "explain": "420 ÷ 7 = 60。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-017",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "516 ÷ 6 = ?",
-   "choices": [
-    "85",
-    "86",
-    "87",
-    "96"
-   ],
-   "answer": 1,
-   "explain": "用直式從高位除起，答案 86。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-018",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "314 ÷ 8 = ?",
-   "choices": [
-    "39 餘 10",
-    "40 餘 2",
-    "39 餘 2",
-    "38 餘 3"
-   ],
-   "answer": 2,
-   "explain": "8 × 39 = 312，314 - 312 = 2。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-019",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "64 個髮夾平分給 2 個班，每班分到幾個？",
-   "choices": [
-    "33",
-    "31",
-    "34",
-    "32"
-   ],
-   "answer": 3,
-   "explain": "64 ÷ 2 = 32。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-020",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "210 張貼紙平分給 5 個班，每班分到幾張？",
-   "choices": [
-    "47",
-    "43",
-    "42",
-    "41"
-   ],
-   "answer": 2,
-   "explain": "210 ÷ 5 = 42。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-021",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "58 個髮夾平分給 2 個班，每班分到幾個？",
-   "choices": [
-    "29",
-    "30",
-    "28",
-    "31"
-   ],
-   "answer": 0,
-   "explain": "58 ÷ 2 = 29。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-022",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "248 ÷ 4 = ?",
-   "choices": [
-    "63",
-    "61",
-    "72",
-    "62"
-   ],
-   "answer": 3,
-   "explain": "用直式從高位除起，答案 62。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-023",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "57 ÷ 3 = ?",
-   "choices": [
-    "29",
-    "20",
-    "19",
-    "18"
-   ],
-   "answer": 2,
-   "explain": "用直式從高位除起，答案 19。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-024",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "458 ÷ 4 = ?",
-   "choices": [
-    "114 餘 2",
-    "115 餘 2",
-    "113 餘 3",
-    "114 餘 6"
-   ],
-   "answer": 0,
-   "explain": "4 × 114 = 456，458 - 456 = 2。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-025",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "除法（二、三位數）",
-   "curriculum": "N-3-4",
-   "type": "single",
-   "question": "740 ÷ 6 = ?",
-   "choices": [
-    "122 餘 3",
-    "124 餘 2",
-    "123 餘 2",
-    "123 餘 8"
-   ],
-   "answer": 2,
-   "explain": "6 × 123 = 738，740 - 738 = 2。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-026",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "一枝筆 12 元，買 4 枝，付了 200 元，可以找回幾元？",
-   "choices": [
-    "152",
-    "48",
-    "142",
-    "162"
-   ],
-   "answer": 0,
-   "explain": "12 × 4 = 48，200 - 48 = 152 元。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-027",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "72 顆蘋果平分成 6 堆，每堆再加 5 顆，每堆有幾顆？",
-   "choices": [
-    "16",
-    "17",
-    "18",
-    "12"
-   ],
-   "answer": 1,
-   "explain": "72 ÷ 6 = 12，12 + 5 = 17。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-028",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "88 顆彈珠平分成 8 堆，每堆再加 3 顆，每堆有幾顆？",
-   "choices": [
-    "15",
-    "13",
-    "11",
-    "14"
-   ],
-   "answer": 3,
-   "explain": "88 ÷ 8 = 11，11 + 3 = 14。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-029",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "63 台小汽車平分成 7 堆，每堆再加 3 台，每堆有幾台？",
-   "choices": [
-    "12",
-    "13",
-    "9",
-    "11"
-   ],
-   "answer": 0,
-   "explain": "63 ÷ 7 = 9，9 + 3 = 12。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-030",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "一枝筆 29 元，買 3 枝，付了 200 元，可以找回幾元？",
-   "choices": [
-    "113",
-    "123",
-    "87",
-    "103"
-   ],
-   "answer": 0,
-   "explain": "29 × 3 = 87，200 - 87 = 113 元。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-031",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "一枝筆 26 元，買 2 枝，付了 200 元，可以找回幾元？",
-   "choices": [
-    "148",
-    "138",
-    "158",
-    "52"
-   ],
-   "answer": 0,
-   "explain": "26 × 2 = 52，200 - 52 = 148 元。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-032",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "77 顆糖果平分成 7 堆，每堆再加 3 顆，每堆有幾顆？",
-   "choices": [
-    "13",
-    "14",
-    "15",
-    "11"
-   ],
-   "answer": 1,
-   "explain": "77 ÷ 7 = 11，11 + 3 = 14。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-033",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "一枝筆 25 元，買 2 枝，付了 200 元，可以找回幾元？",
-   "choices": [
-    "160",
-    "50",
-    "140",
-    "150"
-   ],
-   "answer": 3,
-   "explain": "25 × 2 = 50，200 - 50 = 150 元。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-034",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "每盒有 3 枝鉛筆，買了 3 盒，平分給 3 個人，每人分到幾枝？",
-   "choices": [
-    "9",
-    "4",
-    "2",
-    "3"
-   ],
-   "answer": 3,
-   "explain": "3 × 3 = 9，9 ÷ 3 = 3。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-035",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "一枝筆 29 元，買 2 枝，付了 200 元，可以找回幾元？",
-   "choices": [
-    "58",
-    "152",
-    "132",
-    "142"
-   ],
-   "answer": 3,
-   "explain": "29 × 2 = 58，200 - 58 = 142 元。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-036",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "一枝筆 37 元，買 3 枝，付了 300 元，可以找回幾元？",
-   "choices": [
-    "111",
-    "179",
-    "199",
-    "189"
-   ],
-   "answer": 3,
-   "explain": "37 × 3 = 111，300 - 111 = 189 元。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-037",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "24 顆蘋果平分成 2 堆，每堆再加 2 顆，每堆有幾顆？",
-   "choices": [
-    "15",
-    "14",
-    "13",
-    "12"
-   ],
-   "answer": 1,
-   "explain": "24 ÷ 2 = 12，12 + 2 = 14。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-038",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "每盒有 3 顆糖果，買了 6 盒，平分給 2 個人，每人分到幾顆？",
-   "choices": [
-    "10",
-    "9",
-    "18",
-    "8"
-   ],
-   "answer": 1,
-   "explain": "3 × 6 = 18，18 ÷ 2 = 9。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-039",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "每盒有 6 張貼紙，買了 2 盒，平分給 2 個人，每人分到幾張？",
-   "choices": [
-    "6",
-    "5",
-    "12",
-    "7"
-   ],
-   "answer": 0,
-   "explain": "6 × 2 = 12，12 ÷ 2 = 6。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-040",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "28 片餅乾平分成 7 堆，每堆再加 4 片，每堆有幾片？",
-   "choices": [
-    "7",
-    "8",
-    "4",
-    "9"
-   ],
-   "answer": 1,
-   "explain": "28 ÷ 7 = 4，4 + 4 = 8。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-041",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "一枝筆 18 元，買 2 枝，付了 200 元，可以找回幾元？",
-   "choices": [
-    "154",
-    "174",
-    "164",
-    "36"
-   ],
-   "answer": 2,
-   "explain": "18 × 2 = 36，200 - 36 = 164 元。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-042",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "一枝筆 19 元，買 5 枝，付了 200 元，可以找回幾元？",
-   "choices": [
-    "95",
-    "125",
-    "115",
-    "105"
-   ],
-   "answer": 3,
-   "explain": "19 × 5 = 95，200 - 95 = 105 元。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-043",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "每盒有 8 枝蠟筆，買了 9 盒，平分給 3 個人，每人分到幾枝？",
-   "choices": [
-    "24",
-    "72",
-    "25",
-    "23"
-   ],
-   "answer": 0,
-   "explain": "8 × 9 = 72，72 ÷ 3 = 24。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-044",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "一枝筆 33 元，買 6 枝，付了 300 元，可以找回幾元？",
-   "choices": [
-    "92",
-    "112",
-    "198",
-    "102"
-   ],
-   "answer": 3,
-   "explain": "33 × 6 = 198，300 - 198 = 102 元。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-045",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "20 個氣球平分成 5 堆，每堆再加 3 個，每堆有幾個？",
-   "choices": [
-    "8",
-    "4",
-    "7",
-    "6"
-   ],
-   "answer": 2,
-   "explain": "20 ÷ 5 = 4，4 + 3 = 7。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-046",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "一枝筆 43 元，買 4 枝，付了 300 元，可以找回幾元？",
-   "choices": [
-    "118",
-    "172",
-    "128",
-    "138"
-   ],
-   "answer": 2,
-   "explain": "43 × 4 = 172，300 - 172 = 128 元。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-047",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "一枝筆 17 元，買 2 枝，付了 200 元，可以找回幾元？",
-   "choices": [
-    "156",
-    "34",
-    "176",
-    "166"
-   ],
-   "answer": 3,
-   "explain": "17 × 2 = 34，200 - 34 = 166 元。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-048",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "24 台小汽車平分成 6 堆，每堆再加 3 台，每堆有幾台？",
-   "choices": [
-    "4",
-    "6",
-    "8",
-    "7"
-   ],
-   "answer": 3,
-   "explain": "24 ÷ 6 = 4，4 + 3 = 7。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-049",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "30 張貼紙平分成 3 堆，每堆再加 4 張，每堆有幾張？",
-   "choices": [
-    "13",
-    "10",
-    "14",
-    "15"
-   ],
-   "answer": 2,
-   "explain": "30 ÷ 3 = 10，10 + 4 = 14。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-050",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "乘除兩步驟",
-   "curriculum": "N-3-5",
-   "type": "single",
-   "question": "108 顆糖果平分成 9 堆，每堆再加 5 顆，每堆有幾顆？",
-   "choices": [
-    "16",
-    "12",
-    "17",
-    "18"
-   ],
-   "answer": 2,
-   "explain": "108 ÷ 9 = 12，12 + 5 = 17。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-051",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "4 公升是幾毫公升？",
-   "choices": [
-    "400",
-    "4100",
-    "40",
-    "4000"
-   ],
-   "answer": 3,
-   "explain": "1 公升 = 1000 毫公升。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-052",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "4 公升 200 毫公升是幾毫公升？",
-   "choices": [
-    "600",
-    "4100",
-    "4200",
-    "4300"
-   ],
-   "answer": 2,
-   "explain": "4 公升 = 4000 毫公升，加 200 = 4200。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-053",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "大雄喝了 3 瓶 700 毫公升的水，和 1 杯 500 毫公升的果汁，一共喝了幾毫公升？",
-   "choices": [
-    "2600",
-    "2500",
-    "2700",
-    "1200"
-   ],
-   "answer": 0,
-   "explain": "700 × 3 + 500 = 2600 毫公升。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-054",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "3 公升是幾毫公升？",
-   "choices": [
-    "30",
-    "300",
-    "3000",
-    "3100"
-   ],
-   "answer": 2,
-   "explain": "1 公升 = 1000 毫公升。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-055",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "小明喝了 4 瓶 700 毫公升的水，和 1 杯 500 毫公升的果汁，一共喝了幾毫公升？",
-   "choices": [
-    "3300",
-    "3400",
-    "3200",
-    "1200"
-   ],
-   "answer": 0,
-   "explain": "700 × 4 + 500 = 3300 毫公升。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-056",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "7 公升是幾毫公升？",
-   "choices": [
-    "7000",
-    "700",
-    "70",
-    "7100"
-   ],
-   "answer": 0,
-   "explain": "1 公升 = 1000 毫公升。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-057",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "1 公升 100 毫公升是幾毫公升？",
-   "choices": [
-    "1200",
-    "200",
-    "1100",
-    "1000"
-   ],
-   "answer": 2,
-   "explain": "1 公升 = 1000 毫公升，加 100 = 1100。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-058",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "9 公升是幾毫公升？",
-   "choices": [
-    "90",
-    "9100",
-    "9000",
-    "900"
-   ],
-   "answer": 2,
-   "explain": "1 公升 = 1000 毫公升。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-059",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "6 公升是幾毫公升？",
-   "choices": [
-    "6000",
-    "6100",
-    "60",
-    "600"
-   ],
-   "answer": 0,
-   "explain": "1 公升 = 1000 毫公升。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-060",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "4 公升 250 毫公升是幾毫公升？",
-   "choices": [
-    "4150",
-    "650",
-    "4350",
-    "4250"
-   ],
-   "answer": 3,
-   "explain": "4 公升 = 4000 毫公升，加 250 = 4250。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-061",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "8 公升是幾毫公升？",
-   "choices": [
-    "8000",
-    "80",
-    "800",
-    "8100"
-   ],
-   "answer": 0,
-   "explain": "1 公升 = 1000 毫公升。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-062",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "5 公升 850 毫公升是幾毫公升？",
-   "choices": [
-    "5750",
-    "5850",
-    "1350",
-    "5950"
-   ],
-   "answer": 1,
-   "explain": "5 公升 = 5000 毫公升，加 850 = 5850。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-063",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "1 公升是幾毫公升？",
-   "choices": [
-    "1100",
-    "10",
-    "100",
-    "1000"
-   ],
-   "answer": 3,
-   "explain": "1 公升 = 1000 毫公升。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-064",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "怡君喝了 2 瓶 500 毫公升的水，和 1 杯 400 毫公升的果汁，一共喝了幾毫公升？",
-   "choices": [
-    "1400",
-    "1300",
-    "900",
-    "1500"
-   ],
-   "answer": 0,
-   "explain": "500 × 2 + 400 = 1400 毫公升。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-065",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "小芳喝了 3 瓶 800 毫公升的水，和 1 杯 700 毫公升的果汁，一共喝了幾毫公升？",
-   "choices": [
-    "3100",
-    "3000",
-    "3200",
-    "1500"
-   ],
-   "answer": 0,
-   "explain": "800 × 3 + 700 = 3100 毫公升。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-066",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "5 公升 400 毫公升是幾毫公升？",
-   "choices": [
-    "900",
-    "5400",
-    "5300",
-    "5500"
-   ],
-   "answer": 1,
-   "explain": "5 公升 = 5000 毫公升，加 400 = 5400。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-067",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "4 公升 500 毫公升是幾毫公升？",
-   "choices": [
-    "900",
-    "4600",
-    "4400",
-    "4500"
-   ],
-   "answer": 3,
-   "explain": "4 公升 = 4000 毫公升，加 500 = 4500。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-068",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "1 公升 950 毫公升是幾毫公升？",
-   "choices": [
-    "2050",
-    "1850",
-    "1050",
-    "1950"
-   ],
-   "answer": 3,
-   "explain": "1 公升 = 1000 毫公升，加 950 = 1950。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-069",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "3 公升 450 毫公升是幾毫公升？",
-   "choices": [
-    "3550",
-    "3350",
-    "3450",
-    "750"
-   ],
-   "answer": 2,
-   "explain": "3 公升 = 3000 毫公升，加 450 = 3450。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-070",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "5 公升 500 毫公升是幾毫公升？",
-   "choices": [
-    "5400",
-    "5500",
-    "1000",
-    "5600"
-   ],
-   "answer": 1,
-   "explain": "5 公升 = 5000 毫公升，加 500 = 5500。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-071",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "小宇喝了 2 瓶 600 毫公升的水，和 1 杯 700 毫公升的果汁，一共喝了幾毫公升？",
-   "choices": [
-    "2000",
-    "1300",
-    "1900",
-    "1800"
-   ],
-   "answer": 2,
-   "explain": "600 × 2 + 700 = 1900 毫公升。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-072",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "5 公升是幾毫公升？",
-   "choices": [
-    "5100",
-    "500",
-    "5000",
-    "50"
-   ],
-   "answer": 2,
-   "explain": "1 公升 = 1000 毫公升。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-073",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "2 公升 950 毫公升是幾毫公升？",
-   "choices": [
-    "2850",
-    "3050",
-    "2950",
-    "1150"
-   ],
-   "answer": 2,
-   "explain": "2 公升 = 2000 毫公升，加 950 = 2950。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-074",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "怡君喝了 2 瓶 500 毫公升的水，和 1 杯 600 毫公升的果汁，一共喝了幾毫公升？",
-   "choices": [
-    "1500",
-    "1600",
-    "1100",
-    "1700"
-   ],
-   "answer": 1,
-   "explain": "500 × 2 + 600 = 1600 毫公升。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-075",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公升與毫公升",
-   "curriculum": "N-3-13",
-   "type": "single",
-   "question": "美美喝了 2 瓶 900 毫公升的水，和 1 杯 600 毫公升的果汁，一共喝了幾毫公升？",
-   "choices": [
-    "2400",
-    "2300",
-    "2500",
-    "1500"
-   ],
-   "answer": 0,
-   "explain": "900 × 2 + 600 = 2400 毫公升。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-076",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "7 公斤是幾公克？",
-   "choices": [
-    "700",
-    "7000",
-    "6900",
-    "7100"
-   ],
-   "answer": 1,
-   "explain": "1 公斤 = 1000 公克。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-077",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "空籃子重 414 公克，放入 4 顆每顆 339 公克的芒果，全部是幾公克？",
-   "choices": [
-    "1670",
-    "753",
-    "1870",
-    "1770"
-   ],
-   "answer": 3,
-   "explain": "414 + 339 × 4 = 1770 公克。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-078",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "4592 公克是幾公斤幾公克？",
-   "choices": [
-    "40 公斤 92 公克",
-    "4 公斤 692 公克",
-    "5 公斤 592 公克",
-    "4 公斤 592 公克"
-   ],
-   "answer": 3,
-   "explain": "1000 公克 = 1 公斤，4592 公克 = 4 公斤 592 公克。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-079",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "空籃子重 414 公克，放入 4 顆每顆 351 公克的芒果，全部是幾公克？",
-   "choices": [
-    "765",
-    "1718",
-    "1918",
-    "1818"
-   ],
-   "answer": 3,
-   "explain": "414 + 351 × 4 = 1818 公克。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-080",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "空籃子重 505 公克，放入 5 顆每顆 237 公克的芒果，全部是幾公克？",
-   "choices": [
-    "742",
-    "1690",
-    "1590",
-    "1790"
-   ],
-   "answer": 1,
-   "explain": "505 + 237 × 5 = 1690 公克。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-081",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "空籃子重 394 公克，放入 5 顆每顆 353 公克的芒果，全部是幾公克？",
-   "choices": [
-    "747",
-    "2259",
-    "2159",
-    "2059"
-   ],
-   "answer": 2,
-   "explain": "394 + 353 × 5 = 2159 公克。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-082",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "空籃子重 231 公克，放入 5 顆每顆 334 公克的芒果，全部是幾公克？",
-   "choices": [
-    "565",
-    "1801",
-    "2001",
-    "1901"
-   ],
-   "answer": 3,
-   "explain": "231 + 334 × 5 = 1901 公克。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-083",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "2683 公克是幾公斤幾公克？",
-   "choices": [
-    "2 公斤 683 公克",
-    "2 公斤 783 公克",
-    "20 公斤 83 公克",
-    "3 公斤 683 公克"
-   ],
-   "answer": 0,
-   "explain": "1000 公克 = 1 公斤，2683 公克 = 2 公斤 683 公克。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-084",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "4010 公克是幾公斤幾公克？",
-   "choices": [
-    "40 公斤 10 公克",
-    "4 公斤 10 公克",
-    "5 公斤 10 公克",
-    "4 公斤 110 公克"
-   ],
-   "answer": 1,
-   "explain": "1000 公克 = 1 公斤，4010 公克 = 4 公斤 10 公克。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-085",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "1 公斤是幾公克？",
-   "choices": [
-    "1000",
-    "1100",
-    "900",
-    "100"
-   ],
-   "answer": 0,
-   "explain": "1 公斤 = 1000 公克。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-086",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "空籃子重 722 公克，放入 4 顆每顆 224 公克的芒果，全部是幾公克？",
-   "choices": [
-    "946",
-    "1718",
-    "1618",
-    "1518"
-   ],
-   "answer": 2,
-   "explain": "722 + 224 × 4 = 1618 公克。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-087",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "4991 公克是幾公斤幾公克？",
-   "choices": [
-    "4 公斤 1091 公克",
-    "40 公斤 91 公克",
-    "4 公斤 991 公克",
-    "5 公斤 991 公克"
-   ],
-   "answer": 2,
-   "explain": "1000 公克 = 1 公斤，4991 公克 = 4 公斤 991 公克。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-088",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "5 公斤是幾公克？",
-   "choices": [
-    "5000",
-    "500",
-    "5100",
-    "4900"
-   ],
-   "answer": 0,
-   "explain": "1 公斤 = 1000 公克。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-089",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "6 公斤是幾公克？",
-   "choices": [
-    "6000",
-    "5900",
-    "600",
-    "6100"
-   ],
-   "answer": 0,
-   "explain": "1 公斤 = 1000 公克。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-090",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "3 公斤是幾公克？",
-   "choices": [
-    "2900",
-    "3000",
-    "300",
-    "3100"
-   ],
-   "answer": 1,
-   "explain": "1 公斤 = 1000 公克。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-091",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "2381 公克是幾公斤幾公克？",
-   "choices": [
-    "2 公斤 481 公克",
-    "2 公斤 381 公克",
-    "20 公斤 81 公克",
-    "3 公斤 381 公克"
-   ],
-   "answer": 1,
-   "explain": "1000 公克 = 1 公斤，2381 公克 = 2 公斤 381 公克。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-092",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "空籃子重 246 公克，放入 3 顆每顆 156 公克的芒果，全部是幾公克？",
-   "choices": [
-    "714",
-    "724",
-    "704",
-    "402"
-   ],
-   "answer": 0,
-   "explain": "246 + 156 × 3 = 714 公克。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-093",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "空籃子重 208 公克，放入 2 顆每顆 321 公克的芒果，全部是幾公克？",
-   "choices": [
-    "840",
-    "850",
-    "860",
-    "529"
-   ],
-   "answer": 1,
-   "explain": "208 + 321 × 2 = 850 公克。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-094",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "4 公斤是幾公克？",
-   "choices": [
-    "3900",
-    "400",
-    "4100",
-    "4000"
-   ],
-   "answer": 3,
-   "explain": "1 公斤 = 1000 公克。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-095",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "空籃子重 267 公克，放入 5 顆每顆 216 公克的芒果，全部是幾公克？",
-   "choices": [
-    "1447",
-    "1247",
-    "1347",
-    "483"
-   ],
-   "answer": 2,
-   "explain": "267 + 216 × 5 = 1347 公克。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-096",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "3791 公克是幾公斤幾公克？",
-   "choices": [
-    "3 公斤 791 公克",
-    "4 公斤 791 公克",
-    "3 公斤 891 公克",
-    "30 公斤 91 公克"
-   ],
-   "answer": 0,
-   "explain": "1000 公克 = 1 公斤，3791 公克 = 3 公斤 791 公克。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-097",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "空籃子重 755 公克，放入 5 顆每顆 209 公克的芒果，全部是幾公克？",
-   "choices": [
-    "1800",
-    "964",
-    "1900",
-    "1700"
-   ],
-   "answer": 0,
-   "explain": "755 + 209 × 5 = 1800 公克。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-098",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "3626 公克是幾公斤幾公克？",
-   "choices": [
-    "3 公斤 626 公克",
-    "30 公斤 26 公克",
-    "3 公斤 726 公克",
-    "4 公斤 626 公克"
-   ],
-   "answer": 0,
-   "explain": "1000 公克 = 1 公斤，3626 公克 = 3 公斤 626 公克。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-099",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "9 公斤是幾公克？",
-   "choices": [
-    "900",
-    "8900",
-    "9100",
-    "9000"
-   ],
-   "answer": 3,
-   "explain": "1 公斤 = 1000 公克。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-100",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "公斤與公克",
-   "curriculum": "N-3-14",
-   "type": "single",
-   "question": "空籃子重 229 公克，放入 5 顆每顆 188 公克的芒果，全部是幾公克？",
-   "choices": [
-    "1269",
-    "417",
-    "1169",
-    "1069"
-   ],
-   "answer": 2,
-   "explain": "229 + 188 × 5 = 1169 公克。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-101",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "1 - 2/10 = ?",
-   "choices": [
-    "9/10",
-    "2/10",
-    "8/10",
-    "8/11"
-   ],
-   "answer": 2,
-   "explain": "1 = 10/10，10/10 - 2/10 = 8/10。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-102",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "5/6 - 3/6 = ?",
-   "choices": [
-    "8/6",
-    "2/6",
-    "2/5",
-    "3/6"
-   ],
-   "answer": 1,
-   "explain": "分母一樣，分子相減：5 - 3 = 2。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-103",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "7/9 + 1/9 = ?",
-   "choices": [
-    "8/9",
-    "6/9",
-    "9/9",
-    "8/18"
-   ],
-   "answer": 0,
-   "explain": "分母一樣，分子相加：7 + 1 = 8。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-104",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "3/11 - 2/11 = ?",
-   "choices": [
-    "2/11",
-    "1/10",
-    "5/11",
-    "1/11"
-   ],
-   "answer": 3,
-   "explain": "分母一樣，分子相減：3 - 2 = 1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-105",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "6/8 + 1/8 = ?",
-   "choices": [
-    "5/8",
-    "7/16",
-    "8/8",
-    "7/8"
-   ],
-   "answer": 3,
-   "explain": "分母一樣，分子相加：6 + 1 = 7。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-106",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "5/8 + 2/8 = ?",
-   "choices": [
-    "3/8",
-    "7/8",
-    "8/8",
-    "7/16"
-   ],
-   "answer": 1,
-   "explain": "分母一樣，分子相加：5 + 2 = 7。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-107",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "3/10 - 2/10 = ?",
-   "choices": [
-    "1/10",
-    "1/9",
-    "5/10",
-    "2/10"
-   ],
-   "answer": 0,
-   "explain": "分母一樣，分子相減：3 - 2 = 1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-108",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "2/4 + 1/4 = ?",
-   "choices": [
-    "4/4",
-    "3/8",
-    "3/4",
-    "1/4"
-   ],
-   "answer": 2,
-   "explain": "分母一樣，分子相加：2 + 1 = 3。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-109",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "3/10 + 5/10 = ?",
-   "choices": [
-    "8/20",
-    "8/10",
-    "9/10",
-    "2/10"
-   ],
-   "answer": 1,
-   "explain": "分母一樣，分子相加：3 + 5 = 8。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-110",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "1 - 8/9 = ?",
-   "choices": [
-    "1/10",
-    "8/9",
-    "1/9",
-    "2/9"
-   ],
-   "answer": 2,
-   "explain": "1 = 9/9，9/9 - 8/9 = 1/9。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-111",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "2/5 + 1/5 = ?",
-   "choices": [
-    "1/5",
-    "4/5",
-    "3/5",
-    "3/10"
-   ],
-   "answer": 2,
-   "explain": "分母一樣，分子相加：2 + 1 = 3。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-112",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "5/7 + 1/7 = ?",
-   "choices": [
-    "6/7",
-    "4/7",
-    "7/7",
-    "6/14"
-   ],
-   "answer": 0,
-   "explain": "分母一樣，分子相加：5 + 1 = 6。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-113",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "1 - 4/9 = ?",
-   "choices": [
-    "6/9",
-    "5/10",
-    "5/9",
-    "4/9"
-   ],
-   "answer": 2,
-   "explain": "1 = 9/9，9/9 - 4/9 = 5/9。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-114",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "3/5 + 1/5 = ?",
-   "choices": [
-    "5/5",
-    "3/5",
-    "4/5",
-    "4/10"
-   ],
-   "answer": 2,
-   "explain": "分母一樣，分子相加：3 + 1 = 4。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-115",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "4/5 - 3/5 = ?",
-   "choices": [
-    "1/4",
-    "2/5",
-    "7/5",
-    "1/5"
-   ],
-   "answer": 3,
-   "explain": "分母一樣，分子相減：4 - 3 = 1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-116",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "8/12 + 1/12 = ?",
-   "choices": [
-    "9/24",
-    "9/12",
-    "10/12",
-    "7/12"
-   ],
-   "answer": 1,
-   "explain": "分母一樣，分子相加：8 + 1 = 9。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-117",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "1 - 1/4 = ?",
-   "choices": [
-    "4/4",
-    "1/4",
-    "3/4",
-    "3/5"
-   ],
-   "answer": 2,
-   "explain": "1 = 4/4，4/4 - 1/4 = 3/4。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-118",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "1 - 1/9 = ?",
-   "choices": [
-    "9/9",
-    "8/10",
-    "8/9",
-    "1/9"
-   ],
-   "answer": 2,
-   "explain": "1 = 9/9，9/9 - 1/9 = 8/9。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-119",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "9/10 - 6/10 = ?",
-   "choices": [
-    "3/9",
-    "3/10",
-    "4/10",
-    "15/10"
-   ],
-   "answer": 1,
-   "explain": "分母一樣，分子相減：9 - 6 = 3。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-120",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "6/7 - 4/7 = ?",
-   "choices": [
-    "2/6",
-    "3/7",
-    "2/7",
-    "10/7"
-   ],
-   "answer": 2,
-   "explain": "分母一樣，分子相減：6 - 4 = 2。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-121",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "1 - 7/9 = ?",
-   "choices": [
-    "2/9",
-    "2/10",
-    "3/9",
-    "7/9"
-   ],
-   "answer": 0,
-   "explain": "1 = 9/9，9/9 - 7/9 = 2/9。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-122",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "8/11 + 2/11 = ?",
-   "choices": [
-    "10/22",
-    "6/11",
-    "11/11",
-    "10/11"
-   ],
-   "answer": 3,
-   "explain": "分母一樣，分子相加：8 + 2 = 10。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-123",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "6/9 - 5/9 = ?",
-   "choices": [
-    "2/9",
-    "11/9",
-    "1/9",
-    "1/8"
-   ],
-   "answer": 2,
-   "explain": "分母一樣，分子相減：6 - 5 = 1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-124",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "4/7 + 1/7 = ?",
-   "choices": [
-    "5/7",
-    "5/14",
-    "6/7",
-    "3/7"
-   ],
-   "answer": 0,
-   "explain": "分母一樣，分子相加：4 + 1 = 5。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-125",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "同分母分數加減",
-   "curriculum": "N-3-10",
-   "type": "single",
-   "question": "3/5 - 1/5 = ?",
-   "choices": [
-    "2/5",
-    "4/5",
-    "2/4",
-    "3/5"
-   ],
-   "answer": 0,
-   "explain": "分母一樣，分子相減：3 - 1 = 2。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-126",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "3.7 - 2.7 = ?",
-   "choices": [
-    "3",
-    "2",
-    "0",
-    "1"
-   ],
-   "answer": 3,
-   "explain": "小數點對齊再相減，答案 1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-127",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "7.8 - 3.4 = ?",
-   "choices": [
-    "6.4",
-    "5.4",
-    "4.4",
-    "3.4"
-   ],
-   "answer": 2,
-   "explain": "小數點對齊再相減，答案 4.4。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-128",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "7 個 1 和 7 個 0.1 合起來是多少？",
-   "choices": [
-    "9.7",
-    "6.7",
-    "8.7",
-    "7.7"
-   ],
-   "answer": 3,
-   "explain": "7 + 0.7 = 7.7。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-129",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "7.7 - 6.2 = ?",
-   "choices": [
-    "1.5",
-    "2.5",
-    "3.5",
-    "0.5"
-   ],
-   "answer": 0,
-   "explain": "小數點對齊再相減，答案 1.5。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-130",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "5.5 - 1.5 = ?",
-   "choices": [
-    "6",
-    "5",
-    "4",
-    "3"
-   ],
-   "answer": 2,
-   "explain": "小數點對齊再相減，答案 4。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-131",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "7.6 是幾個 0.1？",
-   "choices": [
-    "77",
-    "76",
-    "7",
-    "760"
-   ],
-   "answer": 1,
-   "explain": "7.6 裡有 76 個 0.1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-132",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "3.7 是幾個 0.1？",
-   "choices": [
-    "370",
-    "38",
-    "37",
-    "3"
-   ],
-   "answer": 2,
-   "explain": "3.7 裡有 37 個 0.1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-133",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "0.9 是幾個 0.1？",
-   "choices": [
-    "90",
-    "0",
-    "9",
-    "10"
-   ],
-   "answer": 2,
-   "explain": "0.9 裡有 9 個 0.1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-134",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "6.2 + 1.8 = ?",
-   "choices": [
-    "8",
-    "7",
-    "9",
-    "10"
-   ],
-   "answer": 0,
-   "explain": "小數點對齊再相加，答案 8。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-135",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "7.1 - 3.2 = ?",
-   "choices": [
-    "4.9",
-    "2.9",
-    "5.9",
-    "3.9"
-   ],
-   "answer": 3,
-   "explain": "小數點對齊再相減，答案 3.9。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-136",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "2 + 5 = ?",
-   "choices": [
-    "6",
-    "7",
-    "9",
-    "8"
-   ],
-   "answer": 1,
-   "explain": "小數點對齊再相加，答案 7。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-137",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "3.1 - 2.1 = ?",
-   "choices": [
-    "3",
-    "1",
-    "2",
-    "0"
-   ],
-   "answer": 1,
-   "explain": "小數點對齊再相減，答案 1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-138",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "8 個 1 和 3 個 0.1 合起來是多少？",
-   "choices": [
-    "3.8",
-    "9.3",
-    "7.3",
-    "8.3"
-   ],
-   "answer": 3,
-   "explain": "8 + 0.3 = 8.3。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-139",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "8.9 是幾個 0.1？",
-   "choices": [
-    "90",
-    "8",
-    "89",
-    "890"
-   ],
-   "answer": 2,
-   "explain": "8.9 裡有 89 個 0.1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-140",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "2.6 是幾個 0.1？",
-   "choices": [
-    "2",
-    "26",
-    "27",
-    "260"
-   ],
-   "answer": 1,
-   "explain": "2.6 裡有 26 個 0.1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-141",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "1.2 + 3.4 = ?",
-   "choices": [
-    "6.6",
-    "5.6",
-    "3.6",
-    "4.6"
-   ],
-   "answer": 3,
-   "explain": "小數點對齊再相加，答案 4.6。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-142",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "1 個 1 和 3 個 0.1 合起來是多少？",
-   "choices": [
-    "0.3",
-    "1.3",
-    "3.1",
-    "2.3"
-   ],
-   "answer": 1,
-   "explain": "1 + 0.3 = 1.3。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-143",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "7 個 1 和 8 個 0.1 合起來是多少？",
-   "choices": [
-    "8.8",
-    "7.8",
-    "6.8",
-    "8.7"
-   ],
-   "answer": 1,
-   "explain": "7 + 0.8 = 7.8。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-144",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "4.8 + 3 = ?",
-   "choices": [
-    "6.8",
-    "8.8",
-    "9.8",
-    "7.8"
-   ],
-   "answer": 3,
-   "explain": "小數點對齊再相加，答案 7.8。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-145",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "7.3 - 6.3 = ?",
-   "choices": [
-    "1",
-    "3",
-    "0",
-    "2"
-   ],
-   "answer": 0,
-   "explain": "小數點對齊再相減，答案 1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-146",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "6.9 是幾個 0.1？",
-   "choices": [
-    "69",
-    "6",
-    "690",
-    "70"
-   ],
-   "answer": 0,
-   "explain": "6.9 裡有 69 個 0.1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-147",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "0.2 是幾個 0.1？",
-   "choices": [
-    "20",
-    "3",
-    "2",
-    "0"
-   ],
-   "answer": 2,
-   "explain": "0.2 裡有 2 個 0.1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-148",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "5.1 - 1.1 = ?",
-   "choices": [
-    "5",
-    "6",
-    "4",
-    "3"
-   ],
-   "answer": 2,
-   "explain": "小數點對齊再相減，答案 4。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-149",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "3.8 是幾個 0.1？",
-   "choices": [
-    "380",
-    "39",
-    "3",
-    "38"
-   ],
-   "answer": 3,
-   "explain": "3.8 裡有 38 個 0.1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-150",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "一位小數",
-   "curriculum": "N-3-11",
-   "type": "single",
-   "question": "3.4 是幾個 0.1？",
-   "choices": [
-    "3",
-    "35",
-    "340",
-    "34"
-   ],
-   "answer": 3,
-   "explain": "3.4 裡有 34 個 0.1。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-151",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "圓的半徑是 19 公分，直徑是幾公分？",
-   "choices": [
-    "38",
-    "9",
-    "76",
-    "39"
-   ],
-   "answer": 0,
-   "explain": "直徑 = 半徑 × 2 = 38 公分。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-152",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "圓的直徑是 32 公分，半徑是幾公分？",
-   "choices": [
-    "16",
-    "64",
-    "15",
-    "17"
-   ],
-   "answer": 0,
-   "explain": "半徑 = 直徑 ÷ 2 = 16 公分。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-153",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "5 個半徑 4 公分的圓排成一排，緊緊相鄰，全長是幾公分？",
-   "choices": [
-    "40",
-    "20",
-    "41",
-    "39"
-   ],
-   "answer": 0,
-   "explain": "每個圓的直徑是 8 公分，8 × 5 = 40 公分。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-154",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "5 個半徑 8 公分的圓排成一排，緊緊相鄰，全長是幾公分？",
-   "choices": [
-    "79",
-    "80",
-    "40",
-    "81"
-   ],
-   "answer": 1,
-   "explain": "每個圓的直徑是 16 公分，16 × 5 = 80 公分。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-155",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "圓的半徑是 23 公分，直徑是幾公分？",
-   "choices": [
-    "92",
-    "11",
-    "46",
-    "47"
-   ],
-   "answer": 2,
-   "explain": "直徑 = 半徑 × 2 = 46 公分。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-156",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "圓的直徑是 4 公分，半徑是幾公分？",
-   "choices": [
-    "8",
-    "1",
-    "3",
-    "2"
-   ],
-   "answer": 3,
-   "explain": "半徑 = 直徑 ÷ 2 = 2 公分。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-157",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "3 個半徑 3 公分的圓排成一排，緊緊相鄰，全長是幾公分？",
-   "choices": [
-    "19",
-    "9",
-    "18",
-    "17"
-   ],
-   "answer": 2,
-   "explain": "每個圓的直徑是 6 公分，6 × 3 = 18 公分。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-158",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "圓的半徑是 5 公分，直徑是幾公分？",
-   "choices": [
-    "10",
-    "2",
-    "20",
-    "11"
-   ],
-   "answer": 0,
-   "explain": "直徑 = 半徑 × 2 = 10 公分。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-159",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "圓的半徑是 15 公分，直徑是幾公分？",
-   "choices": [
-    "31",
-    "60",
-    "7",
-    "30"
-   ],
-   "answer": 3,
-   "explain": "直徑 = 半徑 × 2 = 30 公分。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-160",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "4 個半徑 4 公分的圓排成一排，緊緊相鄰，全長是幾公分？",
-   "choices": [
-    "33",
-    "32",
-    "16",
-    "31"
-   ],
-   "answer": 1,
-   "explain": "每個圓的直徑是 8 公分，8 × 4 = 32 公分。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-161",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "圓的直徑是 8 公分，半徑是幾公分？",
-   "choices": [
-    "4",
-    "3",
-    "16",
-    "5"
-   ],
-   "answer": 0,
-   "explain": "半徑 = 直徑 ÷ 2 = 4 公分。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-162",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "圓的半徑是 22 公分，直徑是幾公分？",
-   "choices": [
-    "88",
-    "44",
-    "45",
-    "11"
-   ],
-   "answer": 1,
-   "explain": "直徑 = 半徑 × 2 = 44 公分。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-163",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "2 個半徑 4 公分的圓排成一排，緊緊相鄰，全長是幾公分？",
-   "choices": [
-    "15",
-    "17",
-    "16",
-    "8"
-   ],
-   "answer": 2,
-   "explain": "每個圓的直徑是 8 公分，8 × 2 = 16 公分。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-164",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "圓的直徑是 36 公分，半徑是幾公分？",
-   "choices": [
-    "18",
-    "19",
-    "17",
-    "72"
-   ],
-   "answer": 0,
-   "explain": "半徑 = 直徑 ÷ 2 = 18 公分。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-165",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "圓的直徑是 20 公分，半徑是幾公分？",
-   "choices": [
-    "9",
-    "11",
-    "40",
-    "10"
-   ],
-   "answer": 3,
-   "explain": "半徑 = 直徑 ÷ 2 = 10 公分。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-166",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "圓的直徑是 42 公分，半徑是幾公分？",
-   "choices": [
-    "21",
-    "84",
-    "20",
-    "22"
-   ],
-   "answer": 0,
-   "explain": "半徑 = 直徑 ÷ 2 = 21 公分。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-167",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "3 個半徑 8 公分的圓排成一排，緊緊相鄰，全長是幾公分？",
-   "choices": [
-    "24",
-    "49",
-    "48",
-    "47"
-   ],
-   "answer": 2,
-   "explain": "每個圓的直徑是 16 公分，16 × 3 = 48 公分。",
-   "difficulty": 3
-  },
-  {
-   "id": "math-g3-s2-168",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "圓的半徑是 16 公分，直徑是幾公分？",
-   "choices": [
-    "32",
-    "33",
-    "64",
-    "8"
-   ],
-   "answer": 0,
-   "explain": "直徑 = 半徑 × 2 = 32 公分。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-169",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "圓的直徑是 50 公分，半徑是幾公分？",
-   "choices": [
-    "25",
-    "24",
-    "100",
-    "26"
-   ],
-   "answer": 0,
-   "explain": "半徑 = 直徑 ÷ 2 = 25 公分。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-170",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "圓的半徑是 24 公分，直徑是幾公分？",
-   "choices": [
-    "48",
-    "12",
-    "49",
-    "96"
-   ],
-   "answer": 0,
-   "explain": "直徑 = 半徑 × 2 = 48 公分。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-171",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "圓的直徑是 40 公分，半徑是幾公分？",
-   "choices": [
-    "20",
-    "80",
-    "19",
-    "21"
-   ],
-   "answer": 0,
-   "explain": "半徑 = 直徑 ÷ 2 = 20 公分。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-172",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "圓的直徑是 12 公分，半徑是幾公分？",
-   "choices": [
-    "5",
-    "6",
-    "24",
-    "7"
-   ],
-   "answer": 1,
-   "explain": "半徑 = 直徑 ÷ 2 = 6 公分。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-173",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "圓的半徑是 20 公分，直徑是幾公分？",
-   "choices": [
-    "41",
-    "10",
-    "40",
-    "80"
-   ],
-   "answer": 2,
-   "explain": "直徑 = 半徑 × 2 = 40 公分。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-174",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "圓的直徑是 44 公分，半徑是幾公分？",
-   "choices": [
-    "88",
-    "21",
-    "22",
-    "23"
-   ],
-   "answer": 2,
-   "explain": "半徑 = 直徑 ÷ 2 = 22 公分。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-175",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "圓",
-   "curriculum": "S-3-3",
-   "type": "single",
-   "question": "圓的半徑是 17 公分，直徑是幾公分？",
-   "choices": [
-    "8",
-    "68",
-    "34",
-    "35"
-   ],
-   "answer": 2,
-   "explain": "直徑 = 半徑 × 2 = 34 公分。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-176",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：草莓 7 人、芒果 8 人、蘋果 16 人、葡萄 11 人。喜歡芒果的比喜歡草莓的多幾人？",
-   "choices": [
-    "1",
-    "3",
-    "2",
-    "0"
-   ],
-   "answer": 0,
-   "explain": "8 - 7 = 1 人。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-177",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：芒果 14 人、蘋果 11 人、香蕉 4 人、葡萄 7 人。全班一共有幾人？",
-   "choices": [
-    "35",
-    "38",
-    "37",
-    "36"
-   ],
-   "answer": 3,
-   "explain": "14 + 11 + 4 + 7 = 36 人。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-178",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：葡萄 9 人、香蕉 7 人、西瓜 12 人、芒果 6 人。喜歡葡萄的比喜歡香蕉的多幾人？",
-   "choices": [
-    "3",
-    "2",
-    "4",
-    "1"
-   ],
-   "answer": 1,
-   "explain": "9 - 7 = 2 人。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-179",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：芒果 16 人、香蕉 15 人、葡萄 12 人、西瓜 7 人。全班一共有幾人？",
-   "choices": [
-    "49",
-    "51",
-    "52",
-    "50"
-   ],
-   "answer": 3,
-   "explain": "16 + 15 + 12 + 7 = 50 人。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-180",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：芒果 5 人、香蕉 7 人、葡萄 6 人、西瓜 3 人。全班一共有幾人？",
-   "choices": [
-    "23",
-    "22",
-    "20",
-    "21"
-   ],
-   "answer": 3,
-   "explain": "5 + 7 + 6 + 3 = 21 人。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-181",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：香蕉 9 人、西瓜 3 人、芒果 10 人、葡萄 6 人。喜歡哪一種水果的人最少？",
-   "choices": [
-    "香蕉",
-    "芒果",
-    "西瓜",
-    "葡萄"
-   ],
-   "answer": 2,
-   "explain": "西瓜只有 3 人。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-182",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：西瓜 11 人、芒果 7 人、葡萄 14 人、蘋果 8 人。喜歡哪一種水果的人最少？",
-   "choices": [
-    "蘋果",
-    "芒果",
-    "西瓜",
-    "葡萄"
-   ],
-   "answer": 1,
-   "explain": "芒果只有 7 人。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-183",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：草莓 3 人、蘋果 7 人、芒果 16 人、西瓜 10 人。全班一共有幾人？",
-   "choices": [
-    "35",
-    "36",
-    "38",
-    "37"
-   ],
-   "answer": 1,
-   "explain": "3 + 7 + 16 + 10 = 36 人。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-184",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：葡萄 16 人、西瓜 5 人、芒果 4 人、蘋果 13 人。全班一共有幾人？",
-   "choices": [
-    "37",
-    "39",
-    "40",
-    "38"
-   ],
-   "answer": 3,
-   "explain": "16 + 5 + 4 + 13 = 38 人。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-185",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：草莓 9 人、西瓜 7 人、香蕉 8 人、葡萄 14 人。全班一共有幾人？",
-   "choices": [
-    "38",
-    "40",
-    "39",
-    "37"
-   ],
-   "answer": 0,
-   "explain": "9 + 7 + 8 + 14 = 38 人。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-186",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：草莓 4 人、蘋果 6 人、芒果 9 人、西瓜 12 人。全班一共有幾人？",
-   "choices": [
-    "30",
-    "33",
-    "31",
-    "32"
-   ],
-   "answer": 2,
-   "explain": "4 + 6 + 9 + 12 = 31 人。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-187",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：葡萄 16 人、芒果 12 人、香蕉 7 人、蘋果 6 人。全班一共有幾人？",
-   "choices": [
-    "41",
-    "40",
-    "42",
-    "43"
-   ],
-   "answer": 0,
-   "explain": "16 + 12 + 7 + 6 = 41 人。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-188",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：草莓 9 人、芒果 12 人、西瓜 14 人、香蕉 4 人。喜歡芒果的比喜歡草莓的多幾人？",
-   "choices": [
-    "3",
-    "5",
-    "2",
-    "4"
-   ],
-   "answer": 0,
-   "explain": "12 - 9 = 3 人。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-189",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：葡萄 7 人、西瓜 4 人、蘋果 14 人、草莓 5 人。喜歡葡萄的比喜歡西瓜的多幾人？",
-   "choices": [
-    "4",
-    "3",
-    "5",
-    "2"
-   ],
-   "answer": 1,
-   "explain": "7 - 4 = 3 人。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-190",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：草莓 4 人、蘋果 8 人、芒果 10 人、香蕉 3 人。全班一共有幾人？",
-   "choices": [
-    "27",
-    "24",
-    "26",
-    "25"
-   ],
-   "answer": 3,
-   "explain": "4 + 8 + 10 + 3 = 25 人。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-191",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：香蕉 14 人、蘋果 4 人、西瓜 12 人、葡萄 5 人。喜歡香蕉的比喜歡蘋果的多幾人？",
-   "choices": [
-    "11",
-    "12",
-    "9",
-    "10"
-   ],
-   "answer": 3,
-   "explain": "14 - 4 = 10 人。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-192",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：葡萄 10 人、草莓 14 人、香蕉 15 人、芒果 3 人。全班一共有幾人？",
-   "choices": [
-    "43",
-    "42",
-    "41",
-    "44"
-   ],
-   "answer": 1,
-   "explain": "10 + 14 + 15 + 3 = 42 人。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-193",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：西瓜 15 人、芒果 16 人、葡萄 10 人、草莓 3 人。喜歡哪一種水果的人最少？",
-   "choices": [
-    "芒果",
-    "葡萄",
-    "草莓",
-    "西瓜"
-   ],
-   "answer": 2,
-   "explain": "草莓只有 3 人。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-194",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：香蕉 8 人、西瓜 10 人、葡萄 5 人、芒果 4 人。全班一共有幾人？",
-   "choices": [
-    "26",
-    "29",
-    "28",
-    "27"
-   ],
-   "answer": 3,
-   "explain": "8 + 10 + 5 + 4 = 27 人。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-195",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：香蕉 11 人、葡萄 3 人、芒果 12 人、蘋果 10 人。喜歡哪一種水果的人最少？",
-   "choices": [
-    "香蕉",
-    "芒果",
-    "蘋果",
-    "葡萄"
-   ],
-   "answer": 3,
-   "explain": "葡萄只有 3 人。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-196",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：葡萄 6 人、香蕉 15 人、芒果 5 人、草莓 7 人。全班一共有幾人？",
-   "choices": [
-    "33",
-    "32",
-    "34",
-    "35"
-   ],
-   "answer": 0,
-   "explain": "6 + 15 + 5 + 7 = 33 人。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-197",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：草莓 6 人、西瓜 3 人、葡萄 14 人、香蕉 7 人。喜歡草莓的比喜歡西瓜的多幾人？",
-   "choices": [
-    "4",
-    "2",
-    "3",
-    "5"
-   ],
-   "answer": 2,
-   "explain": "6 - 3 = 3 人。",
-   "difficulty": 2
-  },
-  {
-   "id": "math-g3-s2-198",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：葡萄 8 人、芒果 14 人、草莓 5 人、蘋果 13 人。喜歡哪一種水果的人最少？",
-   "choices": [
-    "葡萄",
-    "蘋果",
-    "芒果",
-    "草莓"
-   ],
-   "answer": 3,
-   "explain": "草莓只有 5 人。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-199",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：香蕉 4 人、西瓜 16 人、葡萄 14 人、草莓 5 人。喜歡哪一種水果的人最少？",
-   "choices": [
-    "香蕉",
-    "西瓜",
-    "葡萄",
-    "草莓"
-   ],
-   "answer": 0,
-   "explain": "香蕉只有 4 人。",
-   "difficulty": 1
-  },
-  {
-   "id": "math-g3-s2-200",
-   "subject": "math",
-   "grade": 3,
-   "semester": 2,
-   "unit": "統計表",
-   "curriculum": "D-3-1",
-   "type": "single",
-   "question": "全班最喜歡的水果：草莓 12 人、西瓜 8 人、蘋果 16 人、葡萄 15 人。喜歡哪一種水果的人最少？",
-   "choices": [
-    "蘋果",
-    "葡萄",
-    "草莓",
-    "西瓜"
-   ],
-   "answer": 3,
-   "explain": "西瓜只有 8 人。",
-   "difficulty": 1
-  }
- ]
+  "subject": "math",
+  "grade": 3,
+  "semester": 2,
+  "units": [
+    {
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4"
+    },
+    {
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5"
+    },
+    {
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13"
+    },
+    {
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14"
+    },
+    {
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10"
+    },
+    {
+      "unit": "一位小數",
+      "curriculum": "N-3-11"
+    },
+    {
+      "unit": "圓",
+      "curriculum": "S-3-3"
+    },
+    {
+      "unit": "統計表",
+      "curriculum": "D-3-1"
+    }
+  ],
+  "questions": [
+    {
+      "id": "math-g3-s2-001",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "773 片地圖碎片要平分給 7 人，每人分到多少片？",
+      "choices": [
+        "111 餘 3",
+        "110 餘 10",
+        "110 餘 3",
+        "109 餘 4"
+      ],
+      "answer": 2,
+      "explain": "先算 773 ÷ 7。答案是 110 餘 3。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-002",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "409 張船票要平分給 4 人，每人分到多少張？",
+      "choices": [
+        "103 餘 1",
+        "102 餘 1",
+        "101 餘 2",
+        "102 餘 5"
+      ],
+      "answer": 1,
+      "explain": "先算 409 ÷ 4。答案是 102 餘 1。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-003",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "1032 本故事書要平分給 9 人，每人分到多少本？",
+      "choices": [
+        "115 餘 6",
+        "114 餘 15",
+        "113 餘 7",
+        "114 餘 6"
+      ],
+      "answer": 3,
+      "explain": "先算 1032 ÷ 9。答案是 114 餘 6。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-004",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "129 台小汽車平分給 3 個班，每班分到幾台？",
+      "choices": [
+        "42",
+        "46",
+        "43",
+        "44"
+      ],
+      "answer": 2,
+      "explain": "129 ÷ 3 = 43。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-005",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "482 顆彩色珠子要平分給 8 人，每人分到多少顆？",
+      "choices": [
+        "59 餘 3",
+        "60 餘 2",
+        "61 餘 2",
+        "60 餘 10"
+      ],
+      "answer": 1,
+      "explain": "先算 482 ÷ 8。答案是 60 餘 2。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-006",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "959 枝鉛筆要平分給 9 人，每人分到多少枝？",
+      "choices": [
+        "106 餘 14",
+        "106 餘 5",
+        "107 餘 5",
+        "105 餘 6"
+      ],
+      "answer": 1,
+      "explain": "先算 959 ÷ 9。答案是 106 餘 5。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-007",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "413 張郵票要平分給 5 人，每人分到多少張？",
+      "choices": [
+        "82 餘 3",
+        "82 餘 8",
+        "83 餘 3",
+        "81 餘 4"
+      ],
+      "answer": 0,
+      "explain": "先算 413 ÷ 5。答案是 82 餘 3。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-008",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "733 根竹筍要平分給 9 人，每人分到多少根？",
+      "choices": [
+        "81 餘 4",
+        "80 餘 5",
+        "81 餘 13",
+        "82 餘 4"
+      ],
+      "answer": 0,
+      "explain": "先算 733 ÷ 9。答案是 81 餘 4。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-009",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "704 片地圖碎片要平分給 8 人，每人分到多少片？",
+      "choices": [
+        "88",
+        "98",
+        "89",
+        "87"
+      ],
+      "answer": 0,
+      "explain": "先算 704 ÷ 8。答案是 88。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-010",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "348 片地圖碎片要平分給 6 人，每人分到多少片？",
+      "choices": [
+        "68",
+        "58",
+        "59",
+        "57"
+      ],
+      "answer": 1,
+      "explain": "先算 348 ÷ 6。答案是 58。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-011",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "208 張船票要平分給 4 人，每人分到多少張？",
+      "choices": [
+        "52",
+        "51",
+        "62",
+        "53"
+      ],
+      "answer": 0,
+      "explain": "先算 208 ÷ 4。答案是 52。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-012",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "223 本故事書要平分給 2 人，每人分到多少本？",
+      "choices": [
+        "111 餘 1",
+        "110 餘 2",
+        "111 餘 3",
+        "112 餘 1"
+      ],
+      "answer": 0,
+      "explain": "先算 223 ÷ 2。答案是 111 餘 1。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-013",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "728 顆蘋果要平分給 8 人，每人分到多少顆？",
+      "choices": [
+        "90",
+        "91",
+        "92",
+        "101"
+      ],
+      "answer": 1,
+      "explain": "先算 728 ÷ 8。答案是 91。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-014",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "87 顆彩色珠子要平分給 3 人，每人分到多少顆？",
+      "choices": [
+        "39",
+        "28",
+        "30",
+        "29"
+      ],
+      "answer": 3,
+      "explain": "先算 87 ÷ 3。答案是 29。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-015",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "80 枝鉛筆要平分給 5 人，每人分到多少枝？",
+      "choices": [
+        "26",
+        "17",
+        "16",
+        "15"
+      ],
+      "answer": 2,
+      "explain": "先算 80 ÷ 5。答案是 16。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-016",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "420 顆橘子平分給 7 個班，每班分到幾顆？",
+      "choices": [
+        "61",
+        "60",
+        "59",
+        "67"
+      ],
+      "answer": 1,
+      "explain": "420 ÷ 7 = 60。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-017",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "516 根竹筍要平分給 6 人，每人分到多少根？",
+      "choices": [
+        "85",
+        "86",
+        "87",
+        "96"
+      ],
+      "answer": 1,
+      "explain": "先算 516 ÷ 6。答案是 86。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-018",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "314 片地圖碎片要平分給 8 人，每人分到多少片？",
+      "choices": [
+        "39 餘 10",
+        "40 餘 2",
+        "39 餘 2",
+        "38 餘 3"
+      ],
+      "answer": 2,
+      "explain": "先算 314 ÷ 8。答案是 39 餘 2。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-019",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "64 個髮夾平分給 2 個班，每班分到幾個？",
+      "choices": [
+        "33",
+        "31",
+        "34",
+        "32"
+      ],
+      "answer": 3,
+      "explain": "64 ÷ 2 = 32。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-020",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "210 張貼紙平分給 5 個班，每班分到幾張？",
+      "choices": [
+        "47",
+        "43",
+        "42",
+        "41"
+      ],
+      "answer": 2,
+      "explain": "210 ÷ 5 = 42。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-021",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "58 個髮夾平分給 2 個班，每班分到幾個？",
+      "choices": [
+        "29",
+        "30",
+        "28",
+        "31"
+      ],
+      "answer": 0,
+      "explain": "58 ÷ 2 = 29。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-022",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "248 顆蘋果要平分給 4 人，每人分到多少顆？",
+      "choices": [
+        "63",
+        "61",
+        "72",
+        "62"
+      ],
+      "answer": 3,
+      "explain": "先算 248 ÷ 4。答案是 62。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-023",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "57 顆彩色珠子要平分給 3 人，每人分到多少顆？",
+      "choices": [
+        "29",
+        "20",
+        "19",
+        "18"
+      ],
+      "answer": 2,
+      "explain": "先算 57 ÷ 3。答案是 19。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-024",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "458 枝鉛筆要平分給 4 人，每人分到多少枝？",
+      "choices": [
+        "114 餘 2",
+        "115 餘 2",
+        "113 餘 3",
+        "114 餘 6"
+      ],
+      "answer": 0,
+      "explain": "先算 458 ÷ 4。答案是 114 餘 2。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-025",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "除法（二、三位數）",
+      "curriculum": "N-3-4",
+      "type": "single",
+      "question": "740 張郵票要平分給 6 人，每人分到多少張？",
+      "choices": [
+        "122 餘 3",
+        "124 餘 2",
+        "123 餘 2",
+        "123 餘 8"
+      ],
+      "answer": 2,
+      "explain": "先算 740 ÷ 6。答案是 123 餘 2。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-026",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "一枝筆 12 元，買 4 枝，付了 200 元，可以找回幾元？",
+      "choices": [
+        "152",
+        "48",
+        "142",
+        "162"
+      ],
+      "answer": 0,
+      "explain": "12 × 4 = 48，200 - 48 = 152 元。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-027",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "72 顆蘋果平分成 6 堆，每堆再加 5 顆，每堆有幾顆？",
+      "choices": [
+        "16",
+        "17",
+        "18",
+        "12"
+      ],
+      "answer": 1,
+      "explain": "72 ÷ 6 = 12，12 + 5 = 17。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-028",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "88 顆彈珠平分成 8 堆，每堆再加 3 顆，每堆有幾顆？",
+      "choices": [
+        "15",
+        "13",
+        "11",
+        "14"
+      ],
+      "answer": 3,
+      "explain": "88 ÷ 8 = 11，11 + 3 = 14。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-029",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "63 台小汽車平分成 7 堆，每堆再加 3 台，每堆有幾台？",
+      "choices": [
+        "12",
+        "13",
+        "9",
+        "11"
+      ],
+      "answer": 0,
+      "explain": "63 ÷ 7 = 9，9 + 3 = 12。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-030",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "一枝筆 29 元，買 3 枝，付了 200 元，可以找回幾元？",
+      "choices": [
+        "113",
+        "123",
+        "87",
+        "103"
+      ],
+      "answer": 0,
+      "explain": "29 × 3 = 87，200 - 87 = 113 元。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-031",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "一枝筆 26 元，買 2 枝，付了 200 元，可以找回幾元？",
+      "choices": [
+        "148",
+        "138",
+        "158",
+        "52"
+      ],
+      "answer": 0,
+      "explain": "26 × 2 = 52，200 - 52 = 148 元。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-032",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "77 顆糖果平分成 7 堆，每堆再加 3 顆，每堆有幾顆？",
+      "choices": [
+        "13",
+        "14",
+        "15",
+        "11"
+      ],
+      "answer": 1,
+      "explain": "77 ÷ 7 = 11，11 + 3 = 14。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-033",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "一枝筆 25 元，買 2 枝，付了 200 元，可以找回幾元？",
+      "choices": [
+        "160",
+        "50",
+        "140",
+        "150"
+      ],
+      "answer": 3,
+      "explain": "25 × 2 = 50，200 - 50 = 150 元。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-034",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "每盒有 3 枝鉛筆，買了 3 盒，平分給 3 個人，每人分到幾枝？",
+      "choices": [
+        "9",
+        "4",
+        "2",
+        "3"
+      ],
+      "answer": 3,
+      "explain": "3 × 3 = 9，9 ÷ 3 = 3。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-035",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "一枝筆 29 元，買 2 枝，付了 200 元，可以找回幾元？",
+      "choices": [
+        "58",
+        "152",
+        "132",
+        "142"
+      ],
+      "answer": 3,
+      "explain": "29 × 2 = 58，200 - 58 = 142 元。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-036",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "一枝筆 37 元，買 3 枝，付了 300 元，可以找回幾元？",
+      "choices": [
+        "111",
+        "179",
+        "199",
+        "189"
+      ],
+      "answer": 3,
+      "explain": "37 × 3 = 111，300 - 111 = 189 元。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-037",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "24 顆蘋果平分成 2 堆，每堆再加 2 顆，每堆有幾顆？",
+      "choices": [
+        "15",
+        "14",
+        "13",
+        "12"
+      ],
+      "answer": 1,
+      "explain": "24 ÷ 2 = 12，12 + 2 = 14。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-038",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "每盒有 3 顆糖果，買了 6 盒，平分給 2 個人，每人分到幾顆？",
+      "choices": [
+        "10",
+        "9",
+        "18",
+        "8"
+      ],
+      "answer": 1,
+      "explain": "3 × 6 = 18，18 ÷ 2 = 9。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-039",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "每盒有 6 張貼紙，買了 2 盒，平分給 2 個人，每人分到幾張？",
+      "choices": [
+        "6",
+        "5",
+        "12",
+        "7"
+      ],
+      "answer": 0,
+      "explain": "6 × 2 = 12，12 ÷ 2 = 6。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-040",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "28 片餅乾平分成 7 堆，每堆再加 4 片，每堆有幾片？",
+      "choices": [
+        "7",
+        "8",
+        "4",
+        "9"
+      ],
+      "answer": 1,
+      "explain": "28 ÷ 7 = 4，4 + 4 = 8。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-041",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "一枝筆 18 元，買 2 枝，付了 200 元，可以找回幾元？",
+      "choices": [
+        "154",
+        "174",
+        "164",
+        "36"
+      ],
+      "answer": 2,
+      "explain": "18 × 2 = 36，200 - 36 = 164 元。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-042",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "一枝筆 19 元，買 5 枝，付了 200 元，可以找回幾元？",
+      "choices": [
+        "95",
+        "125",
+        "115",
+        "105"
+      ],
+      "answer": 3,
+      "explain": "19 × 5 = 95，200 - 95 = 105 元。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-043",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "每盒有 8 枝蠟筆，買了 9 盒，平分給 3 個人，每人分到幾枝？",
+      "choices": [
+        "24",
+        "72",
+        "25",
+        "23"
+      ],
+      "answer": 0,
+      "explain": "8 × 9 = 72，72 ÷ 3 = 24。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-044",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "一枝筆 33 元，買 6 枝，付了 300 元，可以找回幾元？",
+      "choices": [
+        "92",
+        "112",
+        "198",
+        "102"
+      ],
+      "answer": 3,
+      "explain": "33 × 6 = 198，300 - 198 = 102 元。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-045",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "20 個氣球平分成 5 堆，每堆再加 3 個，每堆有幾個？",
+      "choices": [
+        "8",
+        "4",
+        "7",
+        "6"
+      ],
+      "answer": 2,
+      "explain": "20 ÷ 5 = 4，4 + 3 = 7。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-046",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "一枝筆 43 元，買 4 枝，付了 300 元，可以找回幾元？",
+      "choices": [
+        "118",
+        "172",
+        "128",
+        "138"
+      ],
+      "answer": 2,
+      "explain": "43 × 4 = 172，300 - 172 = 128 元。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-047",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "一枝筆 17 元，買 2 枝，付了 200 元，可以找回幾元？",
+      "choices": [
+        "156",
+        "34",
+        "176",
+        "166"
+      ],
+      "answer": 3,
+      "explain": "17 × 2 = 34，200 - 34 = 166 元。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-048",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "24 台小汽車平分成 6 堆，每堆再加 3 台，每堆有幾台？",
+      "choices": [
+        "4",
+        "6",
+        "8",
+        "7"
+      ],
+      "answer": 3,
+      "explain": "24 ÷ 6 = 4，4 + 3 = 7。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-049",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "30 張貼紙平分成 3 堆，每堆再加 4 張，每堆有幾張？",
+      "choices": [
+        "13",
+        "10",
+        "14",
+        "15"
+      ],
+      "answer": 2,
+      "explain": "30 ÷ 3 = 10，10 + 4 = 14。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-050",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "乘除兩步驟",
+      "curriculum": "N-3-5",
+      "type": "single",
+      "question": "108 顆糖果平分成 9 堆，每堆再加 5 顆，每堆有幾顆？",
+      "choices": [
+        "16",
+        "12",
+        "17",
+        "18"
+      ],
+      "answer": 2,
+      "explain": "108 ÷ 9 = 12，12 + 5 = 17。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-051",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "4 公升是幾毫公升？",
+      "choices": [
+        "400",
+        "4100",
+        "40",
+        "4000"
+      ],
+      "answer": 3,
+      "explain": "1 公升 = 1000 毫公升。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-052",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "4 公升 200 毫公升是幾毫公升？",
+      "choices": [
+        "600",
+        "4100",
+        "4200",
+        "4300"
+      ],
+      "answer": 2,
+      "explain": "4 公升 = 4000 毫公升，加 200 = 4200。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-053",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "大雄喝了 3 瓶 700 毫公升的水，和 1 杯 500 毫公升的果汁，一共喝了幾毫公升？",
+      "choices": [
+        "2600",
+        "2500",
+        "2700",
+        "1200"
+      ],
+      "answer": 0,
+      "explain": "700 × 3 + 500 = 2600 毫公升。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-054",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "3 公升是幾毫公升？",
+      "choices": [
+        "30",
+        "300",
+        "3000",
+        "3100"
+      ],
+      "answer": 2,
+      "explain": "1 公升 = 1000 毫公升。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-055",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "小明喝了 4 瓶 700 毫公升的水，和 1 杯 500 毫公升的果汁，一共喝了幾毫公升？",
+      "choices": [
+        "3300",
+        "3400",
+        "3200",
+        "1200"
+      ],
+      "answer": 0,
+      "explain": "700 × 4 + 500 = 3300 毫公升。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-056",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "7 公升是幾毫公升？",
+      "choices": [
+        "7000",
+        "700",
+        "70",
+        "7100"
+      ],
+      "answer": 0,
+      "explain": "1 公升 = 1000 毫公升。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-057",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "1 公升 100 毫公升是幾毫公升？",
+      "choices": [
+        "1200",
+        "200",
+        "1100",
+        "1000"
+      ],
+      "answer": 2,
+      "explain": "1 公升 = 1000 毫公升，加 100 = 1100。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-058",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "9 公升是幾毫公升？",
+      "choices": [
+        "90",
+        "9100",
+        "9000",
+        "900"
+      ],
+      "answer": 2,
+      "explain": "1 公升 = 1000 毫公升。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-059",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "6 公升是幾毫公升？",
+      "choices": [
+        "6000",
+        "6100",
+        "60",
+        "600"
+      ],
+      "answer": 0,
+      "explain": "1 公升 = 1000 毫公升。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-060",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "4 公升 250 毫公升是幾毫公升？",
+      "choices": [
+        "4150",
+        "650",
+        "4350",
+        "4250"
+      ],
+      "answer": 3,
+      "explain": "4 公升 = 4000 毫公升，加 250 = 4250。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-061",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "8 公升是幾毫公升？",
+      "choices": [
+        "8000",
+        "80",
+        "800",
+        "8100"
+      ],
+      "answer": 0,
+      "explain": "1 公升 = 1000 毫公升。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-062",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "5 公升 850 毫公升是幾毫公升？",
+      "choices": [
+        "5750",
+        "5850",
+        "1350",
+        "5950"
+      ],
+      "answer": 1,
+      "explain": "5 公升 = 5000 毫公升，加 850 = 5850。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-063",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "1 公升是幾毫公升？",
+      "choices": [
+        "1100",
+        "10",
+        "100",
+        "1000"
+      ],
+      "answer": 3,
+      "explain": "1 公升 = 1000 毫公升。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-064",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "怡君喝了 2 瓶 500 毫公升的水，和 1 杯 400 毫公升的果汁，一共喝了幾毫公升？",
+      "choices": [
+        "1400",
+        "1300",
+        "900",
+        "1500"
+      ],
+      "answer": 0,
+      "explain": "500 × 2 + 400 = 1400 毫公升。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-065",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "小芳喝了 3 瓶 800 毫公升的水，和 1 杯 700 毫公升的果汁，一共喝了幾毫公升？",
+      "choices": [
+        "3100",
+        "3000",
+        "3200",
+        "1500"
+      ],
+      "answer": 0,
+      "explain": "800 × 3 + 700 = 3100 毫公升。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-066",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "5 公升 400 毫公升是幾毫公升？",
+      "choices": [
+        "900",
+        "5400",
+        "5300",
+        "5500"
+      ],
+      "answer": 1,
+      "explain": "5 公升 = 5000 毫公升，加 400 = 5400。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-067",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "4 公升 500 毫公升是幾毫公升？",
+      "choices": [
+        "900",
+        "4600",
+        "4400",
+        "4500"
+      ],
+      "answer": 3,
+      "explain": "4 公升 = 4000 毫公升，加 500 = 4500。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-068",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "1 公升 950 毫公升是幾毫公升？",
+      "choices": [
+        "2050",
+        "1850",
+        "1050",
+        "1950"
+      ],
+      "answer": 3,
+      "explain": "1 公升 = 1000 毫公升，加 950 = 1950。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-069",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "3 公升 450 毫公升是幾毫公升？",
+      "choices": [
+        "3550",
+        "3350",
+        "3450",
+        "750"
+      ],
+      "answer": 2,
+      "explain": "3 公升 = 3000 毫公升，加 450 = 3450。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-070",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "5 公升 500 毫公升是幾毫公升？",
+      "choices": [
+        "5400",
+        "5500",
+        "1000",
+        "5600"
+      ],
+      "answer": 1,
+      "explain": "5 公升 = 5000 毫公升，加 500 = 5500。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-071",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "小宇喝了 2 瓶 600 毫公升的水，和 1 杯 700 毫公升的果汁，一共喝了幾毫公升？",
+      "choices": [
+        "2000",
+        "1300",
+        "1900",
+        "1800"
+      ],
+      "answer": 2,
+      "explain": "600 × 2 + 700 = 1900 毫公升。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-072",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "5 公升是幾毫公升？",
+      "choices": [
+        "5100",
+        "500",
+        "5000",
+        "50"
+      ],
+      "answer": 2,
+      "explain": "1 公升 = 1000 毫公升。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-073",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "2 公升 950 毫公升是幾毫公升？",
+      "choices": [
+        "2850",
+        "3050",
+        "2950",
+        "1150"
+      ],
+      "answer": 2,
+      "explain": "2 公升 = 2000 毫公升，加 950 = 2950。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-074",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "怡君喝了 2 瓶 500 毫公升的水，和 1 杯 600 毫公升的果汁，一共喝了幾毫公升？",
+      "choices": [
+        "1500",
+        "1600",
+        "1100",
+        "1700"
+      ],
+      "answer": 1,
+      "explain": "500 × 2 + 600 = 1600 毫公升。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-075",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公升與毫公升",
+      "curriculum": "N-3-13",
+      "type": "single",
+      "question": "美美喝了 2 瓶 900 毫公升的水，和 1 杯 600 毫公升的果汁，一共喝了幾毫公升？",
+      "choices": [
+        "2400",
+        "2300",
+        "2500",
+        "1500"
+      ],
+      "answer": 0,
+      "explain": "900 × 2 + 600 = 2400 毫公升。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-076",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "7 公斤是幾公克？",
+      "choices": [
+        "700",
+        "7000",
+        "6900",
+        "7100"
+      ],
+      "answer": 1,
+      "explain": "1 公斤 = 1000 公克。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-077",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "空籃子重 414 公克，放入 4 顆每顆 339 公克的芒果，全部是幾公克？",
+      "choices": [
+        "1670",
+        "753",
+        "1870",
+        "1770"
+      ],
+      "answer": 3,
+      "explain": "414 + 339 × 4 = 1770 公克。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-078",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "4592 公克是幾公斤幾公克？",
+      "choices": [
+        "40 公斤 92 公克",
+        "4 公斤 692 公克",
+        "5 公斤 592 公克",
+        "4 公斤 592 公克"
+      ],
+      "answer": 3,
+      "explain": "1000 公克 = 1 公斤，4592 公克 = 4 公斤 592 公克。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-079",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "空籃子重 414 公克，放入 4 顆每顆 351 公克的芒果，全部是幾公克？",
+      "choices": [
+        "765",
+        "1718",
+        "1918",
+        "1818"
+      ],
+      "answer": 3,
+      "explain": "414 + 351 × 4 = 1818 公克。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-080",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "空籃子重 505 公克，放入 5 顆每顆 237 公克的芒果，全部是幾公克？",
+      "choices": [
+        "742",
+        "1690",
+        "1590",
+        "1790"
+      ],
+      "answer": 1,
+      "explain": "505 + 237 × 5 = 1690 公克。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-081",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "空籃子重 394 公克，放入 5 顆每顆 353 公克的芒果，全部是幾公克？",
+      "choices": [
+        "747",
+        "2259",
+        "2159",
+        "2059"
+      ],
+      "answer": 2,
+      "explain": "394 + 353 × 5 = 2159 公克。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-082",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "空籃子重 231 公克，放入 5 顆每顆 334 公克的芒果，全部是幾公克？",
+      "choices": [
+        "565",
+        "1801",
+        "2001",
+        "1901"
+      ],
+      "answer": 3,
+      "explain": "231 + 334 × 5 = 1901 公克。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-083",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "2683 公克是幾公斤幾公克？",
+      "choices": [
+        "2 公斤 683 公克",
+        "2 公斤 783 公克",
+        "20 公斤 83 公克",
+        "3 公斤 683 公克"
+      ],
+      "answer": 0,
+      "explain": "1000 公克 = 1 公斤，2683 公克 = 2 公斤 683 公克。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-084",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "4010 公克是幾公斤幾公克？",
+      "choices": [
+        "40 公斤 10 公克",
+        "4 公斤 10 公克",
+        "5 公斤 10 公克",
+        "4 公斤 110 公克"
+      ],
+      "answer": 1,
+      "explain": "1000 公克 = 1 公斤，4010 公克 = 4 公斤 10 公克。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-085",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "1 公斤是幾公克？",
+      "choices": [
+        "1000",
+        "1100",
+        "900",
+        "100"
+      ],
+      "answer": 0,
+      "explain": "1 公斤 = 1000 公克。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-086",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "空籃子重 722 公克，放入 4 顆每顆 224 公克的芒果，全部是幾公克？",
+      "choices": [
+        "946",
+        "1718",
+        "1618",
+        "1518"
+      ],
+      "answer": 2,
+      "explain": "722 + 224 × 4 = 1618 公克。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-087",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "4991 公克是幾公斤幾公克？",
+      "choices": [
+        "4 公斤 1091 公克",
+        "40 公斤 91 公克",
+        "4 公斤 991 公克",
+        "5 公斤 991 公克"
+      ],
+      "answer": 2,
+      "explain": "1000 公克 = 1 公斤，4991 公克 = 4 公斤 991 公克。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-088",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "5 公斤是幾公克？",
+      "choices": [
+        "5000",
+        "500",
+        "5100",
+        "4900"
+      ],
+      "answer": 0,
+      "explain": "1 公斤 = 1000 公克。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-089",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "6 公斤是幾公克？",
+      "choices": [
+        "6000",
+        "5900",
+        "600",
+        "6100"
+      ],
+      "answer": 0,
+      "explain": "1 公斤 = 1000 公克。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-090",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "3 公斤是幾公克？",
+      "choices": [
+        "2900",
+        "3000",
+        "300",
+        "3100"
+      ],
+      "answer": 1,
+      "explain": "1 公斤 = 1000 公克。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-091",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "2381 公克是幾公斤幾公克？",
+      "choices": [
+        "2 公斤 481 公克",
+        "2 公斤 381 公克",
+        "20 公斤 81 公克",
+        "3 公斤 381 公克"
+      ],
+      "answer": 1,
+      "explain": "1000 公克 = 1 公斤，2381 公克 = 2 公斤 381 公克。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-092",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "空籃子重 246 公克，放入 3 顆每顆 156 公克的芒果，全部是幾公克？",
+      "choices": [
+        "714",
+        "724",
+        "704",
+        "402"
+      ],
+      "answer": 0,
+      "explain": "246 + 156 × 3 = 714 公克。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-093",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "空籃子重 208 公克，放入 2 顆每顆 321 公克的芒果，全部是幾公克？",
+      "choices": [
+        "840",
+        "850",
+        "860",
+        "529"
+      ],
+      "answer": 1,
+      "explain": "208 + 321 × 2 = 850 公克。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-094",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "4 公斤是幾公克？",
+      "choices": [
+        "3900",
+        "400",
+        "4100",
+        "4000"
+      ],
+      "answer": 3,
+      "explain": "1 公斤 = 1000 公克。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-095",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "空籃子重 267 公克，放入 5 顆每顆 216 公克的芒果，全部是幾公克？",
+      "choices": [
+        "1447",
+        "1247",
+        "1347",
+        "483"
+      ],
+      "answer": 2,
+      "explain": "267 + 216 × 5 = 1347 公克。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-096",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "3791 公克是幾公斤幾公克？",
+      "choices": [
+        "3 公斤 791 公克",
+        "4 公斤 791 公克",
+        "3 公斤 891 公克",
+        "30 公斤 91 公克"
+      ],
+      "answer": 0,
+      "explain": "1000 公克 = 1 公斤，3791 公克 = 3 公斤 791 公克。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-097",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "空籃子重 755 公克，放入 5 顆每顆 209 公克的芒果，全部是幾公克？",
+      "choices": [
+        "1800",
+        "964",
+        "1900",
+        "1700"
+      ],
+      "answer": 0,
+      "explain": "755 + 209 × 5 = 1800 公克。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-098",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "3626 公克是幾公斤幾公克？",
+      "choices": [
+        "3 公斤 626 公克",
+        "30 公斤 26 公克",
+        "3 公斤 726 公克",
+        "4 公斤 626 公克"
+      ],
+      "answer": 0,
+      "explain": "1000 公克 = 1 公斤，3626 公克 = 3 公斤 626 公克。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-099",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "9 公斤是幾公克？",
+      "choices": [
+        "900",
+        "8900",
+        "9100",
+        "9000"
+      ],
+      "answer": 3,
+      "explain": "1 公斤 = 1000 公克。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-100",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "公斤與公克",
+      "curriculum": "N-3-14",
+      "type": "single",
+      "question": "空籃子重 229 公克，放入 5 顆每顆 188 公克的芒果，全部是幾公克？",
+      "choices": [
+        "1269",
+        "417",
+        "1169",
+        "1069"
+      ],
+      "answer": 2,
+      "explain": "229 + 188 × 5 = 1169 公克。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-101",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "一條繩子長 1 公尺，剪掉 2/10 公尺。還剩幾公尺？",
+      "choices": [
+        "9/10",
+        "2/10",
+        "8/10",
+        "8/11"
+      ],
+      "answer": 2,
+      "explain": "先算 1 - 2/10。答案是 8/10。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-102",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "水壺裡有 5/6 公升水，喝掉 3/6 公升。還剩幾公升？",
+      "choices": [
+        "8/6",
+        "2/6",
+        "2/5",
+        "3/6"
+      ],
+      "answer": 1,
+      "explain": "先算 5/6 - 3/6。答案是 2/6。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-103",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "一杯果汁先倒了 7/9 公升，再倒 1/9 公升。一共是幾公升？",
+      "choices": [
+        "8/9",
+        "6/9",
+        "9/9",
+        "8/18"
+      ],
+      "answer": 0,
+      "explain": "先算 7/9 + 1/9。答案是 8/9。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-104",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "水壺裡有 3/11 公升水，喝掉 2/11 公升。還剩幾公升？",
+      "choices": [
+        "2/11",
+        "1/10",
+        "5/11",
+        "1/11"
+      ],
+      "answer": 3,
+      "explain": "先算 3/11 - 2/11。答案是 1/11。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-105",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "一杯果汁先倒了 6/8 公升，再倒 1/8 公升。一共是幾公升？",
+      "choices": [
+        "5/8",
+        "7/16",
+        "8/8",
+        "7/8"
+      ],
+      "answer": 3,
+      "explain": "先算 6/8 + 1/8。答案是 7/8。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-106",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "一杯果汁先倒了 5/8 公升，再倒 2/8 公升。一共是幾公升？",
+      "choices": [
+        "3/8",
+        "7/8",
+        "8/8",
+        "7/16"
+      ],
+      "answer": 1,
+      "explain": "先算 5/8 + 2/8。答案是 7/8。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-107",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "水壺裡有 3/10 公升水，喝掉 2/10 公升。還剩幾公升？",
+      "choices": [
+        "1/10",
+        "1/9",
+        "5/10",
+        "2/10"
+      ],
+      "answer": 0,
+      "explain": "先算 3/10 - 2/10。答案是 1/10。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-108",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "一杯果汁先倒了 2/4 公升，再倒 1/4 公升。一共是幾公升？",
+      "choices": [
+        "4/4",
+        "3/8",
+        "3/4",
+        "1/4"
+      ],
+      "answer": 2,
+      "explain": "先算 2/4 + 1/4。答案是 3/4。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-109",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "一杯果汁先倒了 3/10 公升，再倒 5/10 公升。一共是幾公升？",
+      "choices": [
+        "8/20",
+        "8/10",
+        "9/10",
+        "2/10"
+      ],
+      "answer": 1,
+      "explain": "先算 3/10 + 5/10。答案是 8/10。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-110",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "一條繩子長 1 公尺，剪掉 8/9 公尺。還剩幾公尺？",
+      "choices": [
+        "1/10",
+        "8/9",
+        "1/9",
+        "2/9"
+      ],
+      "answer": 2,
+      "explain": "先算 1 - 8/9。答案是 1/9。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-111",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "一杯果汁先倒了 2/5 公升，再倒 1/5 公升。一共是幾公升？",
+      "choices": [
+        "1/5",
+        "4/5",
+        "3/5",
+        "3/10"
+      ],
+      "answer": 2,
+      "explain": "先算 2/5 + 1/5。答案是 3/5。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-112",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "一杯果汁先倒了 5/7 公升，再倒 1/7 公升。一共是幾公升？",
+      "choices": [
+        "6/7",
+        "4/7",
+        "7/7",
+        "6/14"
+      ],
+      "answer": 0,
+      "explain": "先算 5/7 + 1/7。答案是 6/7。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-113",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "一條繩子長 1 公尺，剪掉 4/9 公尺。還剩幾公尺？",
+      "choices": [
+        "6/9",
+        "5/10",
+        "5/9",
+        "4/9"
+      ],
+      "answer": 2,
+      "explain": "先算 1 - 4/9。答案是 5/9。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-114",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "一杯果汁先倒了 3/5 公升，再倒 1/5 公升。一共是幾公升？",
+      "choices": [
+        "5/5",
+        "3/5",
+        "4/5",
+        "4/10"
+      ],
+      "answer": 2,
+      "explain": "先算 3/5 + 1/5。答案是 4/5。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-115",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "水壺裡有 4/5 公升水，喝掉 3/5 公升。還剩幾公升？",
+      "choices": [
+        "1/4",
+        "2/5",
+        "7/5",
+        "1/5"
+      ],
+      "answer": 3,
+      "explain": "先算 4/5 - 3/5。答案是 1/5。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-116",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "一杯果汁先倒了 8/12 公升，再倒 1/12 公升。一共是幾公升？",
+      "choices": [
+        "9/24",
+        "9/12",
+        "10/12",
+        "7/12"
+      ],
+      "answer": 1,
+      "explain": "先算 8/12 + 1/12。答案是 9/12。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-117",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "一條繩子長 1 公尺，剪掉 1/4 公尺。還剩幾公尺？",
+      "choices": [
+        "4/4",
+        "1/4",
+        "3/4",
+        "3/5"
+      ],
+      "answer": 2,
+      "explain": "先算 1 - 1/4。答案是 3/4。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-118",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "一條繩子長 1 公尺，剪掉 1/9 公尺。還剩幾公尺？",
+      "choices": [
+        "9/9",
+        "8/10",
+        "8/9",
+        "1/9"
+      ],
+      "answer": 2,
+      "explain": "先算 1 - 1/9。答案是 8/9。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-119",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "水壺裡有 9/10 公升水，喝掉 6/10 公升。還剩幾公升？",
+      "choices": [
+        "3/9",
+        "3/10",
+        "4/10",
+        "15/10"
+      ],
+      "answer": 1,
+      "explain": "先算 9/10 - 6/10。答案是 3/10。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-120",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "水壺裡有 6/7 公升水，喝掉 4/7 公升。還剩幾公升？",
+      "choices": [
+        "2/6",
+        "3/7",
+        "2/7",
+        "10/7"
+      ],
+      "answer": 2,
+      "explain": "先算 6/7 - 4/7。答案是 2/7。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-121",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "一條繩子長 1 公尺，剪掉 7/9 公尺。還剩幾公尺？",
+      "choices": [
+        "2/9",
+        "2/10",
+        "3/9",
+        "7/9"
+      ],
+      "answer": 0,
+      "explain": "先算 1 - 7/9。答案是 2/9。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-122",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "一杯果汁先倒了 8/11 公升，再倒 2/11 公升。一共是幾公升？",
+      "choices": [
+        "10/22",
+        "6/11",
+        "11/11",
+        "10/11"
+      ],
+      "answer": 3,
+      "explain": "先算 8/11 + 2/11。答案是 10/11。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-123",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "水壺裡有 6/9 公升水，喝掉 5/9 公升。還剩幾公升？",
+      "choices": [
+        "2/9",
+        "11/9",
+        "1/9",
+        "1/8"
+      ],
+      "answer": 2,
+      "explain": "先算 6/9 - 5/9。答案是 1/9。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-124",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "一杯果汁先倒了 4/7 公升，再倒 1/7 公升。一共是幾公升？",
+      "choices": [
+        "5/7",
+        "5/14",
+        "6/7",
+        "3/7"
+      ],
+      "answer": 0,
+      "explain": "先算 4/7 + 1/7。答案是 5/7。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-125",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "同分母分數加減",
+      "curriculum": "N-3-10",
+      "type": "single",
+      "question": "水壺裡有 3/5 公升水，喝掉 1/5 公升。還剩幾公升？",
+      "choices": [
+        "2/5",
+        "4/5",
+        "2/4",
+        "3/5"
+      ],
+      "answer": 0,
+      "explain": "先算 3/5 - 1/5。答案是 2/5。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-126",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "架子上有 3.7 片地圖碎片，拿走 2.7 片。還剩下多少片？",
+      "choices": [
+        "3",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "先算 3.7 - 2.7。答案是 1。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-127",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "口袋裡有 7.8 張船票，用掉 3.4 張。還剩多少張？",
+      "choices": [
+        "6.4",
+        "5.4",
+        "4.4",
+        "3.4"
+      ],
+      "answer": 2,
+      "explain": "先算 7.8 - 3.4。答案是 4.4。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-128",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "7 個 1 和 7 個 0.1 合起來是多少？",
+      "choices": [
+        "9.7",
+        "6.7",
+        "8.7",
+        "7.7"
+      ],
+      "answer": 3,
+      "explain": "7 + 0.7 = 7.7。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-129",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "口袋裡有 7.7 顆蘋果，用掉 6.2 顆。還剩多少顆？",
+      "choices": [
+        "1.5",
+        "2.5",
+        "3.5",
+        "0.5"
+      ],
+      "answer": 0,
+      "explain": "先算 7.7 - 6.2。答案是 1.5。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-130",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "口袋裡有 5.5 顆蘋果，用掉 1.5 顆。還剩多少顆？",
+      "choices": [
+        "6",
+        "5",
+        "4",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "先算 5.5 - 1.5。答案是 4。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-131",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "7.6 是幾個 0.1？",
+      "choices": [
+        "77",
+        "76",
+        "7",
+        "760"
+      ],
+      "answer": 1,
+      "explain": "7.6 裡有 76 個 0.1。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-132",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "3.7 是幾個 0.1？",
+      "choices": [
+        "370",
+        "38",
+        "37",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "3.7 裡有 37 個 0.1。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-133",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "0.9 是幾個 0.1？",
+      "choices": [
+        "90",
+        "0",
+        "9",
+        "10"
+      ],
+      "answer": 2,
+      "explain": "0.9 裡有 9 個 0.1。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-134",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "上午賣掉 6.2 根竹筍，下午又賣掉 1.8 根。整天一共賣掉多少根？",
+      "choices": [
+        "8",
+        "7",
+        "9",
+        "10"
+      ],
+      "answer": 0,
+      "explain": "先算 6.2 + 1.8。答案是 8。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-135",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "架子上有 7.1 片地圖碎片，拿走 3.2 片。還剩下多少片？",
+      "choices": [
+        "4.9",
+        "2.9",
+        "5.9",
+        "3.9"
+      ],
+      "answer": 3,
+      "explain": "先算 7.1 - 3.2。答案是 3.9。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-136",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "上午賣掉 2 張船票，下午又賣掉 5 張。整天一共賣掉多少張？",
+      "choices": [
+        "6",
+        "7",
+        "9",
+        "8"
+      ],
+      "answer": 1,
+      "explain": "先算 2 + 5。答案是 7。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-137",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "架子上有 3.1 本故事書，拿走 2.1 本。還剩下多少本？",
+      "choices": [
+        "3",
+        "1",
+        "2",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "先算 3.1 - 2.1。答案是 1。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-138",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "8 個 1 和 3 個 0.1 合起來是多少？",
+      "choices": [
+        "3.8",
+        "9.3",
+        "7.3",
+        "8.3"
+      ],
+      "answer": 3,
+      "explain": "8 + 0.3 = 8.3。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-139",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "8.9 是幾個 0.1？",
+      "choices": [
+        "90",
+        "8",
+        "89",
+        "890"
+      ],
+      "answer": 2,
+      "explain": "8.9 裡有 89 個 0.1。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-140",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "2.6 是幾個 0.1？",
+      "choices": [
+        "2",
+        "26",
+        "27",
+        "260"
+      ],
+      "answer": 1,
+      "explain": "2.6 裡有 26 個 0.1。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-141",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "上午賣掉 1.2 枝鉛筆，下午又賣掉 3.4 枝。整天一共賣掉多少枝？",
+      "choices": [
+        "6.6",
+        "5.6",
+        "3.6",
+        "4.6"
+      ],
+      "answer": 3,
+      "explain": "先算 1.2 + 3.4。答案是 4.6。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-142",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "1 個 1 和 3 個 0.1 合起來是多少？",
+      "choices": [
+        "0.3",
+        "1.3",
+        "3.1",
+        "2.3"
+      ],
+      "answer": 1,
+      "explain": "1 + 0.3 = 1.3。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-143",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "7 個 1 和 8 個 0.1 合起來是多少？",
+      "choices": [
+        "8.8",
+        "7.8",
+        "6.8",
+        "8.7"
+      ],
+      "answer": 1,
+      "explain": "7 + 0.8 = 7.8。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-144",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "上午賣掉 4.8 片地圖碎片，下午又賣掉 3 片。整天一共賣掉多少片？",
+      "choices": [
+        "6.8",
+        "8.8",
+        "9.8",
+        "7.8"
+      ],
+      "answer": 3,
+      "explain": "先算 4.8 + 3。答案是 7.8。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-145",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "口袋裡有 7.3 張船票，用掉 6.3 張。還剩多少張？",
+      "choices": [
+        "1",
+        "3",
+        "0",
+        "2"
+      ],
+      "answer": 0,
+      "explain": "先算 7.3 - 6.3。答案是 1。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-146",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "6.9 是幾個 0.1？",
+      "choices": [
+        "69",
+        "6",
+        "690",
+        "70"
+      ],
+      "answer": 0,
+      "explain": "6.9 裡有 69 個 0.1。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-147",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "0.2 是幾個 0.1？",
+      "choices": [
+        "20",
+        "3",
+        "2",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "0.2 裡有 2 個 0.1。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-148",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "架子上有 5.1 顆彩色珠子，拿走 1.1 顆。還剩下多少顆？",
+      "choices": [
+        "5",
+        "6",
+        "4",
+        "3"
+      ],
+      "answer": 2,
+      "explain": "先算 5.1 - 1.1。答案是 4。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-149",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "3.8 是幾個 0.1？",
+      "choices": [
+        "380",
+        "39",
+        "3",
+        "38"
+      ],
+      "answer": 3,
+      "explain": "3.8 裡有 38 個 0.1。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-150",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "一位小數",
+      "curriculum": "N-3-11",
+      "type": "single",
+      "question": "3.4 是幾個 0.1？",
+      "choices": [
+        "3",
+        "35",
+        "340",
+        "34"
+      ],
+      "answer": 3,
+      "explain": "3.4 裡有 34 個 0.1。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-151",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "圓的半徑是 19 公分，直徑是幾公分？",
+      "choices": [
+        "38",
+        "9",
+        "76",
+        "39"
+      ],
+      "answer": 0,
+      "explain": "直徑 = 半徑 × 2 = 38 公分。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-152",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "圓的直徑是 32 公分，半徑是幾公分？",
+      "choices": [
+        "16",
+        "64",
+        "15",
+        "17"
+      ],
+      "answer": 0,
+      "explain": "半徑 = 直徑 ÷ 2 = 16 公分。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-153",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "5 個半徑 4 公分的圓排成一排，緊緊相鄰，全長是幾公分？",
+      "choices": [
+        "40",
+        "20",
+        "41",
+        "39"
+      ],
+      "answer": 0,
+      "explain": "每個圓的直徑是 8 公分，8 × 5 = 40 公分。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-154",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "5 個半徑 8 公分的圓排成一排，緊緊相鄰，全長是幾公分？",
+      "choices": [
+        "79",
+        "80",
+        "40",
+        "81"
+      ],
+      "answer": 1,
+      "explain": "每個圓的直徑是 16 公分，16 × 5 = 80 公分。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-155",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "圓的半徑是 23 公分，直徑是幾公分？",
+      "choices": [
+        "92",
+        "11",
+        "46",
+        "47"
+      ],
+      "answer": 2,
+      "explain": "直徑 = 半徑 × 2 = 46 公分。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-156",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "圓的直徑是 4 公分，半徑是幾公分？",
+      "choices": [
+        "8",
+        "1",
+        "3",
+        "2"
+      ],
+      "answer": 3,
+      "explain": "半徑 = 直徑 ÷ 2 = 2 公分。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-157",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "3 個半徑 3 公分的圓排成一排，緊緊相鄰，全長是幾公分？",
+      "choices": [
+        "19",
+        "9",
+        "18",
+        "17"
+      ],
+      "answer": 2,
+      "explain": "每個圓的直徑是 6 公分，6 × 3 = 18 公分。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-158",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "圓的半徑是 5 公分，直徑是幾公分？",
+      "choices": [
+        "10",
+        "2",
+        "20",
+        "11"
+      ],
+      "answer": 0,
+      "explain": "直徑 = 半徑 × 2 = 10 公分。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-159",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "圓的半徑是 15 公分，直徑是幾公分？",
+      "choices": [
+        "31",
+        "60",
+        "7",
+        "30"
+      ],
+      "answer": 3,
+      "explain": "直徑 = 半徑 × 2 = 30 公分。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-160",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "4 個半徑 4 公分的圓排成一排，緊緊相鄰，全長是幾公分？",
+      "choices": [
+        "33",
+        "32",
+        "16",
+        "31"
+      ],
+      "answer": 1,
+      "explain": "每個圓的直徑是 8 公分，8 × 4 = 32 公分。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-161",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "圓的直徑是 8 公分，半徑是幾公分？",
+      "choices": [
+        "4",
+        "3",
+        "16",
+        "5"
+      ],
+      "answer": 0,
+      "explain": "半徑 = 直徑 ÷ 2 = 4 公分。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-162",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "圓的半徑是 22 公分，直徑是幾公分？",
+      "choices": [
+        "88",
+        "44",
+        "45",
+        "11"
+      ],
+      "answer": 1,
+      "explain": "直徑 = 半徑 × 2 = 44 公分。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-163",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "2 個半徑 4 公分的圓排成一排，緊緊相鄰，全長是幾公分？",
+      "choices": [
+        "15",
+        "17",
+        "16",
+        "8"
+      ],
+      "answer": 2,
+      "explain": "每個圓的直徑是 8 公分，8 × 2 = 16 公分。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-164",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "圓的直徑是 36 公分，半徑是幾公分？",
+      "choices": [
+        "18",
+        "19",
+        "17",
+        "72"
+      ],
+      "answer": 0,
+      "explain": "半徑 = 直徑 ÷ 2 = 18 公分。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-165",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "圓的直徑是 20 公分，半徑是幾公分？",
+      "choices": [
+        "9",
+        "11",
+        "40",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "半徑 = 直徑 ÷ 2 = 10 公分。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-166",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "圓的直徑是 42 公分，半徑是幾公分？",
+      "choices": [
+        "21",
+        "84",
+        "20",
+        "22"
+      ],
+      "answer": 0,
+      "explain": "半徑 = 直徑 ÷ 2 = 21 公分。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-167",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "3 個半徑 8 公分的圓排成一排，緊緊相鄰，全長是幾公分？",
+      "choices": [
+        "24",
+        "49",
+        "48",
+        "47"
+      ],
+      "answer": 2,
+      "explain": "每個圓的直徑是 16 公分，16 × 3 = 48 公分。",
+      "difficulty": 3
+    },
+    {
+      "id": "math-g3-s2-168",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "圓的半徑是 16 公分，直徑是幾公分？",
+      "choices": [
+        "32",
+        "33",
+        "64",
+        "8"
+      ],
+      "answer": 0,
+      "explain": "直徑 = 半徑 × 2 = 32 公分。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-169",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "圓的直徑是 50 公分，半徑是幾公分？",
+      "choices": [
+        "25",
+        "24",
+        "100",
+        "26"
+      ],
+      "answer": 0,
+      "explain": "半徑 = 直徑 ÷ 2 = 25 公分。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-170",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "圓的半徑是 24 公分，直徑是幾公分？",
+      "choices": [
+        "48",
+        "12",
+        "49",
+        "96"
+      ],
+      "answer": 0,
+      "explain": "直徑 = 半徑 × 2 = 48 公分。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-171",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "圓的直徑是 40 公分，半徑是幾公分？",
+      "choices": [
+        "20",
+        "80",
+        "19",
+        "21"
+      ],
+      "answer": 0,
+      "explain": "半徑 = 直徑 ÷ 2 = 20 公分。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-172",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "圓的直徑是 12 公分，半徑是幾公分？",
+      "choices": [
+        "5",
+        "6",
+        "24",
+        "7"
+      ],
+      "answer": 1,
+      "explain": "半徑 = 直徑 ÷ 2 = 6 公分。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-173",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "圓的半徑是 20 公分，直徑是幾公分？",
+      "choices": [
+        "41",
+        "10",
+        "40",
+        "80"
+      ],
+      "answer": 2,
+      "explain": "直徑 = 半徑 × 2 = 40 公分。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-174",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "圓的直徑是 44 公分，半徑是幾公分？",
+      "choices": [
+        "88",
+        "21",
+        "22",
+        "23"
+      ],
+      "answer": 2,
+      "explain": "半徑 = 直徑 ÷ 2 = 22 公分。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-175",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "圓",
+      "curriculum": "S-3-3",
+      "type": "single",
+      "question": "圓的半徑是 17 公分，直徑是幾公分？",
+      "choices": [
+        "8",
+        "68",
+        "34",
+        "35"
+      ],
+      "answer": 2,
+      "explain": "直徑 = 半徑 × 2 = 34 公分。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-176",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：草莓 7 人、芒果 8 人、蘋果 16 人、葡萄 11 人。喜歡芒果的比喜歡草莓的多幾人？",
+      "choices": [
+        "1",
+        "3",
+        "2",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "8 - 7 = 1 人。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-177",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：芒果 14 人、蘋果 11 人、香蕉 4 人、葡萄 7 人。全班一共有幾人？",
+      "choices": [
+        "35",
+        "38",
+        "37",
+        "36"
+      ],
+      "answer": 3,
+      "explain": "14 + 11 + 4 + 7 = 36 人。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-178",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：葡萄 9 人、香蕉 7 人、西瓜 12 人、芒果 6 人。喜歡葡萄的比喜歡香蕉的多幾人？",
+      "choices": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "answer": 1,
+      "explain": "9 - 7 = 2 人。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-179",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：芒果 16 人、香蕉 15 人、葡萄 12 人、西瓜 7 人。全班一共有幾人？",
+      "choices": [
+        "49",
+        "51",
+        "52",
+        "50"
+      ],
+      "answer": 3,
+      "explain": "16 + 15 + 12 + 7 = 50 人。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-180",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：芒果 5 人、香蕉 7 人、葡萄 6 人、西瓜 3 人。全班一共有幾人？",
+      "choices": [
+        "23",
+        "22",
+        "20",
+        "21"
+      ],
+      "answer": 3,
+      "explain": "5 + 7 + 6 + 3 = 21 人。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-181",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：香蕉 9 人、西瓜 3 人、芒果 10 人、葡萄 6 人。喜歡哪一種水果的人最少？",
+      "choices": [
+        "香蕉",
+        "芒果",
+        "西瓜",
+        "葡萄"
+      ],
+      "answer": 2,
+      "explain": "西瓜只有 3 人。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-182",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：西瓜 11 人、芒果 7 人、葡萄 14 人、蘋果 8 人。喜歡哪一種水果的人最少？",
+      "choices": [
+        "蘋果",
+        "芒果",
+        "西瓜",
+        "葡萄"
+      ],
+      "answer": 1,
+      "explain": "芒果只有 7 人。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-183",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：草莓 3 人、蘋果 7 人、芒果 16 人、西瓜 10 人。全班一共有幾人？",
+      "choices": [
+        "35",
+        "36",
+        "38",
+        "37"
+      ],
+      "answer": 1,
+      "explain": "3 + 7 + 16 + 10 = 36 人。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-184",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：葡萄 16 人、西瓜 5 人、芒果 4 人、蘋果 13 人。全班一共有幾人？",
+      "choices": [
+        "37",
+        "39",
+        "40",
+        "38"
+      ],
+      "answer": 3,
+      "explain": "16 + 5 + 4 + 13 = 38 人。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-185",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：草莓 9 人、西瓜 7 人、香蕉 8 人、葡萄 14 人。全班一共有幾人？",
+      "choices": [
+        "38",
+        "40",
+        "39",
+        "37"
+      ],
+      "answer": 0,
+      "explain": "9 + 7 + 8 + 14 = 38 人。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-186",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：草莓 4 人、蘋果 6 人、芒果 9 人、西瓜 12 人。全班一共有幾人？",
+      "choices": [
+        "30",
+        "33",
+        "31",
+        "32"
+      ],
+      "answer": 2,
+      "explain": "4 + 6 + 9 + 12 = 31 人。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-187",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：葡萄 16 人、芒果 12 人、香蕉 7 人、蘋果 6 人。全班一共有幾人？",
+      "choices": [
+        "41",
+        "40",
+        "42",
+        "43"
+      ],
+      "answer": 0,
+      "explain": "16 + 12 + 7 + 6 = 41 人。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-188",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：草莓 9 人、芒果 12 人、西瓜 14 人、香蕉 4 人。喜歡芒果的比喜歡草莓的多幾人？",
+      "choices": [
+        "3",
+        "5",
+        "2",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "12 - 9 = 3 人。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-189",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：葡萄 7 人、西瓜 4 人、蘋果 14 人、草莓 5 人。喜歡葡萄的比喜歡西瓜的多幾人？",
+      "choices": [
+        "4",
+        "3",
+        "5",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "7 - 4 = 3 人。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-190",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：草莓 4 人、蘋果 8 人、芒果 10 人、香蕉 3 人。全班一共有幾人？",
+      "choices": [
+        "27",
+        "24",
+        "26",
+        "25"
+      ],
+      "answer": 3,
+      "explain": "4 + 8 + 10 + 3 = 25 人。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-191",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：香蕉 14 人、蘋果 4 人、西瓜 12 人、葡萄 5 人。喜歡香蕉的比喜歡蘋果的多幾人？",
+      "choices": [
+        "11",
+        "12",
+        "9",
+        "10"
+      ],
+      "answer": 3,
+      "explain": "14 - 4 = 10 人。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-192",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：葡萄 10 人、草莓 14 人、香蕉 15 人、芒果 3 人。全班一共有幾人？",
+      "choices": [
+        "43",
+        "42",
+        "41",
+        "44"
+      ],
+      "answer": 1,
+      "explain": "10 + 14 + 15 + 3 = 42 人。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-193",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：西瓜 15 人、芒果 16 人、葡萄 10 人、草莓 3 人。喜歡哪一種水果的人最少？",
+      "choices": [
+        "芒果",
+        "葡萄",
+        "草莓",
+        "西瓜"
+      ],
+      "answer": 2,
+      "explain": "草莓只有 3 人。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-194",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：香蕉 8 人、西瓜 10 人、葡萄 5 人、芒果 4 人。全班一共有幾人？",
+      "choices": [
+        "26",
+        "29",
+        "28",
+        "27"
+      ],
+      "answer": 3,
+      "explain": "8 + 10 + 5 + 4 = 27 人。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-195",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：香蕉 11 人、葡萄 3 人、芒果 12 人、蘋果 10 人。喜歡哪一種水果的人最少？",
+      "choices": [
+        "香蕉",
+        "芒果",
+        "蘋果",
+        "葡萄"
+      ],
+      "answer": 3,
+      "explain": "葡萄只有 3 人。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-196",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：葡萄 6 人、香蕉 15 人、芒果 5 人、草莓 7 人。全班一共有幾人？",
+      "choices": [
+        "33",
+        "32",
+        "34",
+        "35"
+      ],
+      "answer": 0,
+      "explain": "6 + 15 + 5 + 7 = 33 人。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-197",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：草莓 6 人、西瓜 3 人、葡萄 14 人、香蕉 7 人。喜歡草莓的比喜歡西瓜的多幾人？",
+      "choices": [
+        "4",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 2,
+      "explain": "6 - 3 = 3 人。",
+      "difficulty": 2
+    },
+    {
+      "id": "math-g3-s2-198",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：葡萄 8 人、芒果 14 人、草莓 5 人、蘋果 13 人。喜歡哪一種水果的人最少？",
+      "choices": [
+        "葡萄",
+        "蘋果",
+        "芒果",
+        "草莓"
+      ],
+      "answer": 3,
+      "explain": "草莓只有 5 人。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-199",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：香蕉 4 人、西瓜 16 人、葡萄 14 人、草莓 5 人。喜歡哪一種水果的人最少？",
+      "choices": [
+        "香蕉",
+        "西瓜",
+        "葡萄",
+        "草莓"
+      ],
+      "answer": 0,
+      "explain": "香蕉只有 4 人。",
+      "difficulty": 1
+    },
+    {
+      "id": "math-g3-s2-200",
+      "subject": "math",
+      "grade": 3,
+      "semester": 2,
+      "unit": "統計表",
+      "curriculum": "D-3-1",
+      "type": "single",
+      "question": "全班最喜歡的水果：草莓 12 人、西瓜 8 人、蘋果 16 人、葡萄 15 人。喜歡哪一種水果的人最少？",
+      "choices": [
+        "蘋果",
+        "葡萄",
+        "草莓",
+        "西瓜"
+      ],
+      "answer": 3,
+      "explain": "西瓜只有 8 人。",
+      "difficulty": 1
+    }
+  ]
 }

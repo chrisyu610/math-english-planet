@@ -8,6 +8,13 @@ const wait=ms=>new Promise(r=>setTimeout(r,ms));
 function bar(el,v,max){const p=Math.max(0,v)/max*100;el.firstChild.style.width=p+'%';el.classList.toggle('mid',p<=50&&p>25);el.classList.toggle('low',p<=25);}
 function anim(el,cls,ms){el.classList.remove(cls);void el.offsetWidth;el.classList.add(cls);setTimeout(()=>el.classList.remove(cls),ms);}
 function pop(cls,text){const d=document.createElement('div');d.className='dmg '+cls;d.textContent=text;$('arena').appendChild(d);setTimeout(()=>d.remove(),1000);}
+function aside(kind){
+  const el=$('aside');
+  if(!el||!window.SXStory||!SXStory.aside)return;
+  const line=SXStory.aside(kind);
+  el.hidden=false;
+  el.innerHTML=SXStory.bust(line.who,line.mood)+'<p><b>'+line.name+'</b>'+line.text+'</p>';
+}
 
 function one(opt){
   const m=opt.monster;
@@ -27,6 +34,7 @@ function one(opt){
   $('wave').textContent=opt.wave||'';
   $('fx').innerHTML='';
   paint();
+  aside('ready');
 
   function turn(){
     if(stopped)return;
@@ -36,7 +44,7 @@ function one(opt){
 
   async function resolveTurn(r){
     if(stopped)return;
-    if(r.ok){right++;combo++;
+    if(r.ok){right++;combo++;aside('hit');
       const dmg=Math.round(BASE*(combo>=COMBO_FROM?COMBO_X:1));
       const [icon,name]=SXMonsters.SKILLS[Math.random()*SXMonsters.SKILLS.length|0];
       $('fx').innerHTML='<span class="skill">'+icon+'</span><span class="skname">'+name+(combo>=COMBO_FROM?'　連擊！':'')+'</span>';
@@ -46,7 +54,7 @@ function one(opt){
       if(mhp<=0){el.classList.add('die');SXProgress.beep('ok');await wait(750);if(stopped)return;
         return finish({stopped:false,win:true,php,combo,asked,right,wrong});}
       return turn();}
-    combo=0;wrong.push(r.q);
+    combo=0;wrong.push(r.q);aside('hurt');
     anim(el,'atk',500);await wait(250);if(stopped)return;
     php-=m.atk;SXProgress.beep('hurt');
     anim($('arena'),'shake',400);anim(document.body,'flash',400);pop('to-p','-'+m.atk);paint();
