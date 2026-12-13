@@ -44,41 +44,47 @@ const PLACE={
   honolulu:[21.31,-157.86]
 };
 
-/* 簡化但對得上位置的陸地輪廓。經度、緯度。 */
-function P(){const a=[];for(let i=0;i<arguments.length;i+=2)a.push([arguments[i],arguments[i+1]]);return a;}
-const LAND=[
-  {id:'americas',pts:P(-166,66,-158,71,-141,70,-128,71,-105,69,-88,70,-80,74,-70,68,-64,58,-56,53,-64,47,-70,43,-74,40,-76,35,-81,31,-80,25,-84,30,-90,29,-97,28,-97,22,-90,18,-87,21,-81,8,-84,13,-92,15,-97,16,-105,21,-112,25,-115,32,-122,34,-124,40,-124,48,-130,55,-140,60,-153,59,-162,60,-166,66)},
-  {id:'americas',ice:1,pts:P(-73,78,-62,82,-45,83,-22,82,-20,70,-40,63,-52,66,-68,76,-73,78)},
-  {id:'americas',pts:P(-80,9,-77,8,-70,12,-63,10,-60,8,-51,5,-48,-1,-35,-5,-35,-10,-40,-15,-42,-22,-48,-28,-52,-33,-58,-38,-63,-42,-68,-55,-74,-52,-73,-40,-71,-18,-76,-5,-81,2,-80,9)},
-  {id:'africa',pts:P(-17,21,-16,15,-10,5,-8,4,9,4,12,-6,13,-12,12,-18,14,-22,18,-34,20,-35,27,-33,32,-29,35,-22,33,-15,42,-16,51,12,43,12,40,15,43,2,32,31,25,32,20,32,10,37,-5,35,-9,32,-17,21)},
-  {id:'africa',pts:P(43,13,50,12,51,-12,47,-16,43,-15,43,13)},
-  {id:'europe',pts:P(-9,37,-9,43,-1,44,3,43,10,44,12,42,15,41,18,40,23,37,26,41,29,41,32,46,28,48,24,60,30,70,24,71,16,69,10,64,5,62,5,53,-2,48,-5,44,-9,37)},
-  {id:'europe',pts:P(-8,52,-6,58,-3,59,-2,53,-5,50,-5,50,-8,52)},
-  {id:'europe',pts:P(-10,52,-10,54,-8,55,-6,54,-6,52,-8,51,-10,52)},
-  {id:'europe',pts:P(-10,55,-8,58,-6,57,-6,55,-8,53,-10,55)},
-  {id:'asia',pts:P(32,31,34,27,41,16,43,12,52,14,56,27,62,25,68,25,73,22,73,16,77,8,80,10,88,22,92,20,98,16,104,1,109,2,109,18,114,23,122,31,128,35,132,43,140,52,158,60,170,66,180,70,150,73,110,75,80,72,60,68,48,62,50,52,46,42,36,42,32,36,32,31)},
-  {id:'asia',pts:P(139,35,140,41,145,43,145,42,141,35,139,35)},
-  {id:'asia',pts:P(131,31,131,34,136,35,141,37,142,35,138,33,135,33,131,31)},
-  {id:'asia',pts:P(130,32,131,33,134,33,131,31,130,32)},
-  {id:'asia',pts:P(121.52,25.30,121.85,25.05,121.95,24.70,121.80,24.30,121.60,23.75,121.40,23.15,121.15,22.70,120.90,22.20,120.70,21.95,120.35,22.55,120.15,22.95,120.05,23.45,120.25,24.15,120.55,24.65,120.90,25.05,121.30,25.20,121.52,25.30)},
-  {id:'asia',pts:P(120,14,122,18,126,18,126,8,122,6,120,8,119,14)},
-  {id:'asia',pts:P(95,5,102,-1,109,-1,117,2,117,6,109,2,104,1,100,3,95,5)},
-  {id:'asia',pts:P(105,-6,109,-6,114,-8,115,-8,114,-7,109,-6,105,-6)},
-  {id:'asia',pts:P(80,6,81,10,80,8,80,6)},
-  {id:'europe',pts:P(-25,63,-22,66,-14,66,-13,65,-15,64,-22,64,-25,63)},
-  {id:'oceania',pts:P(113,-22,122,-18,129,-14,136,-12,142,-11,146,-15,153,-25,150,-37,146,-39,140,-38,136,-35,129,-32,124,-33,115,-35,113,-22)},
-  {id:'oceania',pts:P(166,-46,168,-47,175,-42,178,-37,177,-39,174,-41,172,-41,167,-46)},
-  {id:'oceania',pts:P(172,-34,175,-37,178,-38,178,-37,175,-35,173,-34)},
-  {id:'oceania',pts:P(130,-2,134,-3,141,-2,147,-6,147,-9,141,-8,134,-5,130,-2)},
-  {id:'oceania',pts:P(177,-17,180,-17,180,-19,178,-19,177,-17)},
-  {id:'oceania',pacific:1,pts:P(-158,22,-157,21.7,-156,21,-157,20.5,-158,21.2,-158,22)},
-  {id:'africa',pts:P(43,-12,48,-16,47,-25,44,-25,43,-15,43,-12)},
-  {id:'antarctic',ice:1,pts:P(-180,-70,180,-70,180,-85,-180,-85)}
-];
+/* 陸地輪廓在 js/land.js，由真實海岸線簡化而來。 */
+const LAND=window.SXLand||[];
 
 const HERO='<svg viewBox="0 0 64 80" aria-hidden="true"><ellipse class="shadow" cx="32" cy="74" rx="14" ry="4" fill="rgba(0,0,0,.35)"/><g class="leg leg-l"><path d="M26 46 l-2 16" stroke="#6b4423" stroke-width="6" stroke-linecap="round"/><path d="M22 62 l8 2" stroke="#3b2414" stroke-width="5" stroke-linecap="round"/></g><g class="leg leg-r"><path d="M38 46 l2 16" stroke="#6b4423" stroke-width="6" stroke-linecap="round"/><path d="M34 62 l8 2" stroke="#3b2414" stroke-width="5" stroke-linecap="round"/></g><path d="M18 28 Q8 48 20 58 L30 36 Z" fill="#1aa6a0"/><path d="M46 28 Q56 46 44 56 L34 36 Z" fill="#148f8a"/><rect x="22" y="30" width="20" height="20" rx="5" fill="#f4ead2"/><path d="M40 34 h8 v10 h-6 q-4 0-4-4z" fill="#8a5a32"/><circle cx="32" cy="18" r="11" fill="#f0c29a"/><path d="M20 16 Q24 4 32 6 Q40 2 46 14 Q40 8 32 10 Q24 8 20 16" fill="#24180f"/><circle cx="28" cy="18" r="1.5" fill="#24180f"/><circle cx="36" cy="18" r="1.5" fill="#24180f"/><path d="M28 23 Q32 26 36 23" stroke="#24180f" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg>';
 
-function ll(id){const p=PLACE[id];return p?{lat:p[0],lon:p[1]}:null;}
+const nudged={};
+function nearestCoast(lon,lat){
+  let best=null;
+  LAND.forEach(poly=>{
+    const pts=poly.pts;
+    for(let i=0;i<pts.length;i++){
+      const a=pts[i],b=pts[(i+1)%pts.length];
+      const dx=b[0]-a[0],dy=b[1]-a[1],len2=dx*dx+dy*dy||1e-9;
+      const t=Math.max(0,Math.min(1,((lon-a[0])*dx+(lat-a[1])*dy)/len2));
+      const q=[a[0]+dx*t,a[1]+dy*t];
+      const d=Math.hypot(q[0]-lon,q[1]-lat);
+      if(!best||d<best.d)best={d,lon:q[0],lat:q[1]};
+    }
+  });
+  return best;
+}
+/* 海港城市貼著海岸時，標記會畫到海面上。往內陸挪一點，讓點落在陸地上。 */
+function ll(id){
+  if(nudged[id])return nudged[id];
+  const p=PLACE[id];
+  if(!p)return null;
+  let lat=p[0],lon=p[1];
+  const coast=nearestCoast(lon,lat);
+  const margin=0.36;
+  if(coast&&coast.d<margin){
+    const on=inside(lon,lat);
+    const ux=on?lon-coast.lon:coast.lon-lon;
+    const uy=on?lat-coast.lat:coast.lat-lat;
+    const len=Math.hypot(ux,uy)||1;
+    const step=on?margin-coast.d:coast.d+margin;
+    const nlon=lon+ux/len*step,nlat=lat+uy/len*step;
+    if(inside(nlon,nlat)){lon=nlon;lat=nlat;}
+  }
+  nudged[id]={lat,lon};
+  return nudged[id];
+}
 function pacificOf(lons){return Math.max.apply(null,lons)-Math.min.apply(null,lons)>180;}
 function shift(lon,pacific){return pacific&&lon<0?lon+360:lon;}
 
@@ -177,9 +183,9 @@ function html(spec){
   }).join('');
   return '<div class="atlas" data-hx="'+hero.x.toFixed(2)+'" data-hy="'+hero.y.toFixed(2)+'">'+
     '<svg viewBox="0 0 '+w.toFixed(2)+' '+h.toFixed(2)+'" role="img" aria-label="'+spec.label+'">'+
-    '<defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f78b8"/><stop offset="1" stop-color="#123a66"/></linearGradient></defs>'+
+    '<defs><radialGradient id="sea" cx="48%" cy="42%" r="75%"><stop offset="0" stop-color="#4ea3d4"/><stop offset="55%" stop-color="#1f6eae"/><stop offset="100%" stop-color="#0c335c"/></radialGradient></defs>'+
     '<rect width="100%" height="100%" fill="url(#sea)"/>'+
-    '<g class="grid">'+grids.join('')+'</g>'+lands+road+
+    '<g class="grid">'+grids.join('')+'</g><g class="lands">'+lands+'</g>'+road+
     (spec.world?'<text class="ice-label" x="'+(w/2).toFixed(1)+'" y="'+(xy(0,-58,f)[1]).toFixed(1)+'">南極洲</text>':'')+
     '</svg>'+pins+
     '<div class="hero-token" style="left:'+hero.x.toFixed(2)+'%;top:'+hero.y.toFixed(2)+'%">'+HERO+'</div></div>';
