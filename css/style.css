@@ -239,14 +239,15 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #fff;
 .pin.done .mark{box-shadow:0 0 0 2px #3d9a54}
 .pin small{position:absolute;left:calc(50% + 10px);top:100%;margin-top:-16px;background:rgba(8,16,36,.84);border-radius:8px;padding:0 5px;font-size:.72rem;line-height:1.35;max-width:84px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .pin.label-left small{left:auto;right:calc(50% + 8px)}
-.hero-token{position:absolute;z-index:4;width:46px;height:58px;margin-left:-23px;margin-top:-52px;pointer-events:none;filter:drop-shadow(0 4px 2px rgba(0,0,0,.35))}
+.hero-token{position:absolute;z-index:4;width:92px;height:61px;margin-left:-36px;margin-top:-54px;pointer-events:none;filter:drop-shadow(0 4px 2px rgba(0,0,0,.35))}
 .hero-token svg{display:block;width:100%;height:100%;overflow:visible}
 .hero-token.flip svg{transform:scaleX(-1);transform-origin:center}
 .hero-token.run{animation:heroBob .32s ease-in-out infinite}
 .hero-token .leg-l,.hero-token .leg-r{transform-box:view-box}
-.hero-token .leg-l{transform-origin:40.6% 57.5%}
-.hero-token .leg-r{transform-origin:59.4% 57.5%}
-.hero-token.run .leg-l{animation:leg .32s ease-in-out infinite}
-.hero-token.run .leg-r{animation:leg .32s ease-in-out infinite reverse}
+.hero-token .leg-l{transform-origin:35% 68%}
+.hero-token .leg-r{transform-origin:74% 64%}
+.hero-token.run .leg-l{animation:gallop .28s ease-in-out infinite}
+.hero-token.run .leg-r{animation:gallop .28s ease-in-out infinite reverse}
 @keyframes heroBob{50%{transform:translateY(-5px)}}
 @keyframes leg{0%,100%{transform:rotate(22deg)}50%{transform:rotate(-20deg)}}
+@keyframes gallop{0%,100%{transform:rotate(14deg)}50%{transform:rotate(-16deg)}}
