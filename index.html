@@ -12,7 +12,8 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<div class="home">
+<div id="gate" class="gate"><p class="loading">正在連接雲端進度…</p></div>
+<div class="home" id="app" hidden>
   <div class="stage">
     <canvas id="globe" aria-label="可以拖曳旋轉的星球，點島嶼名牌選擇科目"></canvas>
     <div class="tags" id="tags"></div>
@@ -21,52 +22,113 @@
     <p class="hint">左右拖曳星球，點島嶼選科目</p>
     <div class="panel">
       <header class="top"><h1>數英冒險星球</h1></header>
+      <div class="heroes" id="heroes"></div>
       <div class="xpbar" id="xp"></div>
       <div class="isles" id="isles"></div>
       <section class="pick" id="pick">
         <h2 id="pickT">選年級和學期</h2>
         <h3>年級</h3>
         <div class="seg g6" id="grades"></div>
+        <p class="note" id="jumpnote"></p>
         <h3>學期</h3>
         <div class="seg g2" id="sems"></div>
         <div class="modes">
           <a class="btn primary" id="goQuiz" href="quiz.html">📝 答題練習<small>一回合 10 題</small></a>
           <a class="btn primary" id="goBattle" href="battle.html">⚔️ 怪物對戰<small>答對出招打怪</small></a>
           <a class="btn storybtn" id="goStory" href="map.html?s=math">🗺️ 主線冒險<small>五大洲，修正時空</small></a>
+          <a class="btn storybtn" id="goHero" href="hero.html">🧍 主角<small>換裝和商店</small></a>
         </div>
       </section>
     </div>
   </main>
-  <footer class="foot">題目依 108 課綱原創編寫・進度存在這台裝置</footer>
+  <footer class="foot">題目依 108 課綱原創編寫・進度用家庭代碼同步</footer>
 </div>
+<script src="js/look.js"></script>
+<script src="js/cloud.js"></script>
 <script src="js/progress.js"></script>
 <script src="js/bank.js"></script>
 <script src="js/globe.js"></script>
 <script>
 (function(){
 'use strict';
-const S=SXBank.SUBJECTS,$=id=>document.getElementById(id),KEY='sx-last-pick';
+const S=SXBank.SUBJECTS,$=id=>document.getElementById(id);
 const ISLANDS=[{id:'math',name:'🔢 數學島',color:S.math.color,lat:18,lon:-25,sub:'計算、圖形、應用題'},{id:'en',name:'🔤 英語島',color:S.en.color,lat:-12,lon:95,sub:'字母、單字、句型'}];
-let st={s:'math',g:1,t:1};try{st=Object.assign(st,JSON.parse(localStorage.getItem(KEY))||{});}catch(e){}
-SXProgress.renderBar($('xp'));
-$('isles').innerHTML=ISLANDS.map(i=>'<button type="button" class="isle" data-id="'+i.id+'" style="--c:'+i.color+'"><b>'+i.name+'</b><small>'+i.sub+'</small></button>').join('');
-$('grades').innerHTML=[1,2,3,4,5,6].map(g=>'<button type="button" data-g="'+g+'">'+g+'</button>').join('');
-$('sems').innerHTML=[1,2].map(t=>'<button type="button" data-t="'+t+'">'+SXBank.SEM[t]+'</button>').join('');
-const globe=SXGlobe($('globe'),$('tags'),ISLANDS,id=>{st.s=id;paint(true);});
+let st={s:'math',g:1,t:1},globe=null;
+
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function showGate(html){$('gate').hidden=false;$('app').hidden=true;$('gate').innerHTML=html;}
+function familyForm(msg){
+  showGate('<h2>家庭代碼</h2><p class="lead">進度存在雲端。同一組代碼在不同裝置會看到同一份兩個主角的進度。代碼至少 8 碼。</p>'+
+    (msg?'<p class="note">'+esc(msg)+'</p>':'')+
+    '<label for="code">家庭代碼</label><input id="code" maxlength="32" autocomplete="off" placeholder="例如 STARHOME">'+
+    '<div class="row"><button class="btn primary" id="createfam" type="button">建立新家庭</button><button class="btn" id="joinfam" type="button">加入已有家庭</button></div>');
+  const go=mode=>SXProgress.openFamily($('code').value,mode).then(after).catch(e=>familyForm(e.message));
+  $('createfam').onclick=()=>go('create');
+  $('joinfam').onclick=()=>go('join');
+}
+function heroForm(msg){
+  showGate('<h2>建立兩個主角</h2><p class="lead">先取名字並選年級。建立後年級不能改。之後只能挑戰自己年級或更高的題目。</p>'+
+    (msg?'<p class="note">'+esc(msg)+'</p>':'')+
+    '<label for="n1">第一個主角</label><input id="n1" maxlength="8" placeholder="名字">'+
+    '<div class="seg g6" id="g1">'+[1,2,3,4,5,6].map(g=>'<button type="button" data-hero="1" data-g="'+g+'">'+g+'</button>').join('')+'</div>'+
+    '<label for="n2">第二個主角</label><input id="n2" maxlength="8" placeholder="名字">'+
+    '<div class="seg g6" id="g2">'+[1,2,3,4,5,6].map(g=>'<button type="button" data-hero="2" data-g="'+g+'">'+g+'</button>').join('')+'</div>'+
+    '<button class="btn primary" id="makeheroes" type="button" style="width:100%;margin-top:14px">開始冒險</button>');
+  let g1=1,g2=4;
+  const paint=()=>{document.querySelectorAll('[data-hero="1"]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.g===g1));document.querySelectorAll('[data-hero="2"]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.g===g2));};
+  $('gate').onclick=e=>{const b=e.target.closest('[data-hero]');if(!b)return;if(b.dataset.hero==='1')g1=+b.dataset.g;else g2=+b.dataset.g;paint();};
+  paint();
+  $('makeheroes').onclick=()=>{
+    const a={name:$('n1').value.trim(),grade:g1},b={name:$('n2').value.trim(),grade:g2};
+    if(!a.name||!b.name)return heroForm('兩個主角都要有名字');
+    SXProgress.createHeroes(a,b).then(()=>after({ok:true})).catch(e=>heroForm(e.message));
+  };
+}
+function after(state){
+  if(state.needFamily||state.missing)return familyForm(state.missing?'找不到這組家庭代碼，請重新輸入': '');
+  if(state.needHeroes)return heroForm('');
+  startHome();
+}
+function startHome(){
+  $('gate').hidden=true;$('app').hidden=false;
+  const pick=SXProgress.pickGet();
+  st={s:SXBank.SUBJECTS[pick.s]?pick.s:'math',g:SXProgress.clampGrade(pick.g),t:pick.t===2?2:1};
+  if(!globe){
+    globe=SXGlobe($('globe'),$('tags'),ISLANDS,id=>{st.s=id;paint(true);});
+    $('isles').innerHTML=ISLANDS.map(i=>'<button type="button" class="isle" data-id="'+i.id+'" style="--c:'+i.color+'"><b>'+i.name+'</b><small>'+i.sub+'</small></button>').join('');
+    $('sems').innerHTML=[1,2].map(t=>'<button type="button" data-t="'+t+'">'+SXBank.SEM[t]+'</button>').join('');
+    document.addEventListener('click',e=>{
+      const heroBtn=e.target.closest('[data-slot]');
+      if(heroBtn){SXProgress.setActive(heroBtn.dataset.slot);const p=SXProgress.pickGet();st={s:p.s,g:SXProgress.clampGrade(p.g),t:p.t};paint();return;}
+      const b=e.target.closest('.isle,[data-g],[data-t]');if(!b||$('app').hidden)return;
+      if(b.dataset.id)st.s=b.dataset.id;if(b.dataset.g)st.g=+b.dataset.g;if(b.dataset.t)st.t=+b.dataset.t;paint();
+    });
+  }
+  paint();
+}
 function paint(fromGlobe){
+  const heroes=SXProgress.heroes(),slot=SXCloud.slot(),min=SXProgress.grade();
+  st.g=SXProgress.clampGrade(st.g);
+  $('heroes').innerHTML=['a','b'].map(id=>{
+    const h=heroes[id];
+    return '<button type="button" data-slot="'+id+'" class="'+(slot===id?'on':'')+'"><span class="face">'+SXLook.face(h.equip)+'</span><span>'+esc(h.name)+'</span><small>'+h.grade+' 年級</small></button>';
+  }).join('');
+  $('grades').innerHTML=[1,2,3,4,5,6].filter(g=>g>=min).map(g=>'<button type="button" data-g="'+g+'">'+g+'</button>').join('');
+  SXProgress.renderBar($('xp'));
   document.documentElement.style.setProperty('--accent',S[st.s].color);
   document.querySelectorAll('.isle').forEach(b=>b.classList.toggle('on',b.dataset.id===st.s));
   document.querySelectorAll('[data-g]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.g===st.g));
   document.querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.t===st.t));
+  const jump=SXProgress.jump(st.g);
   $('pickT').textContent=S[st.s].icon+' '+S[st.s].name+'：選年級和學期';
+  $('jumpnote').textContent=jump.steps?('跳級挑戰：經驗和金幣 +'+Math.round(jump.steps*10)+'% ，戰鬥攻擊 +'+Math.round(jump.steps*8)+'%'):('不能選低於 '+min+' 年級的題目。');
   const q='?s='+st.s+'&g='+st.g+'&t='+st.t;$('goQuiz').href='quiz.html'+q;$('goBattle').href='battle.html'+q;$('goStory').href='map.html?s='+st.s;
-  try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}
+  SXProgress.pickSet(st);
   globe.select(st.s);
   if(fromGlobe&&innerWidth<900)$('pick').scrollIntoView({behavior:'smooth',block:'nearest'});
 }
-document.addEventListener('click',e=>{const b=e.target.closest('.isle,[data-g],[data-t]');if(!b)return;
-  if(b.dataset.id)st.s=b.dataset.id;if(b.dataset.g)st.g=+b.dataset.g;if(b.dataset.t)st.t=+b.dataset.t;paint();});
-paint();
+
+SXProgress.boot().then(after).catch(e=>familyForm(e.message||'雲端進度載入失敗'));
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 })();
 </script>

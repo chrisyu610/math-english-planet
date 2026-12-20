@@ -16,14 +16,18 @@ function aside(kind){
   el.innerHTML=SXStory.bust(line.who,line.mood)+'<p><b>'+line.name+'</b>'+line.text+'</p>';
 }
 
+function maxHp(){return window.SXProgress&&SXProgress.maxHp?SXProgress.maxHp():PLAYER_HP;}
+function atkMul(){const g=window.SXFightGrade||0;return window.SXProgress&&SXProgress.jump?SXProgress.jump(g).atk:1;}
+
 function one(opt){
   const m=opt.monster;
-  let mhp=m.hp,php=opt.php!=null?opt.php:PLAYER_HP,combo=opt.combo||0,asked=0,right=0,wrong=[];
+  const cap=maxHp();
+  let mhp=m.hp,php=opt.php!=null?opt.php:cap,combo=opt.combo||0,asked=0,right=0,wrong=[];
   let stopped=false,settled=false,handle=null,resolveFn;
   const done=new Promise(resolve=>{resolveFn=resolve;});
   function finish(result){if(settled)return;settled=true;resolveFn(result);}
   function snap(){return {stopped,win:false,php,combo,asked,right,wrong};}
-  function paint(){bar($('mBar'),mhp,m.hp);$('mHp').textContent=Math.max(0,mhp)+'/'+m.hp;bar($('pBar'),php,PLAYER_HP);$('pHp').textContent=Math.max(0,php)+'/'+PLAYER_HP;}
+  function paint(){bar($('mBar'),mhp,m.hp);$('mHp').textContent=Math.max(0,mhp)+'/'+m.hp;bar($('pBar'),php,cap);$('pHp').textContent=Math.max(0,php)+'/'+cap;}
 
   $('arena').hidden=false;
   const el=$('mon');
@@ -45,7 +49,7 @@ function one(opt){
   async function resolveTurn(r){
     if(stopped)return;
     if(r.ok){right++;combo++;aside('hit');
-      const dmg=Math.round(BASE*(combo>=COMBO_FROM?COMBO_X:1));
+      const dmg=Math.round(BASE*atkMul()*(combo>=COMBO_FROM?COMBO_X:1));
       const [icon,name]=SXMonsters.SKILLS[Math.random()*SXMonsters.SKILLS.length|0];
       $('fx').innerHTML='<span class="skill">'+icon+'</span><span class="skname">'+name+(combo>=COMBO_FROM?'　連擊！':'')+'</span>';
       SXProgress.beep('hit');await wait(450);if(stopped)return;
@@ -70,5 +74,5 @@ function one(opt){
   return {done,stop(){stopped=true;if(handle)handle.stop();finish(snap());}};
 }
 
-window.SXFight={one,PLAYER_HP,BASE,COMBO_FROM,COMBO_X};
+window.SXFight={one,maxHp,PLAYER_HP,BASE,COMBO_FROM,COMBO_X};
 })();

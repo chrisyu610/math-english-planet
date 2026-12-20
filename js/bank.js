@@ -9,7 +9,10 @@ const SEM=['','上學期','下學期'];
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
 
 function params(){const p=new URLSearchParams(location.search);
-  const s=SUBJECTS[p.get('s')]?p.get('s'):'math',g=Math.min(6,Math.max(1,+p.get('g')||1)),t=+p.get('t')===2?2:1;
+  const s=SUBJECTS[p.get('s')]?p.get('s'):'math';
+  let g=Math.min(6,Math.max(1,+p.get('g')||1));
+  if(window.SXProgress&&SXProgress.clampGrade)g=SXProgress.clampGrade(g);
+  const t=+p.get('t')===2?2:1;
   return {s,g,t,key:s+'-g'+g+'-s'+t,label:SUBJECTS[s].name+'　'+g+' 年級'+SEM[t]};}
 
 async function load(key){const r=await fetch('data/'+key+'.json');if(!r.ok)throw new Error('題庫載入失敗（'+r.status+'）');return r.json();}

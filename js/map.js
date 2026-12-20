@@ -5,15 +5,14 @@ const $=id=>document.getElementById(id),esc=SXAsk.esc;
 const q=new URLSearchParams(location.search);
 let subject=SXBank.SUBJECTS[q.get('s')]?q.get('s'):'math';
 let grade=1,sem=1;
-try{const last=JSON.parse(localStorage.getItem('sx-last-pick')||'{}');
-  if(!q.get('s')&&SXBank.SUBJECTS[last.s])subject=last.s;
-  if(last.g>=1&&last.g<=6)grade=last.g;
-  if(last.t===1||last.t===2)sem=last.t;
-}catch(e){}
 
 const snd=$('snd'),paintSnd=()=>{snd.textContent=SXProgress.sound()?'🔊':'🔇';};paintSnd();
 snd.onclick=()=>{SXProgress.sound(!SXProgress.sound());paintSnd();};
 document.documentElement.style.setProperty('--accent',SXBank.SUBJECTS[subject].color);
+function paintFace(){
+  const el=document.getElementById('pName');
+  if(el&&SXProgress.current())el.innerHTML='<span class="face">'+SXLook.face(SXProgress.current().equip)+'</span>'+esc(SXProgress.current().name);
+}
 
 let geo,stack=[],cur,run,page=0,note='',seq=0;
 const decks={};
@@ -297,14 +296,18 @@ function pick(view){
   view.innerHTML='<section class="pick"><h2>挑戰 '+esc(label)+'</h2><p class="lead">這一戰要用數學還是英語？年級和學期決定題目。</p>'+
     '<h3>科目</h3><div class="seg g2" id="subs">'+
       ['math','en'].map(id=>'<button type="button" data-s="'+id+'">'+SXBank.SUBJECTS[id].icon+' '+SXBank.SUBJECTS[id].name+'</button>').join('')+'</div>'+
-    '<h3>年級</h3><div class="seg g6" id="grades">'+[1,2,3,4,5,6].map(g=>'<button type="button" data-g="'+g+'">'+g+'</button>').join('')+'</div>'+
+    '<h3>年級</h3><div class="seg g6" id="grades">'+[1,2,3,4,5,6].filter(g=>g>=SXProgress.grade()).map(g=>'<button type="button" data-g="'+g+'">'+g+'</button>').join('')+'</div>'+
+    '<p class="note" id="jumpnote"></p>'+
     '<h3>學期</h3><div class="seg g2" id="sems">'+[1,2].map(t=>'<button type="button" data-t="'+t+'">'+SXBank.SEM[t]+'</button>').join('')+'</div>'+
     '<button class="btn primary" id="start" type="button" style="width:100%;margin-top:14px">開始修正</button></section>';
   function paint(){
+    grade=SXProgress.clampGrade(grade);
+    const jump=SXProgress.jump(grade);
     document.documentElement.style.setProperty('--accent',SXBank.SUBJECTS[subject].color);
     view.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===subject));
     view.querySelectorAll('[data-g]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.g===grade));
     view.querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.t===sem));
+    $('jumpnote').textContent=jump.steps?('跳級挑戰：攻擊 +'+Math.round(jump.steps*8)+'% ，經驗和金幣 +'+Math.round(jump.steps*10)+'%'):('這是'+SXProgress.grade()+' 年級角色可以挑戰的題目。不能選更低的年級。');
   }
   view.onclick=e=>{const b=e.target.closest('[data-s],[data-g],[data-t]');if(!b)return;
     if(b.dataset.s)subject=b.dataset.s;if(b.dataset.g)grade=+b.dataset.g;if(b.dataset.t)sem=+b.dataset.t;paint();};
@@ -322,7 +325,9 @@ async function begin(){
   const token=++seq;
   if(run)run.stop();
   run={stop(){}};
-  try{localStorage.setItem('sx-last-pick',JSON.stringify({s:subject,g:grade,t:sem}));}catch(e){}
+  grade=SXProgress.clampGrade(grade);
+  SXProgress.pickSet({s:subject,g:grade,t:sem});
+  window.SXFightGrade=grade;
   $('view').hidden=true;$('box').hidden=false;
   $('box').innerHTML='<p class="loading">題庫載入中…</p>';
   let next;
@@ -343,8 +348,10 @@ async function begin(){
   const r=await run.done;
   if(token!==seq||r.stopped)return;
   run=null;
-  const xp=r.win?(cur.role==='continent'?36:18):Math.round(r.right*2);
-  const lv=SXProgress.addXp(xp);
+  const jump=SXProgress.jump(grade);
+  const xp=Math.round((r.win?(cur.role==='continent'?36:18):Math.round(r.right*2))*jump.reward);
+  const gold=r.win?Math.round((cur.role==='continent'?24:cur.role==='boss'?14:8)*jump.reward):0;
+  const lv=SXProgress.addXp(xp);if(gold)SXProgress.addGold(gold);
   if(r.win){
     SXProgress.storyUpdate(st=>{
       if(cur.role==='minion'){if(st.cities[cur.city]!=='done')st.cities[cur.city]='minion';}
@@ -358,7 +365,8 @@ async function begin(){
   $('arena').hidden=false;$('box').hidden=false;$('view').hidden=true;
   const cheer=SXStory.resultLine(r.win,cur.role);
   $('box').innerHTML='<div class="result"><div class="talk">'+SXStory.bust(cheer.who,cheer.mood)+'<div class="balloon"><b class="'+cheer.who+'">'+esc(cheer.name)+'</b><p>'+esc(cheer.text)+'</p></div></div><p class="big">'+(r.win?'✨':'💫')+'</p><h2>'+(r.win?(cur.role==='continent'?'取回了一片聖物碎片':'這一隻倒下了'):'這一次被打倒了')+'</h2>'+
-    '<div class="stats"><div><b>'+r.right+'/'+r.asked+'</b><small>答對</small></div><div><b>'+Math.max(0,r.php)+'</b><small>剩餘血量</small></div><div><b>+'+xp+'</b><small>經驗值</small></div></div>'+
+    '<div class="stats"><div><b>'+r.right+'/'+r.asked+'</b><small>答對</small></div><div><b>'+Math.max(0,r.php)+'</b><small>剩餘血量</small></div><div><b>+'+xp+'</b><small>經驗值</small></div><div><b>+'+gold+'</b><small>金幣</small></div></div>'+
+    (jump.steps?'<p>跳級挑戰：攻擊 +'+Math.round(jump.steps*8)+'% ，獎勵 +'+Math.round(jump.steps*10)+'%</p>':'')+
     (lv.up?'<p>升級了！現在是 <b>Lv '+lv.level+' '+esc(lv.title)+'</b></p>':'')+
     (r.win&&cur.role==='minion'?'<p>回到城市後，可以挑戰魔王。</p>':'')+
     (r.win&&cur.role==='boss'?'<p>這座城市的時空恢復了。</p>':'')+
@@ -373,10 +381,18 @@ async function begin(){
   };
 }
 
-SXStory.load().then(g=>{
+SXProgress.playReady().then(()=>{
+  const last=SXProgress.pickGet();
+  if(!q.get('s')&&SXBank.SUBJECTS[last.s])subject=last.s;
+  grade=SXProgress.clampGrade(last.g);
+  if(last.t===1||last.t===2)sem=last.t;
+  document.documentElement.style.setProperty('--accent',SXBank.SUBJECTS[subject].color);
+  paintFace();
+  return SXStory.load();
+}).then(g=>{
   geo=g;
   const s=story();
   cur={view:s.prologue?'world':'prologue'};
   render();
-}).catch(e=>{$('view').innerHTML='<p class="loading">'+esc(e.message)+'<br><a class="btn" href="./">回到星球</a></p>';});
+}).catch(e=>{if(e&&e.message==='尚未準備好')return;$('view').innerHTML='<p class="loading">'+esc(e.message)+'<br><a class="btn" href="./">回到星球</a></p>';});
 })();

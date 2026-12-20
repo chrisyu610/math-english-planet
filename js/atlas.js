@@ -47,7 +47,7 @@ const PLACE={
 /* 陸地輪廓在 js/land.js，由真實海岸線簡化而來。 */
 const LAND=window.SXLand||[];
 
-const HERO='<svg viewBox="0 0 132 88" aria-hidden="true"><ellipse class="shadow" cx="64" cy="82" rx="38" ry="4" fill="rgba(0,0,0,.28)"/><path d="M26 50 C8 40 6 66 22 70 C10 80 30 82 36 66 Z" fill="#f3b6d8"/><g class="leg leg-l"><path d="M40 60 L34 78" stroke="#f7f2fb" stroke-width="6" stroke-linecap="round"/><path d="M52 62 L50 78" stroke="#e7dcea" stroke-width="6" stroke-linecap="round"/><ellipse cx="34" cy="79" rx="5" ry="2.4" fill="#e7c56a"/><ellipse cx="50" cy="79" rx="5" ry="2.4" fill="#e7c56a"/></g><path d="M36 58 C48 40 86 40 98 56 C90 74 48 76 36 58 Z" fill="#fbf8ff"/><g class="leg leg-r"><path d="M86 58 L90 78" stroke="#f7f2fb" stroke-width="6" stroke-linecap="round"/><path d="M98 54 L106 78" stroke="#e7dcea" stroke-width="6" stroke-linecap="round"/><ellipse cx="90" cy="79" rx="5" ry="2.4" fill="#e7c56a"/><ellipse cx="106" cy="79" rx="5" ry="2.4" fill="#e7c56a"/></g><path d="M90 52 C104 46 112 34 116 24 L106 30 C100 42 92 48 82 54 Z" fill="#fbf8ff"/><ellipse cx="120" cy="24" rx="12" ry="9" fill="#fbf8ff"/><ellipse cx="128" cy="28" rx="6" ry="4" fill="#fbf8ff"/><path d="M108 16 L116 0 L120 18 Z" fill="#f2d56b"/><path d="M110 16 L100 4 L114 18 Z" fill="#f8d0e4"/><circle cx="124" cy="22" r="1.7" fill="#3a2a44"/><path d="M112 16 L100 8 L104 22 Z" fill="#e7a0d4"/><path d="M104 22 L94 14 L98 30 Z" fill="#f3b6d8"/><path d="M96 32 L88 22 L90 38 Z" fill="#e7a0d4"/><path d="M48 46 C42 30 58 24 62 38 C70 28 76 38 66 48 Z" fill="#5ec8bc"/><circle cx="58" cy="20" r="9" fill="#f6c7aa"/><path d="M50 18 C46 4 60 2 66 12 C74 2 80 14 72 20 C66 14 56 14 50 22 Z" fill="#f6e7a0"/><path d="M50 16 L32 12 L52 24 Z" fill="#f6c7aa"/><path d="M48 18 L36 14 L50 22 Z" fill="#f3b0c4"/><circle cx="63" cy="19" r="1.4" fill="#2a2140"/><path d="M60 24 Q64 26 67 23" stroke="#c98478" stroke-width="1.2" fill="none" stroke-linecap="round"/></svg>';
+function heroSvg(){const h=window.SXProgress&&SXProgress.current&&SXProgress.current();return SXLook.svg(h&&h.equip);}
 
 const nudged={};
 function nearestCoast(lon,lat){
@@ -448,7 +448,7 @@ function html(spec){
     '<g class="grid">'+grids.join('')+'</g><g class="lands">'+lands+'</g>'+(w<=55?'<g clip-path="url(#onland)">':'')+dress(spec,f,w,h,pacific)+(w<=55?'</g>':'')+(w<=14?seaDress(f,w,h,pacific):'')+'<g class="water">'+riversOf(f,w,h)+lakesOf(f,w,h)+'</g>'+peaksOf(f,w,h)+road+
     (spec.world?'<text class="ice-label" x="'+(w/2).toFixed(1)+'" y="'+(xy(0,-58,f)[1]).toFixed(1)+'">南極洲</text>':'')+
     '</svg>'+pins+
-    '<div class="hero-token" style="left:'+hero.x.toFixed(2)+'%;top:'+hero.y.toFixed(2)+'%">'+HERO+'</div></div>';
+    '<div class="hero-token" style="left:'+hero.x.toFixed(2)+'%;top:'+hero.y.toFixed(2)+'%">'+heroSvg()+'</div></div>';
 }
 
 let walkToken=0;
