@@ -4,7 +4,7 @@ const hex=h=>[parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.sli
 function render(N){
   const px=Buffer.alloc(N*N*4),s=N/100;
   const set=(x,y,c,a=1)=>{const i=(y*N+x)*4;for(let k=0;k<3;k++)px[i+k]=Math.round(px[i+k]*(1-a)+c[k]*a);px[i+3]=255;};
-  const bg=hex('#14112b'),sea=hex('#6a55d8'),o=hex('#ffb347'),g=hex('#5ee0b0'),ring=hex('#ffd66b'),w=[255,255,255];
+  const bg=hex('#fff4f8'),sea=hex('#f4a8c8'),o=hex('#ff8fab'),g=hex('#7dcfbe'),ring=hex('#f0b45a'),w=[242,139,180];
   const rot=-18*Math.PI/180,cs=Math.cos(rot),sn=Math.sin(rot);
   for(let y=0;y<N;y++)for(let x=0;x<N;x++){
     const u=(x+.5)/s,v=(y+.5)/s;set(x,y,bg);

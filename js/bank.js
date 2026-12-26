@@ -2,8 +2,8 @@
 (function(){
 'use strict';
 const SUBJECTS={
-  math:{name:'數學',color:'#ffb347',icon:'🔢'},
-  en:{name:'英語',color:'#5ee0b0',icon:'🔤'}
+  math:{name:'數學',color:'#ff8fab',icon:'🔢'},
+  en:{name:'英語',color:'#7dcfbe',icon:'🔤'}
 };
 const SEM=['','上學期','下學期'];
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]];}return a;};

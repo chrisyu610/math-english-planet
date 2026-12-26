@@ -85,9 +85,10 @@ const CAST={
 function face(mood){
   const smile=mood==='cheer'?'M32 54 Q40 62 48 54':mood==='worry'?'M34 56 Q40 52 46 56':'M34 54 Q40 58 46 54';
   const brow=mood==='worry'?'<path d="M30 40 L36 43 M50 40 L44 43" stroke="#24180f" stroke-width="1.4" stroke-linecap="round"/>':'';
-  return '<circle cx="34" cy="46" r="2.1" fill="#24180f"/><circle cx="46" cy="46" r="2.1" fill="#24180f"/>'+
-    '<circle cx="29" cy="52" r="2.2" fill="#f0a0a8" opacity=".8"/><circle cx="51" cy="52" r="2.2" fill="#f0a0a8" opacity=".8"/>'+
-    '<path d="'+smile+'" stroke="#24180f" stroke-width="1.6" fill="none" stroke-linecap="round"/>'+brow;
+  return '<ellipse cx="34" cy="46" rx="2.4" ry="3" fill="#5a3450"/><ellipse cx="46" cy="46" rx="2.4" ry="3" fill="#5a3450"/>'+
+    '<circle cx="34.8" cy="45" r=".8" fill="#fff"/><circle cx="46.8" cy="45" r=".8" fill="#fff"/>'+
+    '<circle cx="29" cy="52" r="2.4" fill="#f4a0b4" opacity=".85"/><circle cx="51" cy="52" r="2.4" fill="#f4a0b4" opacity=".85"/>'+
+    '<path d="'+smile+'" stroke="#c46a7a" stroke-width="1.6" fill="none" stroke-linecap="round"/>'+brow;
 }
 const DRAW={
   juan:mood=>'<path d="M16 46 Q40 16 64 46 L60 74 Q40 80 20 74Z" fill="#1aa6a0"/><circle cx="40" cy="44" r="18" fill="#f0c29a"/>'+
